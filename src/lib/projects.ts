@@ -34,6 +34,16 @@ export type Project = {
   reading?: { href: string; label: string }[];
   /** Visible questions. The same items are emitted as FAQPage JSON-LD. */
   faqs?: readonly { q: string; a: string }[];
+  /** Optional gallery clip. Photos stay in `gallery` so listings keep using images. */
+  video?: ProjectVideo;
+};
+
+export type ProjectVideo = {
+  src: string;
+  poster: string;
+  width: number;
+  height: number;
+  alt: string;
 };
 
 export const projectCategories: ProjectCategory[] = [
@@ -124,6 +134,12 @@ const altOverrides: Record<string, string> = {
     'Corner jetted tub with a marble-look deck and tiled apron beside a glass-block window, next to a pebble mosaic shower floor, in a Katy bathroom by Elite Restorations.',
   'katy-bathroom/katy-marble-bathroom-06.jpg':
     'White corner jetted tub on a marble-look deck with a tiled apron, a glass-block window, and large floor tile, in a Katy, TX bathroom finished by Elite Restorations.',
+  'stone-home-re-roof-katy/trailer-stone-home.webp':
+    'Elite Restorations dumpster trailer parked in front of a two-story stone home in Katy, TX, with the crew on the brown shingle roof',
+  'stone-home-re-roof-katy/tear-off-decking.webp':
+    'Elite Restorations crew tearing the old roof off down to the decking on a two-story stone home in Katy, TX, with a Ford F-250 and dumpster trailer in the driveway',
+  'stone-home-re-roof-katy/brown-shingles-pergola.webp':
+    'Elite Restorations crew installing brown architectural shingles on a stone home in Katy, TX, above a white pergola',
 };
 
 const projectSeoNames: Record<string, string> = {
@@ -146,6 +162,7 @@ const projectSeoNames: Record<string, string> = {
   'katy-composite-deck': 'Katy Composite Deck',
   'katy-marble-bathroom': 'Katy Marble Bathroom',
   'custom-walk-in-closet-katy': 'Custom Walk-In Closet in Katy, TX',
+  'stone-home-re-roof-katy': 'Stone Home Re-Roof in Katy, TX',
 };
 
 export function projectSeoName(slug: string) {
@@ -313,6 +330,12 @@ const cypressJob = gallery('cypress', 'Cypress project', [
   '06-after-kitchen.jpg',
   '07-after-kitchen-counters.jpg',
   '08-after-stairs.jpg',
+]);
+
+const stoneHomeReRoof = gallery('stone-home-re-roof-katy', 'Katy re-roof', [
+  'trailer-stone-home.webp',
+  'tear-off-decking.webp',
+  'brown-shingles-pergola.webp',
 ]);
 
 const katyCloset = gallery('katy-closet', 'Katy closet', [
@@ -797,6 +820,42 @@ export const projects: Project[] = [
     cta: 'Ready for a custom closet or remodel? Call (713) 909-0034, Monday through Saturday, 8 AM to 6 PM. Tell us what you need on the contact page.',
     story: true,
   },
+  {
+    slug: 'stone-home-re-roof-katy',
+    title: 'Stone Home Re-Roof in Katy, TX',
+    category: 'Roof & exterior',
+    tagline: 'Brown architectural shingles on a two-story stone home, finished in 2025.',
+    description:
+      'Full re-roof in Katy, TX, finished in 2025. A two-story stone home, old roof torn off to the decking, new brown architectural shingles.',
+    summary: [
+      'The Elite Restorations crew completed this full re-roof in 2025 on a two-story stone home in Katy, Texas.',
+      'The crew tore off the old roof down to the decking and installed new brown architectural shingles.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. See [roof replacement](/roof-replacement), [roofing](/roofing), [roof replacement in Katy](/roof-replacement-katy-tx), [roofing in Katy](/roofing-katy-tx), and [all projects](/projects).',
+    ],
+    notes: [
+      'Two-story stone home',
+      'Elite Restorations crew on the roof',
+      'Old roof torn off down to the decking',
+      'New brown architectural shingles',
+    ],
+    services: ['roof-replacement'],
+    reading: [
+      { href: '/roofing', label: 'Roofing' },
+      { href: '/roof-replacement-katy-tx', label: 'Roof replacement in Katy' },
+      { href: '/roofing-katy-tx', label: 'Roofing in Katy' },
+    ],
+    cover: stoneHomeReRoof[0],
+    gallery: stoneHomeReRoof,
+    video: {
+      src: '/images/projects/stone-home-re-roof-katy/re-roof.mp4',
+      poster: '/images/projects/stone-home-re-roof-katy/re-roof-poster.webp',
+      width: 1080,
+      height: 1920,
+      alt: 'Vertical video of the Elite Restorations crew re-roofing a two-story stone home in Katy, TX, from the dumpster trailer and the tear-off down to the decking through new brown architectural shingles',
+    },
+    cta: 'Call (713) 909-0034, or tell us what you need on the contact page.',
+    story: true,
+  },
 ];
 
 export const projectsBySlug = new Map(projects.map((p) => [p.slug, p]));
@@ -873,6 +932,7 @@ for (const project of projects) {
       ...(project.faqs ?? []).flatMap((faq) => [faq.q, faq.a]),
       ...(project.reading ?? []).map((link) => link.label),
       ...project.gallery.map((image) => image.alt),
+      project.video?.alt ?? '',
     ].join('\n'),
   );
 }
