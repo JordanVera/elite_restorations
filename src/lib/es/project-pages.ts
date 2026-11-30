@@ -24,6 +24,7 @@ export type EsProjectPage = {
   services: Link[];
   reading?: Link[];
   alts?: string[];
+  videoAlt?: string;
 };
 
 const cta = `Llame al ${phone}, o cuéntenos qué necesita en la página de contacto.`;
@@ -38,7 +39,7 @@ function page(
   summary: string[],
   notes: string[],
   services: Link[],
-  extra?: { reading?: Link[]; alts?: string[]; ctaTitle?: string },
+  extra?: { reading?: Link[]; alts?: string[]; ctaTitle?: string; videoAlt?: string },
 ): EsProjectPage {
   return {
     slug,
@@ -56,6 +57,7 @@ function page(
     services,
     reading: extra?.reading,
     alts: extra?.alts,
+    videoAlt: extra?.videoAlt,
   };
 }
 
@@ -454,6 +456,40 @@ export const esProjectPages: readonly EsProjectPage[] = [
       ],
     },
   ),
+  page(
+    'stone-home-re-roof-katy',
+    'Techo de piedra en Katy',
+    'Cambio de techo en una casa de piedra en Katy, TX',
+    'Techo y exterior',
+    'Cambio de techo con tejas arquitectónicas marrones en Katy, terminado en 2025.',
+    'Techo completo en Katy, TX, terminado en 2025. Casa de piedra de dos pisos, techo viejo hasta el entablado y tejas marrones. Llame al (713) 909-0034.',
+    [
+      'La cuadrilla de Elite Restorations terminó este cambio de techo completo en 2025, en una casa de piedra de dos pisos en Katy, Texas.',
+      'La cuadrilla retiró el techo viejo hasta el entablado e instaló tejas arquitectónicas marrones nuevas.',
+      `Somos una empresa familiar y servimos a Houston desde 1993. ${office} Vea el [reemplazo de techo](/es/roof-replacement), [techos](/es/roofing), el [reemplazo de techo en Katy](/es/roof-replacement-katy-tx), [techos en Katy](/es/roofing-katy-tx) y los [proyectos](/es/projects).`,
+    ],
+    [
+      'Casa de piedra de dos pisos',
+      'Cuadrilla de Elite Restorations en el techo',
+      'Techo viejo retirado hasta el entablado',
+      'Tejas arquitectónicas marrones nuevas',
+    ],
+    [{ href: '/es/roof-replacement', label: 'Reemplazo de techo' }],
+    {
+      reading: [
+        { href: '/es/roofing', label: 'Techos' },
+        { href: '/es/roof-replacement-katy-tx', label: 'Reemplazo de techo en Katy' },
+        { href: '/es/roofing-katy-tx', label: 'Techos en Katy' },
+      ],
+      alts: [
+        'Remolque de escombro de Elite Restorations frente a una casa de piedra de dos pisos en Katy, TX, con la cuadrilla sobre un techo de tejas marrones.',
+        'Cuadrilla de Elite Restorations retirando el techo viejo hasta el entablado de una casa de piedra de dos pisos en Katy, TX, con una pickup Ford F-250 y el remolque en la entrada.',
+        'Cuadrilla de Elite Restorations instalando tejas arquitectónicas marrones en una casa de piedra en Katy, TX, sobre una pérgola blanca.',
+      ],
+      videoAlt:
+        'Video vertical de la cuadrilla de Elite Restorations cambiando el techo de una casa de piedra de dos pisos en Katy, TX, desde el remolque y el retiro hasta el entablado hasta las tejas arquitectónicas marrones nuevas.',
+    },
+  ),
 ];
 
 const bySlug = new Map(esProjectPages.map((page) => [page.slug, page]));
@@ -485,6 +521,7 @@ for (const item of esProjectPages) {
     ...item.services.map((service) => service.label),
     ...(item.reading ?? []).map((link) => link.label),
     ...(item.alts ?? []),
+    item.videoAlt ?? '',
   ].join('\n');
   if (!blob.includes('nuestra oficina en el oeste de Houston (77082)')) {
     throw new Error(`${item.slug} is missing the office line`);

@@ -9,6 +9,7 @@ import { ImageReveal, Reveal } from "@/components/motion";
 import { PageHero } from "@/components/page-hero";
 import { bleedPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
+import { ProjectVideo } from "@/components/project-video";
 import { StoryCopy } from "@/components/story-copy";
 import { spanishPathFor } from "@/lib/i18n";
 import { getProject, projectSeoName, projects } from "@/lib/projects";
@@ -163,6 +164,13 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
                   </ImageReveal>
                 </li>
               ))}
+              {project.video ? (
+                <li key={project.video.src} className="mb-6 break-inside-avoid">
+                  <ImageReveal delay={(project.gallery.length % 3) * 0.08}>
+                    <ProjectVideo video={project.video} />
+                  </ImageReveal>
+                </li>
+              ) : null}
             </ul>
           </div>
         </section>

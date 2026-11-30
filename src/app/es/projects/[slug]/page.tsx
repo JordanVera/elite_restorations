@@ -8,6 +8,7 @@ import { ImageReveal, Reveal } from "@/components/motion";
 import { PageHero } from "@/components/page-hero";
 import { bleedPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
+import { ProjectVideo } from "@/components/project-video";
 import { StoryCopy } from "@/components/story-copy";
 import { esProjectPages, getEsProjectPage } from "@/lib/es/project-pages";
 import { getProject } from "@/lib/projects";
@@ -168,6 +169,15 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
                   </ImageReveal>
                 </li>
               ))}
+              {project.video ? (
+                <li key={project.video.src} className="mb-6 break-inside-avoid">
+                  <ImageReveal delay={(images.length % 3) * 0.08}>
+                    <ProjectVideo
+                      video={{ ...project.video, alt: page.videoAlt ?? project.video.alt }}
+                    />
+                  </ImageReveal>
+                </li>
+              ) : null}
             </ul>
           </div>
         </section>
