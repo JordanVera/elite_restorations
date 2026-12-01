@@ -6,10 +6,10 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   path: '/restoration-company-houston',
   metaTitle: 'Houston Restoration Company',
   description:
-    'A Houston restoration company for water, storm, and fire damage, plus remodeling. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
+    'A Houston restoration company for water, fire, storm, and insurance claims. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
   eyebrow: 'Houston',
-  title: ['Restoration Company', 'in Houston, TX'],
-  h1: 'Restoration Company in Houston, TX',
+  title: ['Houston', 'Restoration Company'],
+  h1: 'Houston Restoration Company',
   lede:
     'Elite Restorations is a family-owned restoration company in Houston. We have been serving Houston since 1993. Water, storm, and fire damage come first. Remodeling is the work you plan once the house is dry, or when nothing is broken and a room still needs to change.',
   crumb: 'Restoration company',
@@ -23,6 +23,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
       heading: 'One office for the loss and the remodel.',
       paragraphs: [
         'Searching for a restoration company in Houston usually starts with water, a storm stain, or an open roof. Restoration companies in Houston do not all take the same work. A Houston restoration company that also remodels can stay from the dry-out through the rooms that come back.',
+        'Water damage, fire and smoke, storms, and insurance claims are the restoration work. Roof repair can be part of a storm. Remodeling starts once the house is dry.',
         'We schedule both from our office in west Houston (77082). The visit is at the property. There is not a second storefront in each neighborhood. Monday through Saturday the office is open from 8:00 AM to 6:00 PM. If water is still coming in, or a roof is open, call (713) 909-0034. You can text the same number when a call is hard.',
         'The street address is 511 Crestwater Ct, Houston, TX 77082. The company name is Elite Restorations. The website is https://eliterestorations.com. Family-owned, serving Houston since 1993. Sunday the office is closed. The visit is still at the house, the apartment, or the building.',
       ],
@@ -37,10 +38,13 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
         'Fire uses the same order. Stay out until the fire department says the building is safe to enter. Soot should not sit on metal, stone, or finished wood. The water from putting the fire out has to be dried. Boarding up a broken opening can happen before anyone picks cabinets.',
       ],
       links: [
-        { href: '/what-to-do-after-a-fire-your-first-5-steps', label: 'What to do after a fire' },
+        { href: '/water-damage-restoration', label: 'Water damage restoration' },
         { href: '/fire-damage-restoration', label: 'Fire and smoke restoration' },
-        { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
+        { href: '/houston-storm-damage', label: 'Houston storm damage' },
+        { href: '/insurance-claims', label: 'Insurance claims help' },
         { href: '/restoration', label: 'Houston restoration services' },
+        { href: '/what-to-do-after-a-fire-your-first-5-steps', label: 'What to do after a fire' },
+        { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
       ],
     },
     {

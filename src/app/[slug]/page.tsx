@@ -12,6 +12,7 @@ import { CostGuideView } from '@/components/cost-guide';
 import { ServiceReviews } from '@/components/service-reviews';
 import { LocalLandingView } from '@/components/local-landing';
 import { Faq } from '@/components/faq';
+import { InteriorCluster, interiorClusterId } from '@/components/interior-cluster';
 import { HoustonFactors, ServiceGuide } from '@/components/service-depth-sections';
 import { InsuranceClaimHelp } from '@/components/insurance-claim-help';
 import { PropertyScopeNote } from '@/components/property-scope-note';
@@ -243,6 +244,7 @@ export default async function ServicePage({
       body: `${step.lead} ${step.body}`,
     }));
   const seenQuestions = new Set<string>();
+  const clusterId = interiorClusterId(service.slug);
   const faqs = [
     ...service.faqs,
     ...service.guide.faqs,
@@ -544,6 +546,8 @@ export default async function ServicePage({
           </div>
         </section>
       )}
+
+      {clusterId ? <InteriorCluster id={clusterId} /> : null}
 
       {faqs.length > 0 && (
         <section

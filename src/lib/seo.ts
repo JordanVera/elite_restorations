@@ -26,6 +26,9 @@ type PageMetaInput = {
  */
 export function absoluteUrl(path: string) {
   const url = new URL(path, site.url);
+  if (url.pathname.length > 1) {
+    url.pathname = url.pathname.replace(/\/+$/, "");
+  }
   if (url.pathname === "/" && url.search === "" && url.hash === "") {
     return url.origin;
   }
