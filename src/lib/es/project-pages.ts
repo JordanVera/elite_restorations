@@ -308,6 +308,7 @@ export const esProjectPages: readonly EsProjectPage[] = [
     'Techos en casas de ladrillo, piedra y siding en Houston, de la capa de abajo a la teja. Llame al (713) 909-0034.',
     [
       `Trabajo de techo en casas de ladrillo, piedra y siding, desde la capa bajo la teja hasta la teja terminada y el detalle del hastial. ${family} ${office}`,
+      'Un cambio de techo completo terminado en 2025, en una casa de piedra de dos pisos en Katy, Texas, es [Cambio de techo en una casa de piedra en Katy, TX](/es/projects/stone-home-re-roof-katy).',
     ],
     [
       'La capa bajo la teja, y después la teja',
@@ -466,7 +467,7 @@ export const esProjectPages: readonly EsProjectPage[] = [
     [
       'La cuadrilla de Elite Restorations terminó este cambio de techo completo en 2025, en una casa de piedra de dos pisos en Katy, Texas.',
       'La cuadrilla retiró el techo viejo hasta el entablado e instaló tejas arquitectónicas marrones nuevas.',
-      `Somos una empresa familiar y servimos a Houston desde 1993. ${office} Vea el [reemplazo de techo](/es/roof-replacement), [techos](/es/roofing), el [reemplazo de techo en Katy](/es/roof-replacement-katy-tx), [techos en Katy](/es/roofing-katy-tx) y los [proyectos](/es/projects).`,
+      `Somos una empresa familiar y servimos a Houston desde 1993. ${office} Más fotos de proyectos de techo están en [Techos, leídos desde arriba](/es/projects/roofs-read-from-above). Vea el [reemplazo de techo](/es/roof-replacement), [techos](/es/roofing), el [reemplazo de techo en Katy](/es/roof-replacement-katy-tx), [techos en Katy](/es/roofing-katy-tx) y los [proyectos](/es/projects).`,
     ],
     [
       'Casa de piedra de dos pisos',
