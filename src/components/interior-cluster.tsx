@@ -78,148 +78,148 @@ const bathProjects: ProjectWriteup[] = [
 
 const clusters = {
   'hub-kitchen': {
-    heading: 'Kitchens in Houston and Copperfield.',
+    heading: 'Kitchen remodeling in Houston and Copperfield.',
     paragraphs: [
       [
-        'Kitchen remodeling and ',
-        { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
-        ' are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. The citywide kitchen visit is ',
-        { href: '/kitchen-remodeling-houston-tx', label: 'kitchen remodeling in Houston' },
-        '. Copperfield, the brick houses along Highway 6, has its own ',
-        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchen remodeling in Copperfield' },
-        ' page and a ',
-        { href: '/copperfield-tx', label: 'Copperfield' },
-        ' neighborhood page. Bathrooms in those houses are ',
-        { href: '/bathroom-remodeling-houston-tx', label: 'bathroom remodeling in Houston' },
+        'We remodel ',
+        { href: '/kitchen-remodeling-houston-tx', label: 'kitchens in Houston' },
         ' and ',
-        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathroom remodeling in Copperfield' },
+        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchens in Copperfield' },
+        '. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. We also remodel ',
+        { href: '/bathroom-remodeling', label: 'bathrooms' },
+        ', including ',
+        { href: '/bathroom-remodeling-houston-tx', label: 'bathrooms in Houston' },
+        ' and ',
+        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathrooms in Copperfield' },
+        '. We work in ',
+        { href: '/copperfield-tx', label: 'Copperfield' },
         '.',
       ],
     ],
     projects: kitchenProjects,
   },
   'hub-bath': {
-    heading: 'Bathrooms in Houston and Copperfield.',
+    heading: 'Bathroom remodeling in Houston and Copperfield.',
     paragraphs: [
       [
-        'Bathroom remodeling and ',
-        { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
-        ' are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. The citywide bath visit is ',
-        { href: '/bathroom-remodeling-houston-tx', label: 'bathroom remodeling in Houston' },
-        '. Copperfield has its own ',
-        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathroom remodeling in Copperfield' },
-        ' page, next to ',
-        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchen remodeling in Copperfield' },
-        ' and the ',
+        'We remodel ',
+        { href: '/bathroom-remodeling-houston-tx', label: 'bathrooms in Houston' },
+        ' and ',
+        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathrooms in Copperfield' },
+        '. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. We also remodel ',
+        { href: '/kitchen-remodeling', label: 'kitchens' },
+        ', including ',
+        { href: '/kitchen-remodeling-houston-tx', label: 'kitchens in Houston' },
+        ' and ',
+        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchens in Copperfield' },
+        '. We work in ',
         { href: '/copperfield-tx', label: 'Copperfield' },
-        ' neighborhood page. The citywide kitchen page is ',
-        { href: '/kitchen-remodeling-houston-tx', label: 'kitchen remodeling in Houston' },
         '.',
       ],
     ],
     projects: bathProjects,
   },
   'houston-kitchen': {
-    heading: 'From Houston kitchens to Copperfield.',
+    heading: 'Kitchen remodeling in Houston.',
     paragraphs: [
       [
-        'This page is the Houston visit. The overview is ',
+        'Our ',
         { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
-        ', and the bath overview is ',
-        { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
+        ' covers Houston and Copperfield. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. We remodel ',
+        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchens in Copperfield' },
+        ' from that office, and we remodel ',
+        { href: '/bathroom-remodeling-houston-tx', label: 'bathrooms in Houston' },
+        ' and ',
+        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathrooms in Copperfield' },
         '. ',
-        { href: '/bathroom-remodeling-houston-tx', label: 'Bathroom remodeling in Houston' },
-        ' is the citywide bath page. Copperfield sits along Highway 6 in west Houston. ',
-        { href: '/kitchen-remodeling-copperfield-tx', label: 'Kitchen remodeling in Copperfield' },
-        ', ',
-        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathroom remodeling in Copperfield' },
-        ', and the ',
+        { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+        ' is available too. We work in ',
         { href: '/copperfield-tx', label: 'Copperfield' },
-        ' page describe those houses. We schedule the visit from our office in west Houston (77082). Family-owned, serving Houston since 1993.',
+        '.',
       ],
     ],
     projects: kitchenProjects.slice(0, 2),
   },
   'houston-bath': {
-    heading: 'From Houston baths to Copperfield.',
+    heading: 'Bathroom remodeling in Houston.',
     paragraphs: [
       [
-        'This page is the Houston bath visit. The overview is ',
+        'Our ',
         { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
-        ', and kitchens are on ',
-        { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
+        ' covers Houston and Copperfield. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. We remodel ',
+        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathrooms in Copperfield' },
+        ' from that office, and we remodel ',
+        { href: '/kitchen-remodeling-houston-tx', label: 'kitchens in Houston' },
         ' and ',
-        { href: '/kitchen-remodeling-houston-tx', label: 'kitchen remodeling in Houston' },
-        '. Copperfield, along Highway 6, has ',
-        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathroom remodeling in Copperfield' },
-        ', ',
-        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchen remodeling in Copperfield' },
-        ', and a ',
+        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchens in Copperfield' },
+        '. ',
+        { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+        ' is available too. We work in ',
         { href: '/copperfield-tx', label: 'Copperfield' },
-        ' neighborhood page. The visit is scheduled from our office in west Houston (77082). Family-owned, serving Houston since 1993.',
+        '.',
       ],
     ],
     projects: bathProjects.slice(0, 2),
   },
   'copperfield-kitchen': {
-    heading: 'Copperfield kitchens, and the Houston pages.',
+    heading: 'Kitchen remodeling in Copperfield.',
     paragraphs: [
       [
-        'Copperfield kitchens were often still separate from the family room, or updated one piece at a time. This page is that visit. The overview is ',
-        { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
-        ', and the citywide page is ',
-        { href: '/kitchen-remodeling-houston-tx', label: 'kitchen remodeling in Houston' },
-        '. Baths in the same houses are ',
-        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathroom remodeling in Copperfield' },
-        ', with ',
-        { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
+        'We remodel kitchens in Copperfield. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. We also remodel ',
+        { href: '/kitchen-remodeling-houston-tx', label: 'kitchens in Houston' },
         ' and ',
-        { href: '/bathroom-remodeling-houston-tx', label: 'bathroom remodeling in Houston' },
-        ' beside it. The neighborhood write-up is ',
+        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathrooms in Copperfield' },
+        ', plus ',
+        { href: '/bathroom-remodeling-houston-tx', label: 'bathrooms in Houston' },
+        '. ',
+        { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+        ' and ',
+        { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
+        ' use the same office. We work throughout ',
         { href: '/copperfield-tx', label: 'Copperfield' },
-        '. Our office in west Houston (77082) schedules the work. Family-owned, serving Houston since 1993.',
+        '.',
       ],
     ],
     projects: kitchenProjects.slice(0, 2),
   },
   'copperfield-bath': {
-    heading: 'Copperfield baths, and the Houston pages.',
+    heading: 'Bathroom remodeling in Copperfield.',
     paragraphs: [
       [
-        'A Copperfield bath is usually a primary bath and a hall bath. Waterproofing goes in before the new tile. This page is that visit. The overview is ',
-        { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
-        ', and the citywide page is ',
-        { href: '/bathroom-remodeling-houston-tx', label: 'bathroom remodeling in Houston' },
-        '. Kitchens here are ',
-        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchen remodeling in Copperfield' },
-        ', with ',
-        { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
+        'We remodel bathrooms in Copperfield. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. We also remodel ',
+        { href: '/bathroom-remodeling-houston-tx', label: 'bathrooms in Houston' },
         ' and ',
-        { href: '/kitchen-remodeling-houston-tx', label: 'kitchen remodeling in Houston' },
-        ' for the wider city. The neighborhood page is ',
+        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchens in Copperfield' },
+        ', plus ',
+        { href: '/kitchen-remodeling-houston-tx', label: 'kitchens in Houston' },
+        '. ',
+        { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+        ' and ',
+        { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
+        ' use the same office. We work throughout ',
         { href: '/copperfield-tx', label: 'Copperfield' },
-        '. Call (713) 909-0034. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM.',
+        '.',
       ],
     ],
     projects: bathProjects.slice(0, 2),
   },
   'copperfield-city': {
-    heading: 'Kitchens and baths in Copperfield.',
+    heading: 'Kitchen and bathroom remodeling in Copperfield.',
     paragraphs: [
       [
-        'Kitchen work in these houses is on ',
-        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchen remodeling in Copperfield' },
-        ', and baths are on ',
-        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathroom remodeling in Copperfield' },
-        '. The citywide pages are ',
-        { href: '/kitchen-remodeling-houston-tx', label: 'kitchen remodeling in Houston' },
+        'We remodel ',
+        { href: '/kitchen-remodeling-copperfield-tx', label: 'kitchens in Copperfield' },
         ' and ',
-        { href: '/bathroom-remodeling-houston-tx', label: 'bathroom remodeling in Houston' },
-        '. The overviews are ',
+        { href: '/bathroom-remodeling-copperfield-tx', label: 'bathrooms in Copperfield' },
+        '. Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. The same crew remodels ',
+        { href: '/kitchen-remodeling-houston-tx', label: 'kitchens in Houston' },
+        ' and ',
+        { href: '/bathroom-remodeling-houston-tx', label: 'bathrooms in Houston' },
+        ', and handles ',
         { href: '/kitchen-remodeling', label: 'kitchen remodeling' },
         ' and ',
         { href: '/bathroom-remodeling', label: 'bathroom remodeling' },
-        '. Project photographs linked from those pages name a neighborhood only when that project page names one. None of them is labeled as a Copperfield street. We schedule the visit from our office in west Houston (77082). Family-owned, serving Houston since 1993.',
+        ' across Houston.',
       ],
     ],
   },
@@ -244,10 +244,7 @@ function textOf(chunks: Chunk[]) {
   return chunks.map((chunk) => (typeof chunk === 'string' ? chunk : chunk.label)).join('');
 }
 
-const projectIntro = 'Project pages already on the site. A neighborhood is named only when that project page names one.';
-
 function assertClusterCopy() {
-  assertCopyAllowed('project-intro', projectIntro);
   for (const [id, cluster] of Object.entries(clusterMap)) {
     const blob = [
       cluster.heading,
@@ -280,7 +277,7 @@ export function InteriorCluster({ id }: { id: InteriorClusterId }) {
   return (
     <section aria-labelledby={`${id}-heading`} className="border-t border-border py-16 md:py-24">
       <div className="gutter mx-auto max-w-[120rem]">
-        <p className="eyebrow text-accent-ink">Also on this site</p>
+        <p className="eyebrow text-accent-ink">Houston</p>
         <h2 id={`${id}-heading`} className="font-display t-lg mt-4 max-w-[18ch]">
           {cluster.heading}
         </h2>
@@ -293,10 +290,7 @@ export function InteriorCluster({ id }: { id: InteriorClusterId }) {
         </div>
         {cluster.projects && cluster.projects.length > 0 ? (
           <>
-            <h3 className="font-display mt-12 text-3xl">Project pages already on the site.</h3>
-            <p className="measure mt-4 text-muted-foreground">
-              A neighborhood is named only when that project page names one.
-            </p>
+            <h3 className="font-display mt-12 text-3xl">Kitchen and bath projects.</h3>
             <ul className="mt-8 grid gap-8 md:grid-cols-2">
               {cluster.projects.map((project) => (
                 <li key={project.href} className="border-t border-border pt-5">

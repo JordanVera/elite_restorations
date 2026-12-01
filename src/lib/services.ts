@@ -1516,12 +1516,12 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     summary:
       'Assessment, extraction, drying, cleaning and structural repair after a leak, flood or storm.',
     metaDescription:
-      'Houston water damage restoration for leaks, storms, fire, and insurance claims. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
+      'Houston water damage restoration for leaks, floods, storms, and insurance claims help. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
     emergency: true,
     intro: [
       'Water damage in Houston gets worse by the hour. Humidity slows drying, and standing water in a slab home swells anything it touches.',
       'We find where the water went, remove it, dry the structure, clean and disinfect, and then rebuild. Recovery and the repairs stay with one team. We also handle fire and storm-related repairs.',
-      'Elite Restorations is family-owned and has been serving Houston since 1993. Water, fire, storm damage, and insurance claims help are scheduled from our office in west Houston (77082). Call (713) 909-0034.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston (77082), with insurance claims help when you want it. Call (713) 909-0034.',
     ],
     includes: [
       'Moisture assessment with meters and thermal imaging',
