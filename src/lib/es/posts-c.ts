@@ -1338,4 +1338,179 @@ export const esPostsC: Article[] = [
       },
     ],
   },
+  {
+    slug: 'friendswood-storm-prep-hail-wind',
+    title: 'Preparar una casa de Friendswood antes del granizo y el viento',
+    metaTitle: 'Granizo y viento en Friendswood',
+    crumb: 'Antes de la tormenta',
+    lines: ['Antes del granizo', 'y del viento.'],
+    description:
+      'Cómo dejar lista una casa de Friendswood ante granizo y viento: fotos con fecha, canaletas, ramas, bardas y qué mirar después.',
+    lede: 'El 1 de diciembre de 2026, el pronóstico de Houston anuncia tormentas fuertes para el jueves, con vientos que pueden dañar, granizo grande y lluvia pesada. Friendswood es su propia ciudad al sureste de Houston, sobre todo en el condado de Galveston, entre la Interestatal 45 y Clear Creek. Las calles viejas de ladrillo, y las casas hacia Pearland y League City, reciben ese viento. Estos pasos sirven antes del jueves 3 de diciembre, y antes de la próxima tormenta de granizo y viento, en cualquier temporada.',
+    image: '/images/projects/roofing/brick-gable-attic-vent.jpg',
+    service: 'roofing',
+    ctaTitle: '¿Quiere que veamos la casa?',
+    ctaBody: `Llame al ${phone}. Revisamos el techo, las canaletas y la barda, y ponemos lona si hay una abertura y es seguro. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'houston-hail-storm-roof-claims',
+      'emergency-tarp-and-board-up-houston',
+      'gutter-size-for-houston-rain',
+    ],
+    faqs: [
+      {
+        q: '¿Qué conviene fotografiar antes de la tormenta?',
+        a: 'El techo desde el jardín, el siding, las bardas, los portones y las canaletas, con la casa todavía entera. Bastan tomas amplias y unas cuantas de cerca, de las ventilas y de los bajantes. Esas fotos son el registro de antes, si usted abre un reclamo. No deciden lo que paga la póliza.',
+      },
+      {
+        q: '¿Hay que subirse al techo para limpiar las canaletas?',
+        a: 'No. Limpie lo que alcance con seguridad desde el suelo, o desde una escalera firme en un día seco. No se suba al techo porque el pronóstico anuncie tormenta. En una casa de dos pisos, el techo se lo deja a una cuadrilla.',
+      },
+      {
+        q: '¿Qué se busca después del granizo y del viento?',
+        a: 'Desde el suelo: canaletas abolladas, ventilas y otros metales blandos abollados, tejas faltantes, gránulo en el jardín o en la canaleta, y una mancha nueva en el cielo. No se suba al techo. Si la madera del techo está abierta, o se rompió una ventana, llame al (713) 909-0034 para lona o tablas.',
+      },
+      {
+        q: '¿Las fotos de antes hacen que la aseguradora pague?',
+        a: 'No. Su aseguradora decide la cobertura, el deducible y el monto. Las fotos con fecha muestran la casa antes de la tormenta. Podemos inspeccionar, documentar el daño y reunirnos con el ajustador para explicarle el estimado. No somos ajustadores públicos.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Dónde llega esta tormenta',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Friendswood queda sobre la FM 518, con Clear Creek al norte del pueblo, League City justo al este y Pearland como la ciudad de al lado, al oeste. Muchas casas son ranchos de ladrillo y planos de dos pisos, de los sesenta a los noventa, sobre losa. El viento del Golfo llega a estos techos más seguido que al noroeste de Harris, y aquí también cae granizo. El jueves pide los mismos pasos que una tormenta de junio.',
+          },
+          {
+            type: 'p',
+            text: 'El terreno bajo, junto a Clear Creek, se ha inundado en tormentas tropicales. Las calles más lejos del arroyo no todas recibieron esa agua. Granizo y viento en el techo no son el agua que sube del arroyo. Si pasan las dos cosas, anótelas por separado.',
+          },
+        ],
+      },
+      {
+        heading: 'Fotos con la casa entera',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Antes de que llegue el viento, recorra el exterior y tome fotos que enseñen la fecha. Fotografíe el techo desde cada lado del jardín, incluida la caída de atrás que se ve desde la barda lateral. Fotografíe el siding, los aleros, las bardas, los portones y las canaletas, con los bajantes de las esquinas. Una canaleta sana también va en las fotos.',
+          },
+          {
+            type: 'p',
+            text: 'Las tomas amplias muestran el lado completo. Las de cerca muestran una ventila, la bota de un tubo, el pasador de un portón o el codo de un bajante. Si ya falta una teja, o un poste ya está vencido, inclúyalo para que no se lo atribuyan a esta tormenta. Guarde una copia fuera del teléfono.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Anote la fecha en las fotos, o deje la fecha de la cámara.',
+              'Incluya el siding, las bardas, los portones y las canaletas.',
+              'Fotografíe el daño que ya estaba, para que siga en el registro de antes.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Canaletas, ramas y lo que el viento mueve',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Limpie las canaletas y los bajantes antes de la lluvia, si puede hacerlo con seguridad. Aquí la lluvia suele ser un golpe corto y fuerte. En las calles viejas, con árboles, las hojas y la pelusa del encino vuelven la canaleta un dique, y el agua cae sobre el ladrillo o detrás de la tabla del alero. Un bajante enterrado en el mantillo deja esa agua contra la losa. Destape la salida y apunte la extensión lejos de la cimentación. El tamaño de la canaleta está en otra guía.',
+          },
+          {
+            type: 'p',
+            text: 'Pode las ramas que cuelgan sobre el techo, y las que podrían pegarle a una ventana si se caen. En esas calles viejas los árboles quedan cerca del alero. Una rama sobre la pendiente es la forma en que un techo cerrado se vuelve una abertura. Corte con clima normal, y no se suba al techo para hacerlo. Una rama grande, o una sobre un cable de luz, es trabajo de una cuadrilla de árboles.',
+          },
+          {
+            type: 'p',
+            text: 'Meta los muebles del patio, el asador y los botes de basura, o amarre lo que está hecho para quedarse. Un asador con ruedas es lo bastante ligero para que lo mueva un viento en línea recta. Un bote suelto se vuelve escombro contra una ventana o la barda de al lado. Cierre y asegure la puerta del garaje.',
+          },
+        ],
+      },
+      {
+        heading: 'La barda y la llave del agua',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Recorra la barda antes del viento. Revise los postes de las esquinas y los de junto a los portones. Un poste que ya se mueve en la arcilla es el que una ráfaga puede terminar. Vea que cada portón todavía cierre. Un portón suelto va a encontrar una ventana o un carro. Anote lo que ya está flojo, y cierre el portón.',
+          },
+          {
+            type: 'p',
+            text: 'Encuentre la llave general del agua con la casa seca, y enseñe a todos hacia dónde cierra. El viento puede tirar una rama sobre una línea de suministro, o meter lluvia por una ventana rota. Si se parte un tubo, o el agua se está extendiendo, cierre la general y luego abra una llave para bajar la presión. No se pare en agua junto a los contactos o al tablero. En una losa de Friendswood esa agua llega a la tablaroca el mismo día. Secar la casa viene después.',
+          },
+        ],
+      },
+      {
+        heading: 'Después, desde el suelo',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cuando sea seguro salir, mire antes de que alguien se suba. El granizo marca primero el metal blando: canaletas abolladas, ventilas abolladas, tapas de chimenea abolladas, y mosquiteros o aletas del aire acondicionado que se ven sin escalera. Las tejas en el jardín, y el gránulo en la canaleta o en la banqueta, son las otras pistas. Un techo magullado puede verse parejo desde la calle. No se suba al techo. La guía del granizo explica esos golpes.',
+          },
+          {
+            type: 'p',
+            text: 'Adentro, busque una mancha nueva en el cielo, y luz de día en el ático si la puede ver desde la escotilla sin salirse de los travesaños. Una mancha chica puede estar bajo un aislamiento mojado. Ponga una cubeta bajo el goteo, y mueva lo que pueda salvar. No quite usted una rama de una pendiente mojada.',
+          },
+          {
+            type: 'p',
+            text: 'Una abertura en la madera del techo, o una ventana o una puerta rota, pide lona de emergencia o tablas. Fotografíela cuando sea seguro, y luego llame al (713) 909-0034. La lona es una cubierta, no un techo nuevo. Las abolladuras y el gránulo, en un techo cerrado, pueden esperar a la luz del día. Primero cuide a las personas, después cubra la abertura y luego fotografíe lo que cambió.',
+          },
+        ],
+      },
+      {
+        heading: 'Cómo ayuda Elite Restorations',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Elite Restorations inspecciona el techo, las canaletas, el siding y la barda antes de la tormenta, cuando el tiempo lo permite, y también después, si usted llama. Si hay una abertura, ponemos lona o tablas cuando es seguro. Anotamos el daño aparte del desgaste que ya traía el techo.',
+          },
+          {
+            type: 'p',
+            text: 'Si abre un reclamo, nos reunimos con el ajustador en la casa y le explicamos el estimado. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto.',
+          },
+          {
+            type: 'p',
+            text: 'El trabajo que sigue es la reparación que la casa pide: techo, canaletas, barda, siding, y el interior donde el agua manchó un cielo, mojó el aislamiento o llegó a la tablaroca y al piso. Friendswood da sus propios permisos, aparte de Houston, de Pearland y de League City. Llame al (713) 909-0034. La oficina abre de lunes a sábado, de 8 AM a 6 PM, y agendamos la visita desde la oficina del oeste de Houston.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/roofing', label: 'Techos' },
+              { href: '/es/hail-damage-roof-repair', label: 'Reparación de techos por granizo' },
+              { href: '/es/roofing-emergency-tarp-repair', label: 'Lona de emergencia para techos' },
+              { href: '/es/emergency-board-up', label: 'Tablas de emergencia' },
+              { href: '/es/gutters', label: 'Canaletas' },
+              { href: '/es/fence-installation-repair', label: 'Bardas' },
+              { href: '/es/siding', label: 'Siding' },
+              { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+              { href: '/es/insurance-claims', label: 'Ayuda con reclamos de seguro' },
+              { href: '/es/friendswood-tx', label: 'Casas en Friendswood' },
+              { href: '/roofing-friendswood-tx', label: 'Techos en Friendswood' },
+              {
+                href: '/es/blog/houston-hail-storm-roof-claims',
+                label: 'Granizo y reclamos de techo',
+              },
+              {
+                href: '/es/blog/emergency-tarp-and-board-up-houston',
+                label: 'Lona y tablas de emergencia',
+              },
+              {
+                href: '/es/blog/pearland-roof-repair-or-replacement',
+                label: 'Reparar o cambiar un techo en Pearland',
+              },
+              {
+                href: '/es/blog/gutter-size-for-houston-rain',
+                label: 'Tamaño de canaleta para la lluvia de Houston',
+              },
+              {
+                href: '/es/blog/best-fence-for-houston-weather',
+                label: 'Qué barda aguanta el clima de Houston',
+              },
+              { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

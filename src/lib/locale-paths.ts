@@ -44,6 +44,7 @@ export const houstonPostSlugs = [
   'woodlands-spring-first-freeze-prep',
   'sugar-land-tub-to-shower-conversion',
   'pearland-roof-repair-or-replacement',
+  'friendswood-storm-prep-hail-wind',
 ] as const;
 
 export type NeighborhoodSlug = (typeof neighborhoodSlugs)[number];
