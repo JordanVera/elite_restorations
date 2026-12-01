@@ -20,6 +20,7 @@ export const houstonPostsA: Article[] = [
       'emergency-tarp-and-board-up-houston',
       'houston-roof-replacement-guide',
       'storm-and-hail-roof-repair-houston',
+      'friendswood-storm-prep-hail-wind',
     ],
     faqs: [
       {

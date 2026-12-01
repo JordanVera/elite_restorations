@@ -17,7 +17,11 @@ export const esPostsA: Article[] = [
     emergency: true,
     ctaTitle: '¿Hay que ver el techo?',
     ctaBody: `Llame al ${phone}. Fotografiamos las pendientes y ponemos lona si hay una abertura y es seguro subir. Su aseguradora decide el reclamo.`,
-    related: ['emergency-tarp-and-board-up-houston', 'houston-roof-replacement-guide'],
+    related: [
+      'emergency-tarp-and-board-up-houston',
+      'houston-roof-replacement-guide',
+      'friendswood-storm-prep-hail-wind',
+    ],
     faqs: [
       {
         q: '¿El granizo se ve desde el suelo?',

@@ -53,6 +53,7 @@ const esPostFiles: Record<string, string> = {
   'woodlands-spring-first-freeze-prep': 'src/lib/es/posts-c.ts',
   'sugar-land-tub-to-shower-conversion': 'src/lib/es/posts-c.ts',
   'pearland-roof-repair-or-replacement': 'src/lib/es/posts-c.ts',
+  'friendswood-storm-prep-hail-wind': 'src/lib/es/posts-c.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;

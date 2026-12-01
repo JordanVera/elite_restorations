@@ -1333,4 +1333,172 @@ export const houstonPostsC: Article[] = [
       },
     ],
   },
+  {
+    slug: 'friendswood-storm-prep-hail-wind',
+    title: 'Getting a Friendswood house ready before a hail and wind storm',
+    metaTitle: 'Friendswood Hail and Wind Prep',
+    crumb: 'Storm prep',
+    lines: ['Before the hail', 'and the wind.'],
+    description:
+      'How to ready a Friendswood house for hail and wind: dated photos, gutters, limbs, fences, and what to check after the storm.',
+    lede: 'On December 1, 2026, Houston forecasters are calling for strong thunderstorms on Thursday, with damaging winds, large hail, and heavy rain possible. Friendswood is its own city southeast of Houston, mostly in Galveston County, between Interstate 45 and Clear Creek. Older brick streets here, and houses toward Pearland and League City, take that wind with the rest of the metro. These steps help before Thursday, December 3, and before the next hail and wind storm in any season.',
+    image: '/images/projects/roofing/brick-gable-attic-vent.jpg',
+    service: 'roofing',
+    ctaTitle: 'Want this house looked at?',
+    ctaBody:
+      'Call (713) 909-0034. We inspect the roof, the gutters, and the fence, and we tarp an opening when it is safe. Family-owned, serving Houston since 1993.',
+    related: [
+      'houston-hail-storm-roof-claims',
+      'emergency-tarp-and-board-up-houston',
+      'gutter-size-for-houston-rain',
+    ],
+    faqs: [
+      {
+        q: 'What should I photograph before the storm?',
+        a: 'The roof from the yard, the siding, the fences and gates, and the gutters, while they are still whole. Wide shots plus a few close shots of vents and downspouts are enough. Those pictures are the before record if you later open a claim. They do not decide what the policy pays.',
+      },
+      {
+        q: 'Should I climb the roof to clean the gutters?',
+        a: 'No. Clean what you can reach safely from the ground, or from a stable ladder on a dry day. Do not walk a slope because a storm is on the forecast. On a two-story, leave the roof to a crew.',
+      },
+      {
+        q: 'What do I look for after hail and wind?',
+        a: 'From the ground, look for dented gutters, dented vents and other soft metal, missing shingles, granules in the yard or the gutter, and a new ceiling stain. Stay off the roof. If the deck is open or a window is broken, call (713) 909-0034 for a tarp or board-up.',
+      },
+      {
+        q: 'Will the before photos make the insurer pay?',
+        a: 'No. Your insurer decides coverage, the deductible, and the amount. Dated photos show the house before the storm. We can inspect, document the damage, and meet the adjuster to explain the estimate. We are not public adjusters.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Where the storm meets Friendswood',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Friendswood sits along FM 518, with Clear Creek on the north side of town, League City just east, and Pearland the next city west. Many houses are brick ranches and two-story plans from the 1960s through the 1990s, on slabs, with newer sections mixed in. Gulf wind reaches these roofs more often than it reaches northwest Harris County, and hail still falls here. Thursday asks for the same steps as a June thunderstorm.',
+          },
+          {
+            type: 'p',
+            text: 'Low ground near Clear Creek has flooded in past tropical storms. Streets farther from the creek did not all take that water. Hail and wind on the roof are not the same event as water rising out of the creek. If both happen, write them as two notes. Do not call creek water a roof leak.',
+          },
+        ],
+      },
+      {
+        heading: 'Photos while the house is whole',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Before the wind arrives, walk the outside and take photos that show the date. Photograph the roof from each side of the yard, including the rear slope you can see from a side fence. Photograph the siding, the soffits, the fences, the gates, and the gutters, including downspouts at the corners. A sound gutter belongs in the photos too.',
+          },
+          {
+            type: 'p',
+            text: 'Wide shots show the whole side. Close shots show a vent, a pipe boot, a gate latch, or a downspout elbow. If a shingle is already missing, or a post is already leaning, include it so it is not later blamed on this storm. Keep a copy off the phone. A storm can take the power.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Note the date on the photos, or leave the camera date on.',
+              'Cover every side of the roof you can see from the ground.',
+              'Include the siding, the fences, the gates, and the gutters.',
+              'Photograph damage that is already there, so it stays in the before set.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Gutters, limbs, and what the wind can move',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Clean the gutters and downspouts before the rain, if you can do it safely. Rain here is often a short, hard burst. On the older tree-lined streets, leaves and oak tassels turn a gutter into a dam, and water pours over the brick or behind the fascia. A downspout buried in mulch dumps that water at the slab. Clear the outlet, and aim the extension away from the foundation. Gutter size is a separate question. This step only gets water out of the trough you already have.',
+          },
+          {
+            type: 'p',
+            text: 'Trim limbs over the roof, and limbs that could hit a window if they fall. On those older streets the trees sit close to the eaves. A limb on a slope is how a closed roof becomes an opening. Cut in ordinary weather, and stay off the roof. A large limb, or one over a power line, belongs to a tree crew.',
+          },
+          {
+            type: 'p',
+            text: 'Bring patio furniture, the grill, and the trash cans inside, or tie down what is built to stay. A grill on wheels is light enough for a straight-line wind to move. A loose trash can becomes debris against a window or the fence next door. Close and latch the garage. The same list belongs in front of a summer thunderstorm or a named storm.',
+          },
+        ],
+      },
+      {
+        heading: 'The fence and the water shutoff',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Walk the fence before the wind. Check posts at the corners and beside the gates. A post that already rocks in the clay is the one a gust can finish. See that each gate still latches. A gate left free will meet a window or a car. Note what is already loose, and close the gate. The fence page covers wood, metal, and posts.',
+          },
+          {
+            type: 'p',
+            text: 'Find the main water shutoff while the house is dry, and show everyone which way it closes. Wind can drop a limb on a supply line, or send rain through a broken window. If a pipe breaks or water is spreading, shut the main, then open a faucet so the pressure drops. Stay out of standing water near outlets or the panel. On a Friendswood slab that water is in the drywall and under the floor the same day. Drying the house is a later job.',
+          },
+        ],
+      },
+      {
+        heading: 'After the storm, from the ground',
+        blocks: [
+          {
+            type: 'p',
+            text: 'When it is safe to go outside, look before anyone climbs. Hail marks soft metal first: dented gutters, dented vents, dented flue caps, and dented screens or air-conditioner fins you can see without a ladder. Missing shingles in the yard, and granules in the gutter or on the walk, are the other clues. A bruised roof can still look even from the street. Stay off the roof. The hail guide covers what those bruises mean.',
+          },
+          {
+            type: 'p',
+            text: 'Inside, look for a ceiling stain that is new, and for daylight in the attic if you can see it from the hatch without leaving the joists. A small stain can sit under wet insulation. Put a bucket under a drip, and move what you can save. Do not pull a limb off a wet slope yourself.',
+          },
+          {
+            type: 'p',
+            text: 'An opening in the roof deck, or a broken window or door, is emergency tarping or board-up. Photograph it when that is safe, then call (713) 909-0034. A tarp is a cover, not a new roof. The tarp and board-up page is the longer note. Dents and granules on a closed roof can wait for daylight and an inspection. Make sure people are safe, then cover the opening, then photograph what changed.',
+          },
+        ],
+      },
+      {
+        heading: 'What Elite Restorations does',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Elite Restorations inspects the roof, the gutters, the siding, and the fence, before a storm when the weather still allows an ordinary visit and after one when you call. We photograph slopes you cannot see from the driveway. If there is an opening, we tarp the roof or board the broken window or door when it is safe. We write down the damage and keep those photos separate from wear that was already on an older Friendswood roof.',
+          },
+          {
+            type: 'p',
+            text: 'If you open a claim, we meet the adjuster at the house and explain the estimate. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. The estimate is the price of the construction. Your insurer decides coverage, the deductible, and the amount.',
+          },
+          {
+            type: 'p',
+            text: 'The work after that is the repair the house needs: roof, gutters, fence, siding, and the interior where water stained a ceiling, wet insulation, or reached drywall and the floor. Pearland roofs of a similar age are a separate note. Friendswood permits its own houses, separate from Houston, Pearland, and League City. Call (713) 909-0034. The office is open Monday through Saturday, 8:00 AM to 6:00 PM, and we schedule the visit from our office in west Houston.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/roofing', label: 'Roofing' },
+              { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
+              { href: '/roofing-emergency-tarp-repair', label: 'Emergency roof tarping' },
+              { href: '/emergency-board-up', label: 'Emergency board-up' },
+              { href: '/gutters', label: 'Gutters' },
+              { href: '/fence-installation-repair', label: 'Fence repair' },
+              { href: '/siding', label: 'Siding' },
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              { href: '/insurance-claims', label: 'Insurance claim help' },
+              { href: '/friendswood-tx', label: 'Friendswood houses' },
+              { href: '/roofing-friendswood-tx', label: 'Roofing in Friendswood' },
+              { href: '/houston-hail-storm-roof-claims', label: 'Hail, storm roofs, and claims' },
+              { href: '/emergency-tarp-and-board-up-houston', label: 'Emergency tarp and board-up' },
+              {
+                href: '/pearland-roof-repair-or-replacement',
+                label: 'Repair or replacement on a Pearland roof',
+              },
+              { href: '/gutter-size-for-houston-rain', label: 'Gutter size for Houston rain' },
+              {
+                href: '/best-fence-for-houston-weather',
+                label: 'Which fence holds up in Houston weather',
+              },
+              { href: '/insurance-log', label: 'Room-by-room insurance photo log' },
+              { href: '/houston-storm-damage', label: 'Houston storm damage help' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
