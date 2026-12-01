@@ -1465,7 +1465,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si abre un reclamo, nos reunimos con el ajustador en la casa y le explicamos el estimado. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto.',
+            text: 'Si abre un reclamo, Elite trabaja con su aseguradora como su contratista y documenta el daño. Nos reunimos con el ajustador o lo llamamos para explicarle el estimado y cualquier diferencia. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto.',
           },
           {
             type: 'p',

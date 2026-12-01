@@ -1462,7 +1462,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'If you open a claim, we meet the adjuster at the house and explain the estimate. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. The estimate is the price of the construction. Your insurer decides coverage, the deductible, and the amount.',
+            text: 'If you open a claim, Elite works with your insurance company as your contractor and documents the damage. We meet with the adjuster or call the adjuster to explain the estimate and any differences. We are not public adjusters. The estimate is the price of the construction. Your insurer decides coverage, the deductible, and the amount.',
           },
           {
             type: 'p',
