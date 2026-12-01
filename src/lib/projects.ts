@@ -627,6 +627,7 @@ export const projects: Project[] = [
     tagline: 'New roofing on homes with brick, stone, and siding.',
     summary: [
       'Roof work on brick, stone, and siding homes, from the layer under the shingles through to the finished shingles and the gable details.',
+      'A full re-roof finished in 2025 on a two-story stone home in Katy, Texas, is the [Stone Home Re-Roof in Katy, TX](/projects/stone-home-re-roof-katy).',
     ],
     notes: [
       'The layer under the shingles, then the shingles',
@@ -830,7 +831,7 @@ export const projects: Project[] = [
     summary: [
       'The Elite Restorations crew completed this full re-roof in 2025 on a two-story stone home in Katy, Texas.',
       'The crew tore off the old roof down to the decking and installed new brown architectural shingles.',
-      'Elite Restorations is family-owned and has been serving Houston since 1993. See [roof replacement](/roof-replacement), [roofing](/roofing), [roof replacement in Katy](/roof-replacement-katy-tx), [roofing in Katy](/roofing-katy-tx), and [all projects](/projects).',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. More roofing project photos are in [Roofs, Read From Above](/projects/roofs-read-from-above). See [roof replacement](/roof-replacement), [roofing](/roofing), [roof replacement in Katy](/roof-replacement-katy-tx), [roofing in Katy](/roofing-katy-tx), and [all projects](/projects).',
     ],
     notes: [
       'Two-story stone home',
