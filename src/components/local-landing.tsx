@@ -21,6 +21,7 @@ import {
   type DiscoveryLink,
   type LocalLanding,
 } from '@/lib/local-landings';
+import { CityRestorationLinks, InteriorCluster, interiorClusterId } from '@/components/interior-cluster';
 import { isRestorationService, restorationSentence } from '@/lib/restoration-anchor';
 import { postalPlaceLabel, servedPlace } from '@/lib/place-labels';
 import { absoluteUrl } from '@/lib/seo';
@@ -97,6 +98,7 @@ export function LocalLandingView({
   );
   const nearby = nearbyAreaLinks(landing).map((item) => localizeDiscovery(item, es));
   const related = relatedServiceLinks(landing).map((item) => localizeDiscovery(item, es));
+  const clusterId = es ? null : interiorClusterId(landing.serviceSlug, landing.areaSlug);
   const useEdited = es || usesEditedCityPhotos(landing.areaSlug);
   const edited = useEdited ? editedPhotoSet(service.slug) : null;
   const galleryPool =
@@ -309,6 +311,9 @@ export function LocalLandingView({
               </Link>
               {companyLine.after}
             </p>
+            {landing.serviceSlug === 'water-damage-restoration' ? (
+              <CityRestorationLinks areaName={area.name} locale={es ? 'es' : 'en'} />
+            ) : null}
           </div>
           {layout !== 1 && (
           <Reveal className="lg:col-span-5" delay={0.12}>
@@ -478,6 +483,8 @@ export function LocalLandingView({
           </div>
         </section>
       )}
+
+      {clusterId ? <InteriorCluster id={clusterId} /> : null}
 
       {landing.faqs.length > 0 && (
         <section

@@ -20,6 +20,7 @@ import { esWaterCauses } from '@/lib/es/water-causes';
 import { esProjectPages } from '@/lib/es/project-pages';
 import { esProjectStories } from '@/lib/es/project-stories';
 import { projects } from '@/lib/projects';
+import { canonicalPathname, isPublicRedirectSource } from '@/lib/index-paths';
 import { absoluteUrl } from '@/lib/seo';
 import { insurers } from '@/lib/insurers';
 import { spanishServiceSlugs } from '@/lib/i18n';
@@ -114,10 +115,14 @@ function entry(
   files: readonly string[],
   modified?: Date,
 ): MetadataRoute.Sitemap[number] {
-  const pageFile = path === '/' ? 'src/app/page.tsx' : `src/app${path}/page.tsx`;
+  const canonical = canonicalPathname(path).split('?')[0].split('#')[0];
+  if (isPublicRedirectSource(canonical)) {
+    throw new Error(`Sitemap refused a redirect URL: ${canonical}`);
+  }
+  const pageFile = canonical === '/' ? 'src/app/page.tsx' : `src/app${canonical}/page.tsx`;
   return {
-    url: absoluteUrl(path),
-    lastModified: lastModified([pageFile, ...files], modified ?? datedPaths.get(path)),
+    url: absoluteUrl(canonical),
+    lastModified: lastModified([pageFile, ...files], modified ?? datedPaths.get(canonical)),
     priority,
   };
 }

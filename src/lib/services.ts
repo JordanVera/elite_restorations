@@ -91,6 +91,10 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         q: 'Do you remodel kitchens inside the Loop and in the suburbs?',
         a: 'Yes. We work in Heights bungalows and West University houses as well as open plans in Katy, Cinco Ranch, Memorial and The Woodlands. Older houses often limit how far a wall or a drain can move, and we measure that before we promise a layout.',
       },
+      {
+        q: 'Do you remodel kitchens in Copperfield?',
+        a: 'Yes. Copperfield kitchen remodeling is scheduled from our office in west Houston (77082), at 511 Crestwater Ct, Houston, TX 77082. Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
+      },
     ],
     related: ['countertops', 'backsplash', 'wood-flooring', 'carpentry'],
     links: [
@@ -193,6 +197,10 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       {
         q: 'Do you help choose fixtures and tile?',
         a: 'Yes. We walk through showers, tubs, vanities and tile with you, including large-format porcelain, mosaics and patterned floors, before anything is ordered.',
+      },
+      {
+        q: 'Do you remodel bathrooms in Copperfield?',
+        a: 'Yes. Bathroom remodeling in Copperfield is scheduled from our office in west Houston (77082), at 511 Crestwater Ct, Houston, TX 77082. We are family-owned and have been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
       },
     ],
     related: [
@@ -1501,18 +1509,19 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
   },
   {
     slug: 'water-damage-restoration',
-    metaTitle: 'Houston Water & Storm Restoration',
+    metaTitle: 'Houston Water Damage Restoration',
     name: 'Water Damage Restoration',
     group: 'Recovery',
     tagline: 'Dry it properly, then rebuild it right.',
     summary:
       'Assessment, extraction, drying, cleaning and structural repair after a leak, flood or storm.',
     metaDescription:
-      'Water and storm damage restoration in Houston: drying, then the rebuild, with insurance claims help. Call (713) 909-0034.',
+      'Houston water damage restoration for leaks, floods, storms, and insurance claims help. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
     emergency: true,
     intro: [
       'Water damage in Houston gets worse by the hour. Humidity slows drying, and standing water in a slab home swells anything it touches.',
       'We find where the water went, remove it, dry the structure, clean and disinfect, and then rebuild. Recovery and the repairs stay with one team. We also handle fire and storm-related repairs.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston (77082), with insurance claims help when you want it. Call (713) 909-0034.',
     ],
     includes: [
       'Moisture assessment with meters and thermal imaging',
@@ -1574,6 +1583,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'fire-damage-restoration',
     ],
     links: [
+      { href: '/restoration-company-houston', label: 'Houston restoration company' },
+      { href: '/restoration', label: 'Houston restoration services' },
+      { href: '/insurance-claims', label: 'Insurance claims help' },
       {
         href: '/frozen-and-burst-pipes-in-houston',
         label: 'Frozen or burst pipe: what to do first',

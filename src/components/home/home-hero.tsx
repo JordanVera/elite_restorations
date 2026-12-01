@@ -21,9 +21,11 @@ export function HomeHero() {
         </h1>
         <p className="kitchen-description">
           We remodel kitchens and bathrooms across Greater Houston. When water
-          or a storm hits, start with our{' '}
-          <Link href="/restoration">Houston restoration services</Link>. Elite
-          Restorations is a family-owned{' '}
+          is in the house, start with{' '}
+          <Link href="/water-damage-restoration">water damage restoration</Link>.
+          Storm, fire, and insurance-claims work are on our{' '}
+          <Link href="/restoration">Houston restoration services</Link> page.
+          Elite Restorations is a family-owned{' '}
           <Link href="/restoration-company-houston">restoration company in Houston</Link>, Texas.
           After a hurricane, hailstorm, or freeze, see{' '}
           <Link href="/houston-storm-damage">Houston storm damage help</Link>.

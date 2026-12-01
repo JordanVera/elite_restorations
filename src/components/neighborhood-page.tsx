@@ -8,6 +8,7 @@ import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import type { NeighborhoodPage } from '@/lib/neighborhood-types';
 import { isHoustonNeighborhoodSlug, servedPlace } from '@/lib/place-labels';
+import { InteriorCluster } from '@/components/interior-cluster';
 import { restorationCompanyLink } from '@/lib/restoration-anchor';
 import { absoluteUrl } from '@/lib/seo';
 import { site } from '@/lib/site';
@@ -126,6 +127,8 @@ export function NeighborhoodPageView({
           </Reveal>
         </div>
       </section>
+
+      {!es && page.slug === 'copperfield-tx' ? <InteriorCluster id="copperfield-city" /> : null}
 
       <section
         aria-labelledby="neighborhood-services-heading"

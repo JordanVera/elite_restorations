@@ -54,8 +54,11 @@ export default function SpanishHomePage() {
           </h1>
           <p className="kitchen-description">
             Remodelamos cocinas y baños en el área de Houston. Si está entrando
-            agua, o acaba de pegar una tormenta, empiece por{" "}
-            <Link href="/es/restoration">restauración en Houston</Link>.             El mapa de servicios y zonas está en la{" "}
+            agua, empiece por la{" "}
+            <Link href="/es/water-damage-restoration">restauración por daño de agua</Link>.
+            La tormenta, el fuego y el reclamo están en{" "}
+            <Link href="/es/restoration">restauración en Houston</Link>.
+            El mapa de servicios y zonas está en la{" "}
             <Link href="/es/restoration-company-houston">empresa de restauración en Houston</Link>.
             Después de un huracán, granizo o helada, vea{" "}
             <Link href="/es/houston-storm-damage">ayuda por tormenta</Link>.

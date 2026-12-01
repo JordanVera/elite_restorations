@@ -172,6 +172,33 @@ export default function RestorationPage() {
             </span>
           </a>
         </Reveal>
+        <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+          <li>
+            <Link href="/restoration-company-houston" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Houston restoration company
+            </Link>
+          </li>
+          <li>
+            <Link href="/water-damage-restoration" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Water damage restoration
+            </Link>
+          </li>
+          <li>
+            <Link href="/fire-damage-restoration" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Fire and smoke restoration
+            </Link>
+          </li>
+          <li>
+            <Link href="/houston-storm-damage" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Houston storm damage
+            </Link>
+          </li>
+          <li>
+            <Link href="/insurance-claims" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Insurance claims help
+            </Link>
+          </li>
+        </ul>
       </PageHero>
 
       {photo ? (

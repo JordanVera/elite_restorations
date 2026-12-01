@@ -33,6 +33,8 @@ export default function HomePage() {
     { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
     { href: '/roofing', label: 'Roofing' },
     { href: '/restoration', label: 'Houston restoration services' },
+    { href: '/restoration-company-houston', label: 'Houston restoration company' },
+    { href: '/water-damage-restoration', label: 'Water damage restoration' },
     { href: '/insurance-claims', label: 'Help with an insurance claim' },
     { href: '/houston-storm-damage', label: 'Houston storm damage help' },
     { href: '/commercial-storm-restoration', label: 'Emergencies at apartments and businesses' },
