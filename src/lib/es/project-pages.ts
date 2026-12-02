@@ -491,6 +491,42 @@ export const esProjectPages: readonly EsProjectPage[] = [
         'Video vertical de la cuadrilla de Elite Restorations cambiando el techo de una casa de piedra de dos pisos en Katy, TX, desde el remolque y el retiro hasta el entablado hasta las tejas arquitectónicas marrones nuevas.',
     },
   ),
+  page(
+    'little-woodrows-katy-freeway',
+    "Little Woodrow's, pisos y loseta",
+    "Little Woodrow's en la Katy Freeway: pisos, paneles de muro y loseta de baños",
+    'Comercial',
+    'Pisos, paneles de muro y loseta de baños, terminado en junio de 2024.',
+    "Pisos, paneles de muro y loseta de baños en Little Woodrow's en la Katy Freeway. Terminado en junio de 2024.",
+    [
+      "Elite Restorations terminó los pisos, los paneles de muro y la loseta de los baños en Little Woodrow's en la Katy Freeway, un bar deportivo del área de Houston, en junio de 2024.",
+      `¿Planea una renovación comercial en el área de Houston? Pida un estimado o llame al ${phone}. ${family} ${office}`,
+    ],
+    [
+      'Loseta en los baños',
+      'Urinarios de pared',
+      'Lavabos en los baños',
+      'Pisos en el área del bar',
+      'Paneles de muro en el área del bar',
+    ],
+    [],
+    {
+      ctaTitle: '¿Planea una renovación comercial?',
+      alts: [
+        "Loseta de baño y urinarios de pared en Little Woodrow's en la Katy Freeway",
+        "Loseta de baño y lavabos en Little Woodrow's en la Katy Freeway",
+        "Loseta de baño y urinarios de pared en Little Woodrow's en la Katy Freeway",
+        "Loseta de baño y lavabos en Little Woodrow's en la Katy Freeway",
+        "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
+        "Piso nuevo y paneles de muro en el área del bar de Little Woodrow's en la Katy Freeway",
+        "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
+        "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
+        "Piso nuevo y paneles de muro en el área del bar de Little Woodrow's en la Katy Freeway",
+      ],
+      videoAlt:
+        "Video de pisos, paneles de muro y loseta de baños en Little Woodrow's en la Katy Freeway",
+    },
+  ),
 ];
 
 const bySlug = new Map(esProjectPages.map((page) => [page.slug, page]));

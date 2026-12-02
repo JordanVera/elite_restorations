@@ -8,7 +8,8 @@ export type ProjectCategory =
   | 'Floors'
   | 'Details'
   | 'Roof & exterior'
-  | 'Recovery';
+  | 'Recovery'
+  | 'Commercial';
 
 export type Project = {
   slug: string;
@@ -34,7 +35,10 @@ export type Project = {
   reading?: { href: string; label: string }[];
   /** Visible questions. The same items are emitted as FAQPage JSON-LD. */
   faqs?: readonly { q: string; a: string }[];
-  /** Optional gallery clip. Photos stay in `gallery` so listings keep using images. */
+  /**
+   * Optional clip. Photos stay in `gallery` so listings keep using images.
+   * A `lead` clip renders under the title. Other clips stay in the gallery.
+   */
   video?: ProjectVideo;
 };
 
@@ -44,6 +48,8 @@ export type ProjectVideo = {
   width: number;
   height: number;
   alt: string;
+  /** Full-width 16:9 player under the title. Omit to keep the clip in the gallery. */
+  lead?: boolean;
 };
 
 export const projectCategories: ProjectCategory[] = [
@@ -53,6 +59,7 @@ export const projectCategories: ProjectCategory[] = [
   'Details',
   'Roof & exterior',
   'Recovery',
+  'Commercial',
 ];
 
 const altOverrides: Record<string, string> = {
@@ -140,6 +147,24 @@ const altOverrides: Record<string, string> = {
     'Elite Restorations crew tearing the old roof off down to the decking on a two-story stone home in Katy, TX, with a Ford F-250 and dumpster trailer in the driveway',
   'stone-home-re-roof-katy/brown-shingles-pergola.webp':
     'Elite Restorations crew installing brown architectural shingles on a stone home in Katy, TX, above a white pergola',
+  'little-woodrows-katy-freeway/little-woodrows-01.jpg':
+    "Restroom tile and wall-mounted urinals at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-02.jpg':
+    "Restroom tile and sinks at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-04.jpg':
+    "Restroom tile and wall-mounted urinals at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-05.jpg':
+    "Restroom tile and sinks at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-10.jpg':
+    "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-14.jpg':
+    "New flooring and wall paneling in the bar area at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-15.jpg':
+    "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-17.jpg':
+    "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
+  'little-woodrows-katy-freeway/little-woodrows-18.jpg':
+    "New flooring and wall paneling in the bar area at Little Woodrow's on the Katy Freeway",
 };
 
 const projectSeoNames: Record<string, string> = {
@@ -163,6 +188,7 @@ const projectSeoNames: Record<string, string> = {
   'katy-marble-bathroom': 'Katy Marble Bathroom',
   'custom-walk-in-closet-katy': 'Custom Walk-In Closet in Katy, TX',
   'stone-home-re-roof-katy': 'Stone Home Re-Roof in Katy, TX',
+  'little-woodrows-katy-freeway': "Little Woodrow's Flooring & Tile",
 };
 
 export function projectSeoName(slug: string) {
@@ -336,6 +362,18 @@ const stoneHomeReRoof = gallery('stone-home-re-roof-katy', 'Katy re-roof', [
   'trailer-stone-home.webp',
   'tear-off-decking.webp',
   'brown-shingles-pergola.webp',
+]);
+
+const littleWoodrows = gallery('little-woodrows-katy-freeway', "Little Woodrow's", [
+  'little-woodrows-01.jpg',
+  'little-woodrows-02.jpg',
+  'little-woodrows-04.jpg',
+  'little-woodrows-05.jpg',
+  'little-woodrows-10.jpg',
+  'little-woodrows-14.jpg',
+  'little-woodrows-15.jpg',
+  'little-woodrows-17.jpg',
+  'little-woodrows-18.jpg',
 ]);
 
 const katyCloset = gallery('katy-closet', 'Katy closet', [
@@ -855,6 +893,38 @@ export const projects: Project[] = [
       alt: 'Vertical video of the Elite Restorations crew re-roofing a two-story stone home in Katy, TX, from the dumpster trailer and the tear-off down to the decking through new brown architectural shingles',
     },
     cta: 'Call (713) 909-0034, or tell us what you need on the contact page.',
+    story: true,
+  },
+  {
+    slug: 'little-woodrows-katy-freeway',
+    title: "Little Woodrow's on the Katy Freeway: Flooring, Wall Paneling & Restroom Tile",
+    category: 'Commercial',
+    tagline: 'A sports bar in the Houston area, completed June 2024.',
+    description:
+      "Flooring, wall paneling, and restroom tile at Little Woodrow's on the Katy Freeway, a sports bar, completed in June 2024.",
+    summary: [
+      "Elite Restorations completed the flooring, wall paneling, and restroom tile at Little Woodrow's on the Katy Freeway, a sports bar in the Houston area, in June 2024.",
+      'Planning a commercial refresh in the Houston area? Request an estimate or call (713) 909-0034. Elite Restorations is family-owned and has been serving Houston since 1993.',
+    ],
+    notes: [
+      'Restroom tile',
+      'Wall-mounted urinals',
+      'Sinks in the restrooms',
+      'Flooring in the bar area',
+      'Wall paneling in the bar area',
+    ],
+    services: [],
+    cover: littleWoodrows[8],
+    gallery: littleWoodrows,
+    video: {
+      src: '/images/projects/little-woodrows-katy-freeway/little-woodrows-flooring-paneling-tile.mp4',
+      poster: '/images/projects/little-woodrows-katy-freeway/little-woodrows-poster.jpg',
+      width: 1920,
+      height: 1080,
+      lead: true,
+      alt: "Flooring, wall paneling, and restroom tile at Little Woodrow's on the Katy Freeway",
+    },
+    cta: 'Planning a commercial refresh in the Houston area? Request an estimate or call (713) 909-0034, or tell us what you need on the contact page.',
     story: true,
   },
 ];

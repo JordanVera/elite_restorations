@@ -68,6 +68,11 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
       />
 
       <ProjectGallery images={images}>
+        {project.video?.lead ? (
+          <div className="gutter mx-auto max-w-[120rem] pt-12 md:pt-16">
+            <ProjectVideo video={{ ...project.video, alt: page.videoAlt ?? project.video.alt }} />
+          </div>
+        ) : null}
         <div className="gutter mx-auto max-w-[120rem] pt-12 md:pt-16">
           <ImageReveal immediate className="relative aspect-[4/3] w-full md:aspect-[21/9]">
             {cover && coverIndex >= 0 ? (
@@ -114,22 +119,24 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
                   </li>
                 ))}
               </ul>
-              <div className="mt-10">
-                <p className="eyebrow text-accent-ink">Servicios relacionados</p>
-                <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
-                  {page.services.map((service) => (
-                    <li key={service.href}>
-                      <Link
-                        href={service.href}
-                        className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
-                      >
-                        {service.label}
-                        <IconArrowUpRight className="size-3.5" />
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {page.services.length > 0 ? (
+                <div className="mt-10">
+                  <p className="eyebrow text-accent-ink">Servicios relacionados</p>
+                  <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                    {page.services.map((service) => (
+                      <li key={service.href}>
+                        <Link
+                          href={service.href}
+                          className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
+                        >
+                          {service.label}
+                          <IconArrowUpRight className="size-3.5" />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
               {page.reading && page.reading.length > 0 && (
                 <div className="mt-10">
                   <p className="eyebrow text-accent-ink">Lectura relacionada</p>
@@ -169,7 +176,7 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
                   </ImageReveal>
                 </li>
               ))}
-              {project.video ? (
+              {project.video && !project.video.lead ? (
                 <li key={project.video.src} className="mb-6 break-inside-avoid">
                   <ImageReveal delay={(images.length % 3) * 0.08}>
                     <ProjectVideo
