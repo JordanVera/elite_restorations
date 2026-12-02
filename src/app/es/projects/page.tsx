@@ -13,6 +13,7 @@ const categoryNames: Record<string, string> = {
   Details: 'Detalles',
   'Roof & exterior': 'Techo y exterior',
   Recovery: 'Restauración',
+  Commercial: 'Comercial',
 };
 
 export const metadata: Metadata = pageMetadata({

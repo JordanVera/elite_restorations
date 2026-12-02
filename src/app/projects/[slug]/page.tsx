@@ -61,6 +61,11 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
       />
 
       <ProjectGallery images={project.gallery}>
+        {project.video?.lead ? (
+          <div className="gutter mx-auto max-w-[120rem] pt-12 md:pt-16">
+            <ProjectVideo video={project.video} />
+          </div>
+        ) : null}
         <div className="gutter mx-auto max-w-[120rem] pt-12 md:pt-16">
           <ImageReveal immediate className="relative aspect-[4/3] w-full md:aspect-[21/9]">
             {coverIndex >= 0 ? (
@@ -164,7 +169,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
                   </ImageReveal>
                 </li>
               ))}
-              {project.video ? (
+              {project.video && !project.video.lead ? (
                 <li key={project.video.src} className="mb-6 break-inside-avoid">
                   <ImageReveal delay={(project.gallery.length % 3) * 0.08}>
                     <ProjectVideo video={project.video} />
