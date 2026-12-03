@@ -1,3 +1,5 @@
+import { SHOWER_PRESET_FEET } from "@/lib/estimate-request/options";
+
 /**
  * Suggested Jobber quote template names. Edit these strings to match the
  * live "UPDATED -" templates. They are suggestions for the office email only.
@@ -181,6 +183,17 @@ export function roomQuantities(
   }
 
   add("Water", "Damaged wall height", number("wallHeight"), "ft");
+
+  const presetFeet = SHOWER_PRESET_FEET[number("showerPreset")];
+  add("Bathroom", "Shower width", presetFeet?.width || number("showerWidthFt"), "ft");
+  add("Bathroom", "Shower length", presetFeet?.length || number("showerLengthFt"), "ft");
+  add("Bathroom", "Tile area, floor", number("tileFloorSf"), "SF");
+  add("Bathroom", "Tile area, walls", number("tileWallSf"), "SF");
+  if (number("slabCount") === "unsure") {
+    rows.push(line(roomName, "Bathroom", template, "Granite or quartz slabs", "Not sure", "EA"));
+  } else {
+    add("Bathroom", "Granite or quartz slabs", number("slabCount"), "EA");
+  }
   add("Fence", "Fence", number("fenceLf"), "LF");
   add("Fence", "Gates", number("gateCount"), "EA");
   add("Fence", "Deck length", number("deckLengthFt"), "ft");

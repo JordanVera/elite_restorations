@@ -16,8 +16,10 @@ import {
   newFloors,
   paintExteriorItems,
   roofPitches,
+  SHOWER_PRESET_FEET,
   showerCurbs,
   showerDoors,
+  showerPresets,
   sinkTypes,
   toiletPlans,
   tradeSelection,
@@ -170,6 +172,165 @@ function Tokens({
   );
 }
 
+export const bathroomCopy = {
+  en: {
+    title: "Bathroom details (optional)",
+    tip: "Approximate is fine. Leave a line blank if you do not have it.",
+    size: "Shower size",
+    width: "Width (ft)",
+    length: "Length (ft)",
+    floor: "Tile area, floor (SF)",
+    walls: "Tile area, walls (SF)",
+    slabs: "Granite or quartz slabs",
+    notSure: "Not sure",
+    presets: showerPresets,
+  },
+  es: {
+    title: "Detalles del baño (opcional)",
+    tip: "Un número aproximado está bien. Deje la línea en blanco si no lo tiene.",
+    size: "Tamaño de la regadera",
+    width: "Ancho (pies)",
+    length: "Largo (pies)",
+    floor: "Área de azulejo, piso (pies cuadrados)",
+    walls: "Área de azulejo, paredes (pies cuadrados)",
+    slabs: "Losas de granito o cuarzo",
+    notSure: "No estoy seguro",
+    presets: [
+      { value: "3x3", label: "3 por 3 pies" },
+      { value: "3x5", label: "3 por 5 pies" },
+      { value: "4x6", label: "4 por 6 pies" },
+      { value: "custom", label: "A la medida" },
+    ],
+  },
+} as const;
+
+function BathroomDetails({
+  roomIndex,
+  measures,
+  errors,
+  disabled,
+  locale,
+  onPatch,
+}: {
+  roomIndex: number;
+  measures: Measures;
+  errors: FieldErrors;
+  disabled?: boolean;
+  locale: "en" | "es";
+  onPatch: (patch: Partial<Measures>) => void;
+}) {
+  const copy = bathroomCopy[locale];
+  const message = (key: MeasureKey) => {
+    const text = errors[`rooms.${roomIndex}.measures.${key}`];
+    if (!text || locale === "en") return text;
+    return bathroomErrors[text] ?? text;
+  };
+  const known = SHOWER_PRESET_FEET[measures.showerPreset];
+  return (
+    <div data-bathroom-details className="border border-border bg-background/70 p-4 sm:p-5">
+      <h4 className="font-display text-2xl leading-tight">{copy.title}</h4>
+      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{copy.tip}</p>
+      <div className="mt-4 grid gap-5 sm:grid-cols-2">
+        <SelectControl
+          id={`room-${roomIndex}-showerPreset`}
+          field={`rooms.${roomIndex}.measures.showerPreset`}
+          label={copy.size}
+          value={measures.showerPreset}
+          onChange={(value) => {
+            const feet = SHOWER_PRESET_FEET[value];
+            onPatch({
+              showerPreset: value,
+              ...(feet ? { showerWidthFt: feet.width, showerLengthFt: feet.length } : {}),
+            });
+          }}
+          optional
+          disabled={disabled}
+        >
+          <option value="">{locale === "es" ? "Seleccione" : "Select"}</option>
+          {copy.presets.map((option) => (
+            <option key={option.value} value={option.value}>
+              {option.label}
+            </option>
+          ))}
+        </SelectControl>
+        <TextControl
+          id={`room-${roomIndex}-showerWidthFt`}
+          field={`rooms.${roomIndex}.measures.showerWidthFt`}
+          label={copy.width}
+          value={known?.width || measures.showerWidthFt}
+          onChange={(value) => onPatch({ showerWidthFt: value, showerPreset: known ? "custom" : measures.showerPreset })}
+          error={message("showerWidthFt")}
+          inputMode="decimal"
+          optional
+          disabled={disabled || Boolean(known)}
+        />
+        <TextControl
+          id={`room-${roomIndex}-showerLengthFt`}
+          field={`rooms.${roomIndex}.measures.showerLengthFt`}
+          label={copy.length}
+          value={known?.length || measures.showerLengthFt}
+          onChange={(value) => onPatch({ showerLengthFt: value, showerPreset: known ? "custom" : measures.showerPreset })}
+          error={message("showerLengthFt")}
+          inputMode="decimal"
+          optional
+          disabled={disabled || Boolean(known)}
+        />
+        <TextControl
+          id={`room-${roomIndex}-tileFloorSf`}
+          field={`rooms.${roomIndex}.measures.tileFloorSf`}
+          label={copy.floor}
+          value={measures.tileFloorSf}
+          onChange={(value) => onPatch({ tileFloorSf: value })}
+          error={message("tileFloorSf")}
+          inputMode="decimal"
+          optional
+          disabled={disabled}
+        />
+        <TextControl
+          id={`room-${roomIndex}-tileWallSf`}
+          field={`rooms.${roomIndex}.measures.tileWallSf`}
+          label={copy.walls}
+          value={measures.tileWallSf}
+          onChange={(value) => onPatch({ tileWallSf: value })}
+          error={message("tileWallSf")}
+          inputMode="decimal"
+          optional
+          disabled={disabled}
+        />
+        <TextControl
+          id={`room-${roomIndex}-slabCount`}
+          field={`rooms.${roomIndex}.measures.slabCount`}
+          label={copy.slabs}
+          value={measures.slabCount === "unsure" ? "" : measures.slabCount}
+          onChange={(value) => onPatch({ slabCount: value })}
+          error={message("slabCount")}
+          inputMode="numeric"
+          optional
+          disabled={disabled || measures.slabCount === "unsure"}
+        />
+        <label className="flex items-center gap-3 self-end pb-3 text-sm">
+          <input
+            type="checkbox"
+            className="size-4 accent-background"
+            checked={measures.slabCount === "unsure"}
+            disabled={disabled}
+            onChange={(event) => onPatch({ slabCount: event.target.checked ? "unsure" : "" })}
+          />
+          {copy.notSure}
+        </label>
+      </div>
+    </div>
+  );
+}
+
+const bathroomErrors: Record<string, string> = {
+  "Enter the width in feet, or leave it blank.": "Escriba el ancho en pies, o déjelo en blanco.",
+  "Enter the length in feet, or leave it blank.": "Escriba el largo en pies, o déjelo en blanco.",
+  "Enter the floor tile area in square feet, or leave it blank.": "Escriba el área del piso en pies cuadrados, o déjelo en blanco.",
+  "Enter the wall tile area in square feet, or leave it blank.": "Escriba el área de las paredes en pies cuadrados, o déjelo en blanco.",
+  "Enter the number of slabs, choose not sure, or leave it blank.": "Escriba el número de losas, elija no estoy seguro, o déjelo en blanco.",
+};
+
 export function MeasureFields({
   roomIndex,
   trades,
@@ -178,7 +339,9 @@ export function MeasureFields({
   disabled,
   lossDate,
   propertyStories,
+  locale = "en",
   onChange,
+  onPatch,
 }: {
   roomIndex: number;
   trades: readonly string[];
@@ -187,7 +350,9 @@ export function MeasureFields({
   disabled?: boolean;
   lossDate?: string;
   propertyStories?: string;
+  locale?: "en" | "es";
   onChange: (key: MeasureKey, value: string) => void;
+  onPatch?: (patch: Partial<Measures>) => void;
 }) {
   const show = tradeSelection(trades, measures.flooringIncluded);
   if (!show.interior && !show.roofing && !show.fence && !show.counters && !show.cabinets) return null;
@@ -233,13 +398,28 @@ export function MeasureFields({
         </Block>
       )}
       {show.bathroom && (
+        <BathroomDetails
+          roomIndex={roomIndex}
+          measures={measures}
+          errors={errors}
+          disabled={disabled}
+          locale={locale}
+          onPatch={(next) => {
+            if (onPatch) onPatch(next);
+            else {
+              for (const [key, value] of Object.entries(next)) onChange(key as MeasureKey, value ?? "");
+            }
+          }}
+        />
+      )}
+      {show.bathroom && (
         <Block title="Bathroom" tip="Shower size is the opening, width by depth. Vanity width is the cabinet front.">
           {choice("bathScope", bathScopes)}
           {choice("wetArea", wetAreas)}
           {measures.wetArea === "other" && text(["wetAreaOther"])}
           {choice("showerDoor", showerDoors)}
           {choice("showerCurb", showerCurbs)}
-          {text(["showerSize", "tileHeight"])}
+          {text(["tileHeight"])}
           {choice("tileToCeiling", yesNo)}
           {choice("showerNiche", yesNo)}
           {choice("showerBench", yesNo)}

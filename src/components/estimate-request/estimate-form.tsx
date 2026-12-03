@@ -60,7 +60,7 @@ function focusField(errors: FieldErrors) {
   }, 40);
 }
 
-export function EstimateForm({ uploadMode }: { uploadMode: UploadMode }) {
+export function EstimateForm({ uploadMode, locale = "en" }: { uploadMode: UploadMode; locale?: "en" | "es" }) {
   const [values, setValues] = useState<EstimateDraft | null>(null);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [step, setStep] = useState(0);
@@ -458,6 +458,7 @@ export function EstimateForm({ uploadMode }: { uploadMode: UploadMode }) {
             disabled={sending}
             busyRoomId={busyRoomId}
             fileError={fileError}
+            locale={locale}
             uploadNote={uploadMode === "none" ? `Photo upload is not available right now. You can still send the written details, or call ${OFFICE_PHONE}.` : undefined}
             onChange={setValues}
             onAddRoom={() => setValues({ ...values, rooms: [...values.rooms, emptyRoom()] })}

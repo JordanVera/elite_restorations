@@ -2,6 +2,7 @@ import { randomBytes } from "node:crypto";
 
 import { contactMethods as visitContactMethods, leadServices } from "@/lib/inquiry";
 import {
+  SHOWER_PRESET_FEET,
   areaTypes,
   budgetRanges,
   contactMethods,
@@ -43,6 +44,15 @@ export type LeadMachineFile = {
   filename: string;
 };
 
+export type BathroomDetails = {
+  showerPreset: string;
+  showerWidthFt: string;
+  showerLengthFt: string;
+  tileFloorSf: string;
+  tileWallSf: string;
+  slabCount: string;
+};
+
 export type LeadMachineRoom = {
   name: string;
   type: string;
@@ -53,10 +63,11 @@ export type LeadMachineRoom = {
   upgrades: string;
   selections: string;
   photos: LeadMachineFile[];
+  details: BathroomDetails;
 };
 
 export type LeadMachineDocument = {
-  schemaVersion: 1;
+  schemaVersion: 1 | 1.1;
   id: string;
   formType: "estimate" | "visit";
   submittedAt: string;
@@ -119,6 +130,35 @@ export type VisitMachineInput = {
 };
 
 const emptyAddress = (): LeadMachineAddress => ({ street: "", unit: "", city: "", state: "", zip: "" });
+
+export function bathroomDetailsFromMeasures(measures: {
+  showerPreset?: string;
+  showerWidthFt?: string;
+  showerLengthFt?: string;
+  tileFloorSf?: string;
+  tileWallSf?: string;
+  slabCount?: string;
+}): BathroomDetails {
+  const preset = measures.showerPreset?.trim() ?? "";
+  const known = SHOWER_PRESET_FEET[preset];
+  return {
+    showerPreset: preset,
+    showerWidthFt: known?.width || measures.showerWidthFt?.trim() || "",
+    showerLengthFt: known?.length || measures.showerLengthFt?.trim() || "",
+    tileFloorSf: measures.tileFloorSf?.trim() ?? "",
+    tileWallSf: measures.tileWallSf?.trim() ?? "",
+    slabCount: measures.slabCount?.trim() ?? "",
+  };
+}
+
+const emptyBathroomDetails = (): BathroomDetails => ({
+  showerPreset: "",
+  showerWidthFt: "",
+  showerLengthFt: "",
+  tileFloorSf: "",
+  tileWallSf: "",
+  slabCount: "",
+});
 
 /** First word is the first name. The rest is the last name. */
 export function splitPersonName(name: string): { firstName: string; lastName: string } {
@@ -243,7 +283,7 @@ export function buildEstimateDocument(
   const claimOpen = submission.claim === "yes";
   const adjusterKnown = claimOpen && !submission.adjusterLater;
   return {
-    schemaVersion: 1,
+    schemaVersion: 1.1,
     id: meta.id,
     formType: "estimate",
     submittedAt: meta.submittedAt,
@@ -277,6 +317,7 @@ export function buildEstimateDocument(
       upgrades: room.upgrades,
       selections: room.selections,
       photos: linkedFiles(room.sketch ? [...room.files, room.sketch] : room.files, links),
+      details: bathroomDetailsFromMeasures(room.measures),
     })),
     project: {
       finishLevel: optionLabel(finishLevels, submission.finish),
@@ -313,7 +354,7 @@ export function buildVisitDocument(
 ): LeadMachineDocument {
   const { firstName, lastName } = splitPersonName(input.name);
   return {
-    schemaVersion: 1,
+    schemaVersion: 1.1,
     id: meta.id,
     formType: "visit",
     submittedAt: meta.submittedAt,
@@ -349,6 +390,7 @@ export function buildVisitDocument(
         upgrades: "",
         selections: "",
         photos,
+        details: emptyBathroomDetails(),
       },
     ],
     project: {

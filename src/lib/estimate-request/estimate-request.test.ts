@@ -165,6 +165,43 @@ describe("estimate request summary", () => {
     assert.match(text, /Insurance claim: No/);
   });
 
+  it("keeps bathroom details optional and carries them into the staff email and CSV", () => {
+    const draft = validDraft();
+    draft.rooms[0].measures.showerWidthFt = "wide";
+    draft.rooms[0].measures.tileWallSf = "-4";
+    draft.rooms[0].measures.slabCount = "many";
+    const errors = validateStep(1, draft);
+    assert.match(errors["rooms.0.measures.showerWidthFt"] ?? "", /width/);
+    assert.match(errors["rooms.0.measures.tileWallSf"] ?? "", /wall tile/);
+    assert.match(errors["rooms.0.measures.slabCount"] ?? "", /slabs/);
+    draft.rooms[0].measures.showerWidthFt = "";
+    draft.rooms[0].measures.tileFloorSf = "12.5";
+    draft.rooms[0].measures.tileWallSf = "";
+    draft.rooms[0].measures.slabCount = "2";
+    const cleared = validateStep(1, draft);
+    assert.equal(cleared["rooms.0.measures.showerWidthFt"], undefined);
+    assert.equal(cleared["rooms.0.measures.tileFloorSf"], undefined);
+    assert.equal(cleared["rooms.0.measures.slabCount"], undefined);
+
+    const submission = validSubmission();
+    submission.rooms[0].trades = ["bathroom"];
+    submission.rooms[0].measures.showerPreset = "3x5";
+    submission.rooms[0].measures.tileFloorSf = "24";
+    submission.rooms[0].measures.tileWallSf = "80";
+    submission.rooms[0].measures.slabCount = "unsure";
+    const staff = sectionsToText(staffSections(submission), "EST-TEST");
+    assert.match(staff, /Shower width: 3 ft/);
+    assert.match(staff, /Shower length: 5 ft/);
+    assert.match(staff, /Tile area, floor: 24 SF/);
+    assert.match(staff, /Tile area, walls: 80 SF/);
+    assert.match(staff, /Granite or quartz slabs: Not sure EA/);
+    const csv = quantitiesToCsv(submission);
+    assert.match(csv, /Shower width/);
+    assert.match(csv, /"24","SF"/);
+    assert.match(csv, /"80","SF"/);
+    assert.match(csv, /Not sure/);
+  });
+
   it("escapes spreadsheet formulas in the CSV", () => {
     const csv = sectionsToCsv([{ title: "Room", step: 1, rows: [{ label: "Note", value: "=cmd" }] }]);
     assert.match(csv, /"'=cmd"/);

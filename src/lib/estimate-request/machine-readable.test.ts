@@ -166,6 +166,28 @@ describe("lead email subjects and sender", () => {
 });
 
 describe("machine-readable lead JSON", () => {
+  it("keeps schema 1 readers working and adds bathroom details", () => {
+    const submission = validSubmission();
+    submission.rooms[0].measures.showerPreset = "3x5";
+    submission.rooms[0].measures.tileFloorSf = "24";
+    submission.rooms[0].measures.tileWallSf = "80";
+    submission.rooms[0].measures.slabCount = "2";
+    const doc = buildEstimateDocument(submission, {}, { id: "EST-12345678", submittedAt: "2026-01-15T12:00:00-06:00" });
+    assert.equal(doc.schemaVersion, 1.1);
+    assert.equal(doc.formType, "estimate");
+    assert.equal(doc.firstName, "Ada");
+    assert.deepEqual(doc.rooms[0].details, {
+      showerPreset: "3x5",
+      showerWidthFt: "3",
+      showerLengthFt: "5",
+      tileFloorSf: "24",
+      tileWallSf: "80",
+      slabCount: "2",
+    });
+    assert.ok(doc.rooms[0].quantities.some((row) => row.lineItem === "Shower width" && row.qty === "3" && row.unit === "ft"));
+    assert.ok(doc.rooms[0].quantities.some((row) => row.lineItem === "Granite or quartz slabs" && row.qty === "2" && row.unit === "EA"));
+  });
+
   it("writes an estimate document with quantities, empty gaps, and a signed file link", () => {
     const submission = validSubmission();
     const pathname = buildEstimatePath({
@@ -185,7 +207,15 @@ describe("machine-readable lead JSON", () => {
       submittedAt: chicagoTimestamp(new Date(NOW)),
     });
     assertNoHoles(doc);
-    assert.equal(doc.schemaVersion, 1);
+    assert.equal(doc.schemaVersion, 1.1);
+    assert.deepEqual(doc.rooms[0].details, {
+      showerPreset: "",
+      showerWidthFt: "",
+      showerLengthFt: "",
+      tileFloorSf: "",
+      tileWallSf: "",
+      slabCount: "",
+    });
     assert.equal(doc.formType, "estimate");
     assert.equal(doc.id, "EST-12345678");
     assert.equal(doc.submittedAt, "2026-01-15T12:00:00-06:00");
@@ -248,7 +278,15 @@ describe("machine-readable lead JSON", () => {
       { id: "VIS-ABCD1234", submittedAt: chicagoTimestamp(new Date("2026-07-15T18:00:00.000Z")) },
     );
     assertNoHoles(doc);
-    assert.equal(doc.schemaVersion, 1);
+    assert.equal(doc.schemaVersion, 1.1);
+    assert.deepEqual(doc.rooms[0].details, {
+      showerPreset: "",
+      showerWidthFt: "",
+      showerLengthFt: "",
+      tileFloorSf: "",
+      tileWallSf: "",
+      slabCount: "",
+    });
     assert.equal(doc.formType, "visit");
     assert.equal(doc.id, "VIS-ABCD1234");
     assert.equal(doc.submittedAt, "2026-07-15T13:00:00-05:00");
