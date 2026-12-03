@@ -28,7 +28,9 @@ import {
   roomMaterialSources,
   showerCurbs,
   showerDoors,
+  showerPresets,
   sinkTypes,
+  slabCounts,
   startWindows,
   STATE_NAMES,
   stories,
@@ -79,6 +81,8 @@ const CHOICE_LISTS: Partial<Record<MeasureKey, readonly { value: string; label: 
   cabinetLights,
   showerDoor: showerDoors,
   showerCurb: showerCurbs,
+  showerPreset: showerPresets,
+  slabCount: slabCounts,
   toiletPlan: toiletPlans,
   bathScope: bathScopes,
 };

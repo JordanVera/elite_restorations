@@ -20,6 +20,7 @@ export function StepRooms({
   busyRoomId,
   fileError,
   uploadNote,
+  locale = "en",
   onChange,
   onAddRoom,
   onRemoveRoom,
@@ -35,6 +36,7 @@ export function StepRooms({
   busyRoomId?: string | null;
   fileError?: string;
   uploadNote?: string;
+  locale?: "en" | "es";
   onChange: (next: EstimateDraft) => void;
   onAddRoom: () => void;
   onRemoveRoom: (index: number) => void;
@@ -169,7 +171,9 @@ export function StepRooms({
                 disabled={disabled}
                 lossDate={values.lossDate}
                 propertyStories={values.stories}
+                locale={locale}
                 onChange={(key: MeasureKey, value) => update(index, { measures: { ...room.measures, [key]: value } })}
+                onPatch={(patch) => update(index, { measures: { ...room.measures, ...patch } })}
               />
 
               <AreaControl

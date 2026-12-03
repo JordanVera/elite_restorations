@@ -4,7 +4,7 @@ import { absoluteUrl } from '@/lib/seo';
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: { userAgent: '*', allow: '/', disallow: ['/api/', '/admin', '/portal/', '/estimate-request'] },
+    rules: { userAgent: '*', allow: '/', disallow: ['/api/', '/admin', '/portal/', '/estimate-request', '/es/estimate-request'] },
     sitemap: absoluteUrl('/sitemap.xml'),
   };
 }

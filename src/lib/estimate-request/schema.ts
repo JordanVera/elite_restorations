@@ -115,7 +115,32 @@ type RoomLike = {
   areaType: string;
   trades: readonly string[];
   tradeOther: string;
+  measures: Measures;
 };
+
+function optionalFeet(value: string): boolean {
+  const trimmed = value.trim();
+  if (!trimmed) return true;
+  if (!/^\d+(?:\.\d{1,2})?$/.test(trimmed)) return false;
+  const number = Number(trimmed);
+  return number > 0 && number <= 40;
+}
+
+function optionalSquareFeet(value: string): boolean {
+  const trimmed = value.trim();
+  if (!trimmed) return true;
+  if (!/^\d+(?:\.\d{1,2})?$/.test(trimmed)) return false;
+  const number = Number(trimmed);
+  return number > 0 && number <= 5000;
+}
+
+function optionalSlabCount(value: string): boolean {
+  const trimmed = value.trim();
+  if (!trimmed || trimmed === "unsure") return true;
+  if (!/^\d{1,2}$/.test(trimmed)) return false;
+  const number = Number(trimmed);
+  return number >= 1 && number <= 30;
+}
 
 function refineRoom(room: RoomLike, ctx: z.RefinementCtx) {
   if (!room.areaType) {
@@ -127,6 +152,25 @@ function refineRoom(room: RoomLike, ctx: z.RefinementCtx) {
   const unique = new Set(room.trades);
   if (unique.size !== room.trades.length) {
     ctx.addIssue({ code: "custom", path: ["trades"], message: "Each trade should be selected once." });
+  }
+  if (!optionalFeet(room.measures.showerWidthFt)) {
+    ctx.addIssue({ code: "custom", path: ["measures", "showerWidthFt"], message: "Enter the width in feet, or leave it blank." });
+  }
+  if (!optionalFeet(room.measures.showerLengthFt)) {
+    ctx.addIssue({ code: "custom", path: ["measures", "showerLengthFt"], message: "Enter the length in feet, or leave it blank." });
+  }
+  if (!optionalSquareFeet(room.measures.tileFloorSf)) {
+    ctx.addIssue({ code: "custom", path: ["measures", "tileFloorSf"], message: "Enter the floor tile area in square feet, or leave it blank." });
+  }
+  if (!optionalSquareFeet(room.measures.tileWallSf)) {
+    ctx.addIssue({ code: "custom", path: ["measures", "tileWallSf"], message: "Enter the wall tile area in square feet, or leave it blank." });
+  }
+  if (!optionalSlabCount(room.measures.slabCount)) {
+    ctx.addIssue({
+      code: "custom",
+      path: ["measures", "slabCount"],
+      message: "Enter the number of slabs, choose not sure, or leave it blank.",
+    });
   }
 }
 

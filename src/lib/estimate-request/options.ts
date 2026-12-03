@@ -266,6 +266,23 @@ export const bathScopes = [
   { value: "shower-only", label: "Shower or tub area only" },
 ] as const;
 
+export const showerPresets = [
+  { value: "3x3", label: "3 ft by 3 ft" },
+  { value: "3x5", label: "3 ft by 5 ft" },
+  { value: "4x6", label: "4 ft by 6 ft" },
+  { value: "custom", label: "Custom size" },
+] as const;
+
+export const slabCounts = [
+  { value: "unsure", label: "Not sure" },
+] as const;
+
+export const SHOWER_PRESET_FEET: Record<string, { width: string; length: string }> = {
+  "3x3": { width: "3", length: "3" },
+  "3x5": { width: "3", length: "5" },
+  "4x6": { width: "4", length: "6" },
+};
+
 export const paintExteriorItems = [
   { value: "siding", label: "Siding" },
   { value: "soffit", label: "Soffit" },
@@ -329,6 +346,12 @@ export const MEASURE_LABELS = {
   showerDoor: "Shower door",
   showerCurb: "Shower entry",
   showerSize: "Shower size",
+  showerPreset: "Shower size",
+  showerWidthFt: "Shower width (ft)",
+  showerLengthFt: "Shower length (ft)",
+  tileFloorSf: "Tile area, floor (SF)",
+  tileWallSf: "Tile area, walls (SF)",
+  slabCount: "Countertop slabs",
   showerNiche: "Shower niche",
   showerBench: "Shower bench",
   tileHeight: "Tile height",
