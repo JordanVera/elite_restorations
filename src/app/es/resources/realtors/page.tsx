@@ -143,7 +143,7 @@ export default function SpanishRealtorsResourcesPage() {
             </p>
           </Reveal>
           <div className="lg:col-span-7">
-            <PartnerForm submitLabel="Unirse al programa de agentes" />
+            <PartnerForm locale="es" submitLabel="Unirse al programa de agentes" />
           </div>
         </div>
       </section>

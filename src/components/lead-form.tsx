@@ -890,7 +890,13 @@ export function LeadForm({
       <ChoiceGroup
         name={fid('contact')}
         field="contactMethod"
-        legend={ui.contact}
+        legend={
+          partner
+            ? es
+              ? '¿Cómo podemos comunicarnos con usted?'
+              : 'How should we reach you?'
+            : ui.contact
+        }
         options={contactOptions}
         value={values.contactMethod}
         onChange={set('contactMethod')}
