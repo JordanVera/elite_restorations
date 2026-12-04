@@ -165,6 +165,20 @@ const altOverrides: Record<string, string> = {
     "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
   'little-woodrows-katy-freeway/little-woodrows-18.jpg':
     "New flooring and wall paneling in the bar area at Little Woodrow's on the Katy Freeway",
+  'wood-look-flooring-katy/katy-wood-look-flooring-1.jpg':
+    'Wood-look plank flooring meeting carpet at a doorway in a Katy, Texas home, with another doorway opening to a tiled room',
+  'wood-look-flooring-katy/katy-wood-look-flooring-2.jpg':
+    'Wood-look flooring in a living room in Katy, Texas, in front of a stone fireplace with a wood mantel',
+  'wood-look-flooring-katy/katy-wood-look-flooring-3.jpg':
+    'Wood-look flooring in a living room in Katy, Texas, beside a kitchen island, with windows and a tiled floor beyond',
+  'wood-look-flooring-katy/katy-wood-look-flooring-4.jpg':
+    'Wood-look flooring on an upstairs landing in a Katy, Texas home, next to carpeted stairs',
+  'wood-look-flooring-katy/katy-wood-look-flooring-5.jpg':
+    'Wood-look flooring through an open room with columns in a Katy, Texas home',
+  'wood-look-flooring-katy/katy-wood-look-flooring-6.jpg':
+    'Wood-look flooring in a bedroom, seen through a doorway, in a Katy, Texas home',
+  'wood-look-flooring-katy/katy-wood-look-flooring-7.jpg':
+    'Wood-look flooring in a living room in Katy, Texas, beside carpeted stairs and a stone fireplace',
 };
 
 const projectSeoNames: Record<string, string> = {
@@ -189,6 +203,7 @@ const projectSeoNames: Record<string, string> = {
   'custom-walk-in-closet-katy': 'Custom Walk-In Closet in Katy, TX',
   'stone-home-re-roof-katy': 'Stone Home Re-Roof in Katy, TX',
   'little-woodrows-katy-freeway': "Little Woodrow's Flooring & Tile",
+  'wood-look-flooring-katy': 'Katy Wood-Look Flooring',
 };
 
 export function projectSeoName(slug: string) {
@@ -362,6 +377,16 @@ const stoneHomeReRoof = gallery('stone-home-re-roof-katy', 'Katy re-roof', [
   'trailer-stone-home.webp',
   'tear-off-decking.webp',
   'brown-shingles-pergola.webp',
+]);
+
+const katyWoodLook = gallery('wood-look-flooring-katy', 'Katy wood-look flooring', [
+  'katy-wood-look-flooring-1.jpg',
+  'katy-wood-look-flooring-2.jpg',
+  'katy-wood-look-flooring-3.jpg',
+  'katy-wood-look-flooring-4.jpg',
+  'katy-wood-look-flooring-5.jpg',
+  'katy-wood-look-flooring-6.jpg',
+  'katy-wood-look-flooring-7.jpg',
 ]);
 
 const littleWoodrows = gallery('little-woodrows-katy-freeway', "Little Woodrow's", [
@@ -925,6 +950,36 @@ export const projects: Project[] = [
       alt: "Flooring, wall paneling, and restroom tile at Little Woodrow's on the Katy Freeway",
     },
     cta: 'Planning a commercial refresh in the Houston area? Request an estimate or call (713) 909-0034, or tell us what you need on the contact page.',
+    story: true,
+  },
+  {
+    slug: 'wood-look-flooring-katy',
+    title: 'Wood-Look Flooring in Katy, Texas',
+    category: 'Floors',
+    tagline: 'Wood-look floors in a Katy home, finished in 2026.',
+    description:
+      'Wood-look floors in a Katy, Texas home, finished in 2026. Living room, kitchen, dining area, and bedrooms, with clean doorway transitions.',
+    summary: [
+      'Elite Restorations installed wood-look floors in a home in Katy, Texas, in 2026. The floors run through the living room, the kitchen, the dining area, and the bedrooms, with a clean transition at every doorway.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. Visits are scheduled from our office in west Houston (77082). Call (713) 909-0034 to request an estimate.',
+    ],
+    notes: [
+      'Wood-look floors in the living room',
+      'Wood-look floors in the kitchen, dining area, and bedrooms',
+      'Clean transitions at the doorways',
+    ],
+    services: ['wood-flooring', 'vinyl-flooring', 'laminate-flooring'],
+    cover: katyWoodLook[1],
+    gallery: katyWoodLook,
+    video: {
+      src: '/images/projects/wood-look-flooring-katy/katy-wood-look-flooring-2026.mp4',
+      poster: '/images/projects/wood-look-flooring-katy/katy-wood-look-flooring-poster.jpg',
+      width: 720,
+      height: 1280,
+      lead: true,
+      alt: 'Vertical video of wood-look flooring in a living room in Katy, Texas, finished in 2026',
+    },
+    cta: 'Planning wood-look floors? Call (713) 909-0034, or tell us what you need on the contact page.',
     story: true,
   },
 ];

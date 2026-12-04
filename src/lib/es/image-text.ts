@@ -94,6 +94,20 @@ const sentences: Record<string, string> = {
     "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
   "New flooring and wall paneling in the bar area at Little Woodrow's on the Katy Freeway":
     "Piso nuevo y paneles de muro en el área del bar de Little Woodrow's en la Katy Freeway",
+  'Wood-look plank flooring meeting carpet at a doorway in a Katy, Texas home, with another doorway opening to a tiled room':
+    'Piso de tablón con aspecto de madera que encuentra la alfombra en una puerta, en una casa de Katy, Texas, con otra puerta hacia un cuarto de loseta',
+  'Wood-look flooring in a living room in Katy, Texas, in front of a stone fireplace with a wood mantel':
+    'Piso con aspecto de madera en la sala de una casa de Katy, Texas, frente a una chimenea de piedra con repisa de madera',
+  'Wood-look flooring in a living room in Katy, Texas, beside a kitchen island, with windows and a tiled floor beyond':
+    'Piso con aspecto de madera en la sala de una casa de Katy, Texas, junto a la isla de la cocina, con ventanas y loseta más allá',
+  'Wood-look flooring on an upstairs landing in a Katy, Texas home, next to carpeted stairs':
+    'Piso con aspecto de madera en el descanso de arriba de una casa de Katy, Texas, junto a una escalera con alfombra',
+  'Wood-look flooring through an open room with columns in a Katy, Texas home':
+    'Piso con aspecto de madera en un cuarto abierto con columnas, en una casa de Katy, Texas',
+  'Wood-look flooring in a bedroom, seen through a doorway, in a Katy, Texas home':
+    'Piso con aspecto de madera en una recámara, visto desde la puerta, en una casa de Katy, Texas',
+  'Wood-look flooring in a living room in Katy, Texas, beside carpeted stairs and a stone fireplace':
+    'Piso con aspecto de madera en la sala de una casa de Katy, Texas, junto a una escalera con alfombra y una chimenea de piedra',
   'Finished kitchen with a navy island, white cabinets, and a farmhouse sink':
     'Cocina terminada con isla azul marino, gabinetes blancos y un fregadero de granja',
   'White kitchen with a quartz island and a tile backsplash':

@@ -504,6 +504,10 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         href: '/laminate-flooring',
         label: 'Laminate floor installation in Houston',
       },
+      {
+        href: '/projects/wood-look-flooring-katy',
+        label: 'Wood-look flooring in Katy, Texas',
+      },
     ],
     image: img(
       '/images/services/wood-flooring.jpg',
@@ -675,6 +679,10 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         href: '/laminate-flooring',
         label: 'Laminate floor installation in Houston',
       },
+      {
+        href: '/projects/wood-look-flooring-katy',
+        label: 'Wood-look flooring in Katy, Texas',
+      },
     ],
     image: img(
       '/images/services/vinyl-flooring.jpg',
@@ -769,6 +777,10 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       {
         href: '/projects/blackhorse-ranch-cypress',
         label: 'Flooring and kitchen in BlackHorse Ranch, Cypress',
+      },
+      {
+        href: '/projects/wood-look-flooring-katy',
+        label: 'Wood-look flooring in Katy, Texas',
       },
     ],
     image: img(

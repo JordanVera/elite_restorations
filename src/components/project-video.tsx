@@ -2,10 +2,16 @@ import type { ProjectVideo as ProjectVideoAsset } from '@/lib/projects';
 
 /** Gallery clips stay muted. A lead clip plays with sound only after the visitor starts it. */
 export function ProjectVideo({ video }: { video: ProjectVideoAsset }) {
+  const portrait = video.height > video.width;
   if (video.lead) {
     return (
       <video
-        className="aspect-video w-full bg-black"
+        className={
+          portrait
+            ? 'mx-auto h-auto w-full max-w-sm bg-black object-contain'
+            : 'aspect-video w-full bg-black'
+        }
+        style={portrait ? { aspectRatio: `${video.width} / ${video.height}` } : undefined}
         controls
         playsInline
         preload="metadata"
