@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { IconArrowUpRight } from '@/components/icons';
 
+import { GuideFigureView } from '@/components/guide-figure';
 import { Reveal } from '@/components/motion';
 import type { DepthLink, ServiceDepth } from '@/lib/service-depth-types';
 
@@ -61,6 +62,7 @@ export function HoustonFactors({ depth }: { depth: ServiceDepth }) {
             {depth.factorsIntro}
           </p>
         </Reveal>
+        {depth.figure ? <GuideFigureView figure={depth.figure} /> : null}
         <DetailGrid items={depth.factors} columns="two" />
       </div>
     </section>

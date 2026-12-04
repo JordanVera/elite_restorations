@@ -1,5 +1,6 @@
 import { notAPublicAdjuster, rangeNote } from "@/lib/service-depth-shared";
 import type { ServiceDepth } from "@/lib/service-depth-types";
+import { hailRidgeFigure } from "@/lib/topic-photos";
 
 const fireLinks = [
   { href: "/what-to-do-after-a-fire-your-first-5-steps", label: "What to do after a fire" },
@@ -167,6 +168,7 @@ export const fireHailDepth: Record<string, ServiceDepth> = {
     ],
   },
   "hail-damage-roof-repair": {
+    figure: hailRidgeFigure,
     moreIntro: [
       "A Houston hailstorm can bruise a roof that still looks even from the yard. The useful first day is simple: keep more water out if the roof is open, photograph what you can see from the ground, and have the slopes inspected when it is safe to be up there. We do that inspection. Your insurer decides the claim.",
       "Repair and replacement are both honest answers. The roof in front of us picks which one. Gutters, siding, and the rooms under a leak are part of the same storm, written as their own lines.",

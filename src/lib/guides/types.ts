@@ -1,6 +1,13 @@
+import type { Img } from "@/lib/images";
+
 export type GuidePoint = {
   title: string;
   body: string;
+};
+
+export type GuideFigure = {
+  image: Img;
+  caption?: string;
 };
 
 export type GuideSection = {
@@ -8,6 +15,8 @@ export type GuideSection = {
   heading: string;
   paragraphs: readonly string[];
   points?: readonly GuidePoint[];
+  /** Optional illustration under the heading. Does not replace other photos. */
+  figure?: GuideFigure;
 };
 
 export type GuideStep = {

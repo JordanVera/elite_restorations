@@ -1,3 +1,4 @@
+import type { GuideFigure } from "@/lib/guides/types";
 import { img, type Img } from "@/lib/images";
 
 /** Existing photographs, grouped so a page can use a topic match instead of the dry-out photo. */
@@ -155,3 +156,28 @@ export function pickFromPool(pool: readonly Img[], shift: number, fallback?: Img
   const index = ((shift % pool.length) + pool.length) % pool.length;
   return pool[index];
 }
+
+/**
+ * Licensed stock photograph (iStock 812704032, standard license, purchased).
+ * An example of hail marks on a ridge. Not an Elite Restorations job, and not
+ * part of any city-page or project gallery.
+ */
+export const hailRidgeExample = img(
+  "/images/hail-damage-ridge-shingles.jpg",
+  "Hail damage on architectural shingles along a roof ridge",
+);
+
+export const hailRidgeExampleEs: Img = {
+  ...hailRidgeExample,
+  alt: "Daño por granizo en tejas arquitectónicas a lo largo de la cumbrera del techo",
+};
+
+export const hailRidgeFigure: GuideFigure = {
+  image: hailRidgeExample,
+  caption: "Example of hail damage on architectural shingles",
+};
+
+export const hailRidgeFigureEs: GuideFigure = {
+  image: hailRidgeExampleEs,
+  caption: "Ejemplo de daño por granizo en tejas arquitectónicas",
+};

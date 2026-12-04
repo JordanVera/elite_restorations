@@ -3,6 +3,7 @@ import { esServiceFaqs } from "@/lib/faqs/es";
 import { esHubHomeownerFaqs } from "@/lib/faqs/homeowner";
 import type { GuideSection } from "@/lib/guides/types";
 import { spanishServiceSlugs } from "@/lib/i18n";
+import { hailRidgeFigureEs } from "@/lib/topic-photos";
 
 export type EsHub = {
   slug: (typeof spanishServiceSlugs)[number];
@@ -413,6 +414,22 @@ const esHubInputs: readonly EsHub[] = [
   ),
 ];
 
+const hailExampleHubs = new Set<EsHub["slug"]>([
+  "roofing",
+  "hail-damage-roof-repair",
+  "commercial-storm-restoration",
+]);
+
+function withHailExample(hub: EsHub): EsHub {
+  if (!hailExampleHubs.has(hub.slug)) return hub;
+  return {
+    ...hub,
+    sections: hub.sections.map((section, index) =>
+      index === 0 ? { ...section, figure: hailRidgeFigureEs } : section,
+    ),
+  };
+}
+
 export const esHubs: readonly EsHub[] = esHubInputs.map((hub) => {
   const extra = esServiceFaqs[hub.slug];
   if (!extra) throw new Error(`Missing Spanish FAQs: ${hub.slug}`);
@@ -421,8 +438,8 @@ export const esHubs: readonly EsHub[] = esHubInputs.map((hub) => {
   if (repeated.length > 0) {
     throw new Error(`/es/${hub.slug} repeats FAQ: ${repeated.join(" | ")}`);
   }
-  if (hub.slug !== "laminate-flooring") return { ...hub, faqs };
-  return {
+  if (hub.slug !== "laminate-flooring") return withHailExample({ ...hub, faqs });
+  return withHailExample({
     ...hub,
     description:
       "Instalación de pisos laminados en Houston para recámaras, pasillos y salas secas. Empresa familiar desde 1993. Llame al (713) 909-0034.",
@@ -432,7 +449,7 @@ export const esHubs: readonly EsHub[] = esHubInputs.map((hub) => {
         : section,
     ),
     faqs,
-  };
+  });
 });
 
 export function getEsHub(slug: string) {

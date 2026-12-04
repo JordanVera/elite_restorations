@@ -1,3 +1,4 @@
+import { GuideFigureView } from '@/components/guide-figure';
 import { Reveal } from '@/components/motion';
 import type { GuideSection } from '@/lib/guides/types';
 
@@ -27,6 +28,7 @@ export function ProseSections({ sections }: { sections: readonly GuideSection[] 
                   {section.heading}
                 </h2>
               </Reveal>
+              {section.figure ? <GuideFigureView figure={section.figure} /> : null}
               <div className="mt-8 space-y-6">
                 {section.paragraphs.map((paragraph) => (
                   <p

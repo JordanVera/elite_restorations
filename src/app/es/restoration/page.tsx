@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { Faq } from "@/components/faq";
+import { GuideFigureView } from "@/components/guide-figure";
 import { esRestorationFaqs } from "@/lib/faqs/es";
 import { homeownerEs, homeownerEsList } from "@/lib/faqs/homeowner";
 import { PageHero } from "@/components/page-hero";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { esNeighborhoods } from "@/lib/es/neighborhoods";
 import { site } from "@/lib/site";
+import { hailRidgeFigureEs } from "@/lib/topic-photos";
 
 export const metadata: Metadata = pageMetadata({
   title: "Restauración en Houston, TX",
@@ -49,6 +51,7 @@ export default function SpanishRestorationPage() {
         <p className="measure text-lg leading-relaxed text-muted-foreground">
           Restaurar es dejar el edificio seco y listo para usarse otra vez. Un tubo de agua, un techo que dejó pasar la tormenta, granizo, humo, o el agua que usaron para apagar un fuego. Remodelar es otra decisión, y puede esperar a que la casa esté seca. Trabajamos desde nuestra oficina en el oeste de Houston (77082). La visita es en la propiedad.
         </p>
+        <GuideFigureView figure={hailRidgeFigureEs} />
         <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
           Los servicios y las zonas están en la página de la{' '}
           <Link href="/es/restoration-company-houston" className="underline underline-offset-4">
