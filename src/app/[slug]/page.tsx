@@ -268,7 +268,7 @@ export default async function ServicePage({
         // "Houston {service}" stays distinct from the city-page H1, "{service} in {city}, TX".
         title={
           service.slug === 'laminate-flooring'
-            ? ['Houston laminate', 'floor installation']
+            ? ['Houston Laminate Flooring']
             : ['Houston', service.name]
         }
         lede={service.tagline}
