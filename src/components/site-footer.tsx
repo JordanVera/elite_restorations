@@ -31,13 +31,20 @@ const hourTimeEs: Record<string, string> = {
   '8:00 AM to 6:00 PM': '8:00 a. m. a 6:00 p. m.',
 };
 
+const waterCauseLabelEs: Record<string, string> = {
+  'burst-frozen-pipe-water-damage-houston': 'Tubos congelados y reventados',
+  'water-heater-leak-damage-houston': 'Fugas del calentador',
+  'dishwasher-leak-water-damage-houston': 'Fugas y desbordes del lavavajillas',
+  'toilet-overflow-water-damage-houston': 'Desborde del inodoro',
+};
+
 const esNav: Record<string, { href: string; label: string }> = {
   '/services': { href: '/es/services', label: 'Servicios' },
-  '/projects': { href: '/projects', label: 'Proyectos' },
-  '/resources': { href: '/resources', label: 'Recursos' },
-  '/resources/homeowners': { href: '/resources/homeowners', label: 'Propietarios' },
-  '/resources/realtors': { href: '/resources/realtors', label: 'Agentes inmobiliarios' },
-  '/about': { href: '/about', label: 'Nosotros' },
+  '/projects': { href: '/es/projects', label: 'Proyectos' },
+  '/resources': { href: '/es/resources', label: 'Recursos' },
+  '/resources/homeowners': { href: '/es/resources/homeowners', label: 'Propietarios' },
+  '/resources/realtors': { href: '/es/resources/realtors', label: 'Agentes inmobiliarios' },
+  '/about': { href: '/es/about', label: 'Nosotros' },
   '/blog': { href: '/es/blog', label: 'Blog' },
   '/contact': { href: '/es/contact', label: 'Contacto' },
   '/emergency': { href: '/es/emergency', label: 'Emergencia' },
@@ -160,29 +167,35 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/commercial-storm-restoration" className={linkClass}>
+                <Link
+                  href={es ? '/es/commercial-storm-restoration' : '/commercial-storm-restoration'}
+                  className={linkClass}
+                >
                   {es ? 'Comercios y apartamentos' : 'Commercial and apartments'}
                 </Link>
               </li>
               <li>
-                <Link href="/insurance-claims/companies" className={linkClass}>
+                <Link
+                  href={es ? '/es/insurance-claims/companies' : '/insurance-claims/companies'}
+                  className={linkClass}
+                >
                   {es ? 'Guías de aseguradoras' : 'Insurer guides'}
                 </Link>
               </li>
               {waterCauseLinks.map((cause) => (
                 <li key={cause.slug}>
-                  <Link href={`/${cause.slug}`} className={linkClass}>
-                    {cause.hubHeading}
+                  <Link href={es ? `/es/${cause.slug}` : `/${cause.slug}`} className={linkClass}>
+                    {es ? waterCauseLabelEs[cause.slug] : cause.hubHeading}
                   </Link>
                 </li>
               ))}
               <li>
-                <Link href="/testimonials" className={linkClass}>
+                <Link href={es ? '/es/testimonials' : '/testimonials'} className={linkClass}>
                   {es ? 'Reseñas' : 'Reviews'}
                 </Link>
               </li>
               <li>
-                <Link href="/blog" className={linkClass}>
+                <Link href={es ? '/es/blog' : '/blog'} className={linkClass}>
                   Blog
                 </Link>
               </li>
@@ -192,12 +205,12 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
-                <Link href="/privacy" className={linkClass}>
+                <Link href={es ? '/es/privacy' : '/privacy'} className={linkClass}>
                   {es ? 'Privacidad' : 'Privacy'}
                 </Link>
               </li>
               <li>
-                <Link href="/terms" className={linkClass}>
+                <Link href={es ? '/es/terms' : '/terms'} className={linkClass}>
                   {es ? 'Términos' : 'Terms'}
                 </Link>
               </li>

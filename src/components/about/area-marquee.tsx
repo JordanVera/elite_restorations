@@ -5,7 +5,8 @@ import { Reveal } from '@/components/motion';
 import { InfiniteMovingCards } from '@/components/ui/infinite-moving-cards';
 import { site } from '@/lib/site';
 
-export function AreaMarquee() {
+export function AreaMarquee({ locale = 'en' }: { locale?: 'en' | 'es' }) {
+  const es = locale === 'es';
   return (
     <section
       aria-labelledby="area-heading"
@@ -13,17 +14,17 @@ export function AreaMarquee() {
     >
       <div className="gutter mx-auto grid max-w-[120rem] gap-10 lg:grid-cols-12 lg:items-end">
         <Reveal className="lg:col-span-5">
-          <p className="eyebrow text-accent-ink">Where we work</p>
+          <p className="eyebrow text-accent-ink">{es ? 'Dónde trabajamos' : 'Where we work'}</p>
           <h2 id="area-heading" className="font-display t-lg mt-4">
-            Greater Houston.
+            {es ? 'El área de Houston.' : 'Greater Houston.'}
           </h2>
         </Reveal>
         <Reveal delay={0.1} className="lg:col-span-7 lg:justify-self-end">
           <Link
-            href="/contact"
+            href={es ? '/es/contact' : '/contact'}
             className="group inline-flex items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.2em]"
           >
-            Check your neighborhood
+            {es ? 'Revise su vecindario' : 'Check your neighborhood'}
             <ArrowRight
               className="size-4 transition-transform duration-500 group-hover:translate-x-1"
               aria-hidden

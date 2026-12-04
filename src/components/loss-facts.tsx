@@ -16,6 +16,19 @@ type LossFactsProps = {
   idPrefix: string;
   loss: LossState;
   onChange: (patch: Partial<LossState>) => void;
+  locale?: 'en' | 'es';
+};
+
+const materialEs: Record<string, string> = {
+  drywall: 'Drywall',
+  ceiling: 'Cielo',
+  insulation: 'Aislante',
+  flooring: 'Piso',
+  cabinets: 'Gabinetes',
+  trim: 'Moldura',
+  furniture: 'Muebles',
+  belongings: 'Pertenencias',
+  roofing: 'Techo',
 };
 
 function chipClass(on: boolean) {
@@ -26,13 +39,14 @@ function chipClass(on: boolean) {
   );
 }
 
-function WaterFields({ idPrefix, loss, onChange }: LossFactsProps) {
+function WaterFields({ idPrefix, loss, onChange, locale = 'en' }: LossFactsProps) {
+  const es = locale === 'es';
   return (
     <div>
       <div className="grid gap-8 sm:grid-cols-2">
         <Field
           id={`${idPrefix}-started`}
-          label="When the water started"
+          label={es ? 'Cuándo empezó el agua' : 'When the water started'}
           optional
         >
           <Input
@@ -44,11 +58,13 @@ function WaterFields({ idPrefix, loss, onChange }: LossFactsProps) {
         </Field>
         <Field
           id={`${idPrefix}-stopped`}
-          label="When it stopped"
+          label={es ? 'Cuándo se detuvo' : 'When it stopped'}
           optional
           hint={
             loss.stillComingIn
-              ? 'Cleared while water is still coming in.'
+              ? es
+                ? 'Se borró porque el agua sigue entrando.'
+                : 'Cleared while water is still coming in.'
               : undefined
           }
         >
@@ -78,22 +94,23 @@ function WaterFields({ idPrefix, loss, onChange }: LossFactsProps) {
         }
         className={cn('mt-4', chipClass(loss.stillComingIn))}
       >
-        Still coming in
+        {es ? 'Sigue entrando' : 'Still coming in'}
       </button>
     </div>
   );
 }
 
-function MovedFields({ idPrefix, loss, onChange }: LossFactsProps) {
+function MovedFields({ idPrefix, loss, onChange, locale = 'en' }: LossFactsProps) {
+  const es = locale === 'es';
   return (
     <div>
-      <Field id={`${idPrefix}-moved`} label="What was moved" optional>
+      <Field id={`${idPrefix}-moved`} label={es ? 'Qué se movió' : 'What was moved'} optional>
         <Textarea
           id={`${idPrefix}-moved`}
           rows={3}
           maxLength={MOVED_LIMIT}
           disabled={loss.nothingMoved}
-          placeholder="Sofa and rug from the living room…"
+          placeholder={es ? 'Sofá y tapete de la sala…' : 'Sofa and rug from the living room…'}
           value={loss.moved}
           onChange={(event) =>
             onChange({
@@ -122,13 +139,14 @@ function MovedFields({ idPrefix, loss, onChange }: LossFactsProps) {
         }
         className={cn('mt-4', chipClass(loss.nothingMoved))}
       >
-        Nothing was moved
+        {es ? 'No se movió nada' : 'Nothing was moved'}
       </button>
     </div>
   );
 }
 
-function MaterialsFields({ loss, onChange }: LossFactsProps) {
+function MaterialsFields({ loss, onChange, locale = 'en' }: LossFactsProps) {
+  const es = locale === 'es';
   function toggle(key: MaterialKey) {
     const selected = new Set(loss.materials);
     if (selected.has(key)) selected.delete(key);
@@ -143,9 +161,9 @@ function MaterialsFields({ loss, onChange }: LossFactsProps) {
   return (
     <fieldset>
       <legend className="eyebrow text-muted-foreground">
-        Materials affected{' '}
+        {es ? 'Materiales afectados' : 'Materials affected'}{' '}
         <span className="normal-case tracking-normal opacity-70">
-          (optional)
+          {es ? '(opcional)' : '(optional)'}
         </span>
       </legend>
       <div className="mt-4 flex flex-wrap gap-2">
@@ -159,7 +177,7 @@ function MaterialsFields({ loss, onChange }: LossFactsProps) {
               onClick={() => toggle(item.value)}
               className={chipClass(on)}
             >
-              {item.label}
+              {es ? (materialEs[item.value] ?? item.label) : item.label}
             </button>
           );
         })}
@@ -168,9 +186,13 @@ function MaterialsFields({ loss, onChange }: LossFactsProps) {
   );
 }
 
-function Added({ on }: { on: boolean }) {
+function Added({ on, locale = 'en' }: { on: boolean; locale?: 'en' | 'es' }) {
   if (!on) return null;
-  return <p className="eyebrow mt-4 text-accent-ink">Added to the packet</p>;
+  return (
+    <p className="eyebrow mt-4 text-accent-ink">
+      {locale === 'es' ? 'Agregado al paquete' : 'Added to the packet'}
+    </p>
+  );
 }
 
 export function LossFactRows(props: LossFactsProps) {
@@ -179,15 +201,15 @@ export function LossFactRows(props: LossFactsProps) {
     <>
       <li className="border border-border p-4 sm:p-5">
         <WaterFields {...props} />
-        <Added on={status.times} />
+        <Added on={status.times} locale={props.locale} />
       </li>
       <li className="border border-border p-4 sm:p-5">
         <MovedFields {...props} />
-        <Added on={status.moved} />
+        <Added on={status.moved} locale={props.locale} />
       </li>
       <li className="border border-border p-4 sm:p-5">
         <MaterialsFields {...props} />
-        <Added on={status.materials} />
+        <Added on={status.materials} locale={props.locale} />
       </li>
     </>
   );

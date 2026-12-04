@@ -10,6 +10,7 @@ import { PageHero } from '@/components/page-hero';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
 import { spanishCityPath } from '@/lib/city-landing-locales';
 import { editedPhotoSet, usesEditedCityPhotos, type EditedShot } from '@/lib/edited-photos';
+import { withSpanishImage } from '@/lib/es/image-text';
 import { esGroupNames, esServiceNames } from '@/lib/i18n';
 import { neighborhoodSlugs } from '@/lib/locale-paths';
 import { imagesForService, type ServiceGalleryItem } from '@/lib/projects';
@@ -264,7 +265,7 @@ export function LocalLandingView({
             className="relative aspect-[4/5] w-full sm:aspect-[16/10] md:aspect-[21/9]"
           >
             <Photo
-              image={hero}
+              image={es ? withSpanishImage(hero) : hero}
               sizes={bleedPhotoSizes}
               priority
               quality={60}
@@ -461,7 +462,7 @@ export function LocalLandingView({
                 const frame = (
                   <ImageReveal className="relative aspect-[4/3]">
                     <Photo
-                      image={item.image}
+                      image={es ? withSpanishImage(item.image) : item.image}
                       sizes="(min-width: 640px) 46vw, 92vw"
                       className="transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.02]"
                     />

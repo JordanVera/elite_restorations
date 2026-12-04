@@ -9,7 +9,7 @@ import { PageHero } from '@/components/page-hero';
 import { VideoPortal } from '@/components/resources/video-portal';
 import { Button } from '@/components/ui/button';
 import { hasRealVideos } from '@/lib/resource-videos';
-import { pageMetadata } from '@/lib/seo';
+import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { ctaHref } from '@/lib/site';
 
 export const metadata: Metadata = pageMetadata({
@@ -17,6 +17,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     'How a bathroom, kitchen, or whole-home remodel in Houston moves, step by step, and how to request an estimate.',
   path: '/resources/homeowners',
+  languages: languageAlternates('/resources/homeowners', '/es/resources/homeowners'),
 });
 
 const howWeWork = [

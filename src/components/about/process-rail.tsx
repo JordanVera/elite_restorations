@@ -6,7 +6,48 @@ import { motion, useReducedMotion, useScroll, useSpring } from 'motion/react';
 import { Reveal } from '@/components/motion';
 import { processSteps } from '@/lib/process';
 
-export function ProcessRail() {
+const stepsEs = [
+  {
+    index: '01',
+    title: 'Consulta',
+    lead: 'Vamos a la casa, miramos de cerca y escuchamos.',
+    body: 'Recorremos el espacio, lo medimos, vemos qué hay detrás de las superficies y hablamos de lo que usted quiere y de lo que es realista.',
+  },
+  {
+    index: '02',
+    title: 'Plan',
+    lead: 'Acordamos los materiales y el presupuesto antes de empezar.',
+    body: 'Le ayudamos a elegir materiales y acabados, revisamos el presupuesto juntos y escribimos el trabajo para que después haya pocas sorpresas.',
+  },
+  {
+    index: '03',
+    title: 'Preparar',
+    lead: 'El trabajo que no se ve se hace con cuidado.',
+    body: 'Protegemos su casa y después hacemos la demolición y la capa bajo el piso terminado, porque un buen acabado depende de lo que está debajo.',
+  },
+  {
+    index: '04',
+    title: 'Construir',
+    lead: 'Nuestra cuadrilla hace el trabajo.',
+    body: 'Nuestro equipo hace la instalación o la restauración, y usted tiene una persona a quien llamar si surge una pregunta.',
+  },
+  {
+    index: '05',
+    title: 'Terminar',
+    lead: 'Revisamos los detalles dos veces.',
+    body: 'Revisamos el sellado, la moldura, la junta y los retoques, para que lo pequeño se vea tan bien como lo grande.',
+  },
+  {
+    index: '06',
+    title: 'Recorrido',
+    lead: 'Limpiamos y después recorremos el trabajo terminado con usted.',
+    body: 'Después de la limpieza recorremos el trabajo terminado con usted, para que lo vea, haga preguntas y quede conforme con lo que está mirando.',
+  },
+];
+
+export function ProcessRail({ locale = 'en' }: { locale?: 'en' | 'es' }) {
+  const es = locale === 'es';
+  const steps = es ? stepsEs : processSteps;
   const ref = React.useRef<HTMLOListElement>(null);
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({
@@ -23,9 +64,9 @@ export function ProcessRail() {
     >
       <div className="gutter mx-auto max-w-[120rem]">
         <Reveal>
-          <p className="eyebrow text-accent-ink">Process</p>
+          <p className="eyebrow text-accent-ink">{es ? 'Proceso' : 'Process'}</p>
           <h2 id="process-heading" className="font-display t-lg mt-4">
-            The same six steps, every time.
+            {es ? 'Los mismos seis pasos, cada vez.' : 'The same six steps, every time.'}
           </h2>
         </Reveal>
 
@@ -34,7 +75,7 @@ export function ProcessRail() {
             <motion.div style={{ scaleY }} className="size-full origin-top bg-accent" />
           </div>
           <ol ref={ref} className="pl-8">
-            {processSteps.map((step) => (
+            {steps.map((step) => (
               <li
                 key={step.title}
                 className="grid gap-3 border-b border-border py-7 md:grid-cols-[4rem_14rem_1fr] md:items-baseline md:gap-8"

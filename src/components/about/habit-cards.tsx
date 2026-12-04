@@ -1,7 +1,7 @@
 import { Reveal } from '@/components/motion';
 import { TiltCard } from '@/components/ui/tilt-card';
 
-const values = [
+const valuesEn = [
   {
     title: 'Show up.',
     body: 'A first call that gets answered, a walkthrough that happens when we said, and a crew that arrives ready to work.',
@@ -16,7 +16,24 @@ const values = [
   },
 ];
 
-export function HabitCards() {
+const valuesEs = [
+  {
+    title: 'Presentarse.',
+    body: 'Una primera llamada que se contesta, un recorrido que ocurre cuando dijimos, y una cuadrilla que llega lista para trabajar.',
+  },
+  {
+    title: 'Decirlo claro.',
+    body: 'Alcances claros, conversaciones directas del precio y un consejo honesto, incluso cuando la respuesta es reparar en lugar de reemplazar.',
+  },
+  {
+    title: 'Terminar bien.',
+    body: 'Las líneas de la junta, las uniones de la moldura, la limpieza. Los detalles que la gente nota al final son los que revisamos primero.',
+  },
+];
+
+export function HabitCards({ locale = 'en' }: { locale?: 'en' | 'es' }) {
+  const es = locale === 'es';
+  const values = es ? valuesEs : valuesEn;
   return (
     <section
       aria-labelledby="values-heading"
@@ -24,9 +41,9 @@ export function HabitCards() {
     >
       <div className="gutter mx-auto max-w-[120rem]">
         <Reveal>
-          <p className="eyebrow text-accent-ink">How we work</p>
+          <p className="eyebrow text-accent-ink">{es ? 'Cómo trabajamos' : 'How we work'}</p>
           <h2 id="values-heading" className="font-display t-lg mt-4">
-            Three habits we hold onto.
+            {es ? 'Tres hábitos que conservamos.' : 'Three habits we hold onto.'}
           </h2>
         </Reveal>
         <ol className="mt-14 grid gap-5 md:grid-cols-3 md:gap-6">

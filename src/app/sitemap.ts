@@ -108,6 +108,19 @@ const staticFiles: Record<string, readonly string[]> = {
   ],
   '/privacy': ['src/app/privacy/page.tsx', 'src/lib/legal.ts'],
   '/terms': ['src/app/terms/page.tsx', 'src/lib/legal.ts'],
+  '/es/about': ['src/app/es/about/page.tsx'],
+  '/es/testimonials': ['src/app/es/testimonials/page.tsx', 'src/lib/testimonials.ts'],
+  '/es/resources': ['src/app/es/resources/page.tsx'],
+  '/es/resources/homeowners': ['src/app/es/resources/homeowners/page.tsx'],
+  '/es/resources/realtors': ['src/app/es/resources/realtors/page.tsx'],
+  '/es/insurance-log': ['src/app/es/insurance-log/page.tsx'],
+  '/es/privacy': ['src/app/es/privacy/page.tsx', 'src/lib/es/legal.ts'],
+  '/es/terms': ['src/app/es/terms/page.tsx', 'src/lib/es/legal.ts'],
+  '/es/water-heater-flood': ['src/app/es/water-heater-flood/page.tsx', 'src/lib/es/case-studies.ts'],
+  '/es/kitchen-remodel-case-study': [
+    'src/app/es/kitchen-remodel-case-study/page.tsx',
+    'src/lib/es/case-studies.ts',
+  ],
 };
 
 function entry(
@@ -176,6 +189,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const spanishRoutes = [
     '/es',
     '/es/services',
+    '/es/about',
+    '/es/testimonials',
+    '/es/resources',
+    '/es/resources/homeowners',
+    '/es/resources/realtors',
+    '/es/insurance-log',
+    '/es/privacy',
+    '/es/terms',
+    '/es/water-heater-flood',
+    '/es/kitchen-remodel-case-study',
     '/es/restoration',
     '/es/emergency',
     '/es/contact',

@@ -172,20 +172,24 @@ const esNavLabels: Record<string, string> = {
 };
 
 function localizeNavItem(item: NavItem): NavItem {
-  const href =
-    item.href === '/contact'
-      ? '/es/contact'
-      : item.href === '/emergency'
-        ? '/es/emergency'
-        : item.href === '/blog'
-          ? '/es/blog'
-          : item.href;
+  const esHref: Record<string, string> = {
+    '/contact': '/es/contact',
+    '/emergency': '/es/emergency',
+    '/blog': '/es/blog',
+    '/projects': '/es/projects',
+    '/about': '/es/about',
+    '/resources': '/es/resources',
+    '/resources/homeowners': '/es/resources/homeowners',
+    '/resources/realtors': '/es/resources/realtors',
+  };
+  const href = esHref[item.href] ?? item.href;
   return {
     ...item,
     href,
     label: esNavLabels[item.href] ?? item.label,
     children: item.children?.map((child) => ({
       ...child,
+      href: esHref[child.href] ?? child.href,
       label: esNavLabels[child.href] ?? child.label,
     })),
   };

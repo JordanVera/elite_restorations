@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
 import { ProjectsBrowser, type BrowserPhoto } from '@/components/projects-browser';
+import { withSpanishImage } from '@/lib/es/image-text';
 import { projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
@@ -31,7 +32,7 @@ export default function SpanishProjectsPage() {
     project.gallery.map((image) => ({
       id: image.src,
       category: categoryNames[project.category] ?? project.category,
-      image,
+      image: withSpanishImage(image),
     })),
   );
 

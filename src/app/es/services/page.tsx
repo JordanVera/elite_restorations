@@ -10,6 +10,7 @@ import { Photo } from '@/components/photo';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import { areaPages } from '@/lib/area-pages';
 import { esHubs } from '@/lib/es/hubs';
+import { withSpanishImage } from '@/lib/es/image-text';
 import { homeownerEsList } from '@/lib/faqs/homeowner';
 import { esGroupNames, esServiceNames } from '@/lib/i18n';
 import { neighborhoods } from '@/lib/neighborhoods';
@@ -130,7 +131,7 @@ export default function SpanishServicesPage() {
                         {service.image ? (
                           <ImageReveal className="relative hidden aspect-[4/3] sm:block">
                             <Photo
-                              image={service.image}
+                              image={withSpanishImage(service.image)}
                               sizes="14rem"
                               className="transition-transform duration-[1200ms] ease-out-expo group-hover:scale-105"
                             />

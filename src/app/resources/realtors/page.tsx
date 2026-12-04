@@ -9,13 +9,14 @@ import { PartnerForm } from '@/components/resources/partner-form';
 import { VideoPortal } from '@/components/resources/video-portal';
 import { Button } from '@/components/ui/button';
 import { hasRealVideos } from '@/lib/resource-videos';
-import { pageMetadata } from '@/lib/seo';
+import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Realtor Program in Houston, TX',
   description:
     'How Houston realtors and investors can send remodeling work to Elite Restorations, and the steps a typical project follows.',
   path: '/resources/realtors',
+  languages: languageAlternates('/resources/realtors', '/es/resources/realtors'),
 });
 
 const benefits = [

@@ -147,11 +147,13 @@ export async function generateMetadata({
   }
   const study = getCaseStudy(slug);
   if (study) {
+    const esPath = spanishPathFor(study.path);
     return pageMetadata({
       title: study.metaTitle,
       description: study.description,
       path: study.path,
       image: study.examplePhotos[0]?.image.src,
+      languages: esPath ? languageAlternates(study.path, esPath) : undefined,
     });
   }
   const article = getArticle(slug);

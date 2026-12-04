@@ -4,13 +4,14 @@ import { ArrowUpRight } from 'lucide-react';
 
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
-import { pageMetadata } from '@/lib/seo';
+import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Houston Remodeling Resources',
   description:
     'Step-by-step remodel notes for Houston homeowners, and a page for realtors who send work to Elite Restorations.',
   path: '/resources',
+  languages: languageAlternates('/resources', '/es/resources'),
 });
 
 const portals = [

@@ -47,12 +47,14 @@ export function LegalDocument({
   lede,
   path,
   sections,
+  homeCrumb,
 }: {
   eyebrow: string;
   title: string;
   lede: string;
   path: string;
   sections: LegalSection[];
+  homeCrumb?: { name: string; path: string };
 }) {
   return (
     <>
@@ -60,6 +62,7 @@ export function LegalDocument({
         eyebrow={eyebrow}
         title={[title]}
         lede={lede}
+        homeCrumb={homeCrumb}
         crumbs={[{ name: eyebrow, path }]}
       />
       <article className="pb-24 md:pb-32">
