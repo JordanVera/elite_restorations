@@ -5,7 +5,6 @@ import { AreaMarquee } from '@/components/about/area-marquee';
 import { FamilyEssay } from '@/components/about/family-essay';
 import { HabitCards } from '@/components/about/habit-cards';
 import { ProcessRail } from '@/components/about/process-rail';
-import { TeamGrid } from '@/components/about/team-grid';
 import { WorkHighlights } from '@/components/about/work-highlights';
 import { CtaBand } from '@/components/cta-band';
 import { FaqSection } from '@/components/faq-section';
@@ -28,7 +27,6 @@ export default function SpanishAboutPage() {
       <AboutHero locale="es" />
       <FamilyEssay locale="es" />
       <HabitCards locale="es" />
-      <TeamGrid locale="es" />
       <WorkHighlights locale="es" />
       <ProcessRail locale="es" />
       <AreaMarquee locale="es" />

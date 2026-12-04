@@ -58,20 +58,6 @@ export function FamilyEssay({ locale = 'en' }: { locale?: 'en' | 'es' }) {
             <Reveal>
               <p className="measure">
                 {es
-                  ? 'George Rodriguez Jr. empezó a trabajar en la construcción a los 17, junto a su padre. Siguieron años de trabajo en la obra y de aprendizaje, y cuando su padre se retiró, George tomó la empresa y la siguió adelante.'
-                  : 'George Rodriguez Jr. began working in construction at 17, alongside his father. Years of hands-on work and mentorship followed, and when his father retired, George took over the company and kept it going.'}
-              </p>
-            </Reveal>
-            <Reveal delay={0.08}>
-              <p className="measure">
-                {es
-                  ? 'Hoy su hijo, George III, también trabaja en el negocio. Esa continuidad se ve en cómo trabajamos: los mismos valores, la misma atención a las partes del trabajo que no se lucen, y una mirada larga de cada relación con un cliente.'
-                  : 'Today his son, George III, works in the business too. That continuity shows up in how we work: the same values, the same attention to the unglamorous parts of a job, and a long view of every relationship with a client.'}
-              </p>
-            </Reveal>
-            <Reveal delay={0.16}>
-              <p className="measure">
-                {es
                   ? 'Empezamos como remodeladores y crecimos hacia la restauración porque las dos están muy cerca. Saber cómo se arma una casa nos hace mejores para repararla después de una tormenta o una fuga, y saber cómo falla nos hace mejores para volver a construirla.'
                   : 'We began as remodelers and grew into restoration because the two are closely related. Knowing how a house goes together makes us better at repairing it after a storm or a leak, and knowing how it fails makes us better at building it back.'}
               </p>
