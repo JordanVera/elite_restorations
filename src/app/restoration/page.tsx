@@ -8,6 +8,7 @@ import { CtaBand } from '@/components/cta-band';
 import { Faq } from '@/components/faq';
 import { homeownerEn } from '@/lib/faqs/homeowner';
 import { restorationFaqs as extraRestorationFaqs } from '@/lib/faqs/pages';
+import { GuideFigureView } from '@/components/guide-figure';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
@@ -15,6 +16,7 @@ import { landingsForService } from '@/lib/local-landings';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { getService } from '@/lib/services';
 import { site } from '@/lib/site';
+import { hailRidgeFigure } from '@/lib/topic-photos';
 
 const description =
   'Houston restoration for water, storm, wind, hail, and fire damage, plus insurance claims help. Family-owned since 1993. Call (713) 909-0034.';
@@ -296,6 +298,7 @@ export default function RestorationPage() {
             <h2 id="storm-heading" className="font-display t-lg mt-4">
               Cover the opening, then plan the roof.
             </h2>
+            <GuideFigureView figure={hailRidgeFigure} className="max-w-full" />
           </Reveal>
           <div className="lg:col-span-6 lg:col-start-7">
             <p className="text-lg leading-relaxed text-muted-foreground">

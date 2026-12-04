@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { LongformPage } from "@/components/longform-page";
 import { esStormFaqs } from "@/lib/faqs/es";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
-import { tarps } from "@/lib/topic-photos";
+import { hailRidgeFigureEs, tarps } from "@/lib/topic-photos";
 import { latestStormUpdate } from "@/lib/storm-update";
 import { site } from "@/lib/site";
 
@@ -52,6 +52,7 @@ export default function SpanishStormPage() {
         {
           eyebrow: "Temporada",
           heading: "Huracanes, granizo, viento y heladas.",
+          figure: hailRidgeFigureEs,
           paragraphs: [
             "La temporada de huracanes va del 1 de junio al 30 de noviembre. El granizo y el viento de primavera golpean techos desde Katy hasta The Woodlands. Una helada fuerte, que aquí es rara, revienta los tubos del ático y las llaves de la manguera. Eso no es lo mismo que un techo abierto, aunque las dos cosas pueden llegar la misma semana.",
             "La lona es para el techo. Las tablas son para ventanas y puertas. El secado es para lo que ya se mojó. Son trabajos distintos. Atendemos casas, apartamentos y edificios comerciales. La aseguradora decide si paga. No somos ajustadores públicos.",

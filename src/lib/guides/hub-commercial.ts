@@ -1,4 +1,5 @@
 import type { ServiceGuide } from "@/lib/guides/types";
+import { hailRidgeFigure } from "@/lib/topic-photos";
 
 export const commercialGuide: ServiceGuide = {
   process: [
@@ -26,6 +27,7 @@ export const commercialGuide: ServiceGuide = {
     {
       eyebrow: "Storms",
       heading: "Hurricanes, hail, wind, and the roof over many units.",
+      figure: hailRidgeFigure,
       paragraphs: [
         "Hurricane season runs June 1 through November 30. A Gulf storm can open a low-slope roof over a top-floor corridor and a pitched roof over a clubhouse on the same property. Hail finds the older cap sheet and the residential-style roofs on garden apartments from Katy to Pearland. Straight-line wind takes gutters, screens, and storefront glass. A tornado is less common and more violent. We treat each opening as its own fact: photograph it, cover it when safe, and list the units underneath.",
         "Flat and low-slope roofs do not shed a loose tarp the way a house roof does. Water ponds. We anchor for that, or we say the roof is not safe to cover yet. Board-up is the wall and the glass. Tarping is the roof. A limb can require both. We link those services instead of pretending one word covers the building.",

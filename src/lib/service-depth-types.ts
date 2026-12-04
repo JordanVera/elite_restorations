@@ -1,3 +1,5 @@
+import type { GuideFigure } from "@/lib/guides/types";
+
 export type DepthDetail = {
   title: string;
   body: string;
@@ -14,6 +16,8 @@ export type ServiceDepth = {
   factorsHeading: string;
   factorsIntro: string;
   factors: DepthDetail[];
+  /** Shown under the factors heading when that section is the hail discussion. */
+  figure?: GuideFigure;
   process: DepthDetail[];
   signsHeading: string;
   signs: DepthDetail[];

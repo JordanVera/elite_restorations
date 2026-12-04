@@ -26,6 +26,7 @@ export const imageManifest: Record<string, { width: number; height: number }> = 
   "/images/edited/tile-pattern.webp": { width: 1800, height: 2400 },
   "/images/edited/vinyl-room.webp": { width: 736, height: 1308 },
   "/images/edited/wood-light.webp": { width: 900, height: 1600 },
+  "/images/hail-damage-ridge-shingles.jpg": { width: 2000, height: 1334 },
   "/images/logo/logo-black.png": { width: 1866, height: 843 },
   "/images/logo/logo-main.jpg": { width: 1025, height: 463 },
   "/images/logo/logo-main.png": { width: 743, height: 336 },

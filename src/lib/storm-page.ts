@@ -1,6 +1,7 @@
 import { duplicateQuestions } from "@/lib/faqs";
 import { stormFaqs as extraStormFaqs } from "@/lib/faqs/pages";
 import type { GuideSection } from "@/lib/guides/types";
+import { hailRidgeFigure } from "@/lib/topic-photos";
 import { wordCount } from "@/lib/words";
 
 const phone = "(713) 909-0034";
@@ -44,6 +45,7 @@ export const stormPage = {
     {
       eyebrow: "Hail and wind",
       heading: "Spring squalls and hail on asphalt roofs.",
+      figure: hailRidgeFigure,
       paragraphs: [
         "Hail and straight-line wind are not only a hurricane problem. Spring and summer squalls mark roofs in Katy, Cypress, Sugar Land, and The Woodlands and still leave the house looking ordinary from the street. Bruised shingles, a cracked skylight, and gutters pulled off a corner are the clues. Interior stains may show up on the next rain, not the day of the hail. We inspect before we say a repair will hold or the roof needs to come off.",
         "We photograph the roof and any wet rooms before a tarp hides the opening. We can meet an adjuster on site. Your insurer decides whether the marks are hail or wear, and whether the claim pays. Wind deductibles on Texas policies are often a percentage of the amount the policy lists for the house, and they are not the same as a plumbing deductible. That is a reason to read your policy. It is not a quote of your deductible, and we will not invent the percentage.",
