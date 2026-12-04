@@ -31,7 +31,7 @@ const abcEn = {
     "ABC Supply roofing and siding in Houston. We buy the materials and install the roof, wall, or gutters. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "ABC Supply",
   title: ["ABC Supply roofing", "and siding."],
-  lede: `Need roofing or siding work in Houston? Elite Restorations buys quality roofing, siding and gutter materials from ABC Supply and installs them on your home, whether it's a full replacement, a repair, new siding or new gutters. ABC Supply has been supplying building materials since 1982, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Need roofing or siding work in Houston? Elite Restorations buys quality roofing, siding and gutter materials from ABC Supply and installs them on your home, whether it's a full replacement, a repair, new siding or new gutters. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Roofing", path: "/roofing" },
@@ -146,7 +146,7 @@ const fergusonEn = {
     "Ferguson fixture installation in Houston for kitchens and baths. We buy the fixtures and set them. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "Ferguson",
   title: ["Ferguson fixtures", "in Houston."],
-  lede: `Upgrading your kitchen or bathroom in Houston? Elite Restorations buys faucets, sinks, toilets, showers, tubs, water heaters and appliances from Ferguson and installs them during remodels or after leak repairs. Ferguson has been supplying plumbing products since 1953, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Upgrading your kitchen or bathroom in Houston? Elite Restorations buys faucets, sinks, toilets, showers, tubs, water heaters and appliances from Ferguson and installs them during remodels or after leak repairs. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Bathrooms", path: "/bathroom-remodeling" },
@@ -260,7 +260,7 @@ const abcEs = {
     "Techos y siding ABC Supply en Houston. Compramos el material e instalamos el techo o las canaletas. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "ABC Supply",
   title: ["Techos y siding", "ABC Supply."],
-  lede: `¿Necesita trabajo de techo o de siding en Houston? Elite Restorations compra materiales de techo, siding y canaletas en ABC Supply Co. y los instala en su casa, ya sea un cambio completo, una reparación, siding nuevo o canaletas nuevas. ABC Supply surte materiales de construcción desde 1982, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Necesita trabajo de techo o de siding en Houston? Elite Restorations compra materiales de techo, siding y canaletas en ABC Supply Co. y los instala en su casa, ya sea un cambio completo, una reparación, siding nuevo o canaletas nuevas. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
     { name: "Servicios", path: "/es" },
     { name: "Techos", path: "/es/roofing" },
@@ -374,7 +374,7 @@ const fergusonEs = {
     "Instalación de accesorios Ferguson en Houston para cocinas y baños. Compramos las piezas y las ponemos. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "Ferguson",
   title: ["Accesorios Ferguson", "en Houston."],
-  lede: `¿Va a renovar la cocina o el baño en Houston? Elite Restorations compra llaves, fregaderos, inodoros, regaderas, tinas, calentadores y aparatos en Ferguson y los instala en la remodelación o después de reparar una fuga. Ferguson surte productos de plomería desde 1953, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Va a renovar la cocina o el baño en Houston? Elite Restorations compra llaves, fregaderos, inodoros, regaderas, tinas, calentadores y aparatos en Ferguson y los instala en la remodelación o después de reparar una fuga. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
     { name: "Servicios", path: "/es" },
     { name: "Baños", path: "/es/bathroom-remodeling" },
