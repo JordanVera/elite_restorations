@@ -22,7 +22,7 @@ export function ServiceReviews({ serviceSlug }: { serviceSlug: string }) {
           </div>
           <p className="max-w-[36ch] text-sm leading-relaxed text-muted-foreground">
             {googleReviewSummary.score} stars from {googleReviewSummary.count} Google
-            reviews, read {googleReviewSummary.readOn}.{' '}
+            reviews.{' '}
             <a
               href={googleReviewSummary.href}
               target="_blank"
