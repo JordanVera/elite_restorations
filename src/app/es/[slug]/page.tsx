@@ -176,6 +176,14 @@ export default async function SpanishServicePage({
                 },
               ]
             : []),
+          ...(slug === "wood-flooring" || slug === "vinyl-flooring" || slug === "laminate-flooring"
+            ? [
+                {
+                  href: "/es/projects/wood-look-flooring-katy",
+                  label: "Pisos con aspecto de madera en Katy, Texas",
+                },
+              ]
+            : []),
           ...(slug === "patios-decks" || slug === "carpentry"
             ? [
                 {

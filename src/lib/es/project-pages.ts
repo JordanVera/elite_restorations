@@ -527,6 +527,42 @@ export const esProjectPages: readonly EsProjectPage[] = [
         "Video de pisos, paneles de muro y loseta de baños en Little Woodrow's en la Katy Freeway",
     },
   ),
+  page(
+    'wood-look-flooring-katy',
+    'Pisos con aspecto de madera',
+    'Pisos con aspecto de madera en Katy, Texas',
+    'Pisos',
+    'Pisos con aspecto de madera en una casa de Katy, terminados en 2026.',
+    'Pisos con aspecto de madera en Katy, Texas, terminados en 2026. Sala, cocina, comedor y recámaras, con transiciones limpias en cada puerta.',
+    [
+      'En 2026, Elite Restorations instaló pisos con aspecto de madera en una casa de Katy, Texas. El piso corre por la sala, la cocina, el comedor y las recámaras, y en cada puerta la transición queda limpia.',
+      `${family} ${office}`,
+    ],
+    [
+      'Pisos con aspecto de madera en la sala',
+      'Pisos con aspecto de madera en la cocina, el comedor y las recámaras',
+      'Transiciones limpias en las puertas',
+    ],
+    [
+      { href: '/es/wood-flooring', label: 'Pisos de madera' },
+      { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+      { href: '/es/laminate-flooring', label: 'Pisos laminados' },
+    ],
+    {
+      ctaTitle: '¿Planea pisos nuevos?',
+      alts: [
+        'Piso de tablón con aspecto de madera que encuentra la alfombra en una puerta, en una casa de Katy, Texas, con otra puerta hacia un cuarto de loseta',
+        'Piso con aspecto de madera en la sala de una casa de Katy, Texas, frente a una chimenea de piedra con repisa de madera',
+        'Piso con aspecto de madera en la sala de una casa de Katy, Texas, junto a la isla de la cocina, con ventanas y loseta más allá',
+        'Piso con aspecto de madera en el descanso de arriba de una casa de Katy, Texas, junto a una escalera con alfombra',
+        'Piso con aspecto de madera en un cuarto abierto con columnas, en una casa de Katy, Texas',
+        'Piso con aspecto de madera en una recámara, visto desde la puerta, en una casa de Katy, Texas',
+        'Piso con aspecto de madera en la sala de una casa de Katy, Texas, junto a una escalera con alfombra y una chimenea de piedra',
+      ],
+      videoAlt:
+        'Video vertical de un piso con aspecto de madera en la sala de una casa de Katy, Texas, terminado en 2026',
+    },
+  ),
 ];
 
 const bySlug = new Map(esProjectPages.map((page) => [page.slug, page]));
