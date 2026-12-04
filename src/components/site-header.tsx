@@ -172,20 +172,24 @@ const esNavLabels: Record<string, string> = {
 };
 
 function localizeNavItem(item: NavItem): NavItem {
-  const href =
-    item.href === '/contact'
-      ? '/es/contact'
-      : item.href === '/emergency'
-        ? '/es/emergency'
-        : item.href === '/blog'
-          ? '/es/blog'
-          : item.href;
+  const esHref: Record<string, string> = {
+    '/contact': '/es/contact',
+    '/emergency': '/es/emergency',
+    '/blog': '/es/blog',
+    '/projects': '/es/projects',
+    '/about': '/es/about',
+    '/resources': '/es/resources',
+    '/resources/homeowners': '/es/resources/homeowners',
+    '/resources/realtors': '/es/resources/realtors',
+  };
+  const href = esHref[item.href] ?? item.href;
   return {
     ...item,
     href,
     label: esNavLabels[item.href] ?? item.label,
     children: item.children?.map((child) => ({
       ...child,
+      href: esHref[child.href] ?? child.href,
       label: esNavLabels[child.href] ?? child.label,
     })),
   };
@@ -221,7 +225,7 @@ function ServicesNav({ index, pathname }: { index: number; pathname: string }) {
             <div className="flex items-center justify-between gap-6">
               <p className="eyebrow text-muted-foreground">{es ? 'Todos los servicios' : 'All services'}</p>
               <Link
-                href={es ? '/es' : '/services'}
+                href={es ? '/es/services' : '/services'}
                 className="inline-flex items-center gap-2 text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink"
               >
                 {es ? 'Ver la lista' : 'View the full list'}

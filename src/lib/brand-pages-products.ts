@@ -32,7 +32,7 @@ const sherwinEn = {
     "Sherwin-Williams painting in Houston for walls, trim, and sun-faded siding. Family-owned since 1993. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "Sherwin-Williams",
   title: ["Sherwin-Williams painting", "in Houston."],
-  lede: `Need Sherwin-Williams painting in Houston? Elite Restorations paints interiors and exteriors with Sherwin-Williams paints, from walls and trim to siding, stucco, doors and fascia. Sherwin-Williams has been making paint since 1866, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Need Sherwin-Williams painting in Houston? Elite Restorations paints interiors and exteriors with Sherwin-Williams paints, from walls and trim to siding, stucco, doors and fascia. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Painting", path: "/painting-drywall-repair" },
@@ -116,7 +116,7 @@ const sherwinEn = {
     },
     {
       q: "Will you document painting that is part of a claim?",
-      a: "We photograph the damage and the repair, and the estimate is the price of the prep and the paint. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage and the repair, and the estimate is the price of the prep and the paint. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "How long does a repaint take, and where do you work?",
@@ -146,7 +146,7 @@ const floorEn = {
     "Floor & Decor flooring installation in Houston: tile, luxury vinyl plank, wood, and laminate. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "Floor & Decor",
   title: ["Floor & Decor flooring", "in Houston."],
-  lede: `Looking for Floor & Decor flooring installation in Houston? Elite Restorations installs the tile, luxury vinyl plank, wood and laminate you pick out at Floor & Decor, with careful prep so your new floors look great and last. Floor & Decor has been selling flooring since 2000, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Looking for Floor & Decor flooring installation in Houston? Elite Restorations installs the tile, luxury vinyl plank, wood and laminate you pick out at Floor & Decor, with careful prep so your new floors look great and last. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Vinyl flooring", path: "/vinyl-flooring" },
@@ -230,7 +230,7 @@ const floorEn = {
     },
     {
       q: "Will you document a floor for an insurance claim?",
-      a: "We photograph the wet floor and the repair. The estimate is the price of the removal, the prep, and the installation. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the wet floor and the repair. The estimate is the price of the removal, the prep, and the installation. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "How long does the installation take, and where do you work?",
@@ -340,7 +340,7 @@ const stoneEn = {
     },
     {
       q: "Can you replace a countertop after a leak?",
-      a: "Yes, after the cabinet under it is sound. A swollen box is rebuilt before a new slab goes on. If the stone cracked, that piece is replaced. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage and payment.",
+      a: "Yes, after the cabinet under it is sound. A swollen box is rebuilt before a new slab goes on. If the stone cracked, that piece is replaced. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment.",
     },
     {
       q: "Do you install a stone backsplash with the counter?",
@@ -373,9 +373,9 @@ const sherwinEs = {
     "Pintura Sherwin-Williams en Houston para paredes, moldura y siding al sol. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "Sherwin-Williams",
   title: ["Pintura Sherwin-Williams", "en Houston."],
-  lede: `¿Necesita pintura Sherwin-Williams en Houston? Elite Restorations pinta interiores y exteriores con pinturas Sherwin-Williams, desde las paredes y la moldura hasta el siding, el estuco, las puertas y la fascia. Sherwin-Williams fabrica pintura desde 1866, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Necesita pintura Sherwin-Williams en Houston? Elite Restorations pinta interiores y exteriores con pinturas Sherwin-Williams, desde las paredes y la moldura hasta el siding, el estuco, las puertas y la fascia. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Pintura", path: "/es/painting-drywall-repair" },
     { name: "Sherwin-Williams", path: "/es/sherwin-williams-painting-houston" },
   ],
@@ -457,7 +457,7 @@ const sherwinEs = {
     },
     {
       q: "¿Documentan la pintura que es parte de un reclamo?",
-      a: "Fotografiamos el daño y la reparación, y el estimado es el precio de la preparación y de la pintura. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño y la reparación, y el estimado es el precio de la preparación y de la pintura. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Cuánto tarda un repinte y dónde trabajan?",
@@ -487,9 +487,9 @@ const floorEs = {
     "Instalación de pisos Floor & Decor en Houston: loseta, duela de vinil, madera y laminado. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "Floor & Decor",
   title: ["Pisos Floor & Decor", "en Houston."],
-  lede: `¿Busca instalación de pisos Floor & Decor en Houston? Elite Restorations instala la loseta, la duela de vinil de lujo, la madera y el laminado que usted escoge en Floor & Decor, con una preparación cuidadosa para que el piso nuevo se vea bien y dure. Floor & Decor vende pisos desde 2000, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Busca instalación de pisos Floor & Decor en Houston? Elite Restorations instala la loseta, la duela de vinil de lujo, la madera y el laminado que usted escoge en Floor & Decor, con una preparación cuidadosa para que el piso nuevo se vea bien y dure. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Pisos de vinil", path: "/es/vinyl-flooring" },
     { name: "Floor & Decor", path: "/es/floor-and-decor-flooring-installation-houston" },
   ],
@@ -571,7 +571,7 @@ const floorEs = {
     },
     {
       q: "¿Documentan un piso para un reclamo de seguro?",
-      a: "Fotografiamos el piso mojado y la reparación. El estimado es el precio de quitar, preparar e instalar. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el piso mojado y la reparación. El estimado es el precio de quitar, preparar e instalar. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Cuánto tarda la instalación y dónde trabajan?",
@@ -603,7 +603,7 @@ const stoneEs = {
   title: ["Cubiertas Expo Stone", "en Houston."],
   lede: `¿Quiere cubiertas nuevas en Houston? Elite Restorations instala cubiertas de cuarzo, granito, cuarcita y mármol de Expo Stone para cocinas y baños, cortadas a los gabinetes que ya tiene. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Cubiertas", path: "/es/countertops" },
     { name: "Expo Stone", path: "/es/expo-stone-countertops-houston" },
   ],
@@ -681,7 +681,7 @@ const stoneEs = {
     },
     {
       q: "¿Pueden cambiar una cubierta después de una fuga?",
-      a: "Sí, cuando el gabinete de abajo está sano. Una caja hinchada se reconstruye antes de asentar una placa nueva. Si la piedra se quebró, esa pieza se reemplaza. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. La aseguradora decide la cobertura y el pago.",
+      a: "Sí, cuando el gabinete de abajo está sano. Una caja hinchada se reconstruye antes de asentar una placa nueva. Si la piedra se quebró, esa pieza se reemplaza. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. La aseguradora decide la cobertura y el pago.",
     },
     {
       q: "¿Instalan un backsplash de piedra con la cubierta?",

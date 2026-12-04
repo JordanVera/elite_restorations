@@ -2,13 +2,14 @@ import type { Metadata } from 'next';
 
 import { LegalDocument } from '@/components/legal-document';
 import { legalEffectiveDate, termsSections } from '@/lib/legal';
-import { pageMetadata } from '@/lib/seo';
+import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Terms of Use',
   description:
     'Terms for the Elite Restorations website: estimate requests, emergency forms, photos you send, and insurance notes. Houston, Texas.',
   path: '/terms',
+  languages: languageAlternates('/terms', '/es/terms'),
 });
 
 export default function TermsPage() {

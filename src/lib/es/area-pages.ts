@@ -7,6 +7,16 @@ import { isCityIndexedService } from '@/lib/services';
 
 const office = 'nuestra oficina en el oeste de Houston (77082)';
 
+function areaTitleEs(name: string) {
+  const candidates = [
+    `Remodelación, techos y agua, ${name}`,
+    `Techos y remodelación en ${name}`,
+    `Remodelación en ${name}`,
+    name,
+  ];
+  return candidates.find((candidate) => titleFits(candidate)) ?? name;
+}
+
 function servicesFor(areaSlug: string): AreaPage['services'] {
   return spanishServiceSlugs.filter((slug) => isCityIndexedService(slug)).map((slug) => ({
     href: `/es/${slug}`,
@@ -20,7 +30,7 @@ export const esAreaPages: readonly AreaPage[] = [
     slug: 'westchase-tx',
     path: '/es/westchase-tx',
     name: 'Westchase',
-    title: 'Westchase, Houston, TX',
+    title: areaTitleEs('Westchase'),
     description:
       'Westchase, Houston, TX, a un corto camino de nuestra oficina en el oeste de Houston (77082). Remodelación, techos y restauración.',
     lede: 'Las visitas se agendan desde nuestra oficina en el oeste de Houston (77082), en Crestwater, cerca de George Bush Park, un corto camino al oeste del distrito de Westchase. La remodelación, los techos y la restauración de Westchase salen de esa dirección.',
@@ -62,7 +72,7 @@ export const esAreaPages: readonly AreaPage[] = [
     slug: 'alief-tx',
     path: '/es/alief-tx',
     name: 'Alief',
-    title: 'Alief, Houston, TX',
+    title: areaTitleEs('Alief'),
     description:
       'Alief, Houston, TX, justo al sur de nuestra oficina en el oeste de Houston (77082). Remodelación, techos y restauración.',
     lede: 'Alief es la comunidad del suroeste de Houston, justo al sur de la oficina en 77082. Agendamos el trabajo desde nuestra oficina en el oeste de Houston (77082).',
@@ -86,7 +96,7 @@ export const esAreaPages: readonly AreaPage[] = [
       },
       {
         q: '¿Qué debe cubrir una inspección de techo en Alief?',
-        a: 'Todas las pendientes, no solo el frente. El sur y el oeste envejecen más rápido. Los collares de hule, los valles y las uniones de metal fallan mientras el techo principal se ve tranquilo desde la calle. Fotografiamos el techo y decimos si una reparación aguanta. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
+        a: 'Todas las pendientes, no solo el frente. El sur y el oeste envejecen más rápido. Los collares de hule, los valles y las uniones de metal fallan mientras el techo principal se ve tranquilo desde la calle. Fotografiamos el techo y decimos si una reparación aguanta. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
       },
       {
         q: '¿Solo remodelan cocinas en Alief?',
@@ -104,7 +114,7 @@ export const esAreaPages: readonly AreaPage[] = [
     slug: 'energy-corridor-tx',
     path: '/es/energy-corridor-tx',
     name: 'Energy Corridor',
-    title: 'Energy Corridor, Houston, TX',
+    title: areaTitleEs('Energy Corridor'),
     description:
       'Energy Corridor, Houston, TX, sobre la Interestatal 10, cerca de nuestra oficina en el oeste de Houston (77082). Remodelación, techos y restauración.',
     lede: 'El Energy Corridor es el distrito del oeste de Houston a lo largo de la Interestatal 10, al norte de la oficina en 77082. Agendamos el trabajo desde nuestra oficina en el oeste de Houston (77082).',

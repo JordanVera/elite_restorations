@@ -86,7 +86,7 @@ export const stormPage = {
       eyebrow: "Claims",
       heading: "Help with the claim, without a promise of payment.",
       paragraphs: [
-        "We help you document hurricane, hail, wind, tornado, and water damage, meet the adjuster on site if you want us there, and write a repair estimate. We stay with the repair and share photos and notes you can pass along. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We do not interpret the policy or promise approval. Flooding from rising water is often a different policy from wind. Check yours. Any notice deadline is in the policy, so ask your insurer what it says.",
+        "We help you document hurricane, hail, wind, tornado, and water damage, meet the adjuster on site if you want us there, and write a repair estimate. We stay with the repair and share photos and notes you can pass along. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We do not interpret the policy or promise approval. Flooding from rising water is often a different policy from wind. Check yours. Any notice deadline is in the policy, so ask your insurer what it says.",
         "A tarp, a board-up, water removal, and drying are the steps that limit more damage. Many policies expect you to take those steps. Whether this policy pays for them is your insurer's decision. Keep claim numbers, dates, and names. The insurance claims page, the photo log, and the pages about major Texas insurers show where our help stops. Their logos are not ours, and we are not affiliated with them.",
       ],
       points: [

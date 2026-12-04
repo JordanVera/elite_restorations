@@ -116,18 +116,19 @@ export function MobileNav({
                       ? pathname.slice(3)
                       : pathname
                   : pathname;
-                const href =
-                  es && item.href === '/'
-                    ? '/es'
-                    : es && item.href === '/contact'
-                      ? '/es/contact'
-                      : es && item.href === '/emergency'
-                        ? '/es/emergency'
-                        : es && item.href === '/services'
-                          ? '/es'
-                          : es && item.href === '/blog'
-                            ? '/es/blog'
-                            : item.href;
+                const esHref: Record<string, string> = {
+                  '/': '/es',
+                  '/contact': '/es/contact',
+                  '/emergency': '/es/emergency',
+                  '/services': '/es/services',
+                  '/blog': '/es/blog',
+                  '/projects': '/es/projects',
+                  '/about': '/es/about',
+                  '/resources': '/es/resources',
+                  '/resources/homeowners': '/es/resources/homeowners',
+                  '/resources/realtors': '/es/resources/realtors',
+                };
+                const href = es ? (esHref[item.href] ?? item.href) : item.href;
                 const label = es ? (esNavLabels[item.href] ?? item.label) : item.label;
                 const active =
                   item.href === '/'
@@ -260,7 +261,7 @@ export function MobileNav({
                           return (
                             <li key={child.href}>
                               <Link
-                                href={child.href}
+                                href={es ? (esHref[child.href] ?? child.href) : child.href}
                                 aria-current={childActive ? 'page' : undefined}
                                 className={cn(
                                   'inline-flex py-1.5 text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink',

@@ -33,7 +33,7 @@ export function HomeTestimonials() {
             <Reveal delay={0.12}>
               <p className="max-w-[32ch] text-muted-foreground lg:text-right">
                 {googleReviewSummary.score} stars from {googleReviewSummary.count}{' '}
-                Google reviews, read {googleReviewSummary.readOn}.
+                Google reviews.
               </p>
             </Reveal>
             <Reveal delay={0.2}>

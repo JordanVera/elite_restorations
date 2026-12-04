@@ -93,15 +93,17 @@ export function ReviewCard({
   item,
   clamped = false,
   links = [],
+  starLabel,
 }: {
   item: Testimonial;
   clamped?: boolean;
   links?: readonly ReviewLink[];
+  starLabel?: string;
 }) {
   return (
     <figure className="flex h-full flex-col border border-border bg-background px-6 py-6 md:px-7 md:py-7">
       <div className="flex items-center justify-between gap-4">
-        <Stars rating={item.rating} />
+        <Stars rating={item.rating} label={starLabel} />
         <p className="eyebrow text-muted-foreground">{item.source}</p>
       </div>
       <blockquote
@@ -146,9 +148,13 @@ function usePrefersReducedMotion() {
   return reduce;
 }
 
-function Stars({ rating }: { rating: number }) {
+function Stars({ rating, label }: { rating: number; label?: string }) {
   return (
-    <div className="flex items-center gap-0.5" role="img" aria-label={`${rating} out of 5 stars`}>
+    <div
+      className="flex items-center gap-0.5"
+      role="img"
+      aria-label={label ?? `${rating} out of 5 stars`}
+    >
       {Array.from({ length: 5 }).map((_, i) => (
         <IconStar
           key={i}

@@ -320,7 +320,7 @@ export const restorationGuides: Article[] = [
       },
       {
         q: 'Can you meet the adjuster with me?',
-        a: 'Yes, if you want us there. We can speak to the damage and the repair. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters.',
+        a: 'Yes, if you want us there. We can speak to the damage and the repair. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters.',
       },
       {
         q: 'Should I wait to dry the house until the claim is approved?',
@@ -379,7 +379,7 @@ export const restorationGuides: Article[] = [
           },
           {
             type: 'p',
-            text: 'You can ask questions on the spot. You can also ask later, in writing, about anything you do not understand. You do not have to agree to a figure in the driveway. If a contractor is with you, that person can speak to the condition of the building and to the work they would do. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides what the policy pays.',
+            text: 'You can ask questions on the spot. You can also ask later, in writing, about anything you do not understand. You do not have to agree to a figure in the driveway. If a contractor is with you, that person can speak to the condition of the building and to the work they would do. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides what the policy pays.',
           },
         ],
       },

@@ -281,7 +281,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'We lay out, grout and seal ceramic, porcelain, glass, marble and stone tile.',
     metaTitle: 'Houston Backsplash Installation',
     metaDescription:
-      'Backsplash installation in Houston: ceramic, porcelain, glass, and stone, laid out before it is set. Call (713) 909-0034.',
+      'Backsplash installation in Houston: ceramic, porcelain, glass, marble, and stone, laid out before it is set. Call (713) 909-0034.',
     intro: [
       'A backsplash is the wall that finishes the kitchen. Chevron, herringbone, geometric and hand-finished tile all depend on a careful layout.',
       'We lay the pattern out on the wall before we set it, so cuts land where they should and the design centers on the range, the hood or the window. Grout and sealer are chosen so a working kitchen can be wiped down.',
@@ -459,7 +459,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'Hardwood and engineered wood: installation, replacement, dustless refinishing, staining and sealing.',
     metaTitle: 'Houston Wood Flooring',
     metaDescription:
-      'Wood flooring in Houston: hardwood installation, refinishing, and dustless sanding. Call (713) 909-0034 for an estimate.',
+      'Wood flooring in Houston: hardwood and engineered wood, refinishing, staining, and dustless sanding. Call (713) 909-0034.',
     intro: [
       'Wood floors change how a Houston house looks and sounds, from a sunlit living room to a stair landing. Getting them right depends on a flat layer under the floor and a finish chosen for the room.',
       'We install hardwood and engineered planks, replace damaged sections, and refinish existing floors, including dustless sanding so the rest of the house stays cleaner. The wood adjusts in the house before it is fastened down.',
@@ -1098,7 +1098,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'Assessment, tear-off and replacement in asphalt, metal, tile, slate and composite materials.',
     metaTitle: 'Houston Roof Replacement',
     metaDescription:
-      'Roof replacement in Houston: tear-off, a new asphalt, metal, tile or composite roof, metal joints, vents and cleanup. Call (713) 909-0034.',
+      'Roof replacement in Houston: tear-off and a new asphalt, metal, tile, slate, or composite roof. Call (713) 909-0034.',
     intro: [
       'A roof replacement is the chance to put the right system on the house: the shingles, the layer beneath, metal at the joints and the vents, as one roof rather than a patchwork of repairs.',
       'We inspect, say whether the roof can be repaired or needs to come off, and install the new one. Material, color and shape change how the house looks from the street.',
@@ -1706,7 +1706,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     faqs: [
       {
         q: 'Do you help with an insurance claim?',
-        a: 'Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage. We provide inspection photos and documentation.',
+        a: 'Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage. We provide inspection photos and documentation.',
       },
       {
         q: 'Should I clean up before the photos?',

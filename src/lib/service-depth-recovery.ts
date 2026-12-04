@@ -158,7 +158,7 @@ export const recoveryDepth: Record<string, ServiceDepth> = {
   },
   'insurance-claims': {
     moreIntro: [
-      'Insurance claims help, on this site, means photographs, notes, and a clear scope of the drying or the repair. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We send our estimate to your insurance company for approval and work it out with the adjuster. We are not public adjusters. Your insurer decides coverage and payment.',
+      'Insurance claims help, on this site, means photographs, notes, and a clear scope of the drying or the repair. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We send our estimate to your insurance company for approval and work it out with the adjuster. We are not public adjusters. Your insurer decides coverage and payment.',
       'The insurance photo log is a room-by-room packet you can fill out whether or not you hire us. Use it before things are thrown away. If you hire us for the building, our inspection photos and the scope of the work sit beside that record. Coverage is still your insurer’s decision.',
     ],
     moreLocal: [
@@ -192,7 +192,7 @@ export const recoveryDepth: Record<string, ServiceDepth> = {
       },
       {
         title: 'Plan',
-        body: 'We list the rooms, the roof slopes, and the questions the photos need to answer. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. You do not have to wait on that conversation before we look at the house.',
+        body: 'We list the rooms, the roof slopes, and the questions the photos need to answer. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. You do not have to wait on that conversation before we look at the house.',
       },
       {
         title: 'Prepare',
@@ -253,7 +253,7 @@ export const recoveryDepth: Record<string, ServiceDepth> = {
     ],
     costHeading: 'What this help costs, and what it does not.',
     costIntro: [
-      'Documentation is part of the inspection and the repair you hire. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We send our estimate to your insurance company for approval and work it out with the adjuster. We are not public adjusters. There is no separate fee for that. If you only need the photo log, you can use that page.',
+      'Documentation is part of the inspection and the repair you hire. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We send our estimate to your insurance company for approval and work it out with the adjuster. We are not public adjusters. There is no separate fee for that. If you only need the photo log, you can use that page.',
       'The money in a loss is the building work. The planning ranges below are the same ones we publish for that work. They are not a prediction of the claim payment. Your deductible and your coverage can make the check different from the invoice.',
     ],
     costFactors: [

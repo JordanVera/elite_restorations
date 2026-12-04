@@ -5,7 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { CtaBand } from "@/components/cta-band";
 import { PageHero } from "@/components/page-hero";
 import { ReviewCard } from "@/components/ui/infinite-review-cards";
-import { pageMetadata } from "@/lib/seo";
+import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { getService, servicePath } from "@/lib/services";
 import { googleReviews, testimonials, type Testimonial } from "@/lib/testimonials";
 
@@ -20,6 +20,7 @@ export const metadata: Metadata = pageMetadata({
   title: "Houston Remodeling Reviews",
   description: `Google reviews for Elite Restorations in Houston. ${googleReviews.score} stars across ${googleReviews.count} reviews.`,
   path: "/testimonials",
+  languages: languageAlternates("/testimonials", "/es/testimonials"),
   image: "/images/projects/kitchens/coffered-ceiling-island.jpg",
 });
 

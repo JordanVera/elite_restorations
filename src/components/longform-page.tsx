@@ -12,6 +12,7 @@ import { PropertyScopeNote } from "@/components/property-scope-note";
 import { ProseSections } from "@/components/prose-sections";
 import { ImageReveal } from "@/components/motion";
 import type { GuideSection } from "@/lib/guides/types";
+import { withSpanishImage } from "@/lib/es/image-text";
 import type { Img } from "@/lib/images";
 import { absoluteUrl } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -62,6 +63,7 @@ export function LongformPage({
   insert?: ReactNode;
 }) {
   const es = locale === "es";
+  const shown = image ? (es ? withSpanishImage(image) : image) : undefined;
   return (
     <>
       <PageHero
@@ -87,10 +89,10 @@ export function LongformPage({
           </a>
         </div>
       </PageHero>
-      {image ? (
+      {shown ? (
         <div className="gutter mx-auto max-w-[120rem] pt-6">
           <ImageReveal immediate className="relative aspect-[4/5] w-full sm:aspect-[16/10] md:aspect-[21/9]">
-            <Photo image={image} sizes={bleedPhotoSizes} priority />
+            <Photo image={shown} sizes={bleedPhotoSizes} priority />
           </ImageReveal>
         </div>
       ) : null}

@@ -10,12 +10,11 @@ import { Photo } from '@/components/photo';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import { areaPages } from '@/lib/area-pages';
 import { neighborhoods } from '@/lib/neighborhoods';
-import { pageMetadata } from '@/lib/seo';
+import { languageAlternates, pageMetadata } from '@/lib/seo';
 import {
   serviceGroupBlurbs,
   serviceGroups,
   servicePath,
-  services,
   servicesInGroup,
 } from '@/lib/services';
 import { homeownerEnList } from '@/lib/faqs/homeowner';
@@ -27,9 +26,16 @@ export const metadata: Metadata = pageMetadata({
     'Home restoration in Houston, plus remodeling: water and storm damage, kitchens, baths, roofs, and floors. Call (713) 909-0034.',
   path: '/services',
   image: '/images/services/kitchen-remodeling.jpg',
+  languages: languageAlternates('/services', '/es/services'),
 });
 
 export default function ServicesPage() {
+  const displayNumber = new Map(
+    serviceGroups
+      .flatMap((name) => servicesInGroup(name))
+      .map((item, index) => [item.slug, index + 1]),
+  );
+
   return (
     <>
       <PageHero
@@ -72,7 +78,7 @@ export default function ServicesPage() {
 
               <ul className="border-t border-border">
                 {items.map((service) => {
-                  const number = services.indexOf(service) + 1;
+                  const number = displayNumber.get(service.slug) ?? 0;
                   return (
                     <li key={service.slug} className="border-b border-border">
                       <Link

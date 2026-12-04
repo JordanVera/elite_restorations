@@ -62,6 +62,17 @@ const staticSpanishPaths: Record<string, string> = {
   "/projects/katy-composite-deck": "/es/projects/katy-composite-deck",
   "/projects/katy-marble-bathroom": "/es/projects/katy-marble-bathroom",
   "/projects": "/es/projects",
+  "/services": "/es/services",
+  "/about": "/es/about",
+  "/testimonials": "/es/testimonials",
+  "/resources": "/es/resources",
+  "/resources/homeowners": "/es/resources/homeowners",
+  "/resources/realtors": "/es/resources/realtors",
+  "/insurance-log": "/es/insurance-log",
+  "/privacy": "/es/privacy",
+  "/terms": "/es/terms",
+  "/water-heater-flood": "/es/water-heater-flood",
+  "/kitchen-remodel-case-study": "/es/kitchen-remodel-case-study",
 };
 
 export function isSpanishPath(pathname: string) {

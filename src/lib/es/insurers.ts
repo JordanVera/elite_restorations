@@ -85,14 +85,14 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Lo que sí hacemos junto a un reclamo de State Farm.",
         paragraphs: [
           "Fotografiamos el techo o los cuartos mojados, ponemos lona en una abertura cuando el techo se puede pisar, cerramos con madera una ventana rota, sacamos el agua estancada y secamos con ventiladores y deshumidificadores hasta que las lecturas de humedad sostengan las reparaciones. Después escribimos el estimado de la reconstrucción: tablaroca, pisos, techo, o el interior que una fuga destruyó. Las casas, los apartamentos y los edificios comerciales siguen el mismo orden, con un acceso distinto. Un asegurado de State Farm no recibe un método de secado distinto al de cualquier otra persona. El nombre de la póliza no cambia la losa.",
-          "Podemos reunirnos con el ajustador y caminar el trabajo. State Farm decide qué partidas paga. Dejamos un tema de mantenimiento en las notas, en lugar de esconderlo para hacer más grande el estimado. Si la pérdida es una fuga lenta y no una rotura repentina, o agua de inundación y no de viento, las notas lo dicen. Revise la póliza para ver cómo State Farm trata esas palabras. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Llame al (713) 909-0034 cuando el edificio todavía está recibiendo agua.",
+          "Podemos reunirnos con el ajustador y caminar el trabajo. State Farm decide qué partidas paga. Dejamos un tema de mantenimiento en las notas, en lugar de esconderlo para hacer más grande el estimado. Si la pérdida es una fuga lenta y no una rotura repentina, o agua de inundación y no de viento, las notas lo dicen. Revise la póliza para ver cómo State Farm trata esas palabras. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Llame al (713) 909-0034 cuando el edificio todavía está recibiendo agua.",
         ],
       },
     ],
     [
       {
         q: "¿Debo llamar a mi agente de State Farm antes de llamarlos a ustedes?",
-        a: "Llámenos si está entrando agua o el techo está abierto. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. State Farm decide lo que la póliza paga. El aviso a State Farm sigue siendo una llamada suya.",
+        a: "Llámenos si está entrando agua o el techo está abierto. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. State Farm decide lo que la póliza paga. El aviso a State Farm sigue siendo una llamada suya.",
       },
       {
         q: "¿Pueden decirme mi deducible de State Farm?",
@@ -181,7 +181,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "El trabajo, separado del pago de Allstate.",
         paragraphs: [
           "Una lona, el cierre con madera, sacar el agua y secar limitan más daño. El techo, la tablaroca y los pisos son la reparación. Los escribimos como trabajos separados, con los cuartos nombrados. Un pago de Allstate, si llega, es otro documento. Mantenemos nuestra factura aparte. Usted nos contrata. Allstate decide lo que debe según la póliza que usted tiene. El estimado es el precio de la construcción.",
-          "Las losas de Houston guardan agua en el concreto después de que un lavavajillas, un inodoro o una línea de suministro ya se ven limpios. Eso lo medimos. Los techos con granizo se miran en cada pendiente, no desde la entrada de autos. Si usted está comparando nuestro estimado con una cifra de Allstate, explicamos la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Allstate decide lo que la póliza paga. Llame o envíe un texto al (713) 909-0034 por una fuga activa o un techo abierto. El nombre de la póliza no cambia cómo se seca una losa. Las pérdidas de apartamento y de comercio reciben las mismas fotos, con una lista de unidades o de suites en lugar de un solo pasillo. Contestamos el (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., cuando el agua sigue entrando. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM.",
+          "Las losas de Houston guardan agua en el concreto después de que un lavavajillas, un inodoro o una línea de suministro ya se ven limpios. Eso lo medimos. Los techos con granizo se miran en cada pendiente, no desde la entrada de autos. Si usted está comparando nuestro estimado con una cifra de Allstate, explicamos la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Allstate decide lo que la póliza paga. Llame o envíe un texto al (713) 909-0034 por una fuga activa o un techo abierto. El nombre de la póliza no cambia cómo se seca una losa. Las pérdidas de apartamento y de comercio reciben las mismas fotos, con una lista de unidades o de suites en lugar de un solo pasillo. Contestamos el (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., cuando el agua sigue entrando. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM.",
         ],
       },
     ],
@@ -216,7 +216,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         q: "¿Huracán, granizo, viento o tornado?",
-        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No damos consejo legal.",
+        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No damos consejo legal.",
       },
       {
         q: "¿Qué fotos ayudan?",
@@ -251,7 +251,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         eyebrow: "El camino",
         heading: "Aviso, fotos, y una casa que puede estar vacía.",
         paragraphs: [
-          "Si el miembro no está en Houston, lo primero útil es un registro claro: qué cuartos, por dónde entró el agua, si el techo está abierto y si alguien cerró la llave principal. Podemos fotografiar ese conjunto y enviar los hechos a la persona que tiene que hablar con USAA. No entramos a una cuenta de miembro. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. El miembro sigue siendo quien habla con USAA como titular.",
+          "Si el miembro no está en Houston, lo primero útil es un registro claro: qué cuartos, por dónde entró el agua, si el techo está abierto y si alguien cerró la llave principal. Podemos fotografiar ese conjunto y enviar los hechos a la persona que tiene que hablar con USAA. No entramos a una cuenta de miembro. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. El miembro sigue siendo quien habla con USAA como titular.",
           "Los problemas del edificio en Houston son los mismos que vemos en otras pólizas. La temporada de huracanes corre de junio a noviembre. El granizo marca techos en los suburbios. Una helada parte líneas del ático sobre las losas. Un calentador en un garaje, el suministro de un lavavajillas o un inodoro que se desborda no esperan a que alguien vuele de regreso. La mitigación limita más daño. USAA decide qué reembolsa, si es que reembolsa algo.",
           "Cuando un ajustador visita, podemos reunirnos con esa persona si quien responde por la casa nos lo pide. Caminamos el daño que vimos. Enviamos nuestro estimado a su aseguradora para que lo revise y lo trabajamos con el ajustador. No somos ajustadores públicos. No damos consejo legal. El estimado de la reparación nombra la construcción. No es un pago de USAA, ni una carta de la membresía.",
         ],
@@ -284,7 +284,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
     [
       {
         q: "¿Pueden hablar con USAA por el miembro?",
-        a: "Podemos explicar el edificio a un ajustador en el lugar si usted quiere que estemos. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No entramos a una cuenta de USAA ni hablamos como si fuéramos el miembro. No somos ajustadores públicos.",
+        a: "Podemos explicar el edificio a un ajustador en el lugar si usted quiere que estemos. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No entramos a una cuenta de USAA ni hablamos como si fuéramos el miembro. No somos ajustadores públicos.",
       },
       {
         q: "El miembro está desplegado. ¿Igual pueden empezar?",
@@ -372,7 +372,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         eyebrow: "En el lugar",
         heading: "El trabajo de emergencia y la reparación, separados.",
         paragraphs: [
-          "Ponemos lona, cerramos con madera, sacamos el agua y secamos. Después reparamos lo que usted contrata: techos, tablaroca, pisos. Un cheque de Farmers, si se emite, no tiene que coincidir línea por línea con nuestra factura. Explicamos el trabajo. El desgaste se queda como desgaste en las notas. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Farmers decide el pago. El estimado es el precio de la construcción.",
+          "Ponemos lona, cerramos con madera, sacamos el agua y secamos. Después reparamos lo que usted contrata: techos, tablaroca, pisos. Un cheque de Farmers, si se emite, no tiene que coincidir línea por línea con nuestra factura. Explicamos el trabajo. El desgaste se queda como desgaste en las notas. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Farmers decide el pago. El estimado es el precio de la construcción.",
           "Llame al (713) 909-0034 cuando el agua todavía se mueve o el edificio está abierto. Envíe un texto si no puede hablar. La primera visita es una mirada, no un discurso sobre lo que Farmers debe. En una casa caminamos los cuartos mojados o el techo desde un lugar seguro, fotografiamos lo que ya está dañado y decimos si la siguiente hora es una lona, tablas, secado o una reparación programada. En una comunidad de apartamentos necesitamos los números de unidad y una persona que pueda abrir puertas.",
         ],
       },
@@ -416,7 +416,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         q: "¿Huracán, granizo, viento o tornado?",
-        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No damos consejo legal.",
+        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No damos consejo legal.",
       },
       {
         q: "¿Qué fotos ayudan en un archivo de Farmers?",
@@ -453,7 +453,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         paragraphs: [
           "En Texas, los dueños de casa en general dan aviso, protegen la propiedad, se encuentran con una inspección y después reparan. Su póliza de Liberty Mutual puede describir eso de otra manera. Léala o pregúnteles. Donde la póliza calla, nosotros también callamos. No llenamos el silencio con una regla de taller.",
           "Los eventos de Houston son concretos. Granizo y viento en techos de teja asfáltica. Lluvia de huracán por un valle levantado, entre junio y noviembre. Un tubo o un calentador reventados sobre una losa después de una helada, o un martes cualquiera. Un lavavajillas o un inodoro que cruzan un pasillo. Fotografiamos el que usted tiene. Los apartamentos y los comercios asegurados por Liberty Mutual reciben una lista de unidades o de suites, no una suposición.",
-          "La visita del ajustador es la inspección de Liberty Mutual. Asistimos si usted quiere un contratista en el cuarto para explicar la lona, los medidores y el estimado. La decisión de cobertura se queda en la póliza. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. El estimado es el precio de la construcción. El pago lo decide Liberty Mutual.",
+          "La visita del ajustador es la inspección de Liberty Mutual. Asistimos si usted quiere un contratista en el cuarto para explicar la lona, los medidores y el estimado. La decisión de cobertura se queda en la póliza. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. El estimado es el precio de la construcción. El pago lo decide Liberty Mutual.",
         ],
       },
       {
@@ -520,7 +520,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         q: "¿Huracán, granizo, viento o tornado?",
-        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No damos consejo legal.",
+        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No damos consejo legal.",
       },
       {
         q: "¿Qué fotos sirven después de que se llenó el contenedor?",
@@ -555,7 +555,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         eyebrow: "El camino",
         heading: "La secuencia que vemos, no un manual de Travelers.",
         paragraphs: [
-          "Aviso a Travelers, protección de la propiedad, una inspección y una reparación. Ese es el camino ordinario en Texas. Travelers puede pedir el aviso de una forma concreta. Pregúnteles. Conserve el número de reclamo. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Los plazos los citan ellos, no esta página.",
+          "Aviso a Travelers, protección de la propiedad, una inspección y una reparación. Ese es el camino ordinario en Texas. Travelers puede pedir el aviso de una forma concreta. Pregúnteles. Conserve el número de reclamo. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Los plazos los citan ellos, no esta página.",
           "En el lugar, en Houston, ponemos lona en aberturas de tormenta, cerramos con madera el vidrio roto y secamos agua de techos, tubos, calentadores, lavavajillas e inodoros. Las losas guardan humedad. La temporada de huracanes va del 1 de junio al 30 de noviembre. El granizo es un problema de primavera y de verano tierra adentro. Una helada es ocasional y dura con las líneas del ático. Escribimos la causa que se puede ver.",
           "Las pérdidas de comercio y de apartamentos necesitan una lista de suites o de unidades, y una persona que pueda aprobar aberturas. Podemos reunirnos con un ajustador de Travelers en el lugar. Explicamos el edificio. Travelers decide la pérdida. Un archivo de casa nombra cuartos. Un archivo de edificio nombra suites, el acceso al techo y quién puede aprobar tablaroca mientras la gente sigue adentro.",
         ],
@@ -624,7 +624,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         q: "¿Huracán, granizo, viento o tornado?",
-        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No damos consejo legal.",
+        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No damos consejo legal.",
       },
       {
         q: "¿Qué fotos van en el archivo de la casa y cuáles en el del edificio?",
@@ -661,7 +661,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         paragraphs: [
           "Dé a Nationwide el aviso como ellos lo piden. Su guion es de ellos. Conserve el número de reclamo. Proteja la casa el mismo día si está entrando agua: lona, tablas, cierre la llave principal y saque el agua. Un ajustador puede programar la visita días después. El secado no debería esperar ese tiempo. Fotografiamos para que la visita todavía tenga prueba.",
           "Los hechos del edificio son locales. Losas en Houston, Westchase, Alief y Katy. Granizo en techos de los suburbios del norte y del oeste. Viento de la costa hacia Galveston y Clear Lake. Temporada de huracanes del 1 de junio al 30 de noviembre. Agua interior de calentadores, lavavajillas, inodoros y tubos rotos por una helada, cualquier mes en que ocurra la falla. Documentamos eso como lo encontramos. Asistimos a la visita si usted quiere. La cifra de Nationwide la resuelven ellos.",
-          "Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. El estimado es el precio de la construcción. El pago lo decide Nationwide. Si el ajustador ya vino, igual podemos caminar los mismos cuartos y explicar qué secamos. Si todavía no viene, las fotos de hoy son las que va a querer tener. De las dos maneras seguimos siendo el contratista, no la aseguradora, y el nombre de ellos se queda fuera de nuestro estimado.",
+          "Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. El estimado es el precio de la construcción. El pago lo decide Nationwide. Si el ajustador ya vino, igual podemos caminar los mismos cuartos y explicar qué secamos. Si todavía no viene, las fotos de hoy son las que va a querer tener. De las dos maneras seguimos siendo el contratista, no la aseguradora, y el nombre de ellos se queda fuera de nuestro estimado.",
         ],
       },
       {
@@ -728,7 +728,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         q: "¿Huracán, granizo, viento o tornado?",
-        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No damos consejo legal.",
+        a: "Documentamos el daño, protegemos el edificio cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No damos consejo legal.",
       },
       {
         q: "¿Qué fotos ayudan?",
@@ -765,7 +765,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         paragraphs: [
           "A veces la gente llama al número que usa después de un golpe de defensa. Si el daño es un techo, un tubo o una inundación, pídale a Progressive el camino del reclamo de la propiedad y anote ese número de reclamo. Su menú de teléfono no es algo que conozcamos. Un deducible de carro no es un número que vayamos a poner en un techo. Un número de reclamo de auto no explica un plafón.",
           "El trabajo del edificio es conocido. Lona en una abertura de tormenta. Tablas en una ventana rota. Secado de una losa después de un tubo reventado, un calentador, un lavavajillas o un inodoro. La temporada de huracanes va del 1 de junio al 30 de noviembre. El granizo y el viento marcan techos en toda el área de Houston. Una helada es más rara y suele ser un evento de plomería. El agua que sube de la calle puede no ser ni la póliza del auto ni la póliza de casa. Revise si tiene cobertura de inundación.",
-          "Si un ajustador de Progressive inspecciona la casa, podemos asistir si usted lo pide y explicar la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No representamos a Progressive. El estimado es lo que cuesta la reparación. El pago es decisión de ellos. No somos ajustadores públicos.",
+          "Si un ajustador de Progressive inspecciona la casa, podemos asistir si usted lo pide y explicar la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No representamos a Progressive. El estimado es lo que cuesta la reparación. El pago es decisión de ellos. No somos ajustadores públicos.",
         ],
       },
       {
@@ -832,7 +832,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         q: "¿Huracán, granizo, viento o tornado en la casa?",
-        a: "Documentamos el daño del edificio, lo protegemos cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No damos consejo legal. El carro se queda fuera de nuestro alcance.",
+        a: "Documentamos el daño del edificio, lo protegemos cuando es seguro, lo secamos y estimamos las reparaciones. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No damos consejo legal. El carro se queda fuera de nuestro alcance.",
       },
       {
         q: "¿Qué fotos van en el archivo de la casa?",
@@ -873,7 +873,7 @@ function pageWords(page: EsInsurerPage) {
 }
 
 const allowedNegotiate =
-  "Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador.";
+  "Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación.";
 
 for (const page of esInsurers) {
   if (!titleFits(page.metaTitle)) {

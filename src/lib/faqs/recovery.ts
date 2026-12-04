@@ -56,7 +56,7 @@ export const recoveryFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How do you work with the claim?",
-      a: "We send our estimate to your insurance company for approval and work through it with the adjuster. We are not public adjusters. We photograph, we can meet on site, and we write a repair estimate. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment.",
+      a: "We send our estimate to your insurance company for approval and work through it with the adjuster. We are not public adjusters. We photograph, we can meet on site, and we write a repair estimate. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment.",
     },
     {
       q: "Can you meet the adjuster if I am at work?",
@@ -68,7 +68,7 @@ export const recoveryFaqs: Record<string, Faq[]> = {
     },
     {
       q: "Should I wait to call you until the claim is approved?",
-      a: "No, if water is still coming in or a room is wet. Limit more damage first. Approval can take longer than wet drywall should sit in Houston humidity. Calling us starts the work. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We cannot promise the claim will be approved.",
+      a: "No, if water is still coming in or a room is wet. Limit more damage first. Approval can take longer than wet drywall should sit in Houston humidity. Calling us starts the work. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We cannot promise the claim will be approved.",
     },
   ],
   "emergency-board-up": [

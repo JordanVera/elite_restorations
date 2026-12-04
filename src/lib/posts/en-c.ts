@@ -57,7 +57,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'A leak under the sink is a different job from a new island. Dry the cabinet and the floor first, and keep that repair separate from the stone you wanted anyway. If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides what the policy pays. The new counters, if you still want them after the drying, are a remodel you choose.',
+            text: 'A leak under the sink is a different job from a new island. Dry the cabinet and the floor first, and keep that repair separate from the stone you wanted anyway. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides what the policy pays. The new counters, if you still want them after the drying, are a remodel you choose.',
           },
         ],
       },
@@ -181,7 +181,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'A supply-line leak under a window or behind a pantry does the same thing lower down. Swollen baseboard, a soft stud, and a stain that keeps returning are one problem. If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage. We separate the dried repair from any new built-in you want in that same wall, so the photos match what failed.',
+            text: 'A supply-line leak under a window or behind a pantry does the same thing lower down. Swollen baseboard, a soft stud, and a stain that keeps returning are one problem. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage. We separate the dried repair from any new built-in you want in that same wall, so the photos match what failed.',
           },
         ],
       },
@@ -287,7 +287,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'If a roof leak or a window above the fireplace stained the wall, that water is a different job. The drywall and the insulation have to be dry before a new surround closes them. Photograph the stain before it is covered. If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides the claim. The new tile, if the old surround was already something you wanted to change, should be written as its own scope.',
+            text: 'If a roof leak or a window above the fireplace stained the wall, that water is a different job. The drywall and the insulation have to be dry before a new surround closes them. Photograph the stain before it is covered. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides the claim. The new tile, if the old surround was already something you wanted to change, should be written as its own scope.',
           },
           {
             type: 'links',
@@ -349,7 +349,7 @@ export const houstonPostsC: Article[] = [
       },
       {
         q: 'Does a leak repair involve insurance?',
-        a: 'Sometimes. Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage. A sudden supply-line break and a slow stain you have painted over for two years are different facts. We describe the one in the house.',
+        a: 'Sometimes. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage. A sudden supply-line break and a slow stain you have painted over for two years are different facts. We describe the one in the house.',
       },
     ],
     sections: [
@@ -406,7 +406,7 @@ export const houstonPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. We photograph what got wet and what was opened, dried, and closed. Your insurer decides payment. A sudden break and a leak that was painted over for seasons are not the same story, and we do not rename one as the other.',
+            text: 'If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. We photograph what got wet and what was opened, dried, and closed. Your insurer decides payment. A sudden break and a leak that was painted over for seasons are not the same story, and we do not rename one as the other.',
           },
           {
             type: 'p',
@@ -518,7 +518,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Cost follows the height, the stairs, the rail, the footing access, wood or composite, and whether the old frame can stay. A typical deck varies by those facts. Resurfacing is only honest when the connection at the house and the posts are sound. If insurance is involved after a storm, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. Rot that was already in the joists stays rot, even if a storm passed through the same week. Your insurer decides coverage.',
+            text: 'Cost follows the height, the stairs, the rail, the footing access, wood or composite, and whether the old frame can stay. A typical deck varies by those facts. Resurfacing is only honest when the connection at the house and the posts are sound. If insurance is involved after a storm, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Rot that was already in the joists stays rot, even if a storm passed through the same week. Your insurer decides coverage.',
           },
           {
             type: 'p',
@@ -615,7 +615,7 @@ export const houstonPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. We photograph the posts, the lean, and the gates, and we write a rebuild estimate. Your insurer decides what the policy pays. A fence that failed over years of wet clay is not a hail claim because hail fell on the roof the same week. We keep those facts apart.',
+            text: 'If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. We photograph the posts, the lean, and the gates, and we write a rebuild estimate. Your insurer decides what the policy pays. A fence that failed over years of wet clay is not a hail claim because hail fell on the roof the same week. We keep those facts apart.',
           },
           {
             type: 'p',
@@ -703,7 +703,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Hangers need a sound board. A new gutter on rotten fascia will sag, and the size will not save it. We say when the wood behind the gutter is part of the work. If the roof is about to be replaced, we wait. Tear-off bends new metal, and the drip edge wants to meet the gutter, not fight it. Hail is a separate look. Dented troughs are something we can photograph. Leaves are not hail. If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides the claim.',
+            text: 'Hangers need a sound board. A new gutter on rotten fascia will sag, and the size will not save it. We say when the wood behind the gutter is part of the work. If the roof is about to be replaced, we wait. Tear-off bends new metal, and the drip edge wants to meet the gutter, not fight it. Hail is a separate look. Dented troughs are something we can photograph. Leaves are not hail. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides the claim.',
           },
           {
             type: 'links',
@@ -1308,7 +1308,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'If insurance is part of the plan, Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. The estimate we write is the price of the construction. Your insurer decides coverage, the deductible, and the amount. You can also replace the roof with no claim open. Friendswood, the next city toward the bay, takes this same coastal wind when the address is there. Missouri City is the city on the west side. A house in Shadow Creek Ranch is still a Pearland address, and the permit follows that city.',
+            text: 'If insurance is part of the plan, Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. The estimate we write is the price of the construction. Your insurer decides coverage, the deductible, and the amount. You can also replace the roof with no claim open. Friendswood, the next city toward the bay, takes this same coastal wind when the address is there. Missouri City is the city on the west side. A house in Shadow Creek Ranch is still a Pearland address, and the permit follows that city.',
           },
           {
             type: 'links',
@@ -1462,7 +1462,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'If you open a claim, we meet the adjuster at the house and explain the estimate. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. The estimate is the price of the construction. Your insurer decides coverage, the deductible, and the amount.',
+            text: 'If you open a claim, we meet the adjuster at the house and explain the estimate. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. The estimate is the price of the construction. Your insurer decides coverage, the deductible, and the amount.',
           },
           {
             type: 'p',

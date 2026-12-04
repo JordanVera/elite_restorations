@@ -4,7 +4,7 @@ import { ArrowUpRight, Phone } from "lucide-react";
 
 import { InsuranceLog } from "@/components/insurance-log";
 import { PageHero } from "@/components/page-hero";
-import { pageMetadata } from "@/lib/seo";
+import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
@@ -12,6 +12,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     "First-night checklist for a leak or an open roof, then a room-by-room claim packet. Free from Elite Restorations in Houston.",
   path: "/insurance-log",
+  languages: languageAlternates("/insurance-log", "/es/insurance-log"),
   image: "/images/services/water-damage-restoration.jpg",
 });
 

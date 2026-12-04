@@ -35,7 +35,7 @@ function faqs(name: string, extra: { q: string; a: string }[]): { q: string; a: 
     },
     {
       q: "Can you help after a hurricane, hail, wind, or tornado?",
-      a: `Yes. We document the damage, tarp or board up when it is safe, dry what got wet, and estimate the repair. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We help with the building and do not give legal advice.`,
+      a: `Yes. We document the damage, tarp or board up when it is safe, dry what got wet, and estimate the repair. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We help with the building and do not give legal advice.`,
     },
     {
       q: "What should I photograph?",
@@ -101,7 +101,7 @@ export const insurers: readonly InsurerPage[] = [
       },
     ],
     faqs: faqs("State Farm", [
-      { q: "Should I call my State Farm agent before I call you?", a: "Call us if water is coming in or the roof is open. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. State Farm decides what the policy pays." },
+      { q: "Should I call my State Farm agent before I call you?", a: "Call us if water is coming in or the roof is open. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. State Farm decides what the policy pays." },
       { q: "Can you tell me my State Farm deductible?", a: "No. Wind, hail, and other losses are often treated differently. The percentage and the dollar amount are on the declarations page, or you can ask State Farm." },
       { q: "Do you only help with roof claims?", a: "No. Roof and tarp work, board-up, and water from pipes, heaters, dishwashers, and toilet overflows. The cause goes in the notes as we see it." },
       { q: "What if State Farm wants to see the damage first?", a: "Ask them. If the building is taking on water, we photograph and then protect it when it is safe. Leaving a roof open for a later visit lets the next storm in." },
@@ -150,7 +150,7 @@ export const insurers: readonly InsurerPage[] = [
         heading: "The work, labeled separately from the Allstate payment.",
         paragraphs: [
           "A tarp, board-up, water removal, and drying limit more damage. Roofing, drywall, and floors are the repair. We write them as separate jobs, with the rooms named. An Allstate payment, if one comes, is a different document. We keep our bill separate, and we do not collect the claim in our name. You hire us. Allstate decides what it owes under the policy you have.",
-          "Houston slabs keep water in the concrete after a dishwasher, a toilet, or a supply line looks cleaned up. We meter that. Hail roofs get looked at on every slope, not from the driveway. If you are comparing our estimate to an Allstate figure, we explain the construction. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Allstate decides what the policy pays. Call or text " + phone + " for an active leak or an open roof. Family-owned since 1993. We work from our office in west Houston (77082). The name on the policy does not change how a slab dries. Apartment and commercial losses get the same photos, with a unit or suite list instead of a single hallway. We answer " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM, when water is still coming in. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM.",
+          "Houston slabs keep water in the concrete after a dishwasher, a toilet, or a supply line looks cleaned up. We meter that. Hail roofs get looked at on every slope, not from the driveway. If you are comparing our estimate to an Allstate figure, we explain the construction. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Allstate decides what the policy pays. Call or text " + phone + " for an active leak or an open roof. Family-owned since 1993. We work from our office in west Houston (77082). The name on the policy does not change how a slab dries. Apartment and commercial losses get the same photos, with a unit or suite list instead of a single hallway. We answer " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM, when water is still coming in. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM.",
         ],
       },
     ],
@@ -178,7 +178,7 @@ export const insurers: readonly InsurerPage[] = [
         eyebrow: "The path",
         heading: "Notice, photos, and a house that may be empty.",
         paragraphs: [
-          "If the member is not in Houston, the first useful thing is a clear record: which rooms, where the water entered, whether the roof is open, and whether anyone has shut the main. We can photograph that set and send the facts to the person who has to talk to USAA. We do not log into a member account. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster.",
+          "If the member is not in Houston, the first useful thing is a clear record: which rooms, where the water entered, whether the roof is open, and whether anyone has shut the main. We can photograph that set and send the facts to the person who has to talk to USAA. We do not log into a member account. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate.",
           "The Houston building problems are the same ones we see on other policies. Hurricane season runs June through November. Hail bruises roofs in the suburbs. A freeze splits attic lines on slabs. A water heater in a garage, a dishwasher supply, or a toilet overflow does not wait for someone to fly home. Mitigation limits further damage. USAA decides what, if anything, it reimburses.",
           "When an adjuster visits, we can meet them if the person responsible for the house asks us to. We walk the damage we saw. We send our estimate to your insurance company for approval and work through it with the adjuster. We are not public adjusters. We do not give legal advice. The repair estimate names the construction. It is not a USAA payment.",
         ],
@@ -209,7 +209,7 @@ export const insurers: readonly InsurerPage[] = [
       },
     ],
     faqs: faqs("USAA", [
-      { q: "Can you talk to USAA for the member?", a: "We can explain the building to an adjuster on site if you want us there. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We do not access a USAA account or speak as the member. We are not public adjusters." },
+      { q: "Can you talk to USAA for the member?", a: "We can explain the building to an adjuster on site if you want us there. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We do not access a USAA account or speak as the member. We are not public adjusters." },
       { q: "The member is deployed. Can we still start?", a: "If someone with authority hires us, yes. We need to know who can approve drying and repairs. We photograph so the member can see the loss from somewhere else." },
       { q: "Do you know USAA deductibles?", a: "No. We will not guess. The member or the policy has that answer." },
       { q: "Are military families your only USAA customers?", a: "We help the household that calls about a USAA-insured property. We do not screen membership and we do not claim a special status with USAA." },

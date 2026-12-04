@@ -64,7 +64,7 @@ const certainteedEn: BrandPage = {
     "CertainTeed shingle roofing in Houston, including Landmark after hail or wind. Family-owned since 1993. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "CertainTeed shingles",
   title: ["CertainTeed roofing", "in Houston."],
-  lede: `Ready for a new CertainTeed roof in Houston? Elite Restorations installs CertainTeed architectural shingles for full replacements and re-roofs after hail or wind damage, and we document everything for your insurance claim. CertainTeed has been making roofing products since 1904, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Ready for a new CertainTeed roof in Houston? Elite Restorations installs CertainTeed architectural shingles for full replacements and re-roofs after hail or wind damage, and we document everything for your insurance claim. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Roofing", path: "/roofing" },
@@ -144,7 +144,7 @@ const certainteedEn: BrandPage = {
     },
     {
       q: "Will you help with an insurance claim on the roof?",
-      a: "We photograph the damage, we can meet your adjuster on site, and we write a repair estimate for the construction. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage, we can meet your adjuster on site, and we write a repair estimate for the construction. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "Do you repair a CertainTeed roof, or only replace it?",
@@ -182,7 +182,7 @@ const hardieEn: BrandPage = {
     "James Hardie siding in Houston: HardiePlank, HardieTrim, and ColorPlus on the wall you have. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "James Hardie",
   title: ["James Hardie siding", "in Houston."],
-  lede: `Thinking about James Hardie siding in Houston? Elite Restorations installs HardiePlank lap siding and HardieTrim, finished in paint or ColorPlus, for a durable fiber cement exterior that stands up to Houston weather. James Hardie has been in business since 1888, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Thinking about James Hardie siding in Houston? Elite Restorations installs HardiePlank lap siding and HardieTrim, finished in paint or ColorPlus, for a durable fiber cement exterior that stands up to Houston weather. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Siding", path: "/siding" },
@@ -270,7 +270,7 @@ const hardieEn: BrandPage = {
     },
     {
       q: "Will you document siding damage for an insurance claim?",
-      a: "We photograph the damage and the repair, and we can meet your adjuster. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage and the repair, and we can meet your adjuster. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "How long does James Hardie siding take, and where do you work?",
@@ -298,9 +298,9 @@ const certainteedEs: BrandPage = {
     "Techos CertainTeed en Houston, incluida teja Landmark después de granizo o viento. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "Teja CertainTeed",
   title: ["Techos CertainTeed", "en Houston."],
-  lede: `¿Listo para un techo CertainTeed nuevo en Houston? Elite Restorations instala teja arquitectónica CertainTeed en cambios completos y después de granizo o viento, y documentamos todo para su reclamo. CertainTeed fabrica techos desde 1904, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Listo para un techo CertainTeed nuevo en Houston? Elite Restorations instala teja arquitectónica CertainTeed en cambios completos y después de granizo o viento, y documentamos todo para su reclamo. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Techos", path: "/es/roofing" },
     { name: "CertainTeed", path: "/es/certainteed-roofing-houston" },
   ],
@@ -378,7 +378,7 @@ const certainteedEs: BrandPage = {
     },
     {
       q: "¿Ayudan con un reclamo de seguro del techo?",
-      a: "Fotografiamos el daño, podemos estar con su ajustador y escribimos un estimado de la reparación. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño, podemos estar con su ajustador y escribimos un estimado de la reparación. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Reparan un techo CertainTeed o solo lo cambian?",
@@ -416,9 +416,9 @@ const hardieEs: BrandPage = {
     "Siding James Hardie en Houston: HardiePlank, HardieTrim y ColorPlus en la pared que ya tiene. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "James Hardie",
   title: ["Siding James Hardie", "en Houston."],
-  lede: `¿Está pensando en siding James Hardie en Houston? Elite Restorations instala HardiePlank en hileras y HardieTrim, con pintura o ColorPlus, para un exterior de fibrocemento que aguante el clima de Houston. James Hardie existe desde 1888, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Está pensando en siding James Hardie en Houston? Elite Restorations instala HardiePlank en hileras y HardieTrim, con pintura o ColorPlus, para un exterior de fibrocemento que aguante el clima de Houston. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Siding", path: "/es/siding" },
     { name: "James Hardie", path: "/es/james-hardie-siding-houston" },
   ],
@@ -504,7 +504,7 @@ const hardieEs: BrandPage = {
     },
     {
       q: "¿Documentan el daño del siding para un reclamo?",
-      a: "Fotografiamos el daño y la reparación, y podemos estar con su ajustador. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño y la reparación, y podemos estar con su ajustador. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Cuánto tarda el siding James Hardie y dónde trabajan?",

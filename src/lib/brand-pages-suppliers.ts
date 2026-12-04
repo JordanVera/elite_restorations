@@ -31,7 +31,7 @@ const abcEn = {
     "ABC Supply roofing and siding in Houston. We buy the materials and install the roof, wall, or gutters. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "ABC Supply",
   title: ["ABC Supply roofing", "and siding."],
-  lede: `Need roofing or siding work in Houston? Elite Restorations buys quality roofing, siding and gutter materials from ABC Supply and installs them on your home, whether it's a full replacement, a repair, new siding or new gutters. ABC Supply has been supplying building materials since 1982, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Need roofing or siding work in Houston? Elite Restorations buys quality roofing, siding and gutter materials from ABC Supply and installs them on your home, whether it's a full replacement, a repair, new siding or new gutters. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Roofing", path: "/roofing" },
@@ -115,7 +115,7 @@ const abcEn = {
     },
     {
       q: "Will you document a storm for an insurance claim?",
-      a: "We photograph the damage, we can meet your adjuster on site, and the estimate is the price of the construction. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage, we can meet your adjuster on site, and the estimate is the price of the construction. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "Where do you install ABC Supply materials, and how do I reach you?",
@@ -146,7 +146,7 @@ const fergusonEn = {
     "Ferguson fixture installation in Houston for kitchens and baths. We buy the fixtures and set them. Call (713) 909-0034 to schedule an estimate.",
   eyebrow: "Ferguson",
   title: ["Ferguson fixtures", "in Houston."],
-  lede: `Upgrading your kitchen or bathroom in Houston? Elite Restorations buys faucets, sinks, toilets, showers, tubs, water heaters and appliances from Ferguson and installs them during remodels or after leak repairs. Ferguson has been supplying plumbing products since 1953, and we've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  lede: `Upgrading your kitchen or bathroom in Houston? Elite Restorations buys faucets, sinks, toilets, showers, tubs, water heaters and appliances from Ferguson and installs them during remodels or after leak repairs. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Bathrooms", path: "/bathroom-remodeling" },
@@ -230,11 +230,11 @@ const fergusonEn = {
     },
     {
       q: "Can you replace fixtures after a leak or a water-damage repair?",
-      a: "Yes, after the room is dry and the cabinet or the wall behind the fixture is sound. A new faucet does not go on a swollen vanity. We photograph the damage. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster.",
+      a: "Yes, after the room is dry and the cabinet or the wall behind the fixture is sound. A new faucet does not go on a swollen vanity. We photograph the damage. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate.",
     },
     {
       q: "Will you document the fixture work for a claim, and where do you work?",
-      a: "We photograph the damage and the repair. The estimate is the price of the construction and the fixtures. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
+      a: "We photograph the damage and the repair. The estimate is the price of the construction and the fixtures. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
   related: [
@@ -260,9 +260,9 @@ const abcEs = {
     "Techos y siding ABC Supply en Houston. Compramos el material e instalamos el techo o las canaletas. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "ABC Supply",
   title: ["Techos y siding", "ABC Supply."],
-  lede: `¿Necesita trabajo de techo o de siding en Houston? Elite Restorations compra materiales de techo, siding y canaletas en ABC Supply Co. y los instala en su casa, ya sea un cambio completo, una reparación, siding nuevo o canaletas nuevas. ABC Supply surte materiales de construcción desde 1982, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Necesita trabajo de techo o de siding en Houston? Elite Restorations compra materiales de techo, siding y canaletas en ABC Supply Co. y los instala en su casa, ya sea un cambio completo, una reparación, siding nuevo o canaletas nuevas. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Techos", path: "/es/roofing" },
     { name: "ABC Supply", path: "/es/abc-supply-roofing-siding-houston" },
   ],
@@ -344,7 +344,7 @@ const abcEs = {
     },
     {
       q: "¿Documentan una tormenta para un reclamo de seguro?",
-      a: "Fotografiamos el daño, podemos estar con su ajustador, y el estimado es el precio de la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño, podemos estar con su ajustador, y el estimado es el precio de la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Dónde instalan material de ABC Supply y cómo los contacto?",
@@ -374,9 +374,9 @@ const fergusonEs = {
     "Instalación de accesorios Ferguson en Houston para cocinas y baños. Compramos las piezas y las ponemos. Llame al (713) 909-0034 para pedir un estimado.",
   eyebrow: "Ferguson",
   title: ["Accesorios Ferguson", "en Houston."],
-  lede: `¿Va a renovar la cocina o el baño en Houston? Elite Restorations compra llaves, fregaderos, inodoros, regaderas, tinas, calentadores y aparatos en Ferguson y los instala en la remodelación o después de reparar una fuga. Ferguson surte productos de plomería desde 1953, y somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
+  lede: `¿Va a renovar la cocina o el baño en Houston? Elite Restorations compra llaves, fregaderos, inodoros, regaderas, tinas, calentadores y aparatos en Ferguson y los instala en la remodelación o después de reparar una fuga. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Baños", path: "/es/bathroom-remodeling" },
     { name: "Ferguson", path: "/es/ferguson-plumbing-fixtures-installation-houston" },
   ],
@@ -458,11 +458,11 @@ const fergusonEs = {
     },
     {
       q: "¿Pueden cambiar accesorios después de una fuga o de daño de agua?",
-      a: "Sí, cuando el cuarto está seco y el gabinete o la pared detrás del accesorio están sanos. Una llave nueva no va sobre un tocador hinchado. Fotografiamos el daño. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador.",
+      a: "Sí, cuando el cuarto está seco y el gabinete o la pared detrás del accesorio están sanos. Una llave nueva no va sobre un tocador hinchado. Fotografiamos el daño. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación.",
     },
     {
       q: "¿Documentan el trabajo para un reclamo y dónde trabajan?",
-      a: "Fotografiamos el daño y la reparación. El estimado es el precio de la construcción y de los accesorios. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Fotografiamos el daño y la reparación. El estimado es el precio de la construcción y de los accesorios. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [

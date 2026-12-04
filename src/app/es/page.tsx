@@ -7,6 +7,7 @@ import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
 import { DiscoverLinks, HomeRestorationSection } from "@/components/seo-sections";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { esHubs } from "@/lib/es/hubs";
+import { withSpanishImage } from "@/lib/es/image-text";
 import { services } from "@/lib/services";
 import { discoverEs, homeRestorationEs } from "@/lib/seo-sections";
 import { site } from "@/lib/site";
@@ -34,7 +35,7 @@ export default function SpanishHomePage() {
     name: names.get(service.slug as (typeof esHubs)[number]["slug"]) ?? service.name,
     group: names.has(service.slug as (typeof esHubs)[number]["slug"]) ? "Servicio" : service.group,
     summary: getEsHubSummary(service.slug) ?? service.summary,
-    image: service.image,
+    image: service.image ? withSpanishImage(service.image) : undefined,
     emergency: service.emergency,
   }));
 
@@ -96,7 +97,7 @@ export default function SpanishHomePage() {
           { href: "/es/water-damage-restoration", label: "Daño de agua" },
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },
           { href: "/es/houston-storm-damage", label: "Tormenta en Houston" },
-          { href: "/commercial-storm-restoration", label: "Comercios y apartamentos" },
+          { href: "/es/commercial-storm-restoration", label: "Comercios y apartamentos" },
         ]}
       />
       <HomeRestorationSection

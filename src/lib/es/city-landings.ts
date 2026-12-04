@@ -27,7 +27,7 @@ type Trade = {
 };
 
 const claimSentence =
-  'Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura.';
+  'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura.';
 
 const trades: readonly Trade[] = [
   {

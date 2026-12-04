@@ -1,6 +1,8 @@
 'use client';
 
 import Image from 'next/image';
+
+import { spanishImageText } from '@/lib/es/image-text';
 import { useEffect, useState } from 'react';
 import { Pause, Play } from 'lucide-react';
 
@@ -73,7 +75,7 @@ export function KitchenSlideshow({ locale = "en" }: { locale?: "en" | "es" }) {
               <div className="kitchen-slide-image">
                 <Image
                   src={`/images/projects/${slide.src}`}
-                  alt={slide.alt}
+                  alt={es ? spanishImageText(slide.alt) : slide.alt}
                   fill
                   sizes="100vw"
                   quality={75}

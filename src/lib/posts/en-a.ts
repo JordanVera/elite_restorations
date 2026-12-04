@@ -9,7 +9,7 @@ export const houstonPostsA: Article[] = [
     lines: ['After the hail,', 'before the paperwork.'],
     description:
       'What to do after hail or wind hits a Houston roof: photos, a tarp if it\'s open, and a claim your insurer still decides.',
-    lede: 'A Houston hailstorm can bruise a roof that still looks fine from the yard. On the first day, keep more water out, take pictures, and call (713) 909-0034. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster.',
+    lede: 'A Houston hailstorm can bruise a roof that still looks fine from the yard. On the first day, keep more water out, take pictures, and call (713) 909-0034. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate.',
     image: '/images/projects/roofing/brick-home-multi-gable.webp',
     service: 'roofing',
     emergency: true,
@@ -29,7 +29,7 @@ export const houstonPostsA: Article[] = [
       },
       {
         q: 'Should I sign with the first person who knocks?',
-        a: 'No. Storms bring door-knockers. Take your own photos and get a written look at the roof before you sign anything. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We work for the owner who hires us.',
+        a: 'No. Storms bring door-knockers. Take your own photos and get a written look at the roof before you sign anything. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We work for the owner who hires us.',
       },
       {
         q: 'Will a tarp ruin the claim?',
@@ -37,7 +37,7 @@ export const houstonPostsA: Article[] = [
       },
       {
         q: 'Do you decide what the insurer pays?',
-        a: 'No. We are not public adjusters. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We can meet the adjuster and explain the repair, and the insurer decides coverage and payment.',
+        a: 'No. We are not public adjusters. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We can meet the adjuster and explain the repair, and the insurer decides coverage and payment.',
       },
     ],
     sections: [
@@ -108,7 +108,7 @@ export const houstonPostsA: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. The adjuster works for the insurer. We can be at the house for that visit, walk the roof findings, and write down anything that still needs an answer.',
+            text: 'Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. The adjuster works for the insurer. We can be at the house for that visit, walk the roof findings, and write down anything that still needs an answer.',
           },
           {
             type: 'p',
@@ -188,7 +188,7 @@ export const houstonPostsA: Article[] = [
       },
       {
         q: 'Does board-up decide the insurance payment?',
-        a: 'No. We are not public adjusters. Photograph the opening, cover it, and keep the receipt. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage.',
+        a: 'No. We are not public adjusters. Photograph the opening, cover it, and keep the receipt. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage.',
       },
     ],
     sections: [
@@ -330,7 +330,7 @@ export const houstonPostsA: Article[] = [
       },
       {
         q: 'Do you help with the insurance claim?',
-        a: 'Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. We dry, document, and repair what you hire.',
+        a: 'Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. We dry, document, and repair what you hire.',
       },
     ],
     sections: [
@@ -620,7 +620,7 @@ export const houstonPostsA: Article[] = [
       },
       {
         q: 'Should I remodel right after a leak?',
-        a: 'Dry the room first, then decide the new layout. A wet slab is a bad place to template a counter. That repair and the optional remodel should stay separate on paper. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster.',
+        a: 'Dry the room first, then decide the new layout. A wet slab is a bad place to template a counter. That repair and the optional remodel should stay separate on paper. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate.',
       },
       {
         q: 'Are you deciding an insurance payment for a kitchen?',
