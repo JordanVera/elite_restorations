@@ -69,7 +69,11 @@ export function AreaPageView({
     <>
       <PageHero
         eyebrow={copy.eyebrow}
-        title={[`${page.name},`, 'Houston, TX']}
+        title={
+          es
+            ? ['Remodelación y restauración', `en ${page.name}, Houston`]
+            : [`${page.name},`, 'Houston, TX']
+        }
         lede={page.lede}
         homeCrumb={copy.home}
         crumbs={[
