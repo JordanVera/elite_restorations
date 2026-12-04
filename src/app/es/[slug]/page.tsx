@@ -147,7 +147,7 @@ export default async function SpanishServicePage({
         }
         lede={hub.lede}
         crumbs={[
-          { name: "Servicios", path: "/es" },
+          { name: "Servicios", path: "/es/services" },
           { name: hub.name, path: `/es/${slug}` },
         ]}
         path={`/es/${slug}`}

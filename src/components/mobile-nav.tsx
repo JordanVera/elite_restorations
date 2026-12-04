@@ -124,7 +124,7 @@ export function MobileNav({
                       : es && item.href === '/emergency'
                         ? '/es/emergency'
                         : es && item.href === '/services'
-                          ? '/es'
+                          ? '/es/services'
                           : es && item.href === '/blog'
                             ? '/es/blog'
                             : item.href;

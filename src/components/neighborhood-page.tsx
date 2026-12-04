@@ -72,7 +72,7 @@ export function NeighborhoodPageView({
         crumbs={[
           {
             name: es ? 'Servicios' : 'Services',
-            path: es ? '/es' : '/services',
+            path: es ? '/es/services' : '/services',
           },
           { name: page.name, path: page.path },
         ]}

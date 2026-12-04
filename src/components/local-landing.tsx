@@ -186,7 +186,7 @@ export function LocalLandingView({
         title={es ? [serviceName, `en ${placeLabel}`] : [service.name, `in ${placeLabel}`]}
         lede={landing.lede}
         crumbs={[
-          { name: es ? 'Servicios' : 'Services', path: es ? '/es' : '/services' },
+          { name: es ? 'Servicios' : 'Services', path: es ? '/es/services' : '/services' },
           { name: serviceName, path: serviceHref },
           { name: area.name, path },
         ]}

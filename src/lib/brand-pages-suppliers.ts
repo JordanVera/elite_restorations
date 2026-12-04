@@ -262,7 +262,7 @@ const abcEs = {
   title: ["Techos y siding", "ABC Supply."],
   lede: `¿Necesita trabajo de techo o de siding en Houston? Elite Restorations compra materiales de techo, siding y canaletas en ABC Supply Co. y los instala en su casa, ya sea un cambio completo, una reparación, siding nuevo o canaletas nuevas. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Techos", path: "/es/roofing" },
     { name: "ABC Supply", path: "/es/abc-supply-roofing-siding-houston" },
   ],
@@ -376,7 +376,7 @@ const fergusonEs = {
   title: ["Accesorios Ferguson", "en Houston."],
   lede: `¿Va a renovar la cocina o el baño en Houston? Elite Restorations compra llaves, fregaderos, inodoros, regaderas, tinas, calentadores y aparatos en Ferguson y los instala en la remodelación o después de reparar una fuga. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Baños", path: "/es/bathroom-remodeling" },
     { name: "Ferguson", path: "/es/ferguson-plumbing-fixtures-installation-houston" },
   ],

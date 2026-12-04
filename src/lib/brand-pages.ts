@@ -300,7 +300,7 @@ const certainteedEs: BrandPage = {
   title: ["Techos CertainTeed", "en Houston."],
   lede: `¿Listo para un techo CertainTeed nuevo en Houston? Elite Restorations instala teja arquitectónica CertainTeed en cambios completos y después de granizo o viento, y documentamos todo para su reclamo. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Techos", path: "/es/roofing" },
     { name: "CertainTeed", path: "/es/certainteed-roofing-houston" },
   ],
@@ -418,7 +418,7 @@ const hardieEs: BrandPage = {
   title: ["Siding James Hardie", "en Houston."],
   lede: `¿Está pensando en siding James Hardie en Houston? Elite Restorations instala HardiePlank en hileras y HardieTrim, con pintura o ColorPlus, para un exterior de fibrocemento que aguante el clima de Houston. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Siding", path: "/es/siding" },
     { name: "James Hardie", path: "/es/james-hardie-siding-houston" },
   ],

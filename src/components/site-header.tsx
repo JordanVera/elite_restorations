@@ -221,7 +221,7 @@ function ServicesNav({ index, pathname }: { index: number; pathname: string }) {
             <div className="flex items-center justify-between gap-6">
               <p className="eyebrow text-muted-foreground">{es ? 'Todos los servicios' : 'All services'}</p>
               <Link
-                href={es ? '/es' : '/services'}
+                href={es ? '/es/services' : '/services'}
                 className="inline-flex items-center gap-2 text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink"
               >
                 {es ? 'Ver la lista' : 'View the full list'}

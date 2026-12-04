@@ -128,6 +128,29 @@ export const discoverServicesEn = {
   ] satisfies TextLink[],
 };
 
+/** Spanish mirror of the services-hub discover list. Links use the Spanish page when one exists. */
+export const discoverServicesEs = {
+  heading: 'Notas de seguro, guías y páginas de servicio por ciudad.',
+  intro:
+    'La lista de vecindarios de arriba es el mapa. Estos enlaces abren notas de aseguradoras, guías del trabajo y la página de un servicio en una ciudad.',
+  links: [
+    { href: '/es/laminate-flooring-houston-tx', label: 'Pisos laminados en Houston' },
+    { href: '/es/laminate-flooring-katy-tx', label: 'Pisos laminados en Katy' },
+    { href: '/es/vinyl-flooring-pearland-tx', label: 'Pisos de vinil en Pearland' },
+    { href: '/es/water-damage-restoration-houston-tx', label: 'Daño de agua en Houston' },
+    { href: '/es/roofing-magnolia-tx', label: 'Techos en Magnolia' },
+    { href: '/es/kitchen-remodeling-the-heights-tx', label: 'Cocinas en The Heights' },
+    { href: '/es/insurance-claims/companies', label: 'Guías de aseguradoras' },
+    { href: '/es/insurance-claims/companies/allstate', label: 'Notas de reclamos de Allstate' },
+    { href: '/es/insurance-claims/companies/usaa', label: 'Notas de reclamos de USAA' },
+    { href: '/es/blog/water-damage-insurance-claims-in-texas', label: 'Lista para un reclamo de agua' },
+    { href: '/es/blog/houston-flooring-for-humidity', label: 'Pisos y la humedad de Houston' },
+    { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
+    { href: '/es/blog/first-24-hours-water-damage-houston', label: 'El primer día después del agua' },
+    { href: '/es/blog', label: 'Todas las guías' },
+  ] satisfies TextLink[],
+};
+
 export const discoverEs = {
   heading: 'Vecindarios, guías y notas de seguro.',
   intro:
@@ -179,6 +202,10 @@ assertCopyAllowed(
 assertCopyAllowed(
   '/services#discover',
   [discoverServicesEn.heading, discoverServicesEn.intro, blob([], discoverServicesEn.links)].join('\n'),
+);
+assertCopyAllowed(
+  '/es/services#discover',
+  [discoverServicesEs.heading, discoverServicesEs.intro, blob([], discoverServicesEs.links)].join('\n'),
 );
 assertCopyAllowed(
   '/es#discover',

@@ -72,7 +72,7 @@ export function CostGuideView({ guide, locale = 'en' }: { guide: CostGuide; loca
         lede={guide.lede}
         homeCrumb={copy.home}
         crumbs={[
-          { name: copy.services, path: es ? '/es' : '/services' },
+          { name: copy.services, path: es ? '/es/services' : '/services' },
           { name: guide.serviceLabel, path: serviceHref },
           { name: copy.cost, path: guide.path },
         ]}

@@ -72,6 +72,7 @@ const staticFiles: Record<string, readonly string[]> = {
   '/': ['src/app/page.tsx', 'src/components/home/home-hero.tsx'],
   '/restoration': ['src/app/restoration/page.tsx'],
   '/services': ['src/app/services/page.tsx'],
+  '/es/services': ['src/app/es/services/page.tsx', 'src/lib/es/hubs.ts', 'src/lib/services.ts'],
   '/projects': ['src/app/projects/page.tsx'],
   '/resources': ['src/app/resources/page.tsx'],
   '/resources/homeowners': ['src/app/resources/homeowners/page.tsx'],
@@ -174,6 +175,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   const spanishRoutes = [
     '/es',
+    '/es/services',
     '/es/restoration',
     '/es/emergency',
     '/es/contact',

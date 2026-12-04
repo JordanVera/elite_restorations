@@ -32,7 +32,7 @@ const hourTimeEs: Record<string, string> = {
 };
 
 const esNav: Record<string, { href: string; label: string }> = {
-  '/services': { href: '/es', label: 'Servicios' },
+  '/services': { href: '/es/services', label: 'Servicios' },
   '/projects': { href: '/projects', label: 'Proyectos' },
   '/resources': { href: '/resources', label: 'Recursos' },
   '/resources/homeowners': { href: '/resources/homeowners', label: 'Propietarios' },

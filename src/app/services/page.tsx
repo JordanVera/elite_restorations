@@ -10,7 +10,7 @@ import { Photo } from '@/components/photo';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import { areaPages } from '@/lib/area-pages';
 import { neighborhoods } from '@/lib/neighborhoods';
-import { pageMetadata } from '@/lib/seo';
+import { languageAlternates, pageMetadata } from '@/lib/seo';
 import {
   serviceGroupBlurbs,
   serviceGroups,
@@ -26,6 +26,7 @@ export const metadata: Metadata = pageMetadata({
     'Home restoration in Houston, plus remodeling: water and storm damage, kitchens, baths, roofs, and floors. Call (713) 909-0034.',
   path: '/services',
   image: '/images/services/kitchen-remodeling.jpg',
+  languages: languageAlternates('/services', '/es/services'),
 });
 
 export default function ServicesPage() {

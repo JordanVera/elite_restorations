@@ -375,7 +375,7 @@ const sherwinEs = {
   title: ["Pintura Sherwin-Williams", "en Houston."],
   lede: `¿Necesita pintura Sherwin-Williams en Houston? Elite Restorations pinta interiores y exteriores con pinturas Sherwin-Williams, desde las paredes y la moldura hasta el siding, el estuco, las puertas y la fascia. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Pintura", path: "/es/painting-drywall-repair" },
     { name: "Sherwin-Williams", path: "/es/sherwin-williams-painting-houston" },
   ],
@@ -489,7 +489,7 @@ const floorEs = {
   title: ["Pisos Floor & Decor", "en Houston."],
   lede: `¿Busca instalación de pisos Floor & Decor en Houston? Elite Restorations instala la loseta, la duela de vinil de lujo, la madera y el laminado que usted escoge en Floor & Decor, con una preparación cuidadosa para que el piso nuevo se vea bien y dure. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Pisos de vinil", path: "/es/vinyl-flooring" },
     { name: "Floor & Decor", path: "/es/floor-and-decor-flooring-installation-houston" },
   ],
@@ -603,7 +603,7 @@ const stoneEs = {
   title: ["Cubiertas Expo Stone", "en Houston."],
   lede: `¿Quiere cubiertas nuevas en Houston? Elite Restorations instala cubiertas de cuarzo, granito, cuarcita y mármol de Expo Stone para cocinas y baños, cortadas a los gabinetes que ya tiene. Somos una empresa familiar en Houston desde 1993. Llame al ${phone} para pedir un estimado.`,
   crumbs: [
-    { name: "Servicios", path: "/es" },
+    { name: "Servicios", path: "/es/services" },
     { name: "Cubiertas", path: "/es/countertops" },
     { name: "Expo Stone", path: "/es/expo-stone-countertops-houston" },
   ],

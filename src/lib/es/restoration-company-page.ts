@@ -217,7 +217,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
     { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
     { href: '/es/emergency', label: 'Emergencia' },
     { href: '/es/contact', label: 'Contacto' },
-    { href: '/es', label: 'Todos los servicios' },
+    { href: '/es/services', label: 'Todos los servicios' },
   ],
   ctaTitle: 'Cuéntenos qué necesita la casa.',
   ctaBody:

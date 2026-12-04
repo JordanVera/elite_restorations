@@ -40,8 +40,8 @@ export function AreaPageView({
         companyBody: 'lista cada servicio y las páginas de ciudad fuera de este distrito.',
         ctaTitle: `¿Planea un trabajo en ${page.name}?`,
         ctaBody: `Llame al ${site.phone.display} para pedir un estimado. Trabajamos desde nuestra oficina en el oeste de Houston (77082).`,
-        servicesPath: '/es',
-        areasPath: '/es',
+        servicesPath: '/es/services',
+        areasPath: '/es/services#areas',
         home: { name: 'Inicio', path: '/es' } as const,
       }
     : {
