@@ -144,7 +144,7 @@ const certainteedEn: BrandPage = {
     },
     {
       q: "Will you help with an insurance claim on the roof?",
-      a: "We photograph the damage, we can meet your adjuster on site, and we write a repair estimate for the construction. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage, we can meet your adjuster on site, and we write a repair estimate for the construction. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "Do you repair a CertainTeed roof, or only replace it?",
@@ -270,7 +270,7 @@ const hardieEn: BrandPage = {
     },
     {
       q: "Will you document siding damage for an insurance claim?",
-      a: "We photograph the damage and the repair, and we can meet your adjuster. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage and the repair, and we can meet your adjuster. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "How long does James Hardie siding take, and where do you work?",
@@ -378,7 +378,7 @@ const certainteedEs: BrandPage = {
     },
     {
       q: "¿Ayudan con un reclamo de seguro del techo?",
-      a: "Fotografiamos el daño, podemos estar con su ajustador y escribimos un estimado de la reparación. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño, podemos estar con su ajustador y escribimos un estimado de la reparación. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Reparan un techo CertainTeed o solo lo cambian?",
@@ -504,7 +504,7 @@ const hardieEs: BrandPage = {
     },
     {
       q: "¿Documentan el daño del siding para un reclamo?",
-      a: "Fotografiamos el daño y la reparación, y podemos estar con su ajustador. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño y la reparación, y podemos estar con su ajustador. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Cuánto tarda el siding James Hardie y dónde trabajan?",

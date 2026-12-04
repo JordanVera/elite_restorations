@@ -1706,7 +1706,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     faqs: [
       {
         q: 'Do you help with an insurance claim?',
-        a: 'Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage. We provide inspection photos and documentation.',
+        a: 'Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage. We provide inspection photos and documentation.',
       },
       {
         q: 'Should I clean up before the photos?',

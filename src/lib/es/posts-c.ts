@@ -58,7 +58,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Una fuga bajo el fregadero es otro trabajo, distinto de una isla nueva. Seque el gabinete y el piso primero, y separe esa reparación de la piedra que de todos modos quería. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide lo que paga la póliza. Las cubiertas nuevas, si todavía las quiere después del secado, son una remodelación que usted elige.',
+            text: 'Una fuga bajo el fregadero es otro trabajo, distinto de una isla nueva. Seque el gabinete y el piso primero, y separe esa reparación de la piedra que de todos modos quería. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide lo que paga la póliza. Las cubiertas nuevas, si todavía las quiere después del secado, son una remodelación que usted elige.',
           },
         ],
       },
@@ -181,7 +181,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Una fuga de suministro bajo una ventana o detrás de una despensa hace lo mismo más abajo. El zoclo hinchado, un poste blando y una mancha que vuelve son un solo problema. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura. Separamos la reparación ya seca de cualquier estante nuevo que usted quiera en ese mismo muro, para que las fotos coincidan con lo que falló.',
+            text: 'Una fuga de suministro bajo una ventana o detrás de una despensa hace lo mismo más abajo. El zoclo hinchado, un poste blando y una mancha que vuelve son un solo problema. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Separamos la reparación ya seca de cualquier estante nuevo que usted quiera en ese mismo muro, para que las fotos coincidan con lo que falló.',
           },
         ],
       },
@@ -286,7 +286,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si una fuga de techo o una ventana encima de la chimenea manchó la pared, esa agua es otro trabajo. La tablaroca y el aislamiento tienen que estar secos antes de que un frente nuevo los cierre. Fotografíe la mancha antes de cubrirla. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide el reclamo. La loseta nueva, si el frente viejo ya era algo que usted quería cambiar, debe escribirse como un alcance aparte.',
+            text: 'Si una fuga de techo o una ventana encima de la chimenea manchó la pared, esa agua es otro trabajo. La tablaroca y el aislamiento tienen que estar secos antes de que un frente nuevo los cierre. Fotografíe la mancha antes de cubrirla. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide el reclamo. La loseta nueva, si el frente viejo ya era algo que usted quería cambiar, debe escribirse como un alcance aparte.',
           },
           {
             type: 'links',
@@ -347,7 +347,7 @@ export const esPostsC: Article[] = [
       },
       {
         q: '¿Una fuga de estas entra en el seguro?',
-        a: 'A veces. Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura. Un tubo que se rompió de golpe y una mancha que usted ha pintado por dos años son hechos distintos. Describimos el que está en la casa.',
+        a: 'A veces. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Un tubo que se rompió de golpe y una mancha que usted ha pintado por dos años son hechos distintos. Describimos el que está en la casa.',
       },
     ],
     sections: [
@@ -404,7 +404,7 @@ export const esPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Si hay seguro de por medio, fotografiamos lo que se mojó y lo que se abrió, se secó y se cerró. Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. Su aseguradora decide el pago. Una rotura repentina y una fuga que se pintó durante temporadas no son la misma historia, y no le cambiamos el nombre a una para que parezca la otra.',
+            text: 'Si hay seguro de por medio, fotografiamos lo que se mojó y lo que se abrió, se secó y se cerró. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide el pago. Una rotura repentina y una fuga que se pintó durante temporadas no son la misma historia, y no le cambiamos el nombre a una para que parezca la otra.',
           },
           {
             type: 'p',
@@ -516,7 +516,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'El costo sigue la altura, la escalera, el barandal, el acceso a los cimientos, madera o composite, y si la estructura vieja puede quedarse. Un deck típico varía según esos hechos. Volver a cubrir solo es honesto cuando la unión con la casa y los postes están sanos. Si hay seguro después de una tormenta, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. La pudrición que ya estaba en los polines sigue siendo pudrición, aunque una tormenta haya pasado esa misma semana. Su aseguradora decide la cobertura.',
+            text: 'El costo sigue la altura, la escalera, el barandal, el acceso a los cimientos, madera o composite, y si la estructura vieja puede quedarse. Un deck típico varía según esos hechos. Volver a cubrir solo es honesto cuando la unión con la casa y los postes están sanos. Si hay seguro después de una tormenta, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. La pudrición que ya estaba en los polines sigue siendo pudrición, aunque una tormenta haya pasado esa misma semana. Su aseguradora decide la cobertura.',
           },
           {
             type: 'p',
@@ -612,7 +612,7 @@ export const esPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Fotografiamos los postes, la inclinación y los portones, y escribimos un estimado de la reconstrucción. Su aseguradora decide lo que paga la póliza. Una barda que falló por años de arcilla mojada no es un reclamo de granizo porque ese día cayó granizo en el techo. Esos hechos se quedan separados.',
+            text: 'Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Fotografiamos los postes, la inclinación y los portones, y escribimos un estimado de la reconstrucción. Su aseguradora decide lo que paga la póliza. Una barda que falló por años de arcilla mojada no es un reclamo de granizo porque ese día cayó granizo en el techo. Esos hechos se quedan separados.',
           },
           {
             type: 'p',
@@ -700,7 +700,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Los soportes necesitan una tabla sana. Una canaleta nueva sobre una tabla podrida se va a colgar, y el tamaño no la salva. Decimos cuándo la madera detrás de la canaleta es parte del trabajo. Si el techo está por reemplazarse, esperamos. Quitar el techo dobla el metal nuevo, y el borde de goteo quiere encontrarse con la canaleta, no pelear con ella. El granizo es otra mirada. Las abolladuras se pueden fotografiar. Las hojas no son granizo. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide el reclamo.',
+            text: 'Los soportes necesitan una tabla sana. Una canaleta nueva sobre una tabla podrida se va a colgar, y el tamaño no la salva. Decimos cuándo la madera detrás de la canaleta es parte del trabajo. Si el techo está por reemplazarse, esperamos. Quitar el techo dobla el metal nuevo, y el borde de goteo quiere encontrarse con la canaleta, no pelear con ella. El granizo es otra mirada. Las abolladuras se pueden fotografiar. Las hojas no son granizo. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide el reclamo.',
           },
           {
             type: 'links',
@@ -853,7 +853,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'En una remodelación el backsplash espera a las cubiertas. Si la loseta va primero, queda un hueco. Si las cubiertas se quedan, las protegemos y quitamos la loseta vieja. Un punto blando, una mancha o una loseta hueca se ve antes de tapar. Si la pared está mojada, se seca primero. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide lo que paga la póliza.',
+            text: 'En una remodelación el backsplash espera a las cubiertas. Si la loseta va primero, queda un hueco. Si las cubiertas se quedan, las protegemos y quitamos la loseta vieja. Un punto blando, una mancha o una loseta hueca se ve antes de tapar. Si la pared está mojada, se seca primero. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide lo que paga la póliza.',
           },
           {
             type: 'p',
@@ -1009,7 +1009,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Elite Restorations atiende el agua que deja una helada. Sacamos el agua encharcada, secamos la estructura y reparamos cielos, aislamiento, tablaroca y pisos que moja una línea del ático o una llave partida. Llame al (713) 909-0034. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
+            text: 'Elite Restorations atiende el agua que deja una helada. Sacamos el agua encharcada, secamos la estructura y reparamos cielos, aislamiento, tablaroca y pisos que moja una línea del ático o una llave partida. Llame al (713) 909-0034. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
           },
           {
             type: 'links',
@@ -1089,7 +1089,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'La estructura podrida se reemplaza, y lo mojado se seca antes del plato nuevo. Una regadera nueva no va sobre un muro blando ni sobre un hueco húmedo. En un baño de arriba, una mancha en el cielo de abajo entra en la misma revisión. En la losa, el problema se ve en el drenaje y en la parte baja de los postes. Si falló el plato viejo, el trabajo es esa reparación y después la regadera. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
+            text: 'La estructura podrida se reemplaza, y lo mojado se seca antes del plato nuevo. Una regadera nueva no va sobre un muro blando ni sobre un hueco húmedo. En un baño de arriba, una mancha en el cielo de abajo entra en la misma revisión. En la losa, el problema se ve en el drenaje y en la parte baja de los postes. Si falló el plato viejo, el trabajo es esa reparación y después la regadera. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
           },
         ],
       },
@@ -1305,7 +1305,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si el seguro entra en el plan, Elite trabaja con su aseguradora como su contratista y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto. El techo también se puede cambiar sin reclamo. Friendswood, la siguiente ciudad hacia la bahía, recibe el mismo viento de costa. Missouri City es la ciudad del oeste. Una casa de Shadow Creek Ranch sigue en Pearland, y el permiso es de esa ciudad.',
+            text: 'Si el seguro entra en el plan, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto. El techo también se puede cambiar sin reclamo. Friendswood, la siguiente ciudad hacia la bahía, recibe el mismo viento de costa. Missouri City es la ciudad del oeste. Una casa de Shadow Creek Ranch sigue en Pearland, y el permiso es de esa ciudad.',
           },
           {
             type: 'links',
@@ -1465,7 +1465,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si abre un reclamo, nos reunimos con el ajustador en la casa y le explicamos el estimado. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto.',
+            text: 'Si abre un reclamo, nos reunimos con el ajustador en la casa y le explicamos el estimado. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. El estimado es el precio de la construcción. Su aseguradora decide la cobertura, el deducible y el monto.',
           },
           {
             type: 'p',

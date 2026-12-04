@@ -6,7 +6,7 @@ const phone = "(713) 909-0034";
 export const homeownerEn = {
   insurance: {
     q: "Do you help with insurance claims?",
-    a: `Yes. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer still decides what the policy pays. Call ${phone} if you want us at the house.`,
+    a: `Yes. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer still decides what the policy pays. Call ${phone} if you want us at the house.`,
   },
   waterSpeed: {
     q: "How fast can you respond to water damage in Houston?",
@@ -62,7 +62,7 @@ export const homeownerEnList: Faq[] = [
 export const homeownerEs = {
   insurance: {
     q: "¿Ayudan con los reclamos del seguro?",
-    a: `Sí. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. La aseguradora sigue decidiendo lo que paga la póliza. Llame al ${phone} si quiere que estemos en la casa.`,
+    a: `Sí. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. La aseguradora sigue decidiendo lo que paga la póliza. Llame al ${phone} si quiere que estemos en la casa.`,
   },
   waterSpeed: {
     q: "¿Qué tan pronto pueden responder a un daño de agua en Houston?",

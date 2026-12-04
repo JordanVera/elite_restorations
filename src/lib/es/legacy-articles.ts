@@ -150,7 +150,7 @@ const legacyArticles: Article[] = [
           },
           {
             type: 'p',
-            text: `Si el agua vino de una rotura repentina o de una tormenta, llame al ${phone} el mismo día. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Mientras más tiempo sigan mojados la tablaroca, el aislamiento y la madera, más del cuarto hay que quitar.`,
+            text: `Si el agua vino de una rotura repentina o de una tormenta, llame al ${phone} el mismo día. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Mientras más tiempo sigan mojados la tablaroca, el aislamiento y la madera, más del cuarto hay que quitar.`,
           },
         ],
       },
@@ -937,7 +937,7 @@ const legacyArticles: Article[] = [
       },
       {
         q: '¿Pueden ver al ajustador conmigo?',
-        a: 'Sí, si nos quiere ahí. Podemos hablar del daño y de la reparación. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos.',
+        a: 'Sí, si nos quiere ahí. Podemos hablar del daño y de la reparación. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos.',
       },
       {
         q: '¿Debo esperar a secar la casa hasta que aprueben el reclamo?',
@@ -996,7 +996,7 @@ const legacyArticles: Article[] = [
           },
           {
             type: 'p',
-            text: 'Puede hacer preguntas en el momento. También puede preguntar después, por escrito, por lo que no entienda. No tiene que aceptar una cifra en el driveway. Si un contratista está con usted, esa persona puede hablar de la condición del edificio y del trabajo que haría. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide lo que paga la póliza.',
+            text: 'Puede hacer preguntas en el momento. También puede preguntar después, por escrito, por lo que no entienda. No tiene que aceptar una cifra en el driveway. Si un contratista está con usted, esa persona puede hablar de la condición del edificio y del trabajo que haría. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide lo que paga la póliza.',
           },
         ],
       },
@@ -1828,7 +1828,7 @@ const legacyArticles: Article[] = [
           },
           {
             type: 'p',
-            text: 'El registro guarda las fotos en un solo lugar. No estima lo que le deben. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Es una forma de que el registro no viva en veinte mensajes de texto. Si después nos pide secar o reparar la casa, el mismo tipo de fotos es parte de cómo documentamos el trabajo. Puede usar el registro, lo contrate o no.',
+            text: 'El registro guarda las fotos en un solo lugar. No estima lo que le deben. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Es una forma de que el registro no viva en veinte mensajes de texto. Si después nos pide secar o reparar la casa, el mismo tipo de fotos es parte de cómo documentamos el trabajo. Puede usar el registro, lo contrate o no.',
           },
           {
             type: 'links',
@@ -1941,7 +1941,7 @@ const legacyArticles: Article[] = [
           },
           {
             type: 'p',
-            text: 'La tablaroca, el aislamiento y el piso que se quedan mojados de 24 a 48 horas pueden sufrir más daño. Si el agua empapó muros, cielos o alfombra, una cuadrilla de daño de agua puede medir la humedad detrás de la superficie y secarla bien, y eso ayuda a que un tubo reventado no se extienda. La página de tubos congelados y reventados es la lectura más cercana para esa primera hora. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos.',
+            text: 'La tablaroca, el aislamiento y el piso que se quedan mojados de 24 a 48 horas pueden sufrir más daño. Si el agua empapó muros, cielos o alfombra, una cuadrilla de daño de agua puede medir la humedad detrás de la superficie y secarla bien, y eso ayuda a que un tubo reventado no se extienda. La página de tubos congelados y reventados es la lectura más cercana para esa primera hora. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos.',
           },
           {
             type: 'p',
@@ -2011,7 +2011,7 @@ const legacyArticles: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Tome fotos y video con fecha de todo lo que encuentre, desde varios ángulos. Anote la fecha de la tormenta. Cubra una gotera activa con una lona solo si puede hacerlo con seguridad desde el suelo o una escalera corta, y guarde los recibos. Pregúntele a su aseguradora cómo quieren el aviso de la pérdida, y qué plazo usa su póliza. Las pólizas no son todas iguales. Su aseguradora decide si se paga la protección temporal. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos.',
+            text: 'Tome fotos y video con fecha de todo lo que encuentre, desde varios ángulos. Anote la fecha de la tormenta. Cubra una gotera activa con una lona solo si puede hacerlo con seguridad desde el suelo o una escalera corta, y guarde los recibos. Pregúntele a su aseguradora cómo quieren el aviso de la pérdida, y qué plazo usa su póliza. Las pólizas no son todas iguales. Su aseguradora decide si se paga la protección temporal. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos.',
           },
         ],
       },

@@ -880,7 +880,7 @@ export const esPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si una tormenta ya tumbó la cubierta vieja o el gazebo, fotografíe los postes, el muro y lo que queda del techo antes de que alguien se lo lleve, y llame al (713) 909-0034. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura y el monto. La pudrición que ya estaba en los postes sigue siendo pudrición, aunque el viento haya pasado esa misma semana. Empresa familiar, en Houston desde 1993. Las visitas se programan desde nuestra oficina en el oeste de Houston (77082).',
+            text: 'Si una tormenta ya tumbó la cubierta vieja o el gazebo, fotografíe los postes, el muro y lo que queda del techo antes de que alguien se lo lleve, y llame al (713) 909-0034. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el monto. La pudrición que ya estaba en los postes sigue siendo pudrición, aunque el viento haya pasado esa misma semana. Empresa familiar, en Houston desde 1993. Las visitas se programan desde nuestra oficina en el oeste de Houston (77082).',
           },
           {
             type: 'links',

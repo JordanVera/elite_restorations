@@ -60,7 +60,7 @@ export const hoaTips: Article[] = [
           },
           {
             type: 'p',
-            text: 'Drywall, insulation, and flooring that stay wet for 24 to 48 hours can take on more damage. If water soaked into walls, ceilings, or carpet, a water-damage crew can measure the moisture behind the surface and dry it out properly, which helps keep a burst pipe from spreading further. The page on frozen and burst pipes is the closer read for that first hour. If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters.',
+            text: 'Drywall, insulation, and flooring that stay wet for 24 to 48 hours can take on more damage. If water soaked into walls, ceilings, or carpet, a water-damage crew can measure the moisture behind the surface and dry it out properly, which helps keep a burst pipe from spreading further. The page on frozen and burst pipes is the closer read for that first hour. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters.',
           },
           {
             type: 'p',
@@ -124,7 +124,7 @@ export const hoaTips: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Take dated photos and video of anything you find, from several angles. Write down the storm date. Cover an active leak with a tarp only if you can do it safely from the ground or a short ladder, and keep your receipts. Ask your insurer how they want notice of the loss, and what deadline your policy uses. Policies are not all the same. Your insurer decides whether temporary protection is paid. If insurance is involved, Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster. We are not public adjusters.',
+            text: 'Take dated photos and video of anything you find, from several angles. Write down the storm date. Cover an active leak with a tarp only if you can do it safely from the ground or a short ladder, and keep your receipts. Ask your insurer how they want notice of the loss, and what deadline your policy uses. Policies are not all the same. Your insurer decides whether temporary protection is paid. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters.',
           },
         ],
       },

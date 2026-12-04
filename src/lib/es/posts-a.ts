@@ -11,7 +11,7 @@ export const esPostsA: Article[] = [
     lines: ['Después del granizo,', 'antes del papeleo.'],
     description:
       'Qué hacer cuando el granizo o el viento pega en un techo de Houston: fotos, lona si está abierto, y un reclamo que decide su aseguradora.',
-    lede: 'Una tormenta de granizo en Houston puede golpear un techo que desde el jardín se ve bien. El primer día útil es simple: que no entre más agua, tomar fotos y elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador..',
+    lede: 'Una tormenta de granizo en Houston puede golpear un techo que desde el jardín se ve bien. El primer día útil es simple: que no entre más agua, tomar fotos y elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación..',
     image: '/images/projects/roofing/brick-home-multi-gable.webp',
     service: 'roofing',
     emergency: true,
@@ -29,7 +29,7 @@ export const esPostsA: Article[] = [
       },
       {
         q: '¿Firmo con la primera persona que toca la puerta?',
-        a: 'No. Después de una tormenta llegan a tocar. Tome sus fotos y pida una revisión por escrito antes de firmar. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Trabajamos para el dueño que nos contrata.',
+        a: 'No. Después de una tormenta llegan a tocar. Tome sus fotos y pida una revisión por escrito antes de firmar. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Trabajamos para el dueño que nos contrata.',
       },
       {
         q: '¿Una lona arruina el reclamo?',
@@ -37,7 +37,7 @@ export const esPostsA: Article[] = [
       },
       {
         q: '¿Ustedes deciden lo que paga la aseguradora?',
-        a: 'No. No somos ajustadores públicos. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Podemos estar con el ajustador y explicar la reparación. La aseguradora decide la cobertura y el pago.',
+        a: 'No. No somos ajustadores públicos. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Podemos estar con el ajustador y explicar la reparación. La aseguradora decide la cobertura y el pago.',
       },
     ],
     sections: [
@@ -74,7 +74,7 @@ export const esPostsA: Article[] = [
             items: [
               'No se suba a un techo mojado o empinado.',
               'Fotografíe el jardín, los cielos y cualquier abertura antes de cubrirla.',
-              'Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Pregunte cómo quieren el aviso.',
+              'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Pregunte cómo quieren el aviso.',
               `Llame al ${phone} si está entrando agua o el techo está abierto.`,
             ],
           },
@@ -108,7 +108,7 @@ export const esPostsA: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. El ajustador trabaja para la aseguradora. Podemos estar en la casa en esa visita, recorrer lo que encontramos y anotar lo que todavía haga falta aclarar. La aseguradora decide la cobertura y el pago.',
+            text: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. El ajustador trabaja para la aseguradora. Podemos estar en la casa en esa visita, recorrer lo que encontramos y anotar lo que todavía haga falta aclarar. La aseguradora decide la cobertura y el pago.',
           },
           {
             type: 'p',
@@ -187,7 +187,7 @@ export const esPostsA: Article[] = [
       },
       {
         q: '¿Las tablas deciden el pago del seguro?',
-        a: 'No. No somos ajustadores públicos. Fotografíe la abertura, cúbrala y guarde el recibo. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. La aseguradora decide la cobertura.',
+        a: 'No. No somos ajustadores públicos. Fotografíe la abertura, cúbrala y guarde el recibo. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. La aseguradora decide la cobertura.',
       },
     ],
     sections: [
@@ -328,7 +328,7 @@ export const esPostsA: Article[] = [
       },
       {
         q: '¿Ustedes presentan el reclamo?',
-        a: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Secamos, documentamos y reparamos lo que usted contrata.',
+        a: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Secamos, documentamos y reparamos lo que usted contrata.',
       },
     ],
     sections: [
@@ -615,7 +615,7 @@ export const esPostsA: Article[] = [
       },
       {
         q: '¿Remodelo justo después de una fuga?',
-        a: 'Seque el cuarto primero. Después decida el plano nuevo. Una losa mojada es un mal lugar para plantillar una cubierta. Esa reparación y la remodelación opcional deben quedar separadas en el papel. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador.',
+        a: 'Seque el cuarto primero. Después decida el plano nuevo. Una losa mojada es un mal lugar para plantillar una cubierta. Esa reparación y la remodelación opcional deben quedar separadas en el papel. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación.',
       },
       {
         q: '¿Ustedes deciden un pago del seguro por la cocina?',

@@ -348,7 +348,7 @@ export const esCostGuides: readonly EsCostGuide[] = [
       },
       {
         q: '¿Y si ya hay una fuga bajo la loseta?',
-        a: 'Entonces el secado y la tabla podrida van antes del baño nuevo. Esa reparación no va incluida dentro de un cambio de acabados. Preferimos encontrarla en la visita que el día de la demolición. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide el pago. Esta página es el precio de la construcción.',
+        a: 'Entonces el secado y la tabla podrida van antes del baño nuevo. Esa reparación no va incluida dentro de un cambio de acabados. Preferimos encontrarla en la visita que el día de la demolición. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide el pago. Esta página es el precio de la construcción.',
       },
       {
         q: '¿El cancel de vidrio cabe dentro del rango?',

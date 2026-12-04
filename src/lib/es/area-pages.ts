@@ -96,7 +96,7 @@ export const esAreaPages: readonly AreaPage[] = [
       },
       {
         q: '¿Qué debe cubrir una inspección de techo en Alief?',
-        a: 'Todas las pendientes, no solo el frente. El sur y el oeste envejecen más rápido. Los collares de hule, los valles y las uniones de metal fallan mientras el techo principal se ve tranquilo desde la calle. Fotografiamos el techo y decimos si una reparación aguanta. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
+        a: 'Todas las pendientes, no solo el frente. El sur y el oeste envejecen más rápido. Los collares de hule, los valles y las uniones de metal fallan mientras el techo principal se ve tranquilo desde la calle. Fotografiamos el techo y decimos si una reparación aguanta. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura.',
       },
       {
         q: '¿Solo remodelan cocinas en Alief?',

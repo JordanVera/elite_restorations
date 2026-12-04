@@ -292,7 +292,7 @@ export const insuranceClaims: ServiceGuide = {
       eyebrow: 'What this is',
       heading: 'Photos and a clear record. Not a coverage decision.',
       paragraphs: [
-        'When we help with a claim, we mean photos and notes of the water or storm damage, tied to the work if you hire us to dry or rebuild. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Reading the policy stays with you and your insurer. Your insurer decides what is covered. We are not public adjusters. The insurance photo log is yours whether or not you hire us. It is a packet, not a promise about payment.',
+        'When we help with a claim, we mean photos and notes of the water or storm damage, tied to the work if you hire us to dry or rebuild. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Reading the policy stays with you and your insurer. Your insurer decides what is covered. We are not public adjusters. The insurance photo log is yours whether or not you hire us. It is a packet, not a promise about payment.',
         'The losses we document most often start with a roof opening, a supply line, an appliance, or water that came in at ground level. Those are different facts. A homeowners policy often treats them differently, and flood from rising water is often a different policy entirely. We describe what we can see. If the water rose into the house, we write it that way. Check your policy before calling it a burst pipe.',
       ],
       points: [
@@ -306,7 +306,7 @@ export const insuranceClaims: ServiceGuide = {
       heading: 'What to write down, and what we will write down.',
       paragraphs: [
         'Write the date you noticed the damage, who you called, and the claim number. Keep the failed hose or the fitting if you can do it safely. Note whether water came from a pipe, from the roof, or from the street. Ask the insurer what they want saved and whether they want to see anything before it is removed. Notice language is in the policy. It is not the same on every Texas policy, so we will not invent “you have 48 hours” or any other deadline.',
-        'When we are there, the notes say where the water went, what was dried, what was removed, and what was rebuilt. Photos are taken before a tarp covers an opening when that is safe, and before new drywall closes a wall. You may give that set to the adjuster. We can walk an adjuster through what we saw of the building. Your insurer decides the dollar figure. Elite works with your insurance company as your contractor and negotiates the claim scope with the adjuster.',
+        'When we are there, the notes say where the water went, what was dried, what was removed, and what was rebuilt. Photos are taken before a tarp covers an opening when that is safe, and before new drywall closes a wall. You may give that set to the adjuster. We can walk an adjuster through what we saw of the building. Your insurer decides the dollar figure. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate.',
       ],
       points: [
         { title: 'The photo log', body: 'The log on this site is room by room. Use it the day of the loss if you want a structure. It does not create coverage.' },
@@ -344,7 +344,7 @@ export const insuranceClaims: ServiceGuide = {
   faqs: [
     {
       q: 'Do you help with insurance claims?',
-      a: 'Yes. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer still decides what the policy pays. Call (713) 909-0034 if you want us at the house.',
+      a: 'Yes. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer still decides what the policy pays. Call (713) 909-0034 if you want us at the house.',
     },
     {
       q: 'Is there a fee for the documentation?',
@@ -352,7 +352,7 @@ export const insuranceClaims: ServiceGuide = {
     },
     {
       q: 'What should I do before anyone arrives?',
-      a: 'If it is safe, stop more water, photograph the rooms, and keep the failed part. Then call (713) 909-0034 if you want us on the building. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Do not gut a room before it is documented.',
+      a: 'If it is safe, stop more water, photograph the rooms, and keep the failed part. Then call (713) 909-0034 if you want us on the building. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Do not gut a room before it is documented.',
     },
     {
       q: 'Why might the insurance check and your estimate differ?',

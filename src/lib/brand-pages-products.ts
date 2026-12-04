@@ -116,7 +116,7 @@ const sherwinEn = {
     },
     {
       q: "Will you document painting that is part of a claim?",
-      a: "We photograph the damage and the repair, and the estimate is the price of the prep and the paint. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage and the repair, and the estimate is the price of the prep and the paint. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "How long does a repaint take, and where do you work?",
@@ -230,7 +230,7 @@ const floorEn = {
     },
     {
       q: "Will you document a floor for an insurance claim?",
-      a: "We photograph the wet floor and the repair. The estimate is the price of the removal, the prep, and the installation. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the wet floor and the repair. The estimate is the price of the removal, the prep, and the installation. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "How long does the installation take, and where do you work?",
@@ -340,7 +340,7 @@ const stoneEn = {
     },
     {
       q: "Can you replace a countertop after a leak?",
-      a: "Yes, after the cabinet under it is sound. A swollen box is rebuilt before a new slab goes on. If the stone cracked, that piece is replaced. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage and payment.",
+      a: "Yes, after the cabinet under it is sound. A swollen box is rebuilt before a new slab goes on. If the stone cracked, that piece is replaced. If insurance is involved, Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment.",
     },
     {
       q: "Do you install a stone backsplash with the counter?",
@@ -457,7 +457,7 @@ const sherwinEs = {
     },
     {
       q: "¿Documentan la pintura que es parte de un reclamo?",
-      a: "Fotografiamos el daño y la reparación, y el estimado es el precio de la preparación y de la pintura. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño y la reparación, y el estimado es el precio de la preparación y de la pintura. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Cuánto tarda un repinte y dónde trabajan?",
@@ -571,7 +571,7 @@ const floorEs = {
     },
     {
       q: "¿Documentan un piso para un reclamo de seguro?",
-      a: "Fotografiamos el piso mojado y la reparación. El estimado es el precio de quitar, preparar e instalar. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el piso mojado y la reparación. El estimado es el precio de quitar, preparar e instalar. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Cuánto tarda la instalación y dónde trabajan?",
@@ -681,7 +681,7 @@ const stoneEs = {
     },
     {
       q: "¿Pueden cambiar una cubierta después de una fuga?",
-      a: "Sí, cuando el gabinete de abajo está sano. Una caja hinchada se reconstruye antes de asentar una placa nueva. Si la piedra se quebró, esa pieza se reemplaza. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. No somos ajustadores públicos. La aseguradora decide la cobertura y el pago.",
+      a: "Sí, cuando el gabinete de abajo está sano. Una caja hinchada se reconstruye antes de asentar una placa nueva. Si la piedra se quebró, esa pieza se reemplaza. Si hay seguro de por medio, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. La aseguradora decide la cobertura y el pago.",
     },
     {
       q: "¿Instalan un backsplash de piedra con la cubierta?",

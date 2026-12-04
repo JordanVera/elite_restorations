@@ -75,7 +75,7 @@ export const insuranceBrief: Brief = {
     {
       q: 'Do you help with an insurance claim in {name}?',
       answers: [
-        'Yes. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. In {name} that might be a roof, a wet room, or both. We send our estimate to your insurance company for approval and work through it with the adjuster. Your insurer decides coverage.',
+        'Yes. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. In {name} that might be a roof, a wet room, or both. We send our estimate to your insurance company for approval and work through it with the adjuster. Your insurer decides coverage.',
         'Our {name} work is the record and, if hired, the drying or the repair. Your insurer decides what the policy pays. We do not promise an approval.',
       ],
     },

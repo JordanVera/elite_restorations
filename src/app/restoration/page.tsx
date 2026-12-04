@@ -411,7 +411,7 @@ export default function RestorationPage() {
           <div className="lg:col-span-6 lg:col-start-7">
             <p className="text-lg leading-relaxed text-muted-foreground">
               We photograph the opening, the wet rooms, and the drying and
-              repair work. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. They decide
+              repair work. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. They decide
               what the policy pays. Keeping more water out of the house does
               not wait on that decision. If you want a room-by-room packet of
               your own before anything is moved, the photo log is on this site,

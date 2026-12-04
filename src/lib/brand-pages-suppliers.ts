@@ -115,7 +115,7 @@ const abcEn = {
     },
     {
       q: "Will you document a storm for an insurance claim?",
-      a: "We photograph the damage, we can meet your adjuster on site, and the estimate is the price of the construction. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters.",
+      a: "We photograph the damage, we can meet your adjuster on site, and the estimate is the price of the construction. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
       q: "Where do you install ABC Supply materials, and how do I reach you?",
@@ -230,11 +230,11 @@ const fergusonEn = {
     },
     {
       q: "Can you replace fixtures after a leak or a water-damage repair?",
-      a: "Yes, after the room is dry and the cabinet or the wall behind the fixture is sound. A new faucet does not go on a swollen vanity. We photograph the damage. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster.",
+      a: "Yes, after the room is dry and the cabinet or the wall behind the fixture is sound. A new faucet does not go on a swollen vanity. We photograph the damage. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate.",
     },
     {
       q: "Will you document the fixture work for a claim, and where do you work?",
-      a: "We photograph the damage and the repair. The estimate is the price of the construction and the fixtures. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage and payment. We are not public adjusters. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
+      a: "We photograph the damage and the repair. The estimate is the price of the construction and the fixtures. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
   related: [
@@ -344,7 +344,7 @@ const abcEs = {
     },
     {
       q: "¿Documentan una tormenta para un reclamo de seguro?",
-      a: "Fotografiamos el daño, podemos estar con su ajustador, y el estimado es el precio de la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos.",
+      a: "Fotografiamos el daño, podemos estar con su ajustador, y el estimado es el precio de la construcción. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos.",
     },
     {
       q: "¿Dónde instalan material de ABC Supply y cómo los contacto?",
@@ -458,11 +458,11 @@ const fergusonEs = {
     },
     {
       q: "¿Pueden cambiar accesorios después de una fuga o de daño de agua?",
-      a: "Sí, cuando el cuarto está seco y el gabinete o la pared detrás del accesorio están sanos. Una llave nueva no va sobre un tocador hinchado. Fotografiamos el daño. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador.",
+      a: "Sí, cuando el cuarto está seco y el gabinete o la pared detrás del accesorio están sanos. Una llave nueva no va sobre un tocador hinchado. Fotografiamos el daño. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación.",
     },
     {
       q: "¿Documentan el trabajo para un reclamo y dónde trabajan?",
-      a: "Fotografiamos el daño y la reparación. El estimado es el precio de la construcción y de los accesorios. Elite trabaja con su aseguradora como su contratista, documenta el daño y negocia el alcance del reclamo con el ajustador. Su aseguradora decide. No somos ajustadores públicos. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Fotografiamos el daño y la reparación. El estimado es el precio de la construcción y de los accesorios. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [

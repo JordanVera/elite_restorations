@@ -35,7 +35,7 @@ export const houstonPostsB: Article[] = [
       },
       {
         q: 'What if the bath leaked first?',
-        a: 'We dry it before we tile it. Photograph the damage and keep that repair separate from any extra layout changes. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides the claim.',
+        a: 'We dry it before we tile it. Photograph the damage and keep that repair separate from any extra layout changes. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides the claim.',
       },
     ],
     sections: [
@@ -180,7 +180,7 @@ export const houstonPostsB: Article[] = [
       },
       {
         q: 'What if the old floor got wet in a claim?',
-        a: 'Dry the structure first, and photograph what came out. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides payment. The new floor goes in when the meter says the slab or the subfloor is ready.',
+        a: 'Dry the structure first, and photograph what came out. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides payment. The new floor goes in when the meter says the slab or the subfloor is ready.',
       },
     ],
     sections: [
@@ -881,7 +881,7 @@ export const houstonPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'If a storm has already taken the old cover or gazebo down, photograph the posts, the wall, and what is left of the roof before anyone hauls it off, and call (713) 909-0034. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. We are not public adjusters. Your insurer decides coverage and the amount. Rot that was already in the posts stays rot, even if wind passed through the same week. We have been family-owned, serving Houston since 1993. Visits are scheduled from our office in west Houston (77082).',
+            text: 'If a storm has already taken the old cover or gazebo down, photograph the posts, the wall, and what is left of the roof before anyone hauls it off, and call (713) 909-0034. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and the amount. Rot that was already in the posts stays rot, even if wind passed through the same week. We have been family-owned, serving Houston since 1993. Visits are scheduled from our office in west Houston (77082).',
           },
           {
             type: 'links',

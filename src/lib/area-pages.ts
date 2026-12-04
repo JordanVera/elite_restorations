@@ -88,7 +88,7 @@ const notes: Record<
       },
       {
         q: 'What should a roof inspection cover in Alief?',
-        a: 'All the slopes, not only the front. South and west faces age faster. Rubber collars, valleys, and metal joints fail while the main roof still looks calm from the street. We photograph the roof and say whether a repair will hold. Elite works with your insurance company as your contractor, documents the damage, and negotiates the claim scope with the adjuster. Your insurer decides coverage.',
+        a: 'All the slopes, not only the front. South and west faces age faster. Rubber collars, valleys, and metal joints fail while the main roof still looks calm from the street. We photograph the roof and say whether a repair will hold. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage.',
       },
       {
         q: 'Do you only remodel kitchens in Alief?',
