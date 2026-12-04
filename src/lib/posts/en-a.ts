@@ -608,7 +608,11 @@ export const houstonPostsA: Article[] = [
     ctaTitle: 'Want the kitchen measured?',
     ctaBody:
       'Call (713) 909-0034 to schedule an estimate. We\'ve been family-owned in Houston since 1993. If a leak is part of the story, we dry that first.',
-    related: ['remodeling-a-houston-ranch-house', 'houston-bathroom-remodel-guide'],
+    related: [
+      'remodeling-a-houston-ranch-house',
+      'houston-bathroom-remodel-guide',
+      'open-kitchen-remodel-bellaire-meyerland',
+    ],
     faqs: [
       {
         q: 'Can you tell me a price before you see the kitchen?',

@@ -603,7 +603,11 @@ export const esPostsA: Article[] = [
     service: 'kitchen-remodeling',
     ctaTitle: '¿Quiere que midamos la cocina?',
     ctaBody: `Llame al ${phone} para pedir un estimado. Empresa familiar en Houston desde 1993. Si hay una fuga de por medio, eso se seca primero.`,
-    related: ['remodeling-a-houston-ranch-house', 'houston-bathroom-remodel-guide'],
+    related: [
+      'remodeling-a-houston-ranch-house',
+      'houston-bathroom-remodel-guide',
+      'open-kitchen-remodel-bellaire-meyerland',
+    ],
     faqs: [
       {
         q: '¿Me puede dar un precio antes de ver la cocina?',

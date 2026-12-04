@@ -1513,4 +1513,151 @@ export const esPostsC: Article[] = [
       },
     ],
   },
+  {
+    slug: 'open-kitchen-remodel-bellaire-meyerland',
+    title: 'Abrir una cocina cerrada en una casa de Bellaire o Meyerland',
+    metaTitle: 'Cocina abierta, Bellaire y Meyerland',
+    crumb: 'Cocina abierta',
+    lines: ['La cocina cerrada,', 'abierta a la casa.'],
+    description:
+      'Qué hace falta para abrir una cocina cerrada en un rancho de Bellaire o Meyerland: el muro, la viga, el piso y vivir la obra.',
+    lede: 'El 4 de diciembre de 2026, en Bellaire y en Meyerland la pregunta sigue siendo cómo abrir una cocina que se construyó como cuarto aparte. Son ranchos y casas de mediados de siglo, de los cincuenta a los setenta, muchas de ladrillo, con quien cocina de un lado del muro y la sala del otro. Quitar ese muro es pregunta de estructura y de acabado. No es un fin de semana de demolición.',
+    image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
+    service: 'kitchen-remodeling',
+    ctaTitle: '¿Quiere que veamos el muro antes de quitarlo?',
+    ctaBody: `Llame al ${phone}. Vemos el muro, el ático y la línea del piso antes de decir que la cocina se puede abrir. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'houston-kitchen-remodel-ideas',
+      'remodeling-a-houston-ranch-house',
+      'quartz-vs-granite-countertops-houston',
+    ],
+    faqs: [
+      {
+        q: '¿Cómo sé si el muro de la cocina es de carga?',
+        a: 'Casi nunca se sabe por la pintura. En el ático, vea hacia dónde corren los travesaños del cielo y si se apoyan en ese muro. Un muro que los travesaños cruzan se puede quitar. Un muro que carga el cielo necesita viga y postes, o se queda. Lo vemos antes de decir que la abertura es posible.',
+      },
+      {
+        q: '¿Bellaire y Meyerland piden el permiso en la misma ventanilla?',
+        a: 'No. Abrir un muro de carga, mover un drenaje o agregar un circuito en Bellaire es permiso de la Ciudad de Bellaire. Meyerland está en la Ciudad de Houston, así que el mismo trabajo pasa por Houston. Confirmamos la dirección antes de abrir el muro.',
+      },
+      {
+        q: '¿Se puede igualar el piso donde estaba el muro?',
+        a: 'Solo si la misma loseta o la misma duela todavía se fabrica y los dos cuartos ya están a la misma altura. El vinil en rollo y la loseta chica de estas décadas casi nunca desaparecen en un parche. El acabado limpio es un piso nuevo en los dos cuartos, o una transición puesta a propósito.',
+      },
+      {
+        q: '¿Se puede vivir en la casa con la cocina abierta?',
+        a: 'Sí, si puede cocinar en otro lado mientras el fregadero y la estufa están fuera. Cerramos la obra hacia las recámaras, tapamos el retorno del aire, dejamos un paso si la puerta del patio queda más allá de la cocina, y un baño sigue en uso. La cocina es la obra hasta que un fregadero vuelva a guardar agua.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Por qué estas cocinas se sienten cerradas',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Bellaire es su propia ciudad, a los dos lados del West Loop, en lotes chicos, con casas de mediados de siglo y casas nuevas. Meyerland queda justo al sur, dentro de Houston: ranchos de ladrillo de un piso, de los años cincuenta, sobre losa, a lo largo de Brays Bayou y North Braeswood. La cocina era un cuarto aparte. Una ventana sobre el fregadero y un cielo bajo dejan a quien cocina frente a un muro, y la gente quiere quitarlo para que la casa se lea como un solo cuarto. Ese muro puede seguir cargando el cielo. En Bellaire una casa vieja puede estar sobre pilotes o sobre una losa temprana. El rancho de Meyerland está sobre losa, aunque algunos se reconstruyeron después del agua del bayou y la casa de al lado no.',
+          },
+        ],
+      },
+      {
+        heading: 'Qué tiene que ser cierto antes de quitar el muro',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La primera mirada es al ático, cuando la casa lo tiene. Si los travesaños se apoyan en el muro de la cocina, ese muro carga el cielo. Un tabique que los travesaños cruzan es otro muro. Si el muro carga, una viga toma esa carga, y unos postes o un tramo corto que se deja llevan la viga hasta abajo. Con un cielo bajo, la viga baja al cuarto o el cielo se abre para que la viga suba con los travesaños. En una losa de Meyerland no hay hueco para un cimiento nuevo. En una casa de Bellaire que sí lo tiene, miramos abajo.',
+          },
+          {
+            type: 'p',
+            text: 'El muro también es un conducto. En estas cocinas a menudo se esconden un tubo de ventilación, la alimentación del lavavajillas, contactos, el interruptor del comedor y un ducto del aire acondicionado en la caja sobre los gabinetes. Hay que desviarlo, y la ruta nueva se elige mientras el muro sigue ahí para medirlo. Un ducto que no puede subir al ático puede quedarse como una caja a través de la abertura.',
+          },
+        ],
+      },
+      {
+        heading: 'Qué ciudad da el permiso',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Bellaire da el permiso de sus propias casas. La ventanilla no es la de la Ciudad de Houston. Abrir un muro de carga, mover el drenaje del fregadero o agregar un circuito lo revisa la Ciudad de Bellaire. Meyerland está en Houston, así que el mismo trabajo es permiso de Houston. Leemos la dirección antes de demoler. Empezar sin el permiso es la forma en que se brinca la revisión de la viga. Bellaire tiene zonificación, y algunas secciones de Meyerland tienen reglas para el techo y la fachada. Una cocina por dentro suele quedar fuera de esa revisión. Un contenedor igual tiene que caber en una entrada corta de Bellaire.',
+          },
+        ],
+      },
+      {
+        heading: 'El piso que el muro escondía',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Debajo de la base del muro suele haber losa descubierta, loseta cortada o vinil en rollo que no se hizo para verse. Los dos cuartos pueden diferir en material y en altura. La arcilla y un colado viejo pueden dejar un lomo donde estaba el muro, y ese lomo se vuelve un tropiezo cuando el muro ya no está. Igualar funciona solo si el producto todavía se fabrica y las alturas ya coinciden. Si no, lo limpio es un piso nuevo en los dos cuartos, o una transición en una línea real, como una hilera de gabinetes. Nivelar entra cuando el vinil o la loseta enseñarían el lomo. Si la losa está húmeda por una fuga o por agua del bayou, el piso nuevo espera a que el concreto esté seco.',
+          },
+        ],
+      },
+      {
+        heading: 'Isla, paso y luz',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Una abertura no es una isla. En un rancho chico el claro nuevo también es el paso al refrigerador, a la puerta de atrás o al comedor. Marcamos la isla en el piso, con los bancos, y la caminamos. Si tapa el refri o el lavavajillas, se achica o no se hace. Una superficie con corriente y sin fregadero es la isla más simple. Un fregadero en la isla es un drenaje nuevo: un corte de concreto en la losa de Meyerland, y una mirada por debajo en una casa de Bellaire con hueco. Quitar el muro toma luz prestada y deja oscura la cubierta donde se corta. Los travesaños quedan cerca de estos cielos, así que las luces empotradas siguen los travesaños, no una cuadrícula de catálogo. Una viga o la caja de un ducto cambia dónde cuelga una lámpara. Colocamos las luces cuando esa ruta ya se conoce.',
+          },
+        ],
+      },
+      {
+        heading: 'El orden del trabajo, y vivir en la casa',
+        blocks: [
+          {
+            type: 'p',
+            text: 'No empezamos la demolición mientras el plan de la viga, el permiso y los gabinetes siguen sin decidirse. La viga, la revisión antes de cubrir la estructura, la ruta nueva del ducto y de los cables, los gabinetes y la plantilla de la piedra son lo que deja el cuarto sin terminar. La cocina queda fuera del uso diario desde que se desconecta el fregadero o la estufa hasta que vuelven el agua y un lugar para cocinar. Cierre la obra y tape el retorno del aire, o el polvo de una casa de un piso llega a las recámaras. Un microondas y el lavabo del baño cubren las comidas hasta que vuelva el fregadero. Usted puede quedarse. Dejar el muro en su lugar también es una cocina terminada si ese tramo no le cabe.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Deje un lugar para el café y para calentar comida antes de quitar el fregadero.',
+              'Abra el muro, coloque la viga y deténgase para la revisión.',
+              'Desvíe la plomería, el cableado y el ducto, y después repare la tablaroca y el cielo.',
+              'Ponga los gabinetes, plantille las cubiertas y termine el piso cuando ya pasó el polvo.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Qué hace Elite Restorations',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Elite Restorations ve el muro, el ático y lo que hay dentro antes de decir que la cocina se puede abrir. Cotizamos la viga, los desvíos, el piso de la línea vieja, los gabinetes y la luz como una sola cocina, o le decimos que el muro debe quedarse. Llame al (713) 909-0034. La oficina del oeste de Houston abre de lunes a sábado, de 8:00 AM a 6:00 PM. Si al abrir aparece una fuga vieja o una losa húmeda, eso se seca antes del plano nuevo y queda aparte de la remodelación. Si el seguro entra en esa fuga, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide cualquier reclamo. La viga, si todavía la quiere, es la remodelación.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
+              { href: '/kitchen-remodeling-bellaire-tx', label: 'Remodelación de cocinas en Bellaire' },
+              { href: '/kitchen-remodeling-meyerland-tx', label: 'Remodelación de cocinas en Meyerland' },
+              { href: '/es/meyerland-tx', label: 'Casas en Meyerland' },
+              { href: '/es/carpentry', label: 'Carpintería para la viga y la moldura' },
+              { href: '/es/painting-drywall-repair', label: 'Tablaroca y pintura después del muro' },
+              { href: '/es/vinyl-flooring', label: 'Piso de vinil' },
+              { href: '/es/tile-flooring', label: 'Piso de loseta' },
+              { href: '/es/countertops', label: 'Cubiertas' },
+              { href: '/es/backsplash', label: 'Backsplash' },
+              {
+                href: '/es/blog/houston-kitchen-remodel-ideas',
+                label: 'Ideas para remodelar una cocina en Houston',
+              },
+              {
+                href: '/es/blog/remodeling-a-houston-ranch-house',
+                label: 'Remodelar un rancho de Houston',
+              },
+              {
+                href: '/es/blog/quartz-vs-granite-countertops-houston',
+                label: 'Cuarzo o granito en una cocina de Houston',
+              },
+              {
+                href: '/es/blog/houston-flooring-for-humidity',
+                label: 'Pisos y humedad en Houston',
+              },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

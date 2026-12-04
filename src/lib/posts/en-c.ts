@@ -1501,4 +1501,144 @@ export const houstonPostsC: Article[] = [
       },
     ],
   },
+  {
+    slug: 'open-kitchen-remodel-bellaire-meyerland',
+    title: 'Opening up a closed-off kitchen in a Bellaire or Meyerland house',
+    metaTitle: 'Bellaire Meyerland Open Kitchen',
+    crumb: 'Open kitchens',
+    lines: ['The closed kitchen,', 'opened to the house.'],
+    description:
+      'How to open a closed kitchen in a Bellaire or Meyerland ranch: the wall, the beam, the floor, and living through the work.',
+    lede: 'On December 4, 2026, owners in Bellaire and Meyerland are still asking how to open a kitchen that was built as its own room. These are ranch and mid-century houses from the 1950s through the 1970s, many of them brick, with the cook on one side of a wall and the living room on the other. Taking that wall out is a structure question and a finish question. It is not a weekend of demolition.',
+    image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
+    service: 'kitchen-remodeling',
+    ctaTitle: 'Want this wall looked at before it comes down?',
+    ctaBody:
+      'Call (713) 909-0034. We look at the wall, the attic, and the floor line before we say the kitchen can open. Family-owned, serving Houston since 1993.',
+    related: [
+      'houston-kitchen-remodel-ideas',
+      'remodeling-a-houston-ranch-house',
+      'quartz-vs-granite-countertops-houston',
+    ],
+    faqs: [
+      {
+        q: 'How do I know if that kitchen wall is load-bearing?',
+        a: 'You usually cannot tell from the paint. In the attic, see which way the ceiling joists run and whether they sit on that wall. A wall the joists pass over can come out. A wall holding the ceiling needs a beam and posts, or it stays. We look before we say an opening is possible.',
+      },
+      {
+        q: 'Do Bellaire and Meyerland use the same permit office?',
+        a: 'No. Opening a bearing wall, moving a drain, or adding a circuit in Bellaire is a City of Bellaire permit. Meyerland is in the City of Houston, so the same work goes through Houston. We confirm the address before anyone opens the wall.',
+      },
+      {
+        q: 'Can you match the floor where the wall stood?',
+        a: 'Only when the same tile or plank is still made and the two rooms are already the same height. Sheet vinyl and small tile from these decades usually cannot disappear into a patch. The clean finish is a new floor through both rooms, or a transition you place on purpose.',
+      },
+      {
+        q: 'Can we live in the house while the kitchen is open?',
+        a: 'Yes, if you can cook somewhere else while the sink and the range are out. We close the work off from the bedrooms, cover the return air, keep a path if the back door is beyond the kitchen, and leave a bathroom in use. The kitchen is the job site until a sink holds water again.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Why these kitchens feel closed off',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Bellaire is its own city on both sides of the West Loop, on smaller lots, with mid-century houses and newer rebuilds. Meyerland, just south, is inside Houston: one-story brick ranches from the 1950s, on slabs, along Brays Bayou and North Braeswood. The kitchen was its own room. One window over the sink and a low ceiling leave the cook facing a wall, and people want that wall gone so the household reads as one room. The wall may still be holding the ceiling. Older Bellaire houses may sit on piers or an early slab. A Meyerland ranch is on a slab, though some were rebuilt after bayou water and the house next door was not.',
+          },
+        ],
+      },
+      {
+        heading: 'What has to be true before the wall comes out',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The first look is in the attic, when the house has one. Joists that land on the kitchen wall mean the wall is carrying the ceiling, and on a low ranch the roof sits just above them. A partition the joists cross is a different wall. If the wall is carrying load, a beam takes that load, and posts or a short piece of wall left in place carry the beam down. Under a low ceiling the beam either drops into the room or the ceiling opens so the beam can sit up with the joists. The posts need a landing out of the walkway. A Meyerland slab has no crawlspace for a new footing. On a Bellaire house that has one, we look underneath.',
+          },
+          {
+            type: 'p',
+            text: 'The wall is also a chase. These kitchens often hide a vent stack, a dishwasher supply, outlets, the dining-room switch, and an air-conditioning duct in the soffit over the cabinets. That has to be rerouted, and the new route is chosen while the wall is still there to measure. A duct that cannot move into the attic may stay as a soffit across the opening. That soffit belongs in the plan, not on demolition day.',
+          },
+        ],
+      },
+      {
+        heading: 'Which city permits the work',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Bellaire permits its own houses. The counter is not the City of Houston. Opening a bearing wall, moving a sink drain, or adding a circuit is work the City of Bellaire reviews. Meyerland is in Houston, so the same work is a Houston permit. We read the address before demolition. Starting without the permit is how a beam inspection gets skipped. Bellaire has zoning, and some Meyerland sections have rules for the roof and the front. An interior kitchen is usually outside that review. A dumpster still has to fit a short Bellaire driveway.',
+          },
+        ],
+      },
+      {
+        heading: 'The floor the wall was hiding',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Under the bottom plate you often find bare slab, cut tile, or sheet vinyl that was never meant to show. The two rooms can differ in material and in height. Clay movement and an old pour can leave a ridge where the wall stood, and that ridge becomes a trip once the wall is gone. A match works only when the product is still made and the heights already agree. Otherwise the clean choice is a new floor through both rooms, or a transition at a real line, such as a cabinet run. Leveling is part of the job when vinyl plank or tile would show the ridge. If the slab is damp from a leak or from bayou water, the new floor waits until the concrete is dry.',
+          },
+        ],
+      },
+      {
+        heading: 'An island, a path, and the light',
+        blocks: [
+          {
+            type: 'p',
+            text: 'An opening is not an island. In a small ranch the new span is also the path to the refrigerator, the back door, or the dining room. We mark the island on the floor, stools included, and we walk it. If it blocks the fridge or the dishwasher, it gets smaller or it does not get built. A work surface with power and no sink is the simpler island. A sink in the island is a new drain: a concrete cut on a Meyerland slab, and a look underneath on a Bellaire house with a crawlspace. Leaving the sink on a drain that already works is often the right plan. Taking the wall down borrows light from the next room and still leaves the counter dark. Joists sit close above these ceilings, so recessed lights follow the joists, not a catalog grid. A beam or a duct soffit changes where a pendant can hang. We place the lights after that route is known. Counters follow the cabinets, and the backsplash follows the counters.',
+          },
+        ],
+      },
+      {
+        heading: 'The order of work, and living in the house',
+        blocks: [
+          {
+            type: 'p',
+            text: 'We do not start demolition while the beam plan, the permit, and the cabinet choice are still open. The wall coming down is not the long part. The beam, the inspection before the structure is covered, the new duct and wire route, the cabinets, and the stone template are what keep the room unfinished. A house on piers in Bellaire and a slab ranch in Meyerland are not the same number of days. The kitchen is out of daily use from the day the sink or the cooktop is disconnected until water and a place to cook are back. Close the work off and cover the return air, or dust on a one-story house reaches the bedrooms. A microwave and the bathroom sink cover meals until the kitchen sink returns. You can stay. Leaving the wall up is still a finished kitchen if that stretch does not fit.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Set up a place to make coffee and heat food before the sink comes out.',
+              'Open the wall, set the beam, and stop for the inspection.',
+              'Reroute the plumbing, the wiring, and the duct, then patch the drywall and the ceiling.',
+              'Set the cabinets, template the counters, and finish the floor once the dusty work is past.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What Elite Restorations does',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Elite Restorations looks at the wall, the attic, and what is inside it before we say the kitchen can open. We price the beam, the reroutes, the floor at the old line, the cabinets, and the light as one kitchen, or we tell you the wall should stay. Call (713) 909-0034. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. We schedule from our office in west Houston. If the open wall shows an old leak or a damp slab, dry that before the new layout and keep it separate from the remodel. If insurance is part of the leak, Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides any claim. The beam, if you still want it, is the remodel.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+              { href: '/kitchen-remodeling-bellaire-tx', label: 'Kitchen remodeling in Bellaire' },
+              { href: '/kitchen-remodeling-meyerland-tx', label: 'Kitchen remodeling in Meyerland' },
+              { href: '/meyerland-tx', label: 'Meyerland houses' },
+              { href: '/carpentry', label: 'Carpentry for the beam and the trim' },
+              { href: '/painting-drywall-repair', label: 'Drywall and paint after the wall' },
+              { href: '/vinyl-flooring', label: 'Vinyl plank flooring' },
+              { href: '/tile-flooring', label: 'Tile flooring' },
+              { href: '/countertops', label: 'Countertops' },
+              { href: '/backsplash', label: 'Backsplash' },
+              { href: '/houston-kitchen-remodel-ideas', label: 'Kitchen remodel ideas for Houston houses' },
+              { href: '/remodeling-a-houston-ranch-house', label: 'Remodeling a Houston ranch house' },
+              {
+                href: '/quartz-vs-granite-countertops-houston',
+                label: 'Quartz or granite in a Houston kitchen',
+              },
+              { href: '/houston-flooring-for-humidity', label: 'Floors and Houston humidity' },
+              { href: '/kitchen-remodel-cost-houston', label: 'What changes a kitchen remodel cost' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

@@ -609,7 +609,12 @@ export const esPostsB: Article[] = [
     service: 'kitchen-remodeling',
     ctaTitle: '¿Tiene un rancho para recorrer?',
     ctaBody: `Llame al ${phone} para pedir un estimado. Medimos la cocina, el baño y el techo que usted tiene. Empresa familiar en Houston desde 1993.`,
-    related: ['houston-kitchen-remodel-ideas', 'houston-bathroom-remodel-guide', 'houston-flooring-for-humidity'],
+    related: [
+      'houston-kitchen-remodel-ideas',
+      'houston-bathroom-remodel-guide',
+      'houston-flooring-for-humidity',
+      'open-kitchen-remodel-bellaire-meyerland',
+    ],
     faqs: [
       {
         q: '¿Se puede abrir la cocina sin agregar un segundo piso?',
