@@ -616,7 +616,12 @@ export const houstonPostsB: Article[] = [
     ctaTitle: 'Have a ranch to walk through?',
     ctaBody:
       'Call (713) 909-0034 to schedule an estimate. We measure the kitchen, the bath, and the roof you actually have. We\'ve been family-owned in Houston since 1993.',
-    related: ['houston-kitchen-remodel-ideas', 'houston-bathroom-remodel-guide', 'houston-flooring-for-humidity'],
+    related: [
+      'houston-kitchen-remodel-ideas',
+      'houston-bathroom-remodel-guide',
+      'houston-flooring-for-humidity',
+      'open-kitchen-remodel-bellaire-meyerland',
+    ],
     faqs: [
       {
         q: 'Can you open the kitchen without adding a second story?',
