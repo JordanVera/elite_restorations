@@ -31,7 +31,6 @@ const claimSlugs = new Set([
   "roofing",
   "roofing-emergency-tarp-repair",
   "insurance-claims",
-  "fire-damage-restoration",
   "hail-damage-roof-repair",
 ]);
 
@@ -158,7 +157,6 @@ export default async function SpanishServicePage({
           slug === "water-damage-restoration" ||
           slug === "roofing" ||
           slug === "roofing-emergency-tarp-repair" ||
-          slug === "fire-damage-restoration" ||
           slug === "hail-damage-roof-repair"
         }
         sections={hub.sections}

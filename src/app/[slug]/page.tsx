@@ -183,9 +183,7 @@ const claimHelpSlugs = new Set([
   'water-damage-restoration',
   'roofing',
   'roofing-emergency-tarp-repair',
-  'emergency-board-up',
   'commercial-storm-restoration',
-  'fire-damage-restoration',
   'hail-damage-roof-repair',
 ]);
 
@@ -193,8 +191,6 @@ const propertyScopeSlugs = new Set([
   'water-damage-restoration',
   'roofing',
   'roofing-emergency-tarp-repair',
-  'emergency-board-up',
-  'fire-damage-restoration',
   'hail-damage-roof-repair',
 ]);
 
