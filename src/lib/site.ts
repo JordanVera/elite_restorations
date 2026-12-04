@@ -44,7 +44,7 @@ export const site = {
     'https://www.tiktok.com/@eliterestorationstx',
     'https://www.youtube.com/@eliterestorationstx',
     'https://www.pinterest.com/eliterestorationstx/',
-    'https://nextdoor.com/page/elite-restorations-houston-tx/',
+    'https://nextdoor.com/pages/elite-restorations-houston-tx/',
     'https://www.bbb.org/us/tx/houston/profile/general-contractor/elite-restorations-0915-58002706',
     googleReviews.href,
   ],
@@ -75,7 +75,7 @@ export const site = {
     },
     {
       label: 'Nextdoor',
-      href: 'https://nextdoor.com/page/elite-restorations-houston-tx/',
+      href: 'https://nextdoor.com/pages/elite-restorations-houston-tx/',
     },
     {
       label: 'BBB',
