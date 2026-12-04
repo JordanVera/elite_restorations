@@ -15,7 +15,6 @@ import {
   serviceGroupBlurbs,
   serviceGroups,
   servicePath,
-  services,
   servicesInGroup,
 } from '@/lib/services';
 import { homeownerEnList } from '@/lib/faqs/homeowner';
@@ -30,6 +29,12 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function ServicesPage() {
+  const displayNumber = new Map(
+    serviceGroups
+      .flatMap((name) => servicesInGroup(name))
+      .map((item, index) => [item.slug, index + 1]),
+  );
+
   return (
     <>
       <PageHero
@@ -72,7 +77,7 @@ export default function ServicesPage() {
 
               <ul className="border-t border-border">
                 {items.map((service) => {
-                  const number = services.indexOf(service) + 1;
+                  const number = displayNumber.get(service.slug) ?? 0;
                   return (
                     <li key={service.slug} className="border-b border-border">
                       <Link
