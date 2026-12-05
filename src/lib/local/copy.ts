@@ -11,6 +11,7 @@ import { roofingBrief, replacementBrief } from '@/lib/local/briefs/roofs';
 import { tarpBrief, sidingBrief } from '@/lib/local/briefs/exterior-more';
 import { patioBrief, waterBrief } from '@/lib/local/briefs/water-patio';
 import { insuranceBrief, paintBrief } from '@/lib/local/briefs/claims-paint';
+import { kitchenLocalCopy } from '@/lib/local/kitchen';
 import { kitchenTrade } from '@/lib/local/spec-kitchen';
 
 const trades: readonly TradeSpec[] = [
@@ -45,6 +46,7 @@ export function buildLocalCopy(
   if (trade.emergency && !service.emergency) {
     throw new Error(`${service.slug} copy is marked emergency but the service is not`);
   }
+  if (service.slug === 'kitchen-remodeling') return kitchenLocalCopy(area);
   return assemble(area, trade);
 }
 

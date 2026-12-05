@@ -7,6 +7,7 @@ import { spanishCityPath } from '@/lib/city-landing-locales';
 import { placeFacts } from '@/lib/local/place';
 import { mentionsArea } from '@/lib/local/prose';
 import { buildLocalCopy, costGuideForService } from '@/lib/local/copy';
+import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
 import { documentTitle, fitDescription, servicePageTitle, titleFits } from '@/lib/seo';
@@ -587,7 +588,7 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
     costGuide: costGuideForService[service.slug],
     photoShift: n % 11,
     layout: (n % 4) as 0 | 1 | 2 | 3,
-    facts: placeFacts(profile),
+    facts: service.slug === 'kitchen-remodeling' ? kitchenFacts(profile) : placeFacts(profile),
   };
   const override = metaOverrides[slug];
   return override
