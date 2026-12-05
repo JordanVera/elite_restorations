@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import { googleReviews } from "@/lib/google-listing";
 import { areaSlug } from "@/lib/local-paths";
 import { businessAreaServed } from "@/lib/place-labels";
 import { site } from "@/lib/site";
@@ -219,6 +220,11 @@ export function localBusinessSchema(extra?: Record<string, unknown>) {
       },
     ],
     sameAs: [...site.sameAs],
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: googleReviews.score,
+      reviewCount: googleReviews.count,
+    },
     ...extra,
   };
 }
