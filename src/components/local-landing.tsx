@@ -12,6 +12,7 @@ import { spanishCityPath } from '@/lib/city-landing-locales';
 import { editedPhotoSet, usesEditedCityPhotos, type EditedShot } from '@/lib/edited-photos';
 import { withSpanishImage } from '@/lib/es/image-text';
 import { esGroupNames, esServiceNames } from '@/lib/i18n';
+import { katyKitchenPhotos } from '@/lib/katy-kitchen-photos';
 import { neighborhoodSlugs } from '@/lib/locale-paths';
 import { imagesForService, type ServiceGalleryItem } from '@/lib/projects';
 import { cityHeroPools, pickFromPool } from '@/lib/topic-photos';
@@ -117,17 +118,24 @@ export function LocalLandingView({
       service.image,
     ) ??
     service.image;
-  const photos: ShownPhoto[] = edited
-    ? edited.gallery.map((item: EditedShot) => ({
-        key: item.image.src,
-        image: item.image,
-        href: item.href,
+  const katyKitchen =
+    landing.serviceSlug === 'kitchen-remodeling' && landing.areaSlug === 'katy';
+  const photos: ShownPhoto[] = katyKitchen
+    ? katyKitchenPhotos.map((item) => ({
+        key: item.en.src,
+        image: es ? item.es : item.en,
       }))
-    : landingPhotos(service.slug, hero?.src ?? '', landing.photoShift).map((item) => ({
-        key: item.image.src,
-        image: item.image,
-        href: `/projects/${item.project.slug}`,
-      }));
+    : edited
+      ? edited.gallery.map((item: EditedShot) => ({
+          key: item.image.src,
+          image: item.image,
+          href: item.href,
+        }))
+      : landingPhotos(service.slug, hero?.src ?? '', landing.photoShift).map((item) => ({
+          key: item.image.src,
+          image: item.image,
+          href: `/projects/${item.project.slug}`,
+        }));
   const estimateHref = es
     ? service.emergency
       ? '/es/emergency'
@@ -451,15 +459,27 @@ export function LocalLandingView({
                 {es ? 'El tipo de trabajo.' : 'The kind of work.'}
               </h2>
               <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-                {es
-                  ? `Fotos de trabajos terminados de ${serviceName.toLowerCase()} en el área de Houston.`
-                  : `Photos from our past ${service.name.toLowerCase()} projects around Houston.`}
+                {katyKitchen
+                  ? es
+                    ? 'Fotos de una remodelación de cocina en Katy, TX.'
+                    : 'Photos from a kitchen remodel in Katy, TX.'
+                  : es
+                    ? `Fotos de trabajos terminados de ${serviceName.toLowerCase()} en el área de Houston.`
+                    : `Photos from our past ${service.name.toLowerCase()} projects around Houston.`}
               </p>
               <p className="font-display mt-8 text-3xl leading-snug">{serviceName}</p>
             </Reveal>
             <ul className="mt-12 grid gap-8 sm:grid-cols-2">
               {photos.map((item) => {
-                const frame = (
+                const frame = katyKitchen ? (
+                  <ImageReveal>
+                    <Photo
+                      intrinsic
+                      image={item.image}
+                      sizes="(min-width: 640px) 46vw, 92vw"
+                    />
+                  </ImageReveal>
+                ) : (
                   <ImageReveal className="relative aspect-[4/3]">
                     <Photo
                       image={es ? withSpanishImage(item.image) : item.image}
