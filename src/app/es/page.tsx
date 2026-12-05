@@ -19,9 +19,9 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: "Restauración en Houston",
+  title: "Remodelación de cocinas y baños Houston",
   description:
-    "Restauración por agua y tormenta, remodelación y ayuda con su reclamo en Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+    "Remodelación de cocinas y baños en Houston. Restauración por daño de agua y tormenta. Empresa familiar en Houston desde 1993. Llame al (713) 909-0034.",
   path: "/es",
   locale: "es",
   languages: languageAlternates("/", "/es"),

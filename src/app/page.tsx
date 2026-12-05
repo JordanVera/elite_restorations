@@ -19,9 +19,9 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Restoration & Remodeling',
+  title: 'Kitchen & Bathroom Remodeling, Houston',
   description:
-    'A restoration company in Houston, Texas, for water, storm, and rebuild work. Family-owned since 1993. Call (713) 909-0034.',
+    'Kitchen and bathroom remodeling in Houston. Water damage and storm restoration. Family-owned, serving Houston since 1993. Call (713) 909-0034.',
   path: '/',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/', '/es'),
