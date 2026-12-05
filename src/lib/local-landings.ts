@@ -7,6 +7,7 @@ import { spanishCityPath } from '@/lib/city-landing-locales';
 import { placeFacts } from '@/lib/local/place';
 import { mentionsArea } from '@/lib/local/prose';
 import { buildLocalCopy, costGuideForService } from '@/lib/local/copy';
+import { cityPageExtra } from '@/lib/local/city-extras';
 import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
@@ -495,6 +496,21 @@ export type LocalLanding = {
   facts: readonly { label: string; value: string }[];
   /** Spanish pages pass their own bullets. English pages use the service list. */
   bullets?: readonly string[];
+  /** Search-based local questions. Visible, and included in the FAQPage schema. */
+  localFaqs: readonly { q: string; a: string }[];
+  /** Hubs: remodeling, flooring, roofing, hail, water damage, restoration. */
+  guideLinks: readonly { href: string; label: string }[];
+  /** This city's other service pages. */
+  cityServiceLinks: readonly { href: string; label: string }[];
+  /** A finished project in this city, when the repo has one. */
+  projectStory: {
+    heading: string;
+    paragraphs: readonly string[];
+    projectSlug: string;
+    projectHref: string;
+    images: readonly { src: string; alt: string; width: number; height: number }[];
+    links: readonly { href: string; label: string }[];
+  } | null;
 };
 
 function hashString(value: string) {
@@ -572,6 +588,7 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
       areaName: neighbor.name,
     };
   });
+  const extra = cityPageExtra(area.slug, service.slug, 'en');
   const built = {
     slug,
     path: `/${slug}`,
@@ -589,6 +606,10 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
     photoShift: n % 11,
     layout: (n % 4) as 0 | 1 | 2 | 3,
     facts: service.slug === 'kitchen-remodeling' ? kitchenFacts(profile) : placeFacts(profile),
+    localFaqs: extra.faqs,
+    guideLinks: extra.guideLinks,
+    cityServiceLinks: extra.cityServiceLinks,
+    projectStory: extra.story,
   };
   const override = metaOverrides[slug];
   return override
@@ -671,6 +692,12 @@ function assertLandings(pages: readonly LocalLanding[]) {
       ...page.paragraphs,
       ...page.notes.flatMap((note) => [note.title, note.body]),
       ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
+      ...page.localFaqs.flatMap((faq) => [faq.q, faq.a]),
+      ...(page.projectStory
+        ? [page.projectStory.heading, ...page.projectStory.paragraphs]
+        : []),
+      ...page.guideLinks.map((link) => link.label),
+      ...page.cityServiceLinks.map((link) => link.label),
       ...page.facts.flatMap((fact) => [fact.label, fact.value]),
     ].join('\n');
     for (const pattern of banned) {
