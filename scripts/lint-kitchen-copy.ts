@@ -1,6 +1,10 @@
 import { areaProfiles } from '@/lib/local/areas';
 import { allKitchenCopies } from '@/lib/local/kitchen';
 import { assertCopyAllowed } from '@/lib/copy-guards';
+import { esCityLandings } from '@/lib/es/city-landings';
+import { localLandings } from '@/lib/local-landings';
+import { parseLocalLandingSlug } from '@/lib/local-paths';
+import { getService } from '@/lib/services';
 import { wordCount } from '@/lib/words';
 
 const priority = new Set([
@@ -122,6 +126,72 @@ for (let i = 0; i < enNorm.length; i += 1) {
         focus[`${a} vs ${b}`] = score;
       }
     }
+  }
+}
+
+const storyCities = new Set(['katy', 'cypress']);
+const guideTargets = new Set([
+  '/kitchen-remodeling',
+  '/bathroom-remodeling',
+  '/wood-flooring',
+  '/tile-flooring',
+  '/vinyl-flooring',
+  '/laminate-flooring',
+  '/roofing',
+  '/hail-damage-roof-repair',
+  '/water-damage-restoration',
+  '/restoration',
+]);
+
+for (const page of [...localLandings, ...esCityLandings]) {
+  const es = page.path.startsWith('/es/');
+  if (page.localFaqs.length < 3 || page.localFaqs.length > 5) {
+    errors.push(`${page.path} local faqs ${page.localFaqs.length}`);
+  }
+  if (storyCities.has(page.areaSlug) !== Boolean(page.projectStory)) {
+    errors.push(`${page.path} story mismatch`);
+  }
+  const seen = new Set(page.faqs.map((faq) => faq.q));
+  for (const faq of page.localFaqs) {
+    if (seen.has(faq.q)) errors.push(`${page.path} duplicate faq ${faq.q}`);
+    seen.add(faq.q);
+  }
+  if (page.cityServiceLinks.length < 10) errors.push(`${page.path} city links ${page.cityServiceLinks.length}`);
+  for (const link of page.cityServiceLinks) {
+    const slug = link.href.replace(/^\/es\//, '').replace(/^\//, '');
+    const parsed = parseLocalLandingSlug(slug);
+    if (!parsed || parsed.areaSlug !== page.areaSlug) errors.push(`${page.path} bad city link ${link.href}`);
+    if (es && !link.href.startsWith('/es/')) errors.push(`${page.path} city link not Spanish ${link.href}`);
+    if (link.href === page.path) errors.push(`${page.path} links to itself`);
+  }
+  if (page.guideLinks.length !== guideTargets.size) {
+    errors.push(`${page.path} guide links ${page.guideLinks.length}`);
+  }
+  for (const link of page.guideLinks) {
+    const bare = link.href.replace(/^\/es/, '') || '/';
+    if (!guideTargets.has(bare) && !getService(bare.replace(/^\//, ''))) {
+      errors.push(`${page.path} bad guide ${link.href}`);
+    }
+    if (es && !link.href.startsWith('/es/')) errors.push(`${page.path} guide not Spanish ${link.href}`);
+  }
+  if (page.projectStory) {
+    if (!page.projectStory.heading.includes(page.areaName)) {
+      errors.push(`${page.path} story heading`);
+    }
+    if (page.projectStory.images.length !== 2) errors.push(`${page.path} story photos`);
+    for (const link of page.projectStory.links) {
+      if (es && !link.href.startsWith('/es/')) errors.push(`${page.path} story link ${link.href}`);
+    }
+  }
+  const extraBlob = [
+    ...page.localFaqs.flatMap((faq) => [faq.q, faq.a]),
+    page.projectStory?.heading ?? '',
+    ...(page.projectStory?.paragraphs ?? []),
+  ].join('\n');
+  try {
+    assertCopyAllowed(page.path, extraBlob);
+  } catch (error) {
+    errors.push(error instanceof Error ? error.message : String(error));
   }
 }
 

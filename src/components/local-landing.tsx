@@ -187,6 +187,8 @@ export function LocalLandingView({
   const splitAt = Math.max(3, Math.min(5, Math.ceil(landing.paragraphs.length / 2)));
   const leadParagraphs = layout === 2 ? landing.paragraphs.slice(0, splitAt) : landing.paragraphs;
   const restParagraphs = layout === 2 ? landing.paragraphs.slice(splitAt) : [];
+  const story = landing.projectStory;
+  const faqs = [...landing.faqs, ...landing.localFaqs];
 
   return (
     <>
@@ -507,7 +509,57 @@ export function LocalLandingView({
 
       {clusterId ? <InteriorCluster id={clusterId} /> : null}
 
-      {landing.faqs.length > 0 && (
+      {story && (
+        <section
+          aria-labelledby="recent-project-heading"
+          className="border-t border-border py-20 md:py-28"
+        >
+          <div className="gutter mx-auto max-w-[120rem]">
+            <Reveal>
+              <p className="eyebrow text-accent-ink">{es ? 'Proyecto reciente' : 'Recent project'}</p>
+              <h2 id="recent-project-heading" className="font-display t-lg mt-4 max-w-[18ch]">
+                {story.heading}
+              </h2>
+            </Reveal>
+            <div className="mt-6 max-w-3xl space-y-6">
+              {story.paragraphs.map((paragraph) => (
+                <p key={paragraph} className="text-lg leading-relaxed text-muted-foreground">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+            <ul className="mt-12 grid gap-8 sm:grid-cols-2">
+              {story.images.map((image) => (
+                <li key={image.src}>
+                  <Link href={story.projectHref} className="group block">
+                    <ImageReveal className="relative aspect-[4/3]">
+                      <Photo
+                        image={es ? withSpanishImage(image) : image}
+                        sizes="(min-width: 640px) 46vw, 92vw"
+                        className="transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.02]"
+                      />
+                    </ImageReveal>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+              {story.links.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {faqs.length > 0 && (
         <section
           aria-labelledby="local-faq-heading"
           className="border-t border-border py-20 md:py-28"
@@ -534,11 +586,22 @@ export function LocalLandingView({
               </h2>
             </Reveal>
             <div className="lg:col-span-8">
-              <Faq items={[...landing.faqs]} inLanguage={es ? 'es' : 'en'} />
+              <Faq items={faqs} inLanguage={es ? 'es' : 'en'} />
             </div>
           </div>
         </section>
       )}
+
+      <LinkRow
+        id="city-services-heading"
+        heading={es ? `También en ${area.name}` : `Also in ${area.name}`}
+        links={landing.cityServiceLinks}
+      />
+      <LinkRow
+        id="service-hubs-heading"
+        heading={es ? 'Páginas de servicio' : 'Service pages'}
+        links={landing.guideLinks}
+      />
 
       {related.length > 0 && (
         <section
@@ -632,6 +695,39 @@ export function LocalLandingView({
         }}
       />
     </>
+  );
+}
+
+function LinkRow({
+  id,
+  heading,
+  links,
+}: {
+  id: string;
+  heading: string;
+  links: readonly { href: string; label: string }[];
+}) {
+  if (links.length === 0) return null;
+  return (
+    <section aria-labelledby={id} className="border-t border-border py-16 md:py-20">
+      <div className="gutter mx-auto max-w-[120rem]">
+        <h2 id={id} className="eyebrow text-muted-foreground">
+          {heading}
+        </h2>
+        <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+          {links.map((item) => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+              >
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   );
 }
 

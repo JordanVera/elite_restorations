@@ -1,6 +1,7 @@
 import 'server-only';
 
 import { esAreaCopy, type EsKind } from '@/lib/es/city-area-copy';
+import { cityPageExtra } from '@/lib/local/city-extras';
 import { kitchenSpanish } from '@/lib/local/kitchen';
 import { isSpanishCityArea, spanishCityAreaSlugs } from '@/lib/city-landing-locales';
 import { assertCopyAllowed } from '@/lib/copy-guards';
@@ -776,6 +777,7 @@ function buildSpanishKitchen(trade: Trade, areaSlug: string): LocalLanding {
   const body = kitchenSpanish(profile);
   const n = hashString(`${trade.slug}:${areaSlug}`);
   const slug = localLandingSlug(trade.slug, areaSlug);
+  const extra = cityPageExtra(areaSlug, trade.slug, 'es');
   return {
     slug,
     path: `/es/${slug}`,
@@ -793,6 +795,10 @@ function buildSpanishKitchen(trade: Trade, areaSlug: string): LocalLanding {
     layout: (n % 4) as 0 | 1 | 2 | 3,
     bullets: trade.bullets,
     facts: body.facts,
+    localFaqs: extra.faqs,
+    guideLinks: extra.guideLinks,
+    cityServiceLinks: extra.cityServiceLinks,
+    projectStory: extra.story,
   };
 }
 
@@ -830,6 +836,7 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
   const n = hashString(`${trade.slug}:${areaSlug}`);
   const faqs = trade.faqs.map((faq) => ({ q: say(faq.q), a: say(faq.a) }));
   const slug = localLandingSlug(trade.slug, areaSlug);
+  const extra = cityPageExtra(areaSlug, trade.slug, 'es');
   return {
     slug,
     path: `/es/${slug}`,
@@ -850,6 +857,10 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
     photoShift: n % 11,
     layout: (n % 4) as 0 | 1 | 2 | 3,
     bullets: trade.bullets,
+    localFaqs: extra.faqs,
+    guideLinks: extra.guideLinks,
+    cityServiceLinks: extra.cityServiceLinks,
+    projectStory: extra.story,
     facts: [
       { label: 'Condado', value: `${name} queda ${profile.county}.` },
       { label: 'Casas', value: area.housesNote },
@@ -902,6 +913,12 @@ function assertSpanish(pages: readonly LocalLanding[]) {
       ...page.paragraphs,
       ...page.notes.flatMap((note) => [note.title, note.body]),
       ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
+      ...page.localFaqs.flatMap((faq) => [faq.q, faq.a]),
+      ...(page.projectStory
+        ? [page.projectStory.heading, ...page.projectStory.paragraphs]
+        : []),
+      ...page.guideLinks.map((link) => link.label),
+      ...page.cityServiceLinks.map((link) => link.label),
       ...(page.bullets ?? []),
     ].join('\n');
     if (!blob.includes('nuestra oficina en el oeste de Houston (77082)')) {
