@@ -1,6 +1,7 @@
 import 'server-only';
 
 import { esAreaCopy, type EsKind } from '@/lib/es/city-area-copy';
+import { kitchenSpanish } from '@/lib/local/kitchen';
 import { isSpanishCityArea, spanishCityAreaSlugs } from '@/lib/city-landing-locales';
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { esServiceNames } from '@/lib/i18n';
@@ -769,7 +770,34 @@ export const olderEsAreaSlugs = new Set([
   'magnolia',
 ]);
 
+function buildSpanishKitchen(trade: Trade, areaSlug: string): LocalLanding {
+  const profile = getAreaProfile(areaSlug);
+  if (!profile) throw new Error(`Missing Spanish kitchen profile ${areaSlug}`);
+  const body = kitchenSpanish(profile);
+  const n = hashString(`${trade.slug}:${areaSlug}`);
+  const slug = localLandingSlug(trade.slug, areaSlug);
+  return {
+    slug,
+    path: `/es/${slug}`,
+    serviceSlug: trade.slug,
+    areaSlug,
+    areaName: profile.name,
+    title: pageTitle(trade, profile.name, areaSlug),
+    description: pageDescription(trade, profile.name, areaSlug),
+    lede: body.lede,
+    paragraphs: body.paragraphs,
+    notes: body.notes,
+    faqs: body.faqs,
+    nearby: nearbyFor(trade, areaSlug),
+    photoShift: n % 11,
+    layout: (n % 4) as 0 | 1 | 2 | 3,
+    bullets: trade.bullets,
+    facts: body.facts,
+  };
+}
+
 function buildOne(trade: Trade, areaSlug: string): LocalLanding {
+  if (trade.slug === 'kitchen-remodeling') return buildSpanishKitchen(trade, areaSlug);
   const area = esAreaCopy[areaSlug];
   const profile = getAreaProfile(areaSlug);
   if (!area || !profile) throw new Error(`Missing Spanish area ${areaSlug}`);
