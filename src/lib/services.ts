@@ -990,7 +990,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'Roofing in Houston, TX: inspections, repairs, tear-off and replacement in asphalt, metal, tile or composite, and emergency tarping after storms.',
     intro: [
       'A Houston roof is one system: the shingles, the layer beneath, the metal joints and the vents. We inspect it and say whether a repair will hold or the roof needs to come off.',
-      'After a storm, the first job is often a tarp so the next round of weather stays outside. We photograph what we find for your records and any insurance claim. Your insurer decides coverage. The permanent roof is the step after the house is covered.',
+      'After a storm, the first job is often a tarp so the next round of weather stays outside. We photograph what we find for your records and any insurance claim. Your insurer decides coverage. The permanent roof is the step after the house is covered. Our [restoration company in Houston](/restoration-company-houston) schedules that storm work from our office in west Houston (77082).',
     ],
     includes: [
       'Roof assessment and photographs',
@@ -1532,7 +1532,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     emergency: true,
     intro: [
       'Water damage in Houston gets worse by the hour. Humidity slows drying, and standing water in a slab home swells anything it touches.',
-      'We find where the water went, remove it, dry the structure, clean and disinfect, and then rebuild. Recovery and the repairs stay with one team. We also handle fire and storm-related repairs.',
+      'We find where the water went, remove it, dry the structure, clean and disinfect, and then rebuild. Recovery and the repairs stay with one team. We also handle fire and storm-related repairs as a [restoration company in Houston](/restoration-company-houston).',
       'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston (77082), with insurance claims help when you want it. Call (713) 909-0034.',
     ],
     includes: [
@@ -1705,7 +1705,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     metaDescription:
       'Insurance claims help in Houston, TX: damage photos and documentation for water and storm losses. Your insurer decides coverage. Call (713) 909-0034.',
     intro: [
-      'When a roof or a pipe lets water in, a clear record helps the conversation with your insurer. We photograph the damage, note where the water went, and put that documentation with the repair plan.',
+      'When a roof or a pipe lets water in, a clear record helps the conversation with your insurer. We photograph the damage, note where the water went, and put that documentation with the repair plan. That record is part of the work a [restoration company in Houston](/restoration-company-houston) does after water or storm damage.',
       'Your insurer decides what your policy covers. If you want a room-by-room record of your own before anything is moved, the insurance photo log on this site is there when you want a room-by-room record.',
     ],
     includes: [

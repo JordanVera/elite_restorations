@@ -518,7 +518,7 @@ export const houstonPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Call your insurer if the loss was sudden and you want a claim. Tell them what failed: a supply line, a heater, a dishwasher, a toilet, a roof, or water that rose from outside. Those are different, and we won\'t pick a nicer name for the water. You can call us the same day to start drying. Waiting a weekend because you hope the adjuster comes first is how a wet baseboard becomes a wet wall.',
+            text: 'Call your insurer if the loss was sudden and you want a claim. Tell them what failed: a supply line, a heater, a dishwasher, a toilet, a roof, or water that rose from outside. Those are different, and we won\'t pick a nicer name for the water. You can call us the same day to start drying. A [restoration company in Houston](/restoration-company-houston) can begin that work the same day. Waiting a weekend because you hope the adjuster comes first is how a wet baseboard becomes a wet wall.',
           },
           {
             type: 'links',

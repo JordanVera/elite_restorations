@@ -17,6 +17,7 @@ import { HoustonFactors, ServiceGuide } from '@/components/service-depth-section
 import { InsuranceClaimHelp } from '@/components/insurance-claim-help';
 import { PropertyScopeNote } from '@/components/property-scope-note';
 import { WaterCauseSections } from '@/components/water-cause-sections';
+import { LinkedCopy } from '@/components/linked-copy';
 import { ProseSections } from '@/components/prose-sections';
 import { JsonLd } from '@/components/json-ld';
 import { ImageReveal, Reveal } from '@/components/motion';
@@ -350,7 +351,7 @@ export default async function ServicePage({
                         : 'measure text-lg leading-relaxed text-muted-foreground'
                     }
                   >
-                    {p}
+                    <LinkedCopy text={p} />
                   </p>
                 </Reveal>
               ))}

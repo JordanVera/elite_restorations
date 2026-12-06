@@ -214,7 +214,7 @@ const esHubInputs: readonly EsHub[] = [
     "Techos",
     "Techo",
     "Un techo en Houston es la teja, la membrana de abajo, el metal que sella el agua y la ventilación. Después de granizo o un huracán, a veces lo primero es una lona.",
-    "Revisamos el techo y le decimos si una reparación aguanta o si hay que cambiarlo. Para decirlo hay que subir. Desde la calle no se ve. Atendemos casas, apartamentos y techos comerciales bajos cuando se puede subir con seguridad. La temporada de huracanes es del 1 de junio al 30 de noviembre. Si el techo va a ser CertainTeed, hay una página sobre las líneas Landmark, el granizo y el tiempo de un cambio.",
+    "Revisamos el techo y le decimos si una reparación aguanta o si hay que cambiarlo. Para decirlo hay que subir. Desde la calle no se ve. Atendemos casas, apartamentos y techos comerciales bajos cuando se puede subir con seguridad. La temporada de huracanes es del 1 de junio al 30 de noviembre. Si el techo va a ser CertainTeed, hay una página sobre las líneas Landmark, el granizo y el tiempo de un cambio. Nuestra [empresa de restauración en Houston](/es/restoration-company-houston) agenda ese trabajo de tormenta desde nuestra oficina en el oeste de Houston (77082).",
     [
       { q: "¿Reparan o solo cambian el techo?", a: "Las dos. En la visita le decimos cuál. Un cambio incluye quitar lo viejo, revisar la madera de abajo, la membrana, el metal que sella el agua y la ventilación." },
       { q: "¿Ayudan con el reclamo?", a: "Con fotos y un estimado de la reparación. Su aseguradora decide. No somos ajustadores públicos." },
@@ -274,7 +274,7 @@ const esHubInputs: readonly EsHub[] = [
     "Restauración por daño de agua",
     "Agua",
     "El agua en Houston empeora por hora. La humedad no deja que una losa o un muro se sequen solos.",
-    "Buscamos por dónde se fue, sacamos el agua, secamos con ventiladores y deshumidificadores, y reparamos cuando el muro ya está seco. Casas, comercios y apartamentos. Lo que más vemos: tubos reventados por una helada, calentadores, lavavajillas e inodoros. Una fuga de un día no es lo mismo que una filtración de meses. Revise su póliza.",
+    "Buscamos por dónde se fue, sacamos el agua, secamos con ventiladores y deshumidificadores, y reparamos cuando el muro ya está seco. Casas, comercios y apartamentos. Lo que más vemos: tubos reventados por una helada, calentadores, lavavajillas e inodoros. Una fuga de un día no es lo mismo que una filtración de meses. Revise su póliza. Hacemos ese trabajo como [empresa de restauración en Houston](/es/restoration-company-houston).",
     [
       { q: "¿Qué hago primero?", a: "Si es seguro, cierre el agua y llame al " + phone + ". No camine en agua que esté junto a la electricidad." },
       { q: "¿Reconstruyen después de secar?", a: "Sí. Tablaroca, pisos y gabinetes, cuando la estructura está seca. Un muro mojado no se cierra." },
@@ -286,7 +286,7 @@ const esHubInputs: readonly EsHub[] = [
     "Ayuda con reclamos de seguro",
     "Seguro",
     "Ayudamos a documentar el daño de agua o de tormenta. La póliza la decide su aseguradora. No somos ajustadores públicos.",
-    "Tomamos fotos, anotamos la humedad, preparamos un estimado de la reparación y, si usted quiere, estamos cuando llegue el ajustador. Huracanes, granizo, viento, tornados e inundación no son la misma cobertura. El agua que sube de la calle suele ser otra póliza. No le cambiamos el nombre al daño para que suene a otra cosa. Hay guías, en inglés, sobre aseguradoras grandes de Texas. No trabajamos para ninguna de ellas.",
+    "Tomamos fotos, anotamos la humedad, preparamos un estimado de la reparación y, si usted quiere, estamos cuando llegue el ajustador. Huracanes, granizo, viento, tornados e inundación no son la misma cobertura. El agua que sube de la calle suele ser otra póliza. No le cambiamos el nombre al daño para que suene a otra cosa. Hay guías, en inglés, sobre aseguradoras grandes de Texas. No trabajamos para ninguna de ellas. Ese registro es parte del trabajo de una [empresa de restauración en Houston](/es/restoration-company-houston) después de un daño de agua o de tormenta.",
     [
       { q: "¿Presentan el reclamo por mí?", a: "Usted avisa a su aseguradora. Nosotros documentamos el edificio y reparamos lo que usted contrata." },
       { q: "¿Prometen que paguen?", a: "La aseguradora decide la aprobación y el monto. Nosotros no lo prometemos. Revise su póliza o pregúntele a ellos." },

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { IconArrowUpRight } from '@/components/icons';
 
 import { CtaBand } from '@/components/cta-band';
+import { LinkedCopy } from '@/components/linked-copy';
 import { Faq } from '@/components/faq';
 import { JsonLd } from '@/components/json-ld';
 import { PageHero } from '@/components/page-hero';
@@ -93,7 +94,7 @@ export function ArticleView({
                 <div className="mt-5 space-y-4 text-base leading-relaxed text-muted-foreground">
                   {section.blocks.map((block, index) =>
                     block.type === 'p' ? (
-                      <p key={index}>{block.text}</p>
+                      <p key={index}><LinkedCopy text={block.text} /></p>
                     ) : block.type === 'links' ? (
                       <ul key={index} className="space-y-3 pt-1">
                         {block.items.map((item) => (
