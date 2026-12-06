@@ -55,6 +55,7 @@ const esPostFiles: Record<string, string> = {
   'pearland-roof-repair-or-replacement': 'src/lib/es/posts-c.ts',
   'friendswood-storm-prep-hail-wind': 'src/lib/es/posts-c.ts',
   'open-kitchen-remodel-bellaire-meyerland': 'src/lib/es/posts-c.ts',
+  'copperfield-kitchen-cabinet-countertop-replacement': 'src/lib/es/posts-c.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;

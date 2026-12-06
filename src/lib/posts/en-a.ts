@@ -612,6 +612,7 @@ export const houstonPostsA: Article[] = [
       'remodeling-a-houston-ranch-house',
       'houston-bathroom-remodel-guide',
       'open-kitchen-remodel-bellaire-meyerland',
+      'copperfield-kitchen-cabinet-countertop-replacement',
     ],
     faqs: [
       {
