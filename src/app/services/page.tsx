@@ -20,7 +20,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     'Water damage restoration in Houston, then bathroom remodeling and flooring. Kitchen remodeling follows. Family-owned since 1993. Call (713) 909-0034.',
   path: '/services',
-  image: '/images/projects/restoration/air-movers-drying.jpg',
+  image: '/images/services/kitchen-remodeling.jpg',
   languages: languageAlternates('/services', '/es/services'),
 });
 

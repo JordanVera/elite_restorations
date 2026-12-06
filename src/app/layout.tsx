@@ -127,8 +127,8 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: '/images/projects/restoration/air-movers-drying.jpg',
-        alt: 'Air movers drying a water-damaged room in a Houston home',
+        url: '/images/projects/kitchens/coffered-ceiling-island.jpg',
+        alt: 'Houston kitchen remodel by Elite Restorations',
       },
     ],
   },
@@ -136,7 +136,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: defaultTitle,
     description: site.description,
-    images: ['/images/projects/restoration/air-movers-drying.jpg'],
+    images: ['/images/projects/kitchens/coffered-ceiling-island.jpg'],
   },
   verification: {
     google: 'adPxeKjsZSuzogI-35QH0lGetZO3S8hMRbJ5uFgyotg',

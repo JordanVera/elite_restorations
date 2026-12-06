@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
     'Houston guides from Elite Restorations on water damage, bathrooms, floors, and kitchen remodeling.',
   path: '/blog',
   languages: languageAlternates('/blog', '/es/blog'),
-  image: '/images/projects/restoration/air-movers-drying.jpg',
+  image: '/images/services/kitchen-remodeling.jpg',
 });
 
 export default function BlogPage() {

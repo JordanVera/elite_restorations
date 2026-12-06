@@ -16,7 +16,7 @@ export const metadata: Metadata = pageMetadata({
   path: '/es/blog',
   locale: 'es',
   languages: languageAlternates('/blog', '/es/blog'),
-  image: '/images/projects/restoration/air-movers-drying.jpg',
+  image: '/images/services/kitchen-remodeling.jpg',
 });
 
 export default function SpanishBlogPage() {

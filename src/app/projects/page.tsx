@@ -6,7 +6,7 @@ import {
   ProjectsBrowser,
   type BrowserPhoto,
 } from '@/components/projects-browser';
-import { compareProjectIndex, projectCategories, projects } from '@/lib/projects';
+import { projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
@@ -14,13 +14,12 @@ export const metadata: Metadata = pageMetadata({
   description:
     'Water damage, bathrooms, floors, and kitchens by Elite Restorations in Houston. Family-owned since 1993.',
   path: '/projects',
-  image: '/images/projects/restoration/air-movers-drying.jpg',
+  image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/projects', '/es/projects'),
 });
 
 export default function ProjectsPage() {
-  const ordered = [...projects].sort(compareProjectIndex);
-  const photos: BrowserPhoto[] = ordered.flatMap((p) =>
+  const photos: BrowserPhoto[] = projects.flatMap((p) =>
     p.gallery.map((image) => ({
       id: image.src,
       category: p.category,

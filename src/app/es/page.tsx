@@ -25,7 +25,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/es",
   locale: "es",
   languages: languageAlternates("/", "/es"),
-  image: "/images/projects/restoration/air-movers-drying.jpg",
+  image: "/images/projects/kitchens/coffered-ceiling-island.jpg",
 });
 
 export default function SpanishHomePage() {

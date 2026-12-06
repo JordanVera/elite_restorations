@@ -4,7 +4,7 @@ import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
 import { ProjectsBrowser, type BrowserPhoto } from '@/components/projects-browser';
 import { withSpanishImage } from '@/lib/es/image-text';
-import { compareProjectIndex, projectCategories, projects } from '@/lib/projects';
+import { projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 const categoryNames: Record<string, string> = {
@@ -23,13 +23,12 @@ export const metadata: Metadata = pageMetadata({
     'Daño de agua, baños, pisos y cocinas de Elite Restorations en Houston. Empresa familiar desde 1993.',
   path: '/es/projects',
   locale: 'es',
-  image: '/images/projects/restoration/air-movers-drying.jpg',
+  image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/projects', '/es/projects'),
 });
 
 export default function SpanishProjectsPage() {
-  const ordered = [...projects].sort(compareProjectIndex);
-  const photos: BrowserPhoto[] = ordered.flatMap((project) =>
+  const photos: BrowserPhoto[] = projects.flatMap((project) =>
     project.gallery.map((image) => ({
       id: image.src,
       category: categoryNames[project.category] ?? project.category,

@@ -26,7 +26,7 @@ export const metadata: Metadata = pageMetadata({
     'Restauración por daño de agua en Houston, luego baños y pisos. La cocina sigue. Empresa familiar desde 1993. Llame al (713) 909-0034.',
   path: '/es/services',
   locale: 'es',
-  image: '/images/projects/restoration/air-movers-drying.jpg',
+  image: '/images/services/kitchen-remodeling.jpg',
   languages: languageAlternates('/services', '/es/services'),
 });
 

@@ -185,7 +185,7 @@ export function localBusinessSchema(extra?: Record<string, unknown>) {
     telephone: site.phone.e164,
     email: site.email,
     foundingDate: String(site.founded),
-    image: absoluteUrl("/images/projects/restoration/air-movers-drying.jpg"),
+    image: absoluteUrl("/images/services/kitchen-remodeling.jpg"),
     logo: {
       "@type": "ImageObject",
       url: absoluteUrl("/images/logo/logo-main.png"),
