@@ -7,10 +7,10 @@ import { IconArrowUpRight } from '@/components/icons';
 import { LanguageSwitch } from '@/components/language-switch';
 import { brandServiceLinks } from '@/lib/brand-nav';
 import { googleReviews } from '@/lib/google-listing';
-import { esGroupNames, esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
+import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { waterCauseLinks } from '@/lib/water-cause-links';
 import { nav, site } from '@/lib/site';
-import { serviceGroups, servicesInGroup } from '@/lib/service-nav';
+import { orderedServiceNav } from '@/lib/service-nav';
 import { SiteLogo } from './site-logo';
 
 const linkClass = 'transition-colors hover:text-accent-ink';
@@ -95,35 +95,31 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 grid grid-cols-2 gap-x-8 gap-y-10 border-t border-border pt-10 sm:grid-cols-3 lg:grid-cols-5">
-          {serviceGroups.map((group) => (
-            <nav key={group} aria-label={es ? (esGroupNames[group] ?? group) : group}>
-              <h2 className="eyebrow text-muted-foreground">{es ? (esGroupNames[group] ?? group) : group}</h2>
-              <ul className="mt-4 space-y-2.5 text-sm">
-                {servicesInGroup(group).map((service) => (
-                  <li key={service.slug}>
-                    <Link
-                      href={es ? serviceHref(service.slug, 'es') : `/${service.slug}`}
-                      className={linkClass}
-                    >
-                      {es && service.slug in esServiceNames
-                        ? esServiceNames[service.slug as keyof typeof esServiceNames]
-                        : (footerName[service.slug] ?? service.name)}
-                    </Link>
-                  </li>
-                ))}
-                {brandServiceLinks
-                  .filter((item) => item.group === group)
-                  .map((item) => (
-                    <li key={item.href}>
-                      <Link href={es ? item.esHref : item.href} className={linkClass}>
-                        {es ? item.esLabel : item.label}
-                      </Link>
-                    </li>
-                  ))}
-              </ul>
-            </nav>
-          ))}
+        <div className="mt-12 grid grid-cols-1 gap-x-8 gap-y-10 border-t border-border pt-10 lg:grid-cols-5">
+          <nav className="lg:col-span-4" aria-label={es ? 'Servicios' : 'Services'}>
+            <h2 className="eyebrow text-muted-foreground">{es ? 'Servicios' : 'Services'}</h2>
+            <ul className="mt-4 columns-2 gap-x-8 text-sm sm:columns-3 lg:columns-4">
+              {orderedServiceNav().map((service) => (
+                <li key={service.slug} className="mb-2.5 break-inside-avoid">
+                  <Link
+                    href={es ? serviceHref(service.slug, 'es') : `/${service.slug}`}
+                    className={linkClass}
+                  >
+                    {es && service.slug in esServiceNames
+                      ? esServiceNames[service.slug as keyof typeof esServiceNames]
+                      : (footerName[service.slug] ?? service.name)}
+                  </Link>
+                </li>
+              ))}
+              {brandServiceLinks.map((item) => (
+                <li key={item.href} className="mb-2.5 break-inside-avoid">
+                  <Link href={es ? item.esHref : item.href} className={linkClass}>
+                    {es ? item.esLabel : item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <nav aria-label={es ? 'Empresa' : 'Company'}>
             <h2 className="eyebrow text-muted-foreground">{es ? 'Empresa' : 'Company'}</h2>
             <ul className="mt-4 space-y-2.5 text-sm">

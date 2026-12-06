@@ -31,9 +31,9 @@ export function HomeFinalCta() {
           id="cta-heading"
           className="mt-8 font-display text-[clamp(3rem,9.5vw,9.5rem)] leading-[0.9] tracking-[-0.035em]"
           lines={[
-            "Tell us what happened,",
+            "Water in the house,",
             <span key="b">
-              or what you are <em className="text-[#f2665d]">imagining.</em>
+              or a room to <em className="text-[#f2665d]">plan.</em>
             </span>,
           ]}
         />

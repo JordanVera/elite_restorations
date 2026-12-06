@@ -11,13 +11,9 @@ import { SiteLogo } from '@/components/site-logo';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { Button } from '@/components/ui/button';
 import { brandServiceLinks } from '@/lib/brand-nav';
-import { esGroupNames, esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
+import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { isLocalLandingPath } from '@/lib/local-paths';
-import {
-  isServicePagePath,
-  serviceGroups,
-  servicesInGroup,
-} from '@/lib/service-nav';
+import { isServicePagePath, orderedServiceNav } from '@/lib/service-nav';
 import { ctaHref, emergencyHref, nav, site } from '@/lib/site';
 import { cn } from '@/lib/utils';
 
@@ -197,61 +193,50 @@ export function MobileNav({
                     {item.href === '/services' && servicesOpen && (
                       <div
                         id="mobile-services"
-                        className="grid gap-6 pb-6 pl-[3.25rem] sm:grid-cols-2"
+                        className="pb-6 pl-[3.25rem]"
                       >
-                        {serviceGroups.map((group) => (
-                          <div key={group}>
-                            <p className="eyebrow text-accent-ink">
-                              {es ? (esGroupNames[group] ?? group) : group}
-                            </p>
-                            <ul className="mt-2">
-                              {servicesInGroup(group).map((service) => {
-                                const serviceLink = serviceHref(service.slug, es ? 'es' : 'en');
-                                const current = pathname === serviceLink;
-                                const serviceLabel =
-                                  es && service.slug in esServiceNames
-                                    ? esServiceNames[service.slug as keyof typeof esServiceNames]
-                                    : service.name;
-                                return (
-                                  <li key={service.slug}>
-                                    <Link
-                                      href={serviceLink}
-                                      aria-current={
-                                        current ? 'page' : undefined
-                                      }
-                                      className={cn(
-                                        'block py-1.5 text-sm transition-colors hover:text-accent-ink',
-                                        current && 'text-accent-ink',
-                                      )}
-                                    >
-                                      {serviceLabel}
-                                    </Link>
-                                  </li>
-                                );
-                              })}
-                              {brandServiceLinks
-                                .filter((brand) => brand.group === group)
-                                .map((brand) => {
-                                  const brandHref = es ? brand.esHref : brand.href;
-                                  const current = pathname === brandHref;
-                                  return (
-                                    <li key={brand.href}>
-                                      <Link
-                                        href={brandHref}
-                                        aria-current={current ? 'page' : undefined}
-                                        className={cn(
-                                          'block py-1.5 text-sm transition-colors hover:text-accent-ink',
-                                          current && 'text-accent-ink',
-                                        )}
-                                      >
-                                        {es ? brand.esLabel : brand.label}
-                                      </Link>
-                                    </li>
-                                  );
-                                })}
-                            </ul>
-                          </div>
-                        ))}
+                        <ul className="columns-1 gap-x-8 sm:columns-2">
+                          {orderedServiceNav().map((service) => {
+                            const serviceLink = serviceHref(service.slug, es ? 'es' : 'en');
+                            const current = pathname === serviceLink;
+                            const serviceLabel =
+                              es && service.slug in esServiceNames
+                                ? esServiceNames[service.slug as keyof typeof esServiceNames]
+                                : service.name;
+                            return (
+                              <li key={service.slug} className="break-inside-avoid">
+                                <Link
+                                  href={serviceLink}
+                                  aria-current={current ? 'page' : undefined}
+                                  className={cn(
+                                    'block py-1.5 text-sm transition-colors hover:text-accent-ink',
+                                    current && 'text-accent-ink',
+                                  )}
+                                >
+                                  {serviceLabel}
+                                </Link>
+                              </li>
+                            );
+                          })}
+                          {brandServiceLinks.map((brand) => {
+                            const brandHref = es ? brand.esHref : brand.href;
+                            const current = pathname === brandHref;
+                            return (
+                              <li key={brand.href} className="break-inside-avoid">
+                                <Link
+                                  href={brandHref}
+                                  aria-current={current ? 'page' : undefined}
+                                  className={cn(
+                                    'block py-1.5 text-sm transition-colors hover:text-accent-ink',
+                                    current && 'text-accent-ink',
+                                  )}
+                                >
+                                  {es ? brand.esLabel : brand.label}
+                                </Link>
+                              </li>
+                            );
+                          })}
+                        </ul>
                       </div>
                     )}
                     {'children' in item && item.children ? (

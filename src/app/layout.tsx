@@ -108,7 +108,7 @@ function preloadableLatinFonts() {
   return list;
 }
 
-const defaultTitle = documentTitle('Houston Restoration & Remodeling');
+const defaultTitle = documentTitle('Houston Water Damage Restoration');
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -127,8 +127,8 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: '/images/projects/kitchens/coffered-ceiling-island.jpg',
-        alt: 'Houston kitchen remodel by Elite Restorations',
+        url: '/images/projects/restoration/air-movers-drying.jpg',
+        alt: 'Air movers drying a water-damaged room in a Houston home',
       },
     ],
   },
@@ -136,7 +136,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: defaultTitle,
     description: site.description,
-    images: ['/images/projects/kitchens/coffered-ceiling-island.jpg'],
+    images: ['/images/projects/restoration/air-movers-drying.jpg'],
   },
   verification: {
     google: 'adPxeKjsZSuzogI-35QH0lGetZO3S8hMRbJ5uFgyotg',

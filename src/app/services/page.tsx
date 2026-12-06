@@ -11,37 +11,29 @@ import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections
 import { areaPages } from '@/lib/area-pages';
 import { neighborhoods } from '@/lib/neighborhoods';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
-import {
-  serviceGroupBlurbs,
-  serviceGroups,
-  servicePath,
-  servicesInGroup,
-} from '@/lib/services';
+import { servicePath, servicesInDisplayOrder } from '@/lib/services';
 import { homeownerEnList } from '@/lib/faqs/homeowner';
 import { discoverServicesEn, homeRestorationEn } from '@/lib/seo-sections';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Remodeling & Restoration',
+  title: 'Water Damage and Home Services',
   description:
-    'Home restoration in Houston, plus remodeling: water and storm damage, kitchens, baths, roofs, and floors. Call (713) 909-0034.',
+    'Water damage restoration in Houston, then bathroom remodeling and flooring. Kitchen remodeling follows. Family-owned since 1993. Call (713) 909-0034.',
   path: '/services',
-  image: '/images/services/kitchen-remodeling.jpg',
+  image: '/images/projects/restoration/air-movers-drying.jpg',
   languages: languageAlternates('/services', '/es/services'),
 });
 
 export default function ServicesPage() {
-  const displayNumber = new Map(
-    serviceGroups
-      .flatMap((name) => servicesInGroup(name))
-      .map((item, index) => [item.slug, index + 1]),
-  );
+  const ordered = servicesInDisplayOrder();
+  const displayNumber = new Map(ordered.map((item, index) => [item.slug, index + 1]));
 
   return (
     <>
       <PageHero
         eyebrow="Services"
-        title={['Services in Houston.']}
-        lede="Kitchens, bathrooms, roofs, water and storm restoration, and help writing down an insurance claim. Family-owned since 1993."
+        title={['Water damage restoration', 'and the other trades.']}
+        lede="Water damage restoration comes first. Bathroom remodeling and flooring are next. Kitchen remodeling follows, with roofs, painting, storm work, and the rest. Family-owned since 1993."
         crumbs={[{ name: 'Services', path: '/services' }]}
       >
         <Link
@@ -53,31 +45,24 @@ export default function ServicesPage() {
         </Link>
       </PageHero>
 
-      {serviceGroups.map((group) => {
-        const items = servicesInGroup(group);
-        return (
-          <section
-            key={group}
-            aria-labelledby={`group-${group}`}
-            className="border-b border-border py-20 md:py-28"
-          >
-            <div className="gutter mx-auto grid max-w-[120rem] gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] lg:gap-20">
-              <div className="lg:sticky lg:top-32 lg:self-start">
-                <Reveal>
-                  {/* <p className="eyebrow text-accent-ink">
-                    {String(items.length).padStart(2, '0')} services
-                  </p> */}
-                  <h2 id={`group-${group}`} className="font-display t-lg mt-4">
-                    {group}
-                  </h2>
-                  <p className="mt-5 max-w-[32ch] leading-relaxed text-muted-foreground">
-                    {serviceGroupBlurbs[group]}
-                  </p>
-                </Reveal>
-              </div>
+      <section
+        aria-labelledby="service-order-heading"
+        className="border-b border-border py-20 md:py-28"
+      >
+        <div className="gutter mx-auto grid max-w-[120rem] gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] lg:gap-20">
+          <div className="lg:sticky lg:top-32 lg:self-start">
+            <Reveal>
+              <h2 id="service-order-heading" className="font-display t-lg mt-4">
+                Water damage first.
+              </h2>
+              <p className="mt-5 max-w-[32ch] leading-relaxed text-muted-foreground">
+                Bathroom remodeling and flooring follow. Kitchen remodeling is after those. Every other trade stays on this list.
+              </p>
+            </Reveal>
+          </div>
 
-              <ul className="border-t border-border">
-                {items.map((service) => {
+          <ul className="border-t border-border">
+            {ordered.map((service) => {
                   const number = displayNumber.get(service.slug) ?? 0;
                   return (
                     <li key={service.slug} className="border-b border-border">
@@ -87,6 +72,7 @@ export default function ServicesPage() {
                       >
                         <span className="eyebrow text-muted-foreground">
                           {String(number).padStart(2, '0')}
+                          <span className="mt-2 block normal-case tracking-normal">{service.group}</span>
                         </span>
                         <span>
                           <span className="flex items-start gap-3">
@@ -129,8 +115,6 @@ export default function ServicesPage() {
               </ul>
             </div>
           </section>
-        );
-      })}
 
       <HomeRestorationSection
         id="home-restoration-heading"

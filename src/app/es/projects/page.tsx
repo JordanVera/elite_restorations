@@ -4,7 +4,7 @@ import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
 import { ProjectsBrowser, type BrowserPhoto } from '@/components/projects-browser';
 import { withSpanishImage } from '@/lib/es/image-text';
-import { projectCategories, projects } from '@/lib/projects';
+import { compareProjectIndex, projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 const categoryNames: Record<string, string> = {
@@ -20,15 +20,16 @@ const categoryNames: Record<string, string> = {
 export const metadata: Metadata = pageMetadata({
   title: 'Fotos de proyectos en Houston',
   description:
-    'Cocinas, baños, pisos, techos y restauración por tormenta de Elite Restorations en Houston. Fotos de trabajos en el área.',
+    'Daño de agua, baños, pisos y cocinas de Elite Restorations en Houston. Empresa familiar desde 1993.',
   path: '/es/projects',
   locale: 'es',
-  image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
+  image: '/images/projects/restoration/air-movers-drying.jpg',
   languages: languageAlternates('/projects', '/es/projects'),
 });
 
 export default function SpanishProjectsPage() {
-  const photos: BrowserPhoto[] = projects.flatMap((project) =>
+  const ordered = [...projects].sort(compareProjectIndex);
+  const photos: BrowserPhoto[] = ordered.flatMap((project) =>
     project.gallery.map((image) => ({
       id: image.src,
       category: categoryNames[project.category] ?? project.category,
@@ -40,8 +41,8 @@ export default function SpanishProjectsPage() {
     <>
       <PageHero
         eyebrow="Proyectos"
-        title={['Trabajo elegido,', 'por el cuarto.']}
-        lede="Fotos de cocinas, baños, pisos, detalles, exteriores y restauración por tormenta en el área de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Salimos de nuestra oficina en el oeste de Houston (77082)."
+        title={['Trabajo elegido,', 'primero el agua.']}
+        lede="Fotos de restauración por daño de agua, baños, pisos y cocinas, y después los demás oficios, en el área de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Salimos de nuestra oficina en el oeste de Houston (77082)."
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Proyectos', path: '/es/projects' }]}
       />

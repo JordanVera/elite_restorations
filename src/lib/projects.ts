@@ -53,14 +53,33 @@ export type ProjectVideo = {
 };
 
 export const projectCategories: ProjectCategory[] = [
-  'Kitchens',
+  'Recovery',
   'Bathrooms',
   'Floors',
+  'Kitchens',
   'Details',
   'Roof & exterior',
-  'Recovery',
   'Commercial',
 ];
+
+const projectCategoryRank = new Map(projectCategories.map((category, index) => [category, index]));
+
+/** Index pages: water damage (Recovery), then bathrooms, floors, kitchens, then the rest. */
+export function compareProjectCategory(a: ProjectCategory, b: ProjectCategory) {
+  return (projectCategoryRank.get(a) ?? 99) - (projectCategoryRank.get(b) ?? 99);
+}
+
+/** Same category order, with a water-damage job ahead of other recovery work. */
+export function compareProjectIndex(
+  a: { category: ProjectCategory; services: readonly string[] },
+  b: { category: ProjectCategory; services: readonly string[] },
+) {
+  const category = compareProjectCategory(a.category, b.category);
+  if (category !== 0) return category;
+  const waterLead = (services: readonly string[]) =>
+    services[0] === 'water-damage-restoration' ? 0 : 1;
+  return waterLead(a.services) - waterLead(b.services);
+}
 
 const altOverrides: Record<string, string> = {
   'kitchens/coffered-ceiling-island.jpg':

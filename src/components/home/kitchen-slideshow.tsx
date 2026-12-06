@@ -8,9 +8,9 @@ import { Pause, Play } from 'lucide-react';
 
 const slides = [
   {
-    src: 'kitchens/vaulted-waterfall-island.jpg',
-    position: '60% 50%',
-    alt: 'Kitchen remodel in Houston with a vaulted ceiling and a waterfall island',
+    src: 'restoration/air-movers-drying.jpg',
+    position: '62% 68%',
+    alt: 'Air movers drying a water-damaged room in a Houston home',
   },
   {
     src: 'kitchens/crystal-pendants-marble-island.jpg',

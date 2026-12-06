@@ -39,14 +39,15 @@ export type CityPageExtra = {
 };
 
 const cityServiceOrder = [
-  'kitchen-remodeling',
+  'water-damage-restoration',
   'bathroom-remodeling',
-  'backsplash',
-  'countertops',
   'wood-flooring',
   'tile-flooring',
   'vinyl-flooring',
   'laminate-flooring',
+  'kitchen-remodeling',
+  'backsplash',
+  'countertops',
   'carpentry',
   'tile-fireplaces',
   'painting-drywall-repair',
@@ -55,20 +56,19 @@ const cityServiceOrder = [
   'roofing',
   'roof-replacement',
   'roofing-emergency-tarp-repair',
-  'water-damage-restoration',
   'insurance-claims',
 ] as const;
 
 const guideOrder = [
-  'kitchen-remodeling',
+  'water-damage-restoration',
   'bathroom-remodeling',
   'wood-flooring',
   'tile-flooring',
   'vinyl-flooring',
   'laminate-flooring',
+  'kitchen-remodeling',
   'roofing',
   'hail-damage-roof-repair',
-  'water-damage-restoration',
 ] as const;
 
 const storyCities = new Set(['katy', 'cypress']);
@@ -1052,9 +1052,9 @@ function cityServiceLinks(area: AreaProfile, service: string, locale: 'en' | 'es
 }
 
 const closerEn =
-  'Elite Restorations is family-owned and has been serving Houston since 1993. Kitchen remodeling and bathroom remodeling are scheduled from the same office in west Houston (77082).';
+  'Elite Restorations is family-owned and has been serving Houston since 1993. Bathroom remodeling and kitchen remodeling are scheduled from the same office in west Houston (77082).';
 const closerEs =
-  'Elite Restorations es una empresa familiar y atiende Houston desde 1993. La remodelación de cocinas y de baños se agenda en la misma oficina, nuestra oficina en el oeste de Houston (77082).';
+  'Elite Restorations es una empresa familiar y atiende Houston desde 1993. La remodelación de baños y de cocinas se agenda en la misma oficina, nuestra oficina en el oeste de Houston (77082).';
 
 function photos(projectSlug: string, srcs: readonly string[]) {
   const project = getProject(projectSlug);

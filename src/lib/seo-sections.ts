@@ -4,17 +4,23 @@ export type TextLink = { href: string; label: string };
 
 export const homeRestorationEn = {
   eyebrow: 'Recovery',
-  title: 'Home restoration in Houston',
+  title: 'Water damage restoration in Houston',
   paragraphs: [
     'Home restoration is the work that follows water, a storm, or a roof that let rain in. The aim is a dry house you can use again. A remodel can wait until the structure is dry.',
     'Elite Restorations is a family-owned restoration company in Houston, Texas. We have been serving Houston since 1993. Restoration companies in Houston do not all do the same job. We dry water damage, cover an open roof, board up a broken opening, and repair what the water ruined. Our office is in west Houston (77082). Call (713) 909-0034.',
     'A house in Crosby had water damage found in January 2025. The kitchen floor came out down to a stained subfloor, and dehumidifiers and air movers dried the kitchen and bathroom. Drying and repairs ran from February to March 2025, and the kitchen and bath were rebuilt by April 2025.',
   ],
   links: [
+    { href: '/water-damage-restoration', label: 'Water damage restoration' },
+    { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+    { href: '/wood-flooring', label: 'Wood flooring' },
+    { href: '/tile-flooring', label: 'Tile flooring' },
+    { href: '/vinyl-flooring', label: 'Vinyl flooring' },
+    { href: '/laminate-flooring', label: 'Laminate flooring' },
+    { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
     { href: '/restoration-company-houston', label: 'Houston restoration company' },
     { href: '/restoration', label: 'Houston restoration services' },
     { href: '/houston-storm-damage', label: 'Houston storm damage' },
-    { href: '/water-damage-restoration', label: 'Water damage restoration' },
     { href: '/water-damage-restoration-houston-tx', label: 'Water damage in Houston' },
     { href: '/water-damage-restoration-katy-tx', label: 'Water damage in Katy' },
     { href: '/roofing-houston-tx', label: 'Roofing in Houston' },
@@ -43,16 +49,22 @@ export const homeRestorationEn = {
 
 export const homeRestorationEs = {
   eyebrow: 'Restauración',
-  title: 'Restauración de casas en Houston',
+  title: 'Restauración por daño de agua en Houston',
   paragraphs: [
     'La restauración de una casa es el trabajo que sigue al agua, a una tormenta o a un techo que dejó pasar la lluvia. La meta es una casa seca que se pueda usar otra vez. Remodelar puede esperar a que la estructura esté seca.',
     'Elite Restorations es una empresa familiar en Houston desde 1993. Secamos el daño de agua, cubrimos un techo abierto, ponemos tablas en una ventana o una puerta rota, y reparamos lo que el agua dañó. Trabajamos desde nuestra oficina en el oeste de Houston (77082). Llame al (713) 909-0034.',
     'En una casa de Crosby se encontró daño de agua en enero de 2025. El piso de la cocina salió hasta un contrapiso manchado, y deshumidificadores y ventiladores de secado secaron la cocina y el baño. El secado y la reparación fueron de febrero a marzo de 2025, y la cocina y el baño quedaron listos en abril de 2025.',
   ],
   links: [
+    { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+    { href: '/es/bathroom-remodeling', label: 'Remodelación de baños' },
+    { href: '/es/wood-flooring', label: 'Pisos de madera' },
+    { href: '/es/tile-flooring', label: 'Pisos de loseta' },
+    { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+    { href: '/es/laminate-flooring', label: 'Pisos laminados' },
+    { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
     { href: '/es/restoration-company-houston', label: 'Restauración de casas en Houston' },
     { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
-    { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
     { href: '/es/burst-frozen-pipe-water-damage-houston', label: 'Tubos congelados y reventados' },
     { href: '/es/water-heater-leak-damage-houston', label: 'Fugas de calentador' },
     { href: '/es/dishwasher-leak-water-damage-houston', label: 'Fugas de lavavajillas' },

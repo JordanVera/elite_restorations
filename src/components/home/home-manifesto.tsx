@@ -26,7 +26,7 @@ const principles = [
   {
     n: 'iii.',
     title: 'Remodel with intent.',
-    body: 'A kitchen, a bath, a floor. Every material, every joint, and every piece of trim is a choice. We help you make those choices, then we build them cleanly.',
+    body: 'A bath, a floor, a kitchen. Every material, every joint, and every piece of trim is a choice. We help you make those choices, then we build them cleanly.',
     offset: 'lg:mt-10',
   },
 ];
@@ -79,7 +79,7 @@ export function HomeManifesto() {
               className="relative z-30 t-lg font-normal text-[clamp(2rem,4.9vw,4.9rem)]! leading-[1.04]!"
               segments={[
                 {
-                  text: 'Some jobs in Houston start with storm damage or a leaking roof. Others start with a kitchen that no longer works. Either way, the same family comes to the house. We',
+                  text: 'Water damage restoration is the work we put first. A bath or a floor can be the planned job. A kitchen comes after those. The same family comes to the house. We',
                 },
                 { text: 'restore', emphasis: true },
                 { text: 'what should stay,' },

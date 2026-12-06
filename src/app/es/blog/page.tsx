@@ -6,32 +6,41 @@ import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
 import { esLegacyArticles } from '@/lib/es/legacy-articles';
 import { esPosts } from '@/lib/es/posts';
+import { contentLeadBucket } from '@/lib/service-nav';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Guías de remodelación en Houston',
+  title: 'Guías de restauración en Houston',
   description:
-    'Guías en español de Elite Restorations sobre granizo, agua, inundación, cocinas, baños, pisos y techos en Houston.',
+    'Guías en español de Elite Restorations sobre daño de agua, baños, pisos y cocinas en Houston.',
   path: '/es/blog',
   locale: 'es',
   languages: languageAlternates('/blog', '/es/blog'),
-  image: '/images/services/kitchen-remodeling.jpg',
+  image: '/images/projects/restoration/air-movers-drying.jpg',
 });
 
 export default function SpanishBlogPage() {
+  const ordered = [...esPosts, ...esLegacyArticles]
+    .map((article, index) => ({ article, index }))
+    .sort(
+      (a, b) =>
+        contentLeadBucket(a.article) - contentLeadBucket(b.article) || a.index - b.index,
+    )
+    .map(({ article }) => article);
+
   return (
     <>
       <PageHero
         eyebrow="Blog"
         title={['Notas desde', 'la obra.']}
-        lede="Guías claras sobre restauración y remodelación en Houston: agua, tormenta, cocinas, baños, pisos y techos."
+        lede="Guías claras sobre restauración y remodelación en Houston: daño de agua, baños, pisos y cocinas."
         crumbs={[{ name: 'Blog', path: '/es/blog' }]}
         homeCrumb={{ name: 'Inicio', path: '/es' }}
       />
       <section aria-label="Guías" className="pb-20 md:pb-28">
         <div className="gutter mx-auto max-w-[120rem]">
           <ul className="divide-y divide-border border-y border-border">
-            {[...esPosts, ...esLegacyArticles].map((article, index) => (
+            {ordered.map((article, index) => (
               <li key={article.slug}>
                 <Link
                   href={article.path}

@@ -12,30 +12,32 @@ export function HomeHero() {
       <div className="kitchen-copy gutter">
         <p className="kitchen-eyebrow">
           <span />
-          Remodeling & restoration · Greater Houston
+          Water damage restoration · Greater Houston
         </p>
         <h1 id="hero-heading">
-          Houston remodeling & restoration.{' '}
+          Houston water damage restoration.{' '}
           <br />
-          <em>Beautifully lived in.</em>
+          <em>Baths and floors next.</em>
         </h1>
         <p className="kitchen-description">
-          We remodel kitchens and bathrooms across Greater Houston. When water
-          is in the house, start with{' '}
-          <Link href="/water-damage-restoration">water damage restoration</Link>.
-          Storm, fire, and insurance-claims work are on our{' '}
-          <Link href="/restoration">Houston restoration services</Link> page.
+          <Link href="/water-damage-restoration">Water damage restoration</Link>{' '}
+          comes first.{' '}
+          <Link href="/bathroom-remodeling">Bathroom remodeling</Link> and flooring
+          are next, and{' '}
+          <Link href="/kitchen-remodeling">kitchen remodeling</Link> follows.
           Elite Restorations is a family-owned{' '}
-          <Link href="/restoration-company-houston">restoration company in Houston</Link>, Texas.
+          <Link href="/restoration-company-houston">restoration company in Houston</Link>.
+          Storm, fire, and insurance-claims work stay on our{' '}
+          <Link href="/restoration">Houston restoration services</Link> page.
           After a hurricane, hailstorm, or freeze, see{' '}
           <Link href="/houston-storm-damage">Houston storm damage help</Link>.
         </p>
         <div className="kitchen-actions">
           <Link className="kitchen-primary" href={ctaHref}>
-            Start your project <ArrowUpRight size={18} aria-hidden />
+            Water damage estimate <ArrowUpRight size={18} aria-hidden />
           </Link>
-          <Link className="kitchen-secondary" href="/projects">
-            Explore our work <ArrowUpRight size={16} aria-hidden />
+          <Link className="kitchen-secondary" href="/bathroom-remodeling">
+            Bathroom remodeling <ArrowUpRight size={16} aria-hidden />
           </Link>
         </div>
       </div>
@@ -46,9 +48,9 @@ export function HomeHero() {
           <small>{site.locality}</small>
         </p>
         <p className="kitchen-materials">
-          SPACES MADE FOR LIVING
+          WATER, BATHS, AND FLOORS
           <br />
-          <small>Kitchens, baths, and roofs</small>
+          <small>Kitchen remodeling follows</small>
         </p>
         <a href="#manifesto" aria-label="Scroll to our approach">
           <ArrowDown size={18} />

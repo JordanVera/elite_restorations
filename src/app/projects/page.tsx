@@ -6,20 +6,21 @@ import {
   ProjectsBrowser,
   type BrowserPhoto,
 } from '@/components/projects-browser';
-import { projectCategories, projects } from '@/lib/projects';
+import { compareProjectIndex, projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Remodeling Project Photos',
+  title: 'Houston Project Photos',
   description:
-    'Kitchens, bathrooms, floors, roofs, and storm recovery by Elite Restorations in Houston. Photos from projects across the area.',
+    'Water damage, bathrooms, floors, and kitchens by Elite Restorations in Houston. Family-owned since 1993.',
   path: '/projects',
-  image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
+  image: '/images/projects/restoration/air-movers-drying.jpg',
   languages: languageAlternates('/projects', '/es/projects'),
 });
 
 export default function ProjectsPage() {
-  const photos: BrowserPhoto[] = projects.flatMap((p) =>
+  const ordered = [...projects].sort(compareProjectIndex);
+  const photos: BrowserPhoto[] = ordered.flatMap((p) =>
     p.gallery.map((image) => ({
       id: image.src,
       category: p.category,
@@ -31,8 +32,8 @@ export default function ProjectsPage() {
     <>
       <PageHero
         eyebrow="Projects"
-        title={['Selected work,', 'by the room.']}
-        lede="Photos from kitchens, bathrooms, floors, small details, exteriors, and storm recovery across Greater Houston."
+        title={['Selected work,', 'water damage first.']}
+        lede="Photos from water damage restoration, bathrooms, floors, and kitchens, then the other trades, across Greater Houston."
         crumbs={[{ name: 'Projects', path: '/projects' }]}
       />
       <section aria-label="Project photos" className="py-14 md:py-20">

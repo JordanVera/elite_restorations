@@ -19,6 +19,7 @@ import { katyBathStoryEs, katyDeckStoryEs } from "@/lib/es/project-stories";
 import { esHubs, getEsHub } from "@/lib/es/hubs";
 import { readingForService } from "@/lib/related-reading";
 import { getService } from "@/lib/services";
+import { compareServiceOrder } from "@/lib/service-nav";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -163,7 +164,8 @@ export default async function SpanishServicePage({
         faqs={hub.faqs}
         related={[
           ...readingForService(slug, "es"),
-          ...service.related
+          ...[...service.related]
+            .sort(compareServiceOrder)
             .map((related) => getEsHub(related))
             .filter((item) => item !== undefined)
             .map((item) => ({ href: `/es/${item.slug}`, label: item.name })),
