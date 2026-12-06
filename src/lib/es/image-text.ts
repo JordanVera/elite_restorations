@@ -8,8 +8,8 @@ const sentences: Record<string, string> = {
     'Remodelación de baño en Houston con tocador doble blanco, muro de mármol y espejos ovalados',
   'Dark wood-look plank floor in a Houston home, running toward black-framed French doors':
     'Piso de tablón con aspecto de madera oscura en una casa de Houston, hacia puertas francesas de marco negro',
-  'Hail damage on architectural shingles along a roof ridge':
-    'Daño por granizo en tejas arquitectónicas a lo largo de la cumbrera del techo',
+  'Close-up of a hail bruise on an asphalt shingle, Houston area':
+    'Primer plano de un golpe de granizo en una teja asfáltica, área de Houston',
   'Roofer repairing shingles on a brick Houston home':
     'Techador reparando tejas en una casa de ladrillo en Houston',
   'Roofer on a ladder installing the layer under the shingles on a Houston roof':
