@@ -8,6 +8,7 @@ import { HomeTestimonials } from '@/components/home/home-testimonials';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import type { IndexService } from '@/components/home/service-index';
 import { servicesInDisplayOrder } from '@/lib/services';
+import { compareHomeServiceOrder } from '@/lib/service-nav';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { discoverEn, homeRestorationEn } from '@/lib/seo-sections';
 
@@ -19,9 +20,9 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Water Damage Restoration',
+  title: 'Houston Remodeling & Restoration',
   description:
-    'Water damage restoration in Houston, then bathroom remodeling and flooring. Family-owned since 1993. Call (713) 909-0034.',
+    'Houston remodeling for kitchens, baths, and floors, then water damage restoration. Family-owned since 1993. Call (713) 909-0034.',
   path: '/',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/', '/es'),
@@ -29,13 +30,13 @@ export const metadata: Metadata = pageMetadata({
 
 export default function HomePage() {
   const coreLinks = [
-    { href: '/water-damage-restoration', label: 'Water damage restoration' },
+    { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
     { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
     { href: '/wood-flooring', label: 'Wood flooring' },
     { href: '/tile-flooring', label: 'Tile flooring' },
     { href: '/vinyl-flooring', label: 'Vinyl flooring' },
     { href: '/laminate-flooring', label: 'Laminate flooring' },
-    { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+    { href: '/water-damage-restoration', label: 'Water damage restoration' },
     { href: '/roofing', label: 'Roofing' },
     { href: '/restoration', label: 'Houston restoration services' },
     { href: '/restoration-company-houston', label: 'Houston restoration company' },
@@ -44,7 +45,10 @@ export default function HomePage() {
     { href: '/commercial-storm-restoration', label: 'Emergencies at apartments and businesses' },
   ];
 
-  const indexServices: IndexService[] = servicesInDisplayOrder().map((s) => ({
+  const indexServices: IndexService[] = servicesInDisplayOrder()
+    .slice()
+    .sort((a, b) => compareHomeServiceOrder(a.slug, b.slug))
+    .map((s) => ({
     slug: s.slug,
     name: s.name,
     group: s.group,

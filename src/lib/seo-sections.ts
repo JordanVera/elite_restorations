@@ -4,7 +4,7 @@ export type TextLink = { href: string; label: string };
 
 export const homeRestorationEn = {
   eyebrow: 'Recovery',
-  title: 'Water damage restoration in Houston',
+  title: 'Home restoration in Houston',
   paragraphs: [
     'Home restoration is the work that follows water, a storm, or a roof that let rain in. The aim is a dry house you can use again. A remodel can wait until the structure is dry.',
     'Elite Restorations is a family-owned restoration company in Houston, Texas. We have been serving Houston since 1993. Restoration companies in Houston do not all do the same job. We dry water damage, cover an open roof, board up a broken opening, and repair what the water ruined. Our office is in west Houston (77082). Call (713) 909-0034.',
@@ -49,7 +49,7 @@ export const homeRestorationEn = {
 
 export const homeRestorationEs = {
   eyebrow: 'Restauración',
-  title: 'Restauración por daño de agua en Houston',
+  title: 'Restauración de casas en Houston',
   paragraphs: [
     'La restauración de una casa es el trabajo que sigue al agua, a una tormenta o a un techo que dejó pasar la lluvia. La meta es una casa seca que se pueda usar otra vez. Remodelar puede esperar a que la estructura esté seca.',
     'Elite Restorations es una empresa familiar en Houston desde 1993. Secamos el daño de agua, cubrimos un techo abierto, ponemos tablas en una ventana o una puerta rota, y reparamos lo que el agua dañó. Trabajamos desde nuestra oficina en el oeste de Houston (77082). Llame al (713) 909-0034.',

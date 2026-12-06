@@ -9,6 +9,7 @@ import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { esHubs } from "@/lib/es/hubs";
 import { withSpanishImage } from "@/lib/es/image-text";
 import { servicesInDisplayOrder } from "@/lib/services";
+import { compareHomeServiceOrder } from "@/lib/service-nav";
 import { discoverEs, homeRestorationEs } from "@/lib/seo-sections";
 import { site } from "@/lib/site";
 
@@ -19,9 +20,9 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: "Restauración por agua en Houston",
+  title: "Remodelación y restauración",
   description:
-    "Restauración por daño de agua en Houston, luego baños y pisos. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+    "Remodelación de cocinas, baños y pisos en Houston, luego daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.",
   path: "/es",
   locale: "es",
   languages: languageAlternates("/", "/es"),
@@ -30,7 +31,10 @@ export const metadata: Metadata = pageMetadata({
 
 export default function SpanishHomePage() {
   const names = new Map(esHubs.map((hub) => [hub.slug, hub.name]));
-  const indexServices: IndexService[] = servicesInDisplayOrder().map((service) => ({
+  const indexServices: IndexService[] = servicesInDisplayOrder()
+    .slice()
+    .sort((a, b) => compareHomeServiceOrder(a.slug, b.slug))
+    .map((service) => ({
     slug: service.slug,
     name: names.get(service.slug as (typeof esHubs)[number]["slug"]) ?? service.name,
     group: names.has(service.slug as (typeof esHubs)[number]["slug"]) ? "Servicio" : service.group,
@@ -47,33 +51,38 @@ export default function SpanishHomePage() {
         <div className="kitchen-copy gutter">
           <p className="kitchen-eyebrow">
             <span />
-            Restauración por daño de agua · Houston
+            Remodelación y restauración · Houston
           </p>
           <h1 id="hero-heading">
-            Restauración por daño de agua <br />
-            <em>en Houston.</em>
+            Remodelación y restauración en Houston. <br />
+            <em>Para vivir en ella.</em>
           </h1>
           <p className="kitchen-description">
-            La{" "}
-            <Link href="/es/water-damage-restoration">restauración por daño de agua</Link>{" "}
-            va primero. Después, la{" "}
-            <Link href="/es/bathroom-remodeling">remodelación de baños</Link> y los pisos.
-            La{" "}
-            <Link href="/es/kitchen-remodeling">remodelación de cocinas</Link> sigue.
-            Elite Restorations es una{" "}
-            <Link href="/es/restoration-company-houston">empresa de restauración en Houston</Link>{" "}
-            familiar desde {site.founded}. La tormenta, el fuego y el reclamo están en{" "}
+            Remodelamos cocinas y baños en el área de Houston. Si está entrando
+            agua, empiece por la{" "}
+            <Link href="/es/water-damage-restoration">restauración por daño de agua</Link>.
+            {" "}
+            También están la{" "}
+            <Link href="/es/kitchen-remodeling">remodelación de cocinas</Link>, la{" "}
+            <Link href="/es/bathroom-remodeling">remodelación de baños</Link> y los pisos de{" "}
+            <Link href="/es/wood-flooring">madera</Link>,{" "}
+            <Link href="/es/tile-flooring">loseta</Link>,{" "}
+            <Link href="/es/vinyl-flooring">vinil</Link> y{" "}
+            <Link href="/es/laminate-flooring">laminado</Link>.
+            La tormenta, el fuego y el reclamo están en{" "}
             <Link href="/es/restoration">restauración en Houston</Link>.
+            El mapa de servicios y zonas está en la{" "}
+            <Link href="/es/restoration-company-houston">empresa de restauración en Houston</Link>.
             Después de un huracán, granizo o helada, vea{" "}
             <Link href="/es/houston-storm-damage">ayuda por tormenta</Link>.
           </p>
           <div className="kitchen-actions">
             <Link className="kitchen-primary" href="/es/contact">
-              Estimado por daño de agua
+              Pedir un estimado
             </Link>
-            <Link className="kitchen-secondary" href="/es/bathroom-remodeling">
-              Remodelación de baños
-            </Link>
+            <a className="kitchen-secondary" href={site.phone.href}>
+              Llamar {site.phone.display}
+            </a>
           </div>
         </div>
         <div className="kitchen-footer gutter">
@@ -86,21 +95,21 @@ export default function SpanishHomePage() {
       </section>
       <ServiceIndex
         services={indexServices}
-        heading={["Primero el agua.", "Un solo equipo."]}
-        intro="La restauración por daño de agua va primero. Después, baños y pisos. La remodelación de cocinas sigue, con el resto de los oficios."
+        heading={["Cocinas, baños y pisos.", "Un solo equipo."]}
+        intro="La remodelación de cocinas, baños y pisos va primero. Después, la restauración por daño de agua, con tormenta, techos y el resto."
         indexLabel="Servicios"
         exploreLabel="Ver"
         lessLabel="Ver menos"
         moreLabel="Ver más"
         locale="es"
         coreLinks={[
-          { href: "/es/water-damage-restoration", label: "Daño de agua" },
+          { href: "/es/kitchen-remodeling", label: "Cocinas" },
           { href: "/es/bathroom-remodeling", label: "Baños" },
           { href: "/es/wood-flooring", label: "Pisos de madera" },
           { href: "/es/tile-flooring", label: "Pisos de loseta" },
           { href: "/es/vinyl-flooring", label: "Pisos de vinil" },
           { href: "/es/laminate-flooring", label: "Pisos laminados" },
-          { href: "/es/kitchen-remodeling", label: "Cocinas" },
+          { href: "/es/water-damage-restoration", label: "Daño de agua" },
           { href: "/es/roofing", label: "Techos" },
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },
           { href: "/es/houston-storm-damage", label: "Tormenta en Houston" },

@@ -31,9 +31,9 @@ export function HomeFinalCta() {
           id="cta-heading"
           className="mt-8 font-display text-[clamp(3rem,9.5vw,9.5rem)] leading-[0.9] tracking-[-0.035em]"
           lines={[
-            "Water in the house,",
+            "A kitchen, a bath, or a floor,",
             <span key="b">
-              or a room to <em className="text-[#f2665d]">plan.</em>
+              or water in the <em className="text-[#f2665d]">house.</em>
             </span>,
           ]}
         />

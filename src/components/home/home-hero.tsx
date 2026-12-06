@@ -12,32 +12,37 @@ export function HomeHero() {
       <div className="kitchen-copy gutter">
         <p className="kitchen-eyebrow">
           <span />
-          Water damage restoration · Greater Houston
+          Remodeling & restoration · Greater Houston
         </p>
         <h1 id="hero-heading">
-          Houston water damage restoration.{' '}
+          Houston remodeling & restoration.{' '}
           <br />
-          <em>Baths and floors next.</em>
+          <em>Beautifully lived in.</em>
         </h1>
         <p className="kitchen-description">
-          <Link href="/water-damage-restoration">Water damage restoration</Link>{' '}
-          comes first.{' '}
-          <Link href="/bathroom-remodeling">Bathroom remodeling</Link> and flooring
-          are next, and{' '}
-          <Link href="/kitchen-remodeling">kitchen remodeling</Link> follows.
-          Elite Restorations is a family-owned{' '}
-          <Link href="/restoration-company-houston">restoration company in Houston</Link>.
-          Storm, fire, and insurance-claims work stay on our{' '}
+          We remodel kitchens and bathrooms across Greater Houston. When water
+          is in the house, start with{' '}
+          <Link href="/water-damage-restoration">water damage restoration</Link>.
+          {' '}
+          <Link href="/kitchen-remodeling">Kitchen remodeling</Link>,{' '}
+          <Link href="/bathroom-remodeling">bathroom remodeling</Link>, and{' '}
+          <Link href="/wood-flooring">wood</Link>,{' '}
+          <Link href="/tile-flooring">tile</Link>,{' '}
+          <Link href="/vinyl-flooring">vinyl</Link>, and{' '}
+          <Link href="/laminate-flooring">laminate flooring</Link> are here too.
+          Storm, fire, and insurance-claims work are on our{' '}
           <Link href="/restoration">Houston restoration services</Link> page.
+          Elite Restorations is a family-owned{' '}
+          <Link href="/restoration-company-houston">restoration company in Houston</Link>, Texas.
           After a hurricane, hailstorm, or freeze, see{' '}
           <Link href="/houston-storm-damage">Houston storm damage help</Link>.
         </p>
         <div className="kitchen-actions">
           <Link className="kitchen-primary" href={ctaHref}>
-            Water damage estimate <ArrowUpRight size={18} aria-hidden />
+            Start your project <ArrowUpRight size={18} aria-hidden />
           </Link>
-          <Link className="kitchen-secondary" href="/bathroom-remodeling">
-            Bathroom remodeling <ArrowUpRight size={16} aria-hidden />
+          <Link className="kitchen-secondary" href="/projects">
+            Explore our work <ArrowUpRight size={16} aria-hidden />
           </Link>
         </div>
       </div>
@@ -48,9 +53,9 @@ export function HomeHero() {
           <small>{site.locality}</small>
         </p>
         <p className="kitchen-materials">
-          WATER, BATHS, AND FLOORS
+          KITCHENS, BATHS, AND FLOORS
           <br />
-          <small>Kitchen remodeling follows</small>
+          <small>Water damage when it is in the house</small>
         </p>
         <a href="#manifesto" aria-label="Scroll to our approach">
           <ArrowDown size={18} />

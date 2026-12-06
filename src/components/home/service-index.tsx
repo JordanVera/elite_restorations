@@ -29,8 +29,8 @@ const PREVIEW_COUNT = 7;
 export function ServiceIndex({
   services,
   coreLinks = [],
-  heading = ["Water damage first.", "One team."],
-  intro = "Water damage restoration leads this list. Bathroom remodeling and flooring are next. Kitchen remodeling follows, with every other trade.",
+  heading = ["Kitchens, baths, and floors.", "One team."],
+  intro = "Kitchen remodeling, bathroom remodeling, and flooring come first. Water damage restoration follows, with storm, roofing, and the other trades.",
   locale = "en",
   exploreLabel = "Explore",
   moreLabel,

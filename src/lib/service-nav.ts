@@ -91,6 +91,41 @@ export function compareServiceOrder(a: string, b: string) {
   return serviceDisplayRank(a) - serviceDisplayRank(b);
 }
 
+/**
+ * Homepage only. Menus, the services index, and city lists keep compareServiceOrder.
+ * Kitchen, bathroom, and flooring lead. Water damage and the other
+ * restoration, storm, and roofing work follow. Everything else keeps display order.
+ */
+const homeServiceSlugs = [
+  'kitchen-remodeling',
+  'bathroom-remodeling',
+  'wood-flooring',
+  'tile-flooring',
+  'vinyl-flooring',
+  'laminate-flooring',
+  'water-damage-restoration',
+  'roofing',
+  'roof-replacement',
+  'roofing-emergency-tarp-repair',
+  'hail-damage-roof-repair',
+  'insurance-claims',
+  'emergency-board-up',
+  'fire-damage-restoration',
+  'commercial-storm-restoration',
+] as const;
+
+const homeServiceIndex = new Map<string, number>(
+  homeServiceSlugs.map((slug, index) => [slug, index]),
+);
+
+export function compareHomeServiceOrder(a: string, b: string) {
+  const ar = homeServiceIndex.get(a);
+  const br = homeServiceIndex.get(b);
+  const aRank = ar === undefined ? homeServiceSlugs.length + serviceDisplayRank(a) : ar;
+  const bRank = br === undefined ? homeServiceSlugs.length + serviceDisplayRank(b) : br;
+  return aRank - bRank;
+}
+
 export function orderedServiceNav() {
   return [...serviceNav].sort((a, b) => compareServiceOrder(a.slug, b.slug));
 }
