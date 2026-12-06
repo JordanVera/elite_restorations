@@ -46,6 +46,7 @@ export const houstonPostSlugs = [
   'pearland-roof-repair-or-replacement',
   'friendswood-storm-prep-hail-wind',
   'open-kitchen-remodel-bellaire-meyerland',
+  'copperfield-kitchen-cabinet-countertop-replacement',
 ] as const;
 
 export type NeighborhoodSlug = (typeof neighborhoodSlugs)[number];

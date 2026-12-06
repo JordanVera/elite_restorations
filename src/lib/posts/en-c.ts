@@ -15,7 +15,11 @@ export const houstonPostsC: Article[] = [
     ctaTitle: 'Want the kitchen measured before you choose?',
     ctaBody:
       'Call (713) 909-0034 to schedule an estimate. We look at the cabinets and the wall before any stone is ordered. Family-owned, serving Houston since 1993.',
-    related: ['houston-kitchen-remodel-ideas', 'remodeling-a-houston-ranch-house'],
+    related: [
+      'houston-kitchen-remodel-ideas',
+      'remodeling-a-houston-ranch-house',
+      'copperfield-kitchen-cabinet-countertop-replacement',
+    ],
     faqs: [
       {
         q: 'Is quartz better than granite in Houston humidity?',
@@ -1633,6 +1637,136 @@ export const houstonPostsC: Article[] = [
                 label: 'Quartz or granite in a Houston kitchen',
               },
               { href: '/houston-flooring-for-humidity', label: 'Floors and Houston humidity' },
+              { href: '/kitchen-remodel-cost-houston', label: 'What changes a kitchen remodel cost' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'copperfield-kitchen-cabinet-countertop-replacement',
+    title: 'Replacing cabinets and countertops in a Copperfield kitchen',
+    metaTitle: 'Copperfield Kitchen Cabinet Replacement',
+    crumb: 'Cabinets and counters',
+    lines: ['New cabinets,', 'new counters, in order.'],
+    description:
+      'Replacing kitchen cabinets and countertops in a Copperfield house: what to do first, what the old boxes and slab show, and when the stone is cut.',
+    lede: 'Copperfield is brick houses from the late 1970s and the 1980s, on conventional concrete slabs, between Highway 6, Clay Road, FM 529, and Barker Cypress Road. Many of the kitchens there were refreshed one piece at a time, so the cabinets, the counters, and the floor may come from different decades. When you are ready to replace the cabinets, the counters, or both, the order of the work matters more than the catalog.',
+    image: '/images/projects/kitchens/shaker-diagonal-tile-floor.jpg',
+    service: 'kitchen-remodeling',
+    ctaTitle: 'Want the cabinets and counters measured?',
+    ctaBody:
+      'Call (713) 909-0034 to schedule an estimate. We look at the boxes, the floor, and the wall behind the range before anything is ordered. Family-owned, serving Houston since 1993.',
+    related: [
+      'houston-kitchen-remodel-ideas',
+      'quartz-vs-granite-countertops-houston',
+      'remodeling-a-houston-ranch-house',
+    ],
+    faqs: [
+      {
+        q: 'Can I keep my cabinets and replace only the countertops?',
+        a: 'Sometimes. The boxes have to be sound, square, and level, because the stone is cut from the cabinets as they stand. A soft box from an old leak, or a run that has pulled away from the wall, is fixed or replaced first. A new top on a bad box rocks, and the seam opens.',
+      },
+      {
+        q: 'Do the cabinets or the countertops go first?',
+        a: 'The cabinets. The counter is templated once the boxes are set and level, then cut to that template. Ordering stone before the cabinets exist means cutting to a guess. The backsplash comes after the counter, so the joint is a clean line.',
+      },
+      {
+        q: 'Does a new counter or a new cabinet run need a permit?',
+        a: 'Replacing cabinets and counters in the same place usually stays on the finish side. Moving the sink, adding a circuit, or changing plumbing is different. Copperfield is in the City of Houston, so any permit comes from Houston. We check the address and the scope before work starts.',
+      },
+      {
+        q: 'Can I stay in the house during the work?',
+        a: 'Yes, if you can cook somewhere else for the days the sink and range are out. We close the kitchen off from the rest of the house, keep a path through, and tell you which days the water is off. The kitchen is the job site until the sink holds water again.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Why these kitchens get replaced in pieces',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Copperfield kept many kitchens as their own room, separate from the family room. Over the years a lot of them have been updated one piece at a time: a new counter in one decade, a new floor in another, cabinets that stayed from the first owner. That is a normal way to live in a house. It also means the old and new parts have to meet. A new counter cut for cabinets that sag, or a new floor laid around boxes that will be replaced next year, makes the second step harder.',
+          },
+          {
+            type: 'p',
+            text: 'So the first question is not which door style you want. It is which parts are going out now, and which parts are staying. We write that down room by room, and we only touch the items you list. We do not force one package onto a kitchen that was never remade all at once.',
+          },
+        ],
+      },
+      {
+        heading: 'Cabinets first, then the counter template',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The cabinets go in first because the stone depends on them. Once the boxes are set, plumb, and level, the counter is templated from the kitchen as it stands: the sink, the cooktop, the overhang where someone pulls up a stool, and the seam placed where you will not stare at it. The slab is cut from that template. A factory rectangle ordered ahead of time leaves a gap that the afternoon light finds right away.',
+          },
+          {
+            type: 'p',
+            text: 'Clients pick the slab at the Expo Stone yard at 1055 W Sam Houston Pkwy N in Houston, and Elite installs the counters. The yard changes, so the slab in front of you is the one to judge, not a name on a small chip. Quartz and granite behave differently, and the Houston quartz or granite post covers that. This page stays with the order of the work.',
+          },
+        ],
+      },
+      {
+        heading: 'What the old boxes and the slab show',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Pulling the old cabinets shows what the room has been doing. Under the sink and the dishwasher we look for soft wood, a stained floor, and a base that has stayed damp. A cabinet that looks fine from the room can hide an old slow leak. Rotten material comes out and wet material dries before new boxes go down. A new cabinet is not set over a wet floor.',
+          },
+          {
+            type: 'p',
+            text: 'The slab in Copperfield is conventional concrete, not post-tension, so there is no cable to locate before a drain is considered. The concrete is still old enough to be uneven. A ridge under the boxes will print into the doors and the counter. We check flatness on the visit and level the run the boxes sit on. Moving the sink means cutting that concrete. Leaving the basin on its drain avoids the cut, and we choose between the two before anyone takes the kitchen apart.',
+          },
+          {
+            type: 'p',
+            text: 'If water from a leak reaches the cabinets and insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment. The new cabinets and counters you want after the drying are a remodel you choose.',
+          },
+        ],
+      },
+      {
+        heading: 'Floor, wall, and backsplash in the same order',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Decide before the cabinets are ordered whether the new floor runs under the cabinets or stops at them. It changes the height of the boxes and the toe kick, and it decides whether the dishwasher still slides out. The wall behind the counter gets repaired and painted before the backsplash is set. The backsplash goes in last, after the counter, so the tile meets the stone in a clean line. The Katy and Cinco Ranch backsplash post covers that step in more detail.',
+          },
+          {
+            type: 'p',
+            text: 'Outlets, the hood, and the switch plate are decided before they disappear behind the finish. Moving an outlet is electrical work and is part of the scope, not a surprise on the last day.',
+          },
+        ],
+      },
+      {
+        heading: 'Permits, associations, and living through it',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Copperfield is in the City of Houston, so a permit the work requires comes from Houston. Many streets also have an association that reviews the outside of the house. The kitchen inside is usually beyond that review, but not every street has the same group, so we ask about yours. A fence or a front color is their subject more often than a counter.',
+          },
+          {
+            type: 'p',
+            text: 'We do not lock a count of days until we see the kitchen. A same-place swap with sound boxes takes less time than one that moves the sink or repairs a floor. The grout and the seams need time before daily use, and we say how much from the products on the job. Call (713) 909-0034 with the address and a photo of the cabinet run. We schedule Copperfield from our office in west Houston (77082), Monday through Saturday, 8:00 AM to 6:00 PM.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+              { href: '/kitchen-remodeling-copperfield-tx', label: 'Kitchen remodeling in Copperfield' },
+              { href: '/countertops', label: 'Countertops' },
+              { href: '/countertops-copperfield-tx', label: 'Countertops in Copperfield' },
+              { href: '/backsplash', label: 'Backsplash' },
+              { href: '/copperfield-tx', label: 'Copperfield' },
+              { href: '/bathroom-remodeling-copperfield-tx', label: 'Bathroom remodeling in Copperfield' },
+              { href: '/expo-stone-countertops-houston', label: 'Expo Stone countertops' },
+              { href: '/houston-kitchen-remodel-ideas', label: 'Kitchen remodel ideas for Houston houses' },
+              {
+                href: '/quartz-vs-granite-countertops-houston',
+                label: 'Quartz or granite in a Houston kitchen',
+              },
+              { href: '/kitchen-backsplash-cinco-ranch-katy', label: 'Backsplash after the counters' },
               { href: '/kitchen-remodel-cost-houston', label: 'What changes a kitchen remodel cost' },
               { href: '/contact', label: 'Contact' },
             ],
