@@ -157,6 +157,31 @@ export function pickFromPool(pool: readonly Img[], shift: number, fallback?: Img
   return pool[index];
 }
 
+/**
+ * Licensed stock photograph (iStock 812704032, standard license, purchased).
+ * An example of hail marks on a ridge. Not an Elite Restorations job, and not
+ * part of any city-page or project gallery.
+ */
+const hailRidgeStock = img(
+  "/images/hail-damage-ridge-shingles.jpg",
+  "Hail damage on architectural shingles along a roof ridge",
+);
+
+const hailRidgeStockEs: Img = {
+  ...hailRidgeStock,
+  alt: "Daño por granizo en tejas arquitectónicas a lo largo de la cumbrera del techo",
+};
+
+const hailRidgeStockFigure: GuideFigure = {
+  image: hailRidgeStock,
+  caption: "Example of hail damage on architectural shingles",
+};
+
+const hailRidgeStockFigureEs: GuideFigure = {
+  image: hailRidgeStockEs,
+  caption: "Ejemplo de daño por granizo en tejas arquitectónicas",
+};
+
 /** George's close-up of a hail bruise on a gray asphalt shingle. */
 export const hailRidgeExample = img(
   "/images/hail-bruise-asphalt-shingle.webp",
@@ -171,11 +196,13 @@ export const hailRidgeExampleEs: Img = {
 export const hailRidgeFigure: GuideFigure = {
   image: hailRidgeExample,
   caption: "Hail bruise on an asphalt shingle",
+  supporting: hailRidgeStockFigure,
 };
 
 export const hailRidgeFigureEs: GuideFigure = {
   image: hailRidgeExampleEs,
   caption: "Golpe de granizo en una teja asfáltica",
+  supporting: hailRidgeStockFigureEs,
 };
 
 /**
