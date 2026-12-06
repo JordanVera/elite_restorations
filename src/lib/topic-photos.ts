@@ -177,3 +177,45 @@ export const hailRidgeFigureEs: GuideFigure = {
   image: hailRidgeExampleEs,
   caption: "Golpe de granizo en una teja asfáltica",
 };
+
+/**
+ * Real roof photographs of wind damage on a brown 3-tab shingle roof in the
+ * Houston area. No address or customer is named.
+ */
+const windCloseup = img(
+  "/images/wind-damage/wind-damage-torn-shingle-tabs-closeup.webp",
+  "Wind-damaged shingle roof with torn-off tabs in the Houston area",
+);
+const windRidge = img(
+  "/images/wind-damage/wind-damage-roof-ridge-wide.webp",
+  "Wide view of a wind-damaged shingle roof with torn-off tabs along the ridge in the Houston area",
+);
+const windSlope = img(
+  "/images/wind-damage/wind-damage-roof-slope-pipe-boot.webp",
+  "Angled view down a wind-damaged roof slope with torn shingle tabs and a pipe boot in the Houston area",
+);
+
+/** Lead photo first, then the two supporting photos. */
+export const windDamageFigures: readonly GuideFigure[] = [
+  { image: windCloseup, caption: "Wind damage on a Houston-area roof" },
+  { image: windRidge, caption: "Wind damage along a roof ridge" },
+  { image: windSlope, caption: "Torn shingle tabs on a roof slope" },
+];
+
+export const windDamageFiguresEs: readonly GuideFigure[] = [
+  {
+    image: { ...windCloseup, alt: "Techo de tejas dañado por el viento, con lengüetas arrancadas, en el área de Houston" },
+    caption: "Daño por viento en un techo del área de Houston",
+  },
+  {
+    image: { ...windRidge, alt: "Vista amplia de un techo de tejas dañado por el viento, con lengüetas arrancadas a lo largo de la cumbrera, en el área de Houston" },
+    caption: "Daño por viento a lo largo de la cumbrera",
+  },
+  {
+    image: { ...windSlope, alt: "Vista en ángulo de una pendiente de techo dañada por el viento, con lengüetas de teja arrancadas y una base de tubo de ventilación, en el área de Houston" },
+    caption: "Lengüetas de teja arrancadas en la pendiente del techo",
+  },
+];
+
+/** Only the lead wind photo, for the roofing page. */
+export const windDamageLeadFigure: readonly GuideFigure[] = [windDamageFigures[0]];
