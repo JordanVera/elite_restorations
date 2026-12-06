@@ -133,7 +133,7 @@ export const imageManifest: Record<string, { width: number; height: number }> = 
   "/images/projects/kitchens/dark-island-white-cabinets.jpg": { width: 1200, height: 1465 },
   "/images/projects/kitchens/dark-lower-cabinets-hallway.jpg": { width: 750, height: 1178 },
   "/images/projects/kitchens/globe-pendant-island.webp": { width: 665, height: 833 },
-  "/images/projects/kitchens/gray-cabinets-marble-backsplash.jpg": { width: 1067, height: 1600 },
+  "/images/projects/kitchens/gray-cabinets-marble-backsplash.jpg": { width: 1067, height: 1472 },
   "/images/projects/kitchens/hood-gooseneck-faucet.jpg": { width: 736, height: 1104 },
   "/images/projects/kitchens/lantern-pendant-island-square.webp": { width: 1098, height: 1085 },
   "/images/projects/kitchens/lantern-pendant-island-wide.webp": { width: 1067, height: 1600 },

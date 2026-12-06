@@ -9,7 +9,7 @@ import { processSteps, type ProcessStep } from '@/lib/process';
 const visuals = [
   img(
     '/images/projects/kitchens/gray-cabinets-marble-backsplash.jpg',
-    'Roofer working on a brick and cream-siding home on a sunny day',
+    'Gray kitchen cabinets with gold pulls, a white marble backsplash, and a marble floor',
   ),
   img(
     '/images/projects/fireplaces/linear-marble-wall.jpg',
