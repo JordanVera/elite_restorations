@@ -512,7 +512,7 @@ export const esPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si la pérdida fue repentina, Si hay seguro de por medio, trabajamos con su aseguradora como su contratista y atendemos el alcance del reclamo con el ajustador. Diga qué falló: una línea, un calentador, un lavavajillas, un inodoro, un techo o agua que subió de afuera. No es lo mismo, y no le vamos a poner un nombre más bonito al agua. Puede llamarnos el mismo día para empezar a secar. Si espera el fin de semana a que llegue el ajustador, un zoclo mojado se convierte en un muro mojado.',
+            text: 'Si la pérdida fue repentina, Si hay seguro de por medio, trabajamos con su aseguradora como su contratista y atendemos el alcance del reclamo con el ajustador. Diga qué falló: una línea, un calentador, un lavavajillas, un inodoro, un techo o agua que subió de afuera. No es lo mismo, y no le vamos a poner un nombre más bonito al agua. Puede llamarnos el mismo día para empezar a secar. Una [empresa de restauración en Houston](/es/restoration-company-houston) puede empezar ese trabajo el mismo día. Si espera el fin de semana a que llegue el ajustador, un zoclo mojado se convierte en un muro mojado.',
           },
           {
             type: 'links',

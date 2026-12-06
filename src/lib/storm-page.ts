@@ -34,7 +34,7 @@ export const stormPage = {
       heading: "Gulf storms, June through November.",
       paragraphs: [
         "Hurricane season runs June 1 through November 30. A Gulf storm can lift shingles from Galveston and Clear Lake inland through Pearland, Houston, and Katy, throw limbs through roofs in Memorial and The Woodlands, and push rain through flashing for days after the eye has gone. The first construction job, when the wind lets a crew up, is often a tarp so the next band stays outside. Board-up is the broken window or door. They are different tasks and a bad storm needs both.",
-        "A crew stays off the roof during lightning and in wind that is not safe. Waiting for daylight is the right call even when a ceiling is dripping. We do this for houses, apartment communities, and low commercial roofs. A property manager should have unit numbers and a way onto the roof ready. We work for the person who calls us. We are independent of every insurer.",
+        "A crew stays off the roof during lightning and in wind that is not safe. Waiting for daylight is the right call even when a ceiling is dripping. We do this for houses, apartment communities, and low commercial roofs. A property manager should have unit numbers and a way onto the roof ready. We work for the person who calls us. We are independent of every insurer. Our [restoration company in Houston](/restoration-company-houston) does that water and storm damage work from our office in west Houston (77082).",
       ],
       points: [
         { title: "Tarp", body: "A cover buys time. It is not a roof and it is not a warranty. The roofing and tarp pages say what the permanent step is." },

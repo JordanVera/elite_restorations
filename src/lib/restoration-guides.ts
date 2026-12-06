@@ -392,7 +392,7 @@ export const restorationGuides: Article[] = [
           },
           {
             type: 'p',
-            text: 'We do that work as a family-owned company that has been in Houston since 1993, scheduled from our office in west Houston (77082). You can hire the company you want. A visit from us does not lock you into the work.',
+            text: 'We do that work as a family-owned company that has been in Houston since 1993, scheduled from our office in west Houston (77082). Elite Restorations is a [restoration company in Houston](/restoration-company-houston). You can hire the company you want. A visit from us does not lock you into the work.',
           },
         ],
       },

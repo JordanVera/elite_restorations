@@ -1,4 +1,5 @@
 import { GuideFigureGroup, GuideFigureView } from '@/components/guide-figure';
+import { LinkedCopy } from '@/components/linked-copy';
 import { Reveal } from '@/components/motion';
 import type { GuideSection } from '@/lib/guides/types';
 
@@ -35,7 +36,7 @@ export function ProseSections({ sections }: { sections: readonly GuideSection[] 
                     key={paragraph}
                     className="measure text-lg leading-relaxed text-muted-foreground"
                   >
-                    {paragraph}
+                    <LinkedCopy text={paragraph} />
                   </p>
                 ))}
               </div>

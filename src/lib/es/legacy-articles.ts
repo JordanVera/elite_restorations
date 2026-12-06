@@ -1009,7 +1009,7 @@ const legacyArticles: Article[] = [
           },
           {
             type: 'p',
-            text: `Hacemos ese trabajo como empresa familiar que está en Houston desde 1993, agendada desde ${office}. Usted puede contratar a la compañía que quiera. Una visita nuestra no lo amarra al trabajo.`,
+            text: `Hacemos ese trabajo como empresa familiar que está en Houston desde 1993, agendada desde ${office}. Elite Restorations es una [empresa de restauración en Houston](/es/restoration-company-houston). Usted puede contratar a la compañía que quiera. Una visita nuestra no lo amarra al trabajo.`,
           },
         ],
       },
