@@ -1,4 +1,4 @@
-import { GuideFigureView } from '@/components/guide-figure';
+import { GuideFigureGroup, GuideFigureView } from '@/components/guide-figure';
 import { Reveal } from '@/components/motion';
 import type { GuideSection } from '@/lib/guides/types';
 
@@ -39,6 +39,9 @@ export function ProseSections({ sections }: { sections: readonly GuideSection[] 
                   </p>
                 ))}
               </div>
+              {section.moreFigures && section.moreFigures.length > 0 ? (
+                <GuideFigureGroup figures={section.moreFigures} />
+              ) : null}
               {section.points && section.points.length > 0 && (
                 <ol className="mt-14 grid gap-10 md:grid-cols-2">
                   {section.points.map((point, pointIndex) => (

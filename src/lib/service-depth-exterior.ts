@@ -1,6 +1,6 @@
 import { notAPublicAdjuster, rangeNote } from '@/lib/service-depth-shared';
 import type { ServiceDepth } from '@/lib/service-depth-types';
-import { hailRidgeFigure } from '@/lib/topic-photos';
+import { hailRidgeFigure, windDamageLeadFigure } from '@/lib/topic-photos';
 
 const roofInsuranceLinks = [
   { href: '/storm-and-hail-roof-repair-houston', label: 'Storm and hail roof repair in Houston' },
@@ -10,6 +10,7 @@ const roofInsuranceLinks = [
 export const exteriorDepth: Record<string, ServiceDepth> = {
   roofing: {
     figure: hailRidgeFigure,
+    moreFigures: windDamageLeadFigure,
     moreIntro: [
       'We inspect the material, the flashing, the pipe boots, the valleys, and the attic ventilation, then we say whether a repair will hold or the roof needs to come off. The answer is about the roof in front of us.',
       'After hail or a tropical system, the first job is often to keep water out. We photograph the slopes before a tarp covers them. Your insurer decides what a policy pays. A repair price is not a claim decision.',

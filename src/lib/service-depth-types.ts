@@ -18,6 +18,8 @@ export type ServiceDepth = {
   factors: DepthDetail[];
   /** Shown under the factors heading when that section is the hail discussion. */
   figure?: GuideFigure;
+  /** Extra photos shown under the figure, in the same section. */
+  moreFigures?: readonly GuideFigure[];
   process: DepthDetail[];
   signsHeading: string;
   signs: DepthDetail[];

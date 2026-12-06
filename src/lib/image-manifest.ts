@@ -203,4 +203,8 @@ export const imageManifest: Record<string, { width: number; height: number }> = 
   "/images/services/vinyl-flooring.jpg": { width: 736, height: 1308 },
   "/images/services/water-damage-restoration.jpg": { width: 1200, height: 628 },
   "/images/services/wood-flooring.jpg": { width: 900, height: 1600 },
+  "/images/wind-damage/wind-damage-ceiling-water-stain.webp": { width: 1600, height: 1200 },
+  "/images/wind-damage/wind-damage-roof-ridge-wide.webp": { width: 764, height: 1200 },
+  "/images/wind-damage/wind-damage-roof-slope-pipe-boot.webp": { width: 900, height: 1200 },
+  "/images/wind-damage/wind-damage-torn-shingle-tabs-closeup.webp": { width: 900, height: 1200 },
 };
