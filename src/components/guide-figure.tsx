@@ -30,16 +30,22 @@ export function GuideFigureView({
 const tallSizes = "(min-width: 40rem) 36rem, calc(100vw - 2.5rem)";
 const pairSizes = "(min-width: 40rem) 18rem, calc(50vw - 1.5rem)";
 
-/** A lead photo, then any others side by side underneath it. Built for tall photos. */
+/**
+ * Lead photo, then the next two side by side. Any photo after those three
+ * sits full width underneath, so a later landscape shot is not squeezed into
+ * the half-width pair built for the tall roof photos.
+ */
 export function GuideFigureGroup({ figures }: { figures: readonly GuideFigure[] }) {
   const [lead, ...rest] = figures;
   if (!lead) return null;
+  const paired = rest.slice(0, 2);
+  const after = rest.slice(2);
   return (
     <>
       <GuideFigureView figure={lead} className="max-w-xl" sizes={tallSizes} />
-      {rest.length > 0 ? (
+      {paired.length > 0 ? (
         <div className="mt-6 grid max-w-xl grid-cols-2 gap-4 sm:gap-6">
-          {rest.map((figure) => (
+          {paired.map((figure) => (
             <GuideFigureView
               key={figure.image.src}
               figure={figure}
@@ -49,6 +55,9 @@ export function GuideFigureGroup({ figures }: { figures: readonly GuideFigure[] 
           ))}
         </div>
       ) : null}
+      {after.map((figure) => (
+        <GuideFigureView key={figure.image.src} figure={figure} className="max-w-xl" sizes={tallSizes} />
+      ))}
     </>
   );
 }

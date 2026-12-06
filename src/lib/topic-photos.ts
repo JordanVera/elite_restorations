@@ -194,12 +194,17 @@ const windSlope = img(
   "/images/wind-damage/wind-damage-roof-slope-pipe-boot.webp",
   "Angled view down a wind-damaged roof slope with torn shingle tabs and a pipe boot in the Houston area",
 );
+const ceilingStain = img(
+  "/images/wind-damage/wind-damage-ceiling-water-stain.webp",
+  "Water-stained ceiling around a light fixture after a wind-damaged roof leaked, Houston area",
+);
 
-/** Lead photo first, then the two supporting photos. */
+/** Lead roof photo, the two supporting roof photos, then the interior ceiling stain. */
 export const windDamageFigures: readonly GuideFigure[] = [
   { image: windCloseup, caption: "Wind damage on a Houston-area roof" },
   { image: windRidge, caption: "Wind damage along a roof ridge" },
   { image: windSlope, caption: "Torn shingle tabs on a roof slope" },
+  { image: ceilingStain, caption: "Ceiling water stain from a roof leak after wind damage" },
 ];
 
 export const windDamageFiguresEs: readonly GuideFigure[] = [
@@ -214,6 +219,13 @@ export const windDamageFiguresEs: readonly GuideFigure[] = [
   {
     image: { ...windSlope, alt: "Vista en ángulo de una pendiente de techo dañada por el viento, con lengüetas de teja arrancadas y una base de tubo de ventilación, en el área de Houston" },
     caption: "Lengüetas de teja arrancadas en la pendiente del techo",
+  },
+  {
+    image: {
+      ...ceilingStain,
+      alt: "Techo interior manchado por agua alrededor de una lámpara tras una filtración por daño de viento en el techo, área de Houston",
+    },
+    caption: "Mancha de agua en el techo por una filtración tras daño de viento",
   },
 ];
 

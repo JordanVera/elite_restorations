@@ -17,7 +17,7 @@ export type GuideSection = {
   points?: readonly GuidePoint[];
   /** Optional illustration under the heading. Does not replace other photos. */
   figure?: GuideFigure;
-  /** Optional extra photos shown after the paragraphs. First is the lead image, the rest sit beside each other. */
+  /** Optional extra photos shown after the paragraphs. First is the lead image, the next two sit beside each other, and any after that sit full width underneath. */
   moreFigures?: readonly GuideFigure[];
 };
 
