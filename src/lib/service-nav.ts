@@ -126,6 +126,35 @@ export function compareHomeServiceOrder(a: string, b: string) {
   return aRank - bRank;
 }
 
+/**
+ * Services index only. Same sequence as the homepage core links, then every
+ * other trade in the standing catalog order.
+ */
+const servicesPageLeadSlugs = [
+  'kitchen-remodeling',
+  'bathroom-remodeling',
+  'wood-flooring',
+  'tile-flooring',
+  'vinyl-flooring',
+  'laminate-flooring',
+  'water-damage-restoration',
+  'roofing',
+  'insurance-claims',
+  'commercial-storm-restoration',
+] as const;
+
+const servicesPageLeadIndex = new Map<string, number>(
+  servicesPageLeadSlugs.map((slug, index) => [slug, index]),
+);
+
+export function compareServicesPageOrder(a: string, b: string) {
+  const ar = servicesPageLeadIndex.get(a);
+  const br = servicesPageLeadIndex.get(b);
+  const aRank = ar === undefined ? servicesPageLeadSlugs.length + serviceDisplayRank(a) : ar;
+  const bRank = br === undefined ? servicesPageLeadSlugs.length + serviceDisplayRank(b) : br;
+  return aRank - bRank;
+}
+
 export function orderedServiceNav() {
   return [...serviceNav].sort((a, b) => compareServiceOrder(a.slug, b.slug));
 }

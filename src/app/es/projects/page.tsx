@@ -20,7 +20,7 @@ const categoryNames: Record<string, string> = {
 export const metadata: Metadata = pageMetadata({
   title: 'Fotos de proyectos en Houston',
   description:
-    'Daño de agua, baños, pisos y cocinas de Elite Restorations en Houston. Empresa familiar desde 1993.',
+    'Cocinas, baños y pisos, luego daño de agua, de Elite Restorations en Houston. Empresa familiar desde 1993.',
   path: '/es/projects',
   locale: 'es',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
@@ -40,8 +40,8 @@ export default function SpanishProjectsPage() {
     <>
       <PageHero
         eyebrow="Proyectos"
-        title={['Trabajo elegido,', 'primero el agua.']}
-        lede="Fotos de restauración por daño de agua, baños, pisos y cocinas, y después los demás oficios, en el área de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Salimos de nuestra oficina en el oeste de Houston (77082)."
+        title={['Trabajo elegido,', 'primero la remodelación.']}
+        lede="Fotos de cocinas, baños y pisos, luego restauración por daño de agua, y después los demás oficios, en el área de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Salimos de nuestra oficina en el oeste de Houston (77082)."
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Proyectos', path: '/es/projects' }]}
       />

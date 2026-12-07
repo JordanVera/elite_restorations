@@ -17,13 +17,14 @@ import { neighborhoods } from '@/lib/neighborhoods';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { discoverServicesEs, homeRestorationEs } from '@/lib/seo-sections';
 import { servicesInDisplayOrder } from '@/lib/services';
+import { compareServicesPageOrder } from '@/lib/service-nav';
 
 const ledeBySlug = new Map<string, string>(esHubs.map((hub) => [hub.slug, hub.lede]));
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Daño de agua y servicios',
+  title: 'Remodelación y servicios',
   description:
-    'Restauración por daño de agua en Houston, luego baños y pisos. La cocina sigue. Empresa familiar desde 1993. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en Houston, luego daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.',
   path: '/es/services',
   locale: 'es',
   image: '/images/services/kitchen-remodeling.jpg',
@@ -31,15 +32,17 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function SpanishServicesPage() {
-  const ordered = servicesInDisplayOrder();
+  const ordered = servicesInDisplayOrder()
+    .slice()
+    .sort((a, b) => compareServicesPageOrder(a.slug, b.slug));
   const displayNumber = new Map(ordered.map((item, index) => [item.slug, index + 1]));
 
   return (
     <>
       <PageHero
         eyebrow="Servicios"
-        title={['Restauración por daño de agua', 'y los demás oficios.']}
-        lede="La restauración por daño de agua va primero. Después, baños y pisos. La remodelación de cocinas sigue, con techos, pintura, tormenta y el resto. Empresa familiar desde 1993."
+        title={['Primero la remodelación,', 'y los demás oficios.']}
+        lede="La remodelación de cocinas, baños y pisos va primero: madera, loseta, vinil y laminado. Después, la restauración por daño de agua, y luego los demás oficios. Empresa familiar desde 1993."
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Servicios', path: '/es/services' }]}
       >
@@ -60,10 +63,10 @@ export default function SpanishServicesPage() {
           <div className="lg:sticky lg:top-32 lg:self-start">
             <Reveal>
               <h2 id="service-order-heading" className="font-display t-lg mt-4">
-                Primero el agua.
+                Primero la remodelación.
               </h2>
               <p className="mt-5 max-w-[32ch] leading-relaxed text-muted-foreground">
-                Después van los baños y los pisos. La remodelación de cocinas sigue. Los demás oficios se quedan en esta lista.
+                Remodelación de cocinas, luego de baños, y después pisos de madera, loseta, vinil y laminado. Sigue la restauración por daño de agua. Los demás oficios se quedan en esta lista.
               </p>
             </Reveal>
           </div>

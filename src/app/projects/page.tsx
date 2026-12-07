@@ -12,7 +12,7 @@ import { languageAlternates, pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'Houston Project Photos',
   description:
-    'Water damage, bathrooms, floors, and kitchens by Elite Restorations in Houston. Family-owned since 1993.',
+    'Kitchens, bathrooms, and floors, then water damage restoration, by Elite Restorations in Houston. Family-owned since 1993.',
   path: '/projects',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/projects', '/es/projects'),
@@ -31,8 +31,8 @@ export default function ProjectsPage() {
     <>
       <PageHero
         eyebrow="Projects"
-        title={['Selected work,', 'water damage first.']}
-        lede="Photos from water damage restoration, bathrooms, floors, and kitchens, then the other trades, across Greater Houston."
+        title={['Selected work,', 'remodeling first.']}
+        lede="Photos from kitchens, bathrooms, and floors, then water damage restoration, then the other trades, across Greater Houston."
         crumbs={[{ name: 'Projects', path: '/projects' }]}
       />
       <section aria-label="Project photos" className="py-14 md:py-20">

@@ -12,28 +12,31 @@ import { areaPages } from '@/lib/area-pages';
 import { neighborhoods } from '@/lib/neighborhoods';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { servicePath, servicesInDisplayOrder } from '@/lib/services';
+import { compareServicesPageOrder } from '@/lib/service-nav';
 import { homeownerEnList } from '@/lib/faqs/homeowner';
 import { discoverServicesEn, homeRestorationEn } from '@/lib/seo-sections';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Water Damage and Home Services',
+  title: 'Remodeling and Home Services',
   description:
-    'Water damage restoration in Houston, then bathroom remodeling and flooring. Kitchen remodeling follows. Family-owned since 1993. Call (713) 909-0034.',
+    'Kitchen, bathroom, and floor remodeling in Houston, then water damage restoration. Family-owned since 1993. Call (713) 909-0034.',
   path: '/services',
   image: '/images/services/kitchen-remodeling.jpg',
   languages: languageAlternates('/services', '/es/services'),
 });
 
 export default function ServicesPage() {
-  const ordered = servicesInDisplayOrder();
+  const ordered = servicesInDisplayOrder()
+    .slice()
+    .sort((a, b) => compareServicesPageOrder(a.slug, b.slug));
   const displayNumber = new Map(ordered.map((item, index) => [item.slug, index + 1]));
 
   return (
     <>
       <PageHero
         eyebrow="Services"
-        title={['Water damage restoration', 'and the other trades.']}
-        lede="Water damage restoration comes first. Bathroom remodeling and flooring are next. Kitchen remodeling follows, with roofs, painting, storm work, and the rest. Family-owned since 1993."
+        title={['Remodeling first,', 'and the other trades.']}
+        lede="Kitchen remodeling, bathroom remodeling, and flooring come first: wood, tile, vinyl, and laminate. Water damage restoration follows, then every other trade. Family-owned since 1993."
         crumbs={[{ name: 'Services', path: '/services' }]}
       >
         <Link
@@ -53,10 +56,10 @@ export default function ServicesPage() {
           <div className="lg:sticky lg:top-32 lg:self-start">
             <Reveal>
               <h2 id="service-order-heading" className="font-display t-lg mt-4">
-                Water damage first.
+                Remodeling first.
               </h2>
               <p className="mt-5 max-w-[32ch] leading-relaxed text-muted-foreground">
-                Bathroom remodeling and flooring follow. Kitchen remodeling is after those. Every other trade stays on this list.
+                Kitchen remodeling, bathroom remodeling, then wood, tile, vinyl, and laminate flooring. Water damage restoration follows. Every other trade stays on this list.
               </p>
             </Reveal>
           </div>

@@ -53,10 +53,10 @@ export type ProjectVideo = {
 };
 
 export const projectCategories: ProjectCategory[] = [
-  'Recovery',
+  'Kitchens',
   'Bathrooms',
   'Floors',
-  'Kitchens',
+  'Recovery',
   'Details',
   'Roof & exterior',
   'Commercial',
