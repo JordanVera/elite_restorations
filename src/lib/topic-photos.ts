@@ -158,51 +158,74 @@ export function pickFromPool(pool: readonly Img[], shift: number, fallback?: Img
 }
 
 /**
- * Licensed stock photograph (iStock 812704032, standard license, purchased).
- * An example of hail marks on a ridge. Not an Elite Restorations job, and not
- * part of any city-page or project gallery.
+ * Example of hail on ridge caps, with the hits circled in chalk.
+ * Not an Elite Restorations job, and not part of any city-page or project gallery.
  */
 const hailRidgeStock = img(
-  "/images/hail-damage-ridge-shingles.jpg",
-  "Hail damage on architectural shingles along a roof ridge",
+  "/images/hail-ridge-chalk-yellow.jpg",
+  "Example of hail damage on roof ridge caps, hits circled in chalk",
 );
 
 const hailRidgeStockEs: Img = {
   ...hailRidgeStock,
-  alt: "Daño por granizo en tejas arquitectónicas a lo largo de la cumbrera del techo",
+  alt: "Ejemplo de daño por granizo en las tejas de la cumbrera, con los golpes marcados con tiza",
 };
 
 const hailRidgeStockFigure: GuideFigure = {
   image: hailRidgeStock,
-  caption: "Example of hail damage on architectural shingles",
+  caption: "Example of hail damage on roof ridge caps, hits circled in chalk",
 };
 
 const hailRidgeStockFigureEs: GuideFigure = {
   image: hailRidgeStockEs,
-  caption: "Ejemplo de daño por granizo en tejas arquitectónicas",
+  caption: "Ejemplo de daño por granizo en las tejas de la cumbrera, con los golpes marcados con tiza",
 };
 
-/** George's close-up of a hail bruise on a gray asphalt shingle. */
+/** George's close-up of a hail bruise on a Houston shingle roof, with the hit circled in chalk. */
 export const hailRidgeExample = img(
-  "/images/hail-bruise-asphalt-shingle.webp",
-  "Close-up of a hail bruise on an asphalt shingle, Houston area",
+  "/images/hail-bruise-closeup-chalk-yellow.jpg",
+  "Hail bruise on a Houston shingle roof",
 );
 
 export const hailRidgeExampleEs: Img = {
   ...hailRidgeExample,
-  alt: "Primer plano de un golpe de granizo en una teja asfáltica, área de Houston",
+  alt: "Golpe de granizo en un techo de tejas de Houston",
 };
 
 export const hailRidgeFigure: GuideFigure = {
   image: hailRidgeExample,
-  caption: "Hail bruise on an asphalt shingle",
+  caption: "Hail bruise on a Houston shingle roof",
   supporting: hailRidgeStockFigure,
 };
 
 export const hailRidgeFigureEs: GuideFigure = {
   image: hailRidgeExampleEs,
-  caption: "Golpe de granizo en una teja asfáltica",
+  caption: "Golpe de granizo en un techo de tejas de Houston",
   supporting: hailRidgeStockFigureEs,
+};
+
+/**
+ * Example of hail test squares chalked on a shingle roof.
+ * Not an Elite Restorations job, and not part of any city-page or project gallery.
+ */
+const hailTestSquare = img(
+  "/images/hail-test-square-chalk-yellow.jpg",
+  "Example hail test squares chalked on a shingle roof",
+);
+
+const hailTestSquareEs: Img = {
+  ...hailTestSquare,
+  alt: "Ejemplo de cuadros de prueba de granizo marcados con tiza en un techo de tejas",
+};
+
+export const hailTestSquareFigure: GuideFigure = {
+  image: hailTestSquare,
+  caption: "Example hail test squares chalked on a shingle roof",
+};
+
+export const hailTestSquareFigureEs: GuideFigure = {
+  image: hailTestSquareEs,
+  caption: "Ejemplo de cuadros de prueba de granizo marcados con tiza en un techo de tejas",
 };
 
 /**
