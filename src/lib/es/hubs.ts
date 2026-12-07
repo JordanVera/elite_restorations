@@ -3,7 +3,7 @@ import { esServiceFaqs } from "@/lib/faqs/es";
 import { esHubHomeownerFaqs } from "@/lib/faqs/homeowner";
 import type { GuideSection } from "@/lib/guides/types";
 import { spanishServiceSlugs } from "@/lib/i18n";
-import { hailRidgeFigureEs } from "@/lib/topic-photos";
+import { hailRidgeFigureEs, hailTestSquareFigureEs } from "@/lib/topic-photos";
 
 export type EsHub = {
   slug: (typeof spanishServiceSlugs)[number];
@@ -425,7 +425,15 @@ function withHailExample(hub: EsHub): EsHub {
   return {
     ...hub,
     sections: hub.sections.map((section, index) =>
-      index === 0 ? { ...section, figure: hailRidgeFigureEs } : section,
+      index === 0
+        ? {
+            ...section,
+            figure: hailRidgeFigureEs,
+            ...(hub.slug === "hail-damage-roof-repair"
+              ? { moreFigures: [hailTestSquareFigureEs] }
+              : {}),
+          }
+        : section,
     ),
   };
 }
