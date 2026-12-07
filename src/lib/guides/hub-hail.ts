@@ -1,4 +1,5 @@
 import type { ServiceGuide } from "@/lib/guides/types";
+import { hailTestSquareFigure } from "@/lib/topic-photos";
 
 export const hailRoofGuide: ServiceGuide = {
   process: [
@@ -53,6 +54,7 @@ export const hailRoofGuide: ServiceGuide = {
     {
       eyebrow: "The work",
       heading: "Inspection, the claim file, and repair or replacement.",
+      figure: hailTestSquareFigure,
       paragraphs: [
         "The inspection is on the roof, when it is safe, not from a photo at the curb. We look at shingles, flashing, pipe boots, and valleys, then say whether a repair will hold. Limited damage on a roof that still has life can be a repair. Bruises across the slopes, or soft wood underneath, is a replacement. Decking, flashing, and vents are part of that replacement.",
         "If water is already inside, that leads. Do not cover an opening until it has been photographed. A tarp buys time. It is not the finished roof. Call (713) 909-0034. We do not climb in lightning. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled look at a closed roof.",

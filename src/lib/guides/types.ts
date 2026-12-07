@@ -8,6 +8,8 @@ export type GuidePoint = {
 export type GuideFigure = {
   image: Img;
   caption?: string;
+  /** Second photo shown beside the lead image. Stacks when the column is narrow. */
+  supporting?: GuideFigure;
 };
 
 export type GuideSection = {

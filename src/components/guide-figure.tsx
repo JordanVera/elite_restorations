@@ -5,6 +5,22 @@ import { cn } from "@/lib/utils";
 /** Width of a content figure capped at 48rem inside the page gutter. */
 const figureSizes = "(min-width: 48rem) 48rem, calc(100vw - 2.5rem)";
 
+/** Half of that cap when the lead photo and its supporting photo sit side by side. */
+const besideSizes = "(min-width: 64rem) 24rem, (min-width: 40rem) 20rem, calc(100vw - 2.5rem)";
+
+function FigurePhoto({ figure, sizes }: { figure: GuideFigure; sizes: string }) {
+  return (
+    <figure className="min-w-0">
+      <Photo image={figure.image} intrinsic sizes={sizes} />
+      {figure.caption ? (
+        <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
+          {figure.caption}
+        </figcaption>
+      ) : null}
+    </figure>
+  );
+}
+
 export function GuideFigureView({
   figure,
   className,
@@ -14,6 +30,17 @@ export function GuideFigureView({
   className?: string;
   sizes?: string;
 }) {
+  if (figure.supporting) {
+    return (
+      <div className={cn("@container mt-8 max-w-3xl", className)}>
+        <div className="grid items-start gap-4 @min-[28rem]:grid-cols-2 @min-[28rem]:gap-6">
+          <FigurePhoto figure={figure} sizes={besideSizes} />
+          <FigurePhoto figure={figure.supporting} sizes={besideSizes} />
+        </div>
+      </div>
+    );
+  }
+
   return (
     <figure className={cn("mt-8 max-w-3xl", className)}>
       <Photo image={figure.image} intrinsic sizes={sizes} />
