@@ -108,7 +108,7 @@ function preloadableLatinFonts() {
   return list;
 }
 
-const defaultTitle = documentTitle('Houston Restoration & Remodeling');
+const defaultTitle = documentTitle('Houston Water Damage Restoration');
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),

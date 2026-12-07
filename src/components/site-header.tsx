@@ -12,13 +12,9 @@ import { SiteLogo } from '@/components/site-logo';
 import { ThemeToggle } from '@/components/theme-toggle';
 import { buttonVariants } from '@/components/ui/button-variants';
 import { brandServiceLinks } from '@/lib/brand-nav';
-import { esGroupNames, esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
+import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { isLocalLandingPath } from '@/lib/local-paths';
-import {
-  isServicePagePath,
-  serviceGroups,
-  servicesInGroup,
-} from '@/lib/service-nav';
+import { isServicePagePath, orderedServiceNav } from '@/lib/service-nav';
 import { ctaHref, nav, site, type NavItem } from '@/lib/site';
 import { cx } from '@/lib/cx';
 
@@ -232,61 +228,55 @@ function ServicesNav({ index, pathname }: { index: number; pathname: string }) {
                 <IconArrowUpRight className="size-3.5" />
               </Link>
             </div>
-            <div className="mt-7 grid grid-cols-4 gap-x-10 gap-y-8">
-              {serviceGroups.map((group) => (
-                <div key={group}>
-                  <p className="eyebrow text-accent-ink">{es ? (esGroupNames[group] ?? group) : group}</p>
-                  <ul className="mt-4">
-                    {servicesInGroup(group).map((service) => {
-                      const href = serviceHref(service.slug, es ? 'es' : 'en');
-                      const current = pathname === href;
-                      const label =
-                        es && service.slug in esServiceNames
-                          ? esServiceNames[service.slug as keyof typeof esServiceNames]
-                          : service.name;
-                      return (
-                        <li key={service.slug}>
-                          <Link
-                            href={href}
-                            aria-current={current ? 'page' : undefined}
-                            className={cx(
-                              'block py-1.5 text-sm leading-snug transition-colors hover:text-accent-ink',
-                              current && 'text-accent-ink',
-                            )}
-                          >
-                            {label}
-                          </Link>
-                        </li>
-                      );
-                    })}
-                    {brandServiceLinks
-                      .filter((item) => item.group === group)
-                      .map((item) => {
-                        const href = es ? item.esHref : item.href;
-                        const current = pathname === href;
-                        return (
-                          <li key={item.href}>
-                            <Link
-                              href={href}
-                              aria-current={current ? 'page' : undefined}
-                              className={cx(
-                                'block py-1.5 text-sm leading-snug transition-colors hover:text-accent-ink',
-                                current && 'text-accent-ink',
-                              )}
-                            >
-                              {es ? item.esLabel : item.label}
-                            </Link>
-                          </li>
-                        );
-                      })}
-                  </ul>
-                </div>
-              ))}
-            </div>
+            <ServiceMenuColumns es={es} pathname={pathname} />
           </div>
         </div>
       </div>
     </li>
+  );
+}
+
+function ServiceMenuColumns({ es, pathname }: { es: boolean; pathname: string }) {
+  const items = [
+    ...orderedServiceNav().map((service) => ({
+      key: service.slug,
+      href: serviceHref(service.slug, es ? 'es' : 'en'),
+      label:
+        es && service.slug in esServiceNames
+          ? esServiceNames[service.slug as keyof typeof esServiceNames]
+          : service.name,
+    })),
+    ...brandServiceLinks.map((item) => ({
+      key: item.href,
+      href: es ? item.esHref : item.href,
+      label: es ? item.esLabel : item.label,
+    })),
+  ];
+  const rows = Math.ceil(items.length / 4);
+
+  return (
+    <ul
+      className="mt-7 grid grid-cols-2 gap-x-8 sm:grid-cols-4 sm:gap-x-10"
+      style={{ gridAutoFlow: 'column', gridTemplateRows: `repeat(${rows}, minmax(0, auto))` }}
+    >
+      {items.map((item) => {
+        const current = pathname === item.href;
+        return (
+          <li key={item.key}>
+            <Link
+              href={item.href}
+              aria-current={current ? 'page' : undefined}
+              className={cx(
+                'block py-1.5 text-sm leading-snug transition-colors hover:text-accent-ink',
+                current && 'text-accent-ink',
+              )}
+            >
+              {item.label}
+            </Link>
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

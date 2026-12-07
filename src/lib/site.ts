@@ -9,9 +9,9 @@ export const facebookUrl =
 
 export const site = {
   name: 'Elite Restorations',
-  tagline: 'Remodeling and restoration for Greater Houston',
+  tagline: 'Water damage restoration for Greater Houston',
   description:
-    'Family-owned Houston restoration and remodeling company since 1993. Water, storm, and fire damage, insurance claims help, kitchens, baths, and roofs.',
+    'Water damage restoration in Houston, then baths and flooring. Kitchens, storm work, and the other trades stay. Family-owned since 1993.',
   url: 'https://eliterestorations.com',
   founded: 1993,
   phone: {

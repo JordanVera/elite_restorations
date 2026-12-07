@@ -4,7 +4,7 @@ import { serviceGuides } from '@/lib/guides/index';
 import type { ServiceGuide } from '@/lib/guides/types';
 import { img, type Img } from '@/lib/images';
 import { processSteps } from '@/lib/process';
-import { serviceNav, type ServiceGroup } from '@/lib/service-nav';
+import { compareServiceOrder, serviceNav, type ServiceGroup } from '@/lib/service-nav';
 import { wordCount } from '@/lib/words';
 
 export type { ServiceGroup } from '@/lib/service-nav';
@@ -42,13 +42,13 @@ export type Service = {
 
 export const serviceGroupBlurbs: Record<ServiceGroup, string> = {
   Interiors:
-    'The rooms you live in: kitchens, baths and the finish work that ties them together.',
+    'Bathrooms, then kitchens, and the finish work that ties the rooms together.',
   Floors:
     'Wood, tile, vinyl and laminate, installed over a properly prepared subfloor.',
   'Roof & exterior':
     'What keeps the weather out: roofs, siding, and the decks and patios beside the house.',
   Recovery:
-    'Paint and drywall that finish a remodel, recovery after water, fire, or a storm, and documentation for an insurance claim.',
+    'Water damage restoration first, then fire and storm recovery, painting and drywall, and documentation for an insurance claim.',
 };
 
 const serviceInputs: Omit<Service, 'guide'>[] = [
@@ -2056,5 +2056,11 @@ export function servicePath(slug: string) {
 }
 
 export function servicesInGroup(group: ServiceGroup) {
-  return services.filter((s) => s.group === group);
+  return services
+    .filter((s) => s.group === group)
+    .sort((a, b) => compareServiceOrder(a.slug, b.slug));
+}
+
+export function servicesInDisplayOrder() {
+  return [...services].sort((a, b) => compareServiceOrder(a.slug, b.slug));
 }

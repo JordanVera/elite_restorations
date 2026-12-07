@@ -10,7 +10,7 @@ import { esGroupNames, serviceHref } from '@/lib/i18n';
 import { img } from '@/lib/images';
 import { cityPageLinks, serviceAreaPageLinks } from '@/lib/restoration-company-links';
 import type { RestorationCompanyCopy } from '@/lib/restoration-company-types';
-import { serviceGroups } from '@/lib/service-nav';
+import { compareServiceOrder, serviceGroups } from '@/lib/service-nav';
 import { servicePath, services } from '@/lib/services';
 import { site } from '@/lib/site';
 
@@ -146,6 +146,7 @@ export function RestorationCompanyView({ copy }: { copy: RestorationCompanyCopy 
                 <ul className="mt-6 border-t border-border">
                   {offered
                     .filter((service) => service.group === group)
+                    .sort((a, b) => compareServiceOrder(a.slug, b.slug))
                     .map((service) => (
                       <li key={service.slug} className="border-b border-border">
                         <Link

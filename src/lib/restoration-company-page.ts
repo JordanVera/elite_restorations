@@ -33,7 +33,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
       eyebrow: 'Order of work',
       heading: 'Dry and closed up before new finishes.',
       paragraphs: [
-        'Restoration puts a damaged house back in use. Water, wind, hail, smoke, and the water used to fight a fire are the usual reasons. The aim is a dry space you can live in. A remodel is a separate choice, such as a new kitchen or a new bath. Nothing has to be broken for that choice to make sense.',
+        'Restoration puts a damaged house back in use. Water, wind, hail, smoke, and the water used to fight a fire are the usual reasons. The aim is a dry space you can live in. A remodel is a separate choice, such as a new bath or a new kitchen. Nothing has to be broken for that choice to make sense.',
         'When a loss and a wish list show up in the same week, the order still holds. Get the water out. Dry the structure. Keep the next rain out. Then talk about what is worth changing. A wet slab will show through vinyl. A wall closed over damp insulation stays a problem. We measure moisture, remove standing water, and dry with air movers and dehumidifiers. Repairs and any new finishes start when the structure is dry.',
         'Fire uses the same order. Stay out until the fire department says the building is safe to enter. Soot should not sit on metal, stone, or finished wood. The water from putting the fire out has to be dried. Boarding up a broken opening can happen before anyone picks cabinets.',
       ],
@@ -65,12 +65,12 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
     },
   ],
   servicesEyebrow: 'Services',
-  servicesHeading: 'Restoration and remodeling, trade by trade.',
+  servicesHeading: 'Water damage first, trade by trade.',
   servicesIntro:
     'These are the services the site already offers. Each link opens that trade. A restoration job and a remodel can share a house, and they do not share one line on the scope.',
   groupIntros: {
     Interiors:
-      'Kitchens, baths, counters, and finish work inside, for a planned remodel or a room rebuilt after it dries.',
+      'Baths, kitchens, counters, and finish work inside, for a planned remodel or a room rebuilt after it dries.',
     Floors: 'The new floor waits until the slab or the subfloor is dry and flat.',
     'Roof & exterior':
       'Roof, siding, gutters, fences, and the yard. An open roof is covered, when it is safe, before a new kitchen.',
@@ -199,7 +199,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   ],
   ctaTitle: 'Tell us what the house needs.',
   ctaBody:
-    'Call (713) 909-0034. If water is still coming in, use the emergency page. For a kitchen, a bath, or a roof you are planning, request an estimate and describe the room.',
+    'Call (713) 909-0034. If water is still coming in, use the emergency page. For a bath, a kitchen, or a roof you are planning, request an estimate and describe the room.',
   ctaButton: 'Request an estimate',
   ctaHref: '/contact',
   catalogName: 'Restoration and remodeling in Houston',

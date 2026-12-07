@@ -23,6 +23,13 @@ export function HomeHero() {
           We remodel kitchens and bathrooms across Greater Houston. When water
           is in the house, start with{' '}
           <Link href="/water-damage-restoration">water damage restoration</Link>.
+          {' '}
+          <Link href="/kitchen-remodeling">Kitchen remodeling</Link>,{' '}
+          <Link href="/bathroom-remodeling">bathroom remodeling</Link>, and{' '}
+          <Link href="/wood-flooring">wood</Link>,{' '}
+          <Link href="/tile-flooring">tile</Link>,{' '}
+          <Link href="/vinyl-flooring">vinyl</Link>, and{' '}
+          <Link href="/laminate-flooring">laminate flooring</Link> are here too.
           Storm, fire, and insurance-claims work are on our{' '}
           <Link href="/restoration">Houston restoration services</Link> page.
           Elite Restorations is a family-owned{' '}
@@ -46,9 +53,9 @@ export function HomeHero() {
           <small>{site.locality}</small>
         </p>
         <p className="kitchen-materials">
-          SPACES MADE FOR LIVING
+          KITCHENS, BATHS, AND FLOORS
           <br />
-          <small>Kitchens, baths, and roofs</small>
+          <small>Water damage when it is in the house</small>
         </p>
         <a href="#manifesto" aria-label="Scroll to our approach">
           <ArrowDown size={18} />

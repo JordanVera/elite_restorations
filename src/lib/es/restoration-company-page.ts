@@ -32,7 +32,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
       eyebrow: 'El orden',
       heading: 'Seco y cerrado antes de los acabados nuevos.',
       paragraphs: [
-        'Restaurar es dejar otra vez usable una casa dañada. Agua, viento, granizo, humo, y el agua que se usó para apagar un fuego son las causas más comunes. La meta es un espacio seco en el que se pueda vivir. Remodelar es otra decisión, como una cocina nueva o un baño nuevo. Nada tiene que estar roto para que esa decisión tenga sentido.',
+        'Restaurar es dejar otra vez usable una casa dañada. Agua, viento, granizo, humo, y el agua que se usó para apagar un fuego son las causas más comunes. La meta es un espacio seco en el que se pueda vivir. Remodelar es otra decisión, como un baño nuevo o una cocina nueva. Nada tiene que estar roto para que esa decisión tenga sentido.',
         'Si el daño y una lista de deseos llegan la misma semana, el orden se mantiene. Sacar el agua. Secar la estructura. Impedir la siguiente lluvia. Después se habla de lo que vale la pena cambiar. Una losa mojada se nota debajo del vinil. Una pared cerrada sobre aislante húmedo sigue siendo un problema. Medimos la humedad, sacamos el agua estancada y secamos con ventiladores y deshumidificadores. La reparación y cualquier acabado nuevo empiezan cuando la estructura está seca.',
         'El fuego sigue el mismo orden. No entre hasta que el departamento de bomberos diga que el edificio es seguro. El hollín no debe quedarse sobre metal, piedra o madera terminada. El agua con la que apagaron el fuego tiene que secarse. Poner tablas en una abertura rota puede ocurrir antes de elegir gabinetes.',
       ],
@@ -61,16 +61,16 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
     },
   ],
   servicesEyebrow: 'Servicios',
-  servicesHeading: 'Restauración y remodelación, trabajo por trabajo.',
+  servicesHeading: 'Primero el daño de agua, luego los demás oficios.',
   servicesIntro:
     'Estos son los servicios que el sitio ya ofrece. Cada enlace abre ese trabajo. Una restauración y una remodelación pueden compartir la casa, y no comparten una sola línea en el alcance.',
   groupIntros: {
     Interiors:
-      'Cocinas, baños, cubiertas y el acabado interior, para una remodelación planeada o un cuarto que se reconstruye después de secarse.',
+      'Baños, cocinas, cubiertas y el acabado interior, para una remodelación planeada o un cuarto que se reconstruye después de secarse.',
     Floors: 'El piso nuevo espera a que la losa o el contrapiso estén secos y planos.',
     'Roof & exterior':
       'Techo, siding, canaletas, bardas y el patio. Un techo abierto se cubre, cuando es seguro, antes de una cocina nueva.',
-    Recovery: 'Secado, tablas, pintura y las notas que acompañan un reclamo.',
+    Recovery: 'Primero el secado por daño de agua, luego tablas, pintura y las notas del reclamo.',
   },
   serviceLabels: {
     'kitchen-remodeling': 'Remodelación de cocinas',
@@ -221,7 +221,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   ],
   ctaTitle: 'Cuéntenos qué necesita la casa.',
   ctaBody:
-    'Llame al (713) 909-0034. Si sigue entrando agua, use la página de emergencia. Para una cocina, un baño o un techo que está planeando, pida un estimado y describa el cuarto.',
+    'Llame al (713) 909-0034. Si sigue entrando agua, use la página de emergencia. Para un baño, una cocina o un techo que está planeando, pida un estimado y describa el cuarto.',
   ctaButton: 'Pedir un estimado',
   ctaHref: '/es/contact',
   catalogName: 'Restauración y remodelación en Houston',

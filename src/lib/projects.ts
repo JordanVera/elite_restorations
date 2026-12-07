@@ -56,9 +56,9 @@ export const projectCategories: ProjectCategory[] = [
   'Kitchens',
   'Bathrooms',
   'Floors',
+  'Recovery',
   'Details',
   'Roof & exterior',
-  'Recovery',
   'Commercial',
 ];
 

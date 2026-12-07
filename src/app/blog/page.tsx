@@ -5,30 +5,39 @@ import { ArrowUpRight } from 'lucide-react';
 import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
 import { articlePath, articles } from '@/lib/articles';
+import { contentLeadBucket } from '@/lib/service-nav';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Remodeling Guides',
+  title: 'Houston Restoration Guides',
   description:
-    'Houston guides from Elite Restorations on water damage, fire recovery, kitchen and bathroom remodeling, and floors.',
+    'Houston guides from Elite Restorations on water damage, bathrooms, floors, and kitchen remodeling.',
   path: '/blog',
   languages: languageAlternates('/blog', '/es/blog'),
   image: '/images/services/kitchen-remodeling.jpg',
 });
 
 export default function BlogPage() {
+  const ordered = articles
+    .map((article, index) => ({ article, index }))
+    .sort(
+      (a, b) =>
+        contentLeadBucket(a.article) - contentLeadBucket(b.article) || a.index - b.index,
+    )
+    .map(({ article }) => article);
+
   return (
     <>
       <PageHero
         eyebrow="Blog"
         title={['Notes from', 'the job site.']}
-        lede="Plain guides on restoration and remodeling in Houston: water, fire, kitchens, baths, and floors."
+        lede="Plain guides on restoration and remodeling in Houston: water damage, bathrooms, floors, and kitchens."
         crumbs={[{ name: 'Blog', path: '/blog' }]}
       />
       <section aria-label="Guides" className="pb-20 md:pb-28">
         <div className="gutter mx-auto max-w-[120rem]">
           <ul className="divide-y divide-border border-y border-border">
-            {articles.map((article, index) => (
+            {ordered.map((article, index) => (
               <li key={article.slug}>
                 <Link
                   href={articlePath(article.slug)}

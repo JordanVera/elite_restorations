@@ -12,7 +12,8 @@ import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
 import { documentTitle, fitDescription, servicePageTitle, titleFits } from '@/lib/seo';
-import { getService, isCityIndexedService, services, type Service } from '@/lib/services';
+import { getService, isCityIndexedService, services, servicesInDisplayOrder, type Service } from '@/lib/services';
+import { compareServiceOrder } from '@/lib/service-nav';
 import { getServiceArea, serviceAreas, type ServiceArea } from '@/lib/service-areas';
 import { site } from '@/lib/site';
 import { wordCount } from '@/lib/words';
@@ -820,7 +821,8 @@ export function landingsForService(serviceSlug: string) {
 export function relatedCityLandings(page: LocalLanding) {
   const service = getService(page.serviceSlug);
   if (!service) return [];
-  return service.related
+  return [...service.related]
+    .sort(compareServiceOrder)
     .map((slug) => bySlug.get(localLandingSlug(slug, page.areaSlug)))
     .filter((item): item is LocalLanding => Boolean(item))
     .slice(0, 4);
@@ -870,14 +872,13 @@ export function nearbyAreaLinks(page: LocalLanding): DiscoveryLink[] {
   }));
 }
 
-/** Six real city pages in the same area: related services first, then the same trade. */
+/** Six real city pages in the same area, in the standing service order. */
 export function relatedServiceLinks(page: LocalLanding): DiscoveryLink[] {
   const service = getService(page.serviceSlug);
   if (!service) return [];
   const ordered = [
-    ...service.related,
-    ...services.filter((item) => item.group === service.group).map((item) => item.slug),
-    ...services.map((item) => item.slug),
+    ...[...service.related].sort(compareServiceOrder),
+    ...servicesInDisplayOrder().map((item) => item.slug),
   ];
   const seen = new Set<string>([page.serviceSlug]);
   const links: DiscoveryLink[] = [];

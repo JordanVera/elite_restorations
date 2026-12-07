@@ -10,9 +10,9 @@ import { projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Remodeling Project Photos',
+  title: 'Houston Project Photos',
   description:
-    'Kitchens, bathrooms, floors, roofs, and storm recovery by Elite Restorations in Houston. Photos from projects across the area.',
+    'Kitchens, bathrooms, and floors, then water damage restoration, by Elite Restorations in Houston. Family-owned since 1993.',
   path: '/projects',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/projects', '/es/projects'),
@@ -31,8 +31,8 @@ export default function ProjectsPage() {
     <>
       <PageHero
         eyebrow="Projects"
-        title={['Selected work,', 'by the room.']}
-        lede="Photos from kitchens, bathrooms, floors, small details, exteriors, and storm recovery across Greater Houston."
+        title={['Selected work,', 'remodeling first.']}
+        lede="Photos from kitchens, bathrooms, and floors, then water damage restoration, then the other trades, across Greater Houston."
         crumbs={[{ name: 'Projects', path: '/projects' }]}
       />
       <section aria-label="Project photos" className="py-14 md:py-20">

@@ -35,6 +35,7 @@ import { getLocalLanding, localLandings } from '@/lib/local-landings';
 import { processSteps } from '@/lib/process';
 import { imagesForService, storyItemsForService } from '@/lib/projects';
 import { getServiceDepth } from '@/lib/service-depth';
+import { compareServiceOrder } from '@/lib/service-nav';
 import { cityHeroPools, pickFromPool } from '@/lib/topic-photos';
 import { claimHelpFaqs } from '@/lib/claim-help';
 import { spanishPathFor } from '@/lib/i18n';
@@ -255,7 +256,10 @@ export default async function ServicePage({
     return true;
   });
   const costLinks = (service.links ?? []).filter((link) => link.href.includes('cost'));
-  const related = service.related.map((s) => getService(s)).filter((s) => !!s);
+  const related = service.related
+    .map((s) => getService(s))
+    .filter((s): s is Service => !!s)
+    .sort((a, b) => compareServiceOrder(a.slug, b.slug));
   const reading = readingForService(service.slug);
   const { localPhoto, masonry } = photographsFor(service);
   const path = servicePath(service.slug);

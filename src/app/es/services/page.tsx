@@ -12,33 +12,19 @@ import { areaPages } from '@/lib/area-pages';
 import { esHubs } from '@/lib/es/hubs';
 import { withSpanishImage } from '@/lib/es/image-text';
 import { homeownerEsList } from '@/lib/faqs/homeowner';
-import { esGroupNames, esServiceNames } from '@/lib/i18n';
+import { esServiceNames } from '@/lib/i18n';
 import { neighborhoods } from '@/lib/neighborhoods';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { discoverServicesEs, homeRestorationEs } from '@/lib/seo-sections';
-import {
-  serviceGroups,
-  servicesInGroup,
-  type ServiceGroup,
-} from '@/lib/services';
-
-const groupBlurbs: Record<ServiceGroup, string> = {
-  Interiors:
-    'Los cuartos donde viven: cocinas, baños y el acabado que los une.',
-  Floors:
-    'Madera, loseta, vinil y laminado, instalados sobre un contrapiso bien preparado.',
-  'Roof & exterior':
-    'Lo que deja el clima afuera: techos, siding, y los decks y patios junto a la casa.',
-  Recovery:
-    'Pintura y drywall que cierran una remodelación, restauración después de agua, fuego o una tormenta, y documentación para un reclamo de seguro.',
-};
+import { servicesInDisplayOrder } from '@/lib/services';
+import { compareServicesPageOrder } from '@/lib/service-nav';
 
 const ledeBySlug = new Map<string, string>(esHubs.map((hub) => [hub.slug, hub.lede]));
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Servicios en Houston',
+  title: 'Remodelación y servicios',
   description:
-    'Restauración de casas en Houston, y remodelación: agua y tormenta, cocinas, baños, techos y pisos. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en Houston, luego daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.',
   path: '/es/services',
   locale: 'es',
   image: '/images/services/kitchen-remodeling.jpg',
@@ -46,18 +32,17 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function SpanishServicesPage() {
-  const displayNumber = new Map(
-    serviceGroups
-      .flatMap((name) => servicesInGroup(name))
-      .map((item, index) => [item.slug, index + 1]),
-  );
+  const ordered = servicesInDisplayOrder()
+    .slice()
+    .sort((a, b) => compareServicesPageOrder(a.slug, b.slug));
+  const displayNumber = new Map(ordered.map((item, index) => [item.slug, index + 1]));
 
   return (
     <>
       <PageHero
         eyebrow="Servicios"
-        title={['Servicios en Houston.']}
-        lede="Cocinas, baños, techos, restauración por agua y tormenta, y ayuda para anotar un reclamo de seguro. Empresa familiar desde 1993."
+        title={['Primero la remodelación,', 'y los demás oficios.']}
+        lede="La remodelación de cocinas, baños y pisos va primero: madera, loseta, vinil y laminado. Después, la restauración por daño de agua, y luego los demás oficios. Empresa familiar desde 1993."
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Servicios', path: '/es/services' }]}
       >
@@ -70,28 +55,24 @@ export default function SpanishServicesPage() {
         </Link>
       </PageHero>
 
-      {serviceGroups.map((group) => {
-        const items = servicesInGroup(group);
-        return (
-          <section
-            key={group}
-            aria-labelledby={`group-${group}`}
-            className="border-b border-border py-20 md:py-28"
-          >
-            <div className="gutter mx-auto grid max-w-[120rem] gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] lg:gap-20">
-              <div className="lg:sticky lg:top-32 lg:self-start">
-                <Reveal>
-                  <h2 id={`group-${group}`} className="font-display t-lg mt-4">
-                    {esGroupNames[group] ?? group}
-                  </h2>
-                  <p className="mt-5 max-w-[32ch] leading-relaxed text-muted-foreground">
-                    {groupBlurbs[group]}
-                  </p>
-                </Reveal>
-              </div>
+      <section
+        aria-labelledby="service-order-heading"
+        className="border-b border-border py-20 md:py-28"
+      >
+        <div className="gutter mx-auto grid max-w-[120rem] gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)] lg:gap-20">
+          <div className="lg:sticky lg:top-32 lg:self-start">
+            <Reveal>
+              <h2 id="service-order-heading" className="font-display t-lg mt-4">
+                Primero la remodelación.
+              </h2>
+              <p className="mt-5 max-w-[32ch] leading-relaxed text-muted-foreground">
+                Remodelación de cocinas, luego de baños, y después pisos de madera, loseta, vinil y laminado. Sigue la restauración por daño de agua. Los demás oficios se quedan en esta lista.
+              </p>
+            </Reveal>
+          </div>
 
-              <ul className="border-t border-border">
-                {items.map((service) => {
+          <ul className="border-t border-border">
+            {ordered.map((service) => {
                   const number = displayNumber.get(service.slug) ?? 0;
                   const name =
                     service.slug in esServiceNames
@@ -148,8 +129,6 @@ export default function SpanishServicesPage() {
               </ul>
             </div>
           </section>
-        );
-      })}
 
       <HomeRestorationSection
         id="home-restoration-heading"

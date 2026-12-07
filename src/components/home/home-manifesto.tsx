@@ -79,7 +79,7 @@ export function HomeManifesto() {
               className="relative z-30 t-lg font-normal text-[clamp(2rem,4.9vw,4.9rem)]! leading-[1.04]!"
               segments={[
                 {
-                  text: 'Some jobs in Houston start with storm damage or a leaking roof. Others start with a kitchen that no longer works. Either way, the same family comes to the house. We',
+                  text: 'Kitchens, baths, and floors are the remodeling we plan. Water and storm damage are what we put back when the house needs it. The same family comes to the house. We',
                 },
                 { text: 'restore', emphasis: true },
                 { text: 'what should stay,' },

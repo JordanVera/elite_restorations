@@ -24,13 +24,13 @@ export type CoreLink = {
   label: string;
 };
 
-const PREVIEW_COUNT = 6;
+const PREVIEW_COUNT = 7;
 
 export function ServiceIndex({
   services,
   coreLinks = [],
-  heading = ["Twenty-seven trades.", "One team."],
-  intro = "Planned remodels and unplanned emergencies use the same skills. That is why we do both. Pick a service to see how we approach it.",
+  heading = ["Kitchens, baths, and floors.", "One team."],
+  intro = "Kitchen remodeling, bathroom remodeling, and flooring come first. Water damage restoration follows, with storm, roofing, and the other trades.",
   locale = "en",
   exploreLabel = "Explore",
   moreLabel,
