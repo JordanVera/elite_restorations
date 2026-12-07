@@ -155,6 +155,18 @@ export const kitchenRemodeling: ServiceGuide = {
       q: 'Can we live in the house during the remodel?',
       a: 'Usually, yes, with the kitchen out of service for part of the job. Dust control is part of the setup. We tell you when the sink and the cooktop go away before demolition starts.',
     },
+    {
+      q: 'What are the usual stages of a Houston kitchen remodel?',
+      a: 'We measure the room first. Then the layout, the cabinets, the stone, and the light are settled, and materials are ordered from that plan. The house is protected, the room is opened, and plumbing or electrical changes go in before the cabinets. Stone is templated after the boxes are set. The backsplash and the floor follow. We walk the kitchen with you at the end. We do not print a number of weeks on this page. The sequence is in the estimate.',
+    },
+    {
+      q: 'What changes the cost besides the finishes?',
+      a: 'Four things move the number more than a door style. The size of the cabinet and stone runs. Whether the layout stays put or a wall, a sink, or the path through the room moves. The materials, including the cabinet box, the stone, the tile, and appliances you ask us to set. And plumbing or electrical work, which on a slab can mean cutting concrete. The planning ranges on this page are about $25,000 to $55,000 for a same-layout finish, about $40,000 to $80,000 for a layout change, and about $70,000 to $135,000 for a full gut. Those are not a quote.',
+    },
+    {
+      q: 'Which finished kitchens can I look at?',
+      a: 'The dated kitchens on this site are a kitchen finished in October 2026 in the BlackHorse Ranch South neighborhood of Cypress, with shaker-style cabinets, quartz countertops, a backsplash, and an undermount stainless sink, and a kitchen in Crosby finished in April 2025 after water damage, with gray shaker cabinets, light granite, a white subway backsplash, and a built-in microwave cabinet. Other pages are photographs of coffered ceilings, beams, waterfall islands, and cooking walls. Those project pages are linked on this page.',
+    },
   ],
 };
 
@@ -320,6 +332,18 @@ export const bathroomRemodeling: ServiceGuide = {
     {
       q: 'Will a new bathroom fix a damp room by itself?',
       a: 'New tile does not fix a fan that does not exhaust, or a leak that is still running. We deal with the moisture path as part of the project. If the room stays wet, the damp comes back.',
+    },
+    {
+      q: 'What are the usual stages of a Houston bathroom remodel?',
+      a: 'We measure the room and find the drain first. Then the shower or tub, the tile, the glass, and the vanity are chosen together, with waterproofing in the plan. The hall is protected, the walls the plan calls for are opened, and a wet wall is dried before it is closed. The membrane and the sloped pan go in before the finish tile. We walk the bath with the water running. We do not print a number of days on this page.',
+    },
+    {
+      q: 'What changes the cost of a bathroom besides the tile?',
+      a: 'The size of the wet room, whether the layout and the drain stay put, the materials you pick, and plumbing or electrical moves. A powder room is not a primary bath. On a slab, moving the drain means cutting concrete. The planning ranges on this page are about $6,000 to $15,000 for a vanity and finish refresh, about $12,000 to $25,000 for a shower on the same layout, and about $30,000 to $65,000 for a full remodel that moves plumbing. Those are not a quote.',
+    },
+    {
+      q: 'Which finished bathrooms can I look at?',
+      a: 'The dated baths on this site are a marble-look bathroom in Katy, finished in February 2025, with a frameless glass walk-in shower, a corner jetted tub, large-format tile, two niches, a pebble floor, and a built-in bench, and a bathroom in Crosby finished in April 2025 after water damage, with a new tub, a white marble-look surround, matte black shower fixtures, and a vanity with a granite top. Other pages are photographs of showers, vanities, and wallpapered baths. Those project pages are linked on this page.',
     },
   ],
 };

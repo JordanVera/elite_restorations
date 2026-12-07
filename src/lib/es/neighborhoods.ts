@@ -743,13 +743,24 @@ const esNeighborhoodPages: readonly NeighborhoodPage[] = [
         q: '¿Ustedes manejan el reclamo del seguro?',
         a: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago.',
       },
+      {
+        q: '¿Cuáles son las etapas de una remodelación en una casa de Copperfield?',
+        a: 'Primero medimos la casa de ladrillo y la losa. Luego usted decide si la cocina sigue cerrada y si un drenaje se queda. Los gabinetes, las cubiertas, la loseta y los muebles se piden de ese plano. Protegemos el resto de la casa, abrimos solo el trabajo planeado, y paramos si un muro o el piso está blando. La piedra se mide cuando los gabinetes están a nivel, y el baño se impermeabiliza antes de la loseta. No fijamos un número de días. El estimado nombra la secuencia.',
+      },
+      {
+        q: '¿Qué cambia el costo de una cocina o un baño en Copperfield?',
+        a: 'El tamaño de los tramos de gabinete y del muro mojado, si el plano se queda o se mueve un muro o un drenaje, los materiales, y el trabajo de plomería o de electricidad. Mover un drenaje en estas losas convencionales es un corte de concreto. No publicamos un precio de Copperfield. Los rangos de Houston que ya están en las páginas de cocina y de baño son para planear, no una cotización de esta casa.',
+      },
     ],
     [
       { href: '/es/cypress-tx', label: 'Cypress' },
       { href: '/es/jersey-village-tx', label: 'Jersey Village' },
       { href: '/es/roofing', label: 'Techos' },
       { href: '/es/water-damage-restoration', label: 'Daño de agua' },
-      { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
+      { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas en Houston' },
+      { href: '/es/bathroom-remodeling', label: 'Remodelación de baños en Houston' },
+      { href: '/es/kitchen-remodeling-houston-tx', label: 'Remodelación de cocinas en la página de Houston' },
+      { href: '/es/bathroom-remodeling-houston-tx', label: 'Remodelación de baños en la página de Houston' },
     ],
   ),
   page(

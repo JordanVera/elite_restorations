@@ -40,6 +40,7 @@ export function LongformPage({
   locale = "en",
   emergency = false,
   insert,
+  appendix,
 }: {
   eyebrow: string;
   title: readonly string[];
@@ -61,6 +62,7 @@ export function LongformPage({
   locale?: "en" | "es";
   emergency?: boolean;
   insert?: ReactNode;
+  appendix?: ReactNode;
 }) {
   const es = locale === "es";
   const shown = image ? (es ? withSpanishImage(image) : image) : undefined;
@@ -100,6 +102,7 @@ export function LongformPage({
       {claimHelp ? <InsuranceClaimHelp locale={locale} /> : null}
       {insert}
       <ProseSections sections={sections} />
+      {appendix}
       {related.length > 0 ? (
         <section className="border-b border-border py-12">
           <div className="gutter mx-auto max-w-[120rem]">
