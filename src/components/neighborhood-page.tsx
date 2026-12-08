@@ -128,7 +128,9 @@ export function NeighborhoodPageView({
         </div>
       </section>
 
-      {!es && page.slug === 'copperfield-tx' ? <InteriorCluster id="copperfield-city" /> : null}
+      {page.slug === 'copperfield-tx' ? (
+        <InteriorCluster id="copperfield-city" locale={locale} />
+      ) : null}
 
       <section
         aria-labelledby="neighborhood-services-heading"

@@ -784,8 +784,19 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
         q: 'Do you handle the insurance claim?',
         a: 'Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment.',
       },
+      {
+        q: 'What are the usual stages of a remodel in a Copperfield house?',
+        a: 'We measure the brick house and the slab first. Then you choose whether the kitchen stays closed and whether a drain stays put. Cabinets, counters, tile, and fixtures are ordered from that plan. We protect the rest of the house, open only the planned work, and stop if a wall or a floor is soft. Stone is templated after the cabinets are level, and the bath is waterproofed before the tile. We do not promise a number of days. The estimate names the sequence.',
+      },
+      {
+        q: 'What changes the cost of a Copperfield kitchen or bathroom?',
+        a: 'The size of the cabinet runs and the wet wall, whether the layout stays or a wall or a drain moves, the materials, and plumbing or electrical work. Moving a drain on these conventional slabs is a concrete cut. We do not publish a Copperfield price. The Houston planning ranges already on the kitchen and bathroom pages are for planning, not a quote for this house.',
+      },
     ],
     [
+      { href: '/kitchen-remodeling', label: 'Kitchen remodeling for Houston houses' },
+      { href: '/bathroom-remodeling', label: 'Bathroom remodeling for Houston houses' },
+      { href: '/bathroom-remodeling-houston-tx', label: 'Bathroom remodeling in Houston' },
       { href: '/cypress-tx', label: 'Cypress' },
       { href: '/jersey-village-tx', label: 'Jersey Village' },
       { href: '/roofing-bear-creek-tx', label: 'Roofing in Bear Creek' },

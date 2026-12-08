@@ -5,6 +5,7 @@ export const interiorDepth: Record<string, ServiceDepth> = {
   'kitchen-remodeling': {
     moreIntro: [
       'The order of the work is what keeps a kitchen from stalling. Cabinets are ordered to a measured layout. Plumbing and electrical are marked before the boxes arrive. Stone is templated after the cabinets are set and level, because a Heights bungalow and a West University house are rarely square.',
+      'Work in a Copperfield house is on the [kitchen remodeling in Copperfield](/kitchen-remodeling-copperfield-tx) page, and the wider city is on [kitchen remodeling in Houston](/kitchen-remodeling-houston-tx). We also remodel [bathrooms](/bathroom-remodeling), including [bathroom remodeling in Houston](/bathroom-remodeling-houston-tx) and [bathroom remodeling in Copperfield](/bathroom-remodeling-copperfield-tx). The neighborhood itself is [Copperfield](/copperfield-tx).',
     ],
     moreLocal: [
       'Most of the kitchen stays in use until demolition, so we plan a temporary sink and a clear path through the house before the first cabinet comes out. Protection of the floors and the rooms next door is part of the start, not a cleanup at the end. If a leak is the reason the kitchen is open, drying finishes before new boxes go in. A wet toe kick will swell a new cabinet the same way it ruined the old one.',
@@ -160,6 +161,7 @@ export const interiorDepth: Record<string, ServiceDepth> = {
     moreIntro: [
       'The sequence in a bath is layout, then waterproofing, then the finish you see. Tile, glass, and a stone niche are only as sound as the wall behind them. We do not set finish tile over a wet wall or over a membrane that was skipped to save a day.',
       'A powder room in West University and a primary bath in Memorial are different sizes and the same kind of decisions: where the water is, where the storage is, and how the light falls when you are actually using the room.',
+      'A Copperfield bath is on the [bathroom remodeling in Copperfield](/bathroom-remodeling-copperfield-tx) page, and the city page is [bathroom remodeling in Houston](/bathroom-remodeling-houston-tx). We also remodel [kitchens](/kitchen-remodeling), including [kitchen remodeling in Houston](/kitchen-remodeling-houston-tx) and [kitchen remodeling in Copperfield](/kitchen-remodeling-copperfield-tx). [Copperfield](/copperfield-tx) is the neighborhood page.',
     ],
     moreLocal: [
       'Houston baths stay damp longer than the shower does. The fan, the window if there is one, and the grout all live in Gulf humidity after we leave. We size the ventilation conversation into the plan, and we choose grout and sealer for a room that does not really dry out between showers. If the bath is open because of a leak behind the tile, the cavity is dried before it is closed.',

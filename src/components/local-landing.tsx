@@ -100,7 +100,7 @@ export function LocalLandingView({
   );
   const nearby = nearbyAreaLinks(landing).map((item) => localizeDiscovery(item, es));
   const related = relatedServiceLinks(landing).map((item) => localizeDiscovery(item, es));
-  const clusterId = es ? null : interiorClusterId(landing.serviceSlug, landing.areaSlug);
+  const clusterId = interiorClusterId(landing.serviceSlug, landing.areaSlug);
   const useEdited = es || usesEditedCityPhotos(landing.areaSlug);
   const edited = useEdited ? editedPhotoSet(service.slug) : null;
   const galleryPool =
@@ -507,7 +507,7 @@ export function LocalLandingView({
         </section>
       )}
 
-      {clusterId ? <InteriorCluster id={clusterId} /> : null}
+      {clusterId ? <InteriorCluster id={clusterId} locale={locale} /> : null}
 
       {story && (
         <section

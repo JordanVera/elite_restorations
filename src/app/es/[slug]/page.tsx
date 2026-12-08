@@ -5,6 +5,7 @@ import { LocalLandingView } from "@/components/local-landing";
 import { CostGuideView } from "@/components/cost-guide";
 import { AreaPageView } from "@/components/area-page";
 import { WaterCauseView, waterCauseMetadata } from "@/components/water-cause-view";
+import { InteriorCluster, interiorClusterId } from "@/components/interior-cluster";
 import { LongformPage } from "@/components/longform-page";
 import { NeighborhoodPageView } from "@/components/neighborhood-page";
 import { WaterCauseSections } from "@/components/water-cause-sections";
@@ -136,6 +137,7 @@ export default async function SpanishServicePage({
   const service = getService(slug);
   if (!hub || !service) notFound();
   const emergency = Boolean(service.emergency) || slug === "roofing-emergency-tarp-repair";
+  const clusterId = interiorClusterId(slug);
   return (
     <>
       <LongformPage
@@ -221,6 +223,7 @@ export default async function SpanishServicePage({
         description={hub.description}
         emergency={emergency}
         insert={slug === "water-damage-restoration" ? <WaterCauseSections locale="es" /> : null}
+        appendix={clusterId ? <InteriorCluster id={clusterId} locale="es" /> : null}
       />
     </>
   );
