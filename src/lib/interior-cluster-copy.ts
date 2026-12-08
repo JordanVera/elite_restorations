@@ -799,8 +799,8 @@ function copperfieldCity(locale: Locale): InteriorClusterCopy {
     },
     projectsHeading: es ? 'Cocinas y baños ya publicados.' : 'Kitchens and baths already on the site.',
     projectsIntro: es
-      ? 'No hay una cocina ni un baño fechados de Copperfield en el sitio. Estas páginas son de otras ciudades. Las enlazamos para que se vea el tipo de gabinete, cubierta y regadera, con la ciudad correcta en el nombre.'
-      : 'There is no dated Copperfield kitchen or bath on this site. These pages are other cities. We link them so the cabinet, counter, and shower work is visible, with the right city in the name.',
+      ? 'Estas páginas son de otras ciudades. Las enlazamos para que se vea el tipo de gabinete, cubierta y regadera, con la ciudad correcta en el nombre.'
+      : 'These pages are other cities. We link them so the cabinet, counter, and shower work is visible, with the right city in the name.',
     projects: [kitchenProjects(locale)[0], kitchenProjects(locale)[1], bathProjects(locale)[0]],
   };
 }
