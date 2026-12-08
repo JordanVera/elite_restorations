@@ -337,7 +337,11 @@ export const houstonPostsC: Article[] = [
     ctaTitle: 'Is the stain still growing?',
     ctaBody:
       'Call (713) 909-0034 to schedule an estimate. If water is still coming in, say so. We find the wet material before we paint. Family-owned, serving Houston since 1993.',
-    related: ['first-24-hours-water-damage-houston', 'houston-flood-damage-repair'],
+    related: [
+      'first-24-hours-water-damage-houston',
+      'houston-flood-damage-repair',
+      'attic-water-heater-leak-memorial-spring-branch',
+    ],
     faqs: [
       {
         q: 'Can I paint the stain and skip the opening?',
@@ -1768,6 +1772,171 @@ export const houstonPostsC: Article[] = [
               },
               { href: '/kitchen-backsplash-cinco-ranch-katy', label: 'Backsplash after the counters' },
               { href: '/kitchen-remodel-cost-houston', label: 'What changes a kitchen remodel cost' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'attic-water-heater-leak-memorial-spring-branch',
+    title: 'Attic water heater leaks in Memorial and Spring Branch',
+    metaTitle: 'Attic Heater Leaks in Memorial',
+    crumb: 'Attic water heaters',
+    lines: ['The tank is overhead.', 'The ceiling shows it.'],
+    description:
+      'Attic water heater leaks in Memorial and Spring Branch: warning signs, the first hour, the damage below, and how a sudden burst differs from a slow leak.',
+    lede: 'On December 8, 2026, many two-story houses along Memorial Drive, and many remodeled ranches in Spring Branch, still keep the water heater in the attic or in an upstairs closet. When that tank lets go, the first sign is often a stain on the ceiling below, not a puddle beside the heater.',
+    image: '/images/wind-damage/wind-damage-ceiling-water-stain.webp',
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: 'Is an upstairs ceiling dripping?',
+    ctaBody:
+      'Call (713) 909-0034. Shut the cold supply if you can do it safely, and tell us whether the heater is in the attic or an upstairs closet. Family-owned, serving Houston since 1993.',
+    related: [
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+      'drywall-repair-after-a-leak-houston',
+      'first-24-hours-water-damage-houston',
+    ],
+    faqs: [
+      {
+        q: 'Where is the shutoff on an attic water heater?',
+        a: 'The cold-water valve on the supply into the tank stops new water if it still turns. Shut the gas, or the breaker for an electric heater, so the tank is not heating while it empties. If you cannot reach the attic safely, use the main shutoff. Do not stand in water near outlets or the panel.',
+      },
+      {
+        q: 'What should I do about a full or rusty drip pan?',
+        a: 'Treat it as water that has already left the tank or a fitting. A pan with no drain, a drain that ends in the insulation, or a secondary line that is dripping needs attention now. Photograph the pan, the tank base, and any drip before you empty it.',
+      },
+      {
+        q: 'Will a homeowners policy pay for this leak?',
+        a: 'A sudden burst is often handled on a homeowners claim. A slow leak may not be. Policies differ, so this is not a promise about yours. Read it or ask your insurer. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment.',
+      },
+      {
+        q: 'Can the floor go back before the ceiling is dry?',
+        a: 'No. Wet insulation and wet drywall above a new floor keep feeding moisture into the room. We dry what the meter says is wet, then we repair the ceiling and replace the flooring that cannot be saved.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Where these heaters sit',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Memorial is the large-lot stretch along Memorial Drive, between the Energy Corridor and the Loop. The houses are mostly two stories, from the 1950s through the 1980s, with renovations and some rebuilds since. The water heater often sits in the attic or in an upstairs closet. Spring Branch, west of the Loop along Long Point, mixes postwar ranches with newer townhomes. Older ranches there have often been remodeled, and an addition may not share the original foundation. On those remodels, and on the two-story houses, the heater is often overhead.',
+          },
+          {
+            type: 'p',
+            text: 'A one-story brick ranch on a slab, the usual Oak Forest house, lets a leak run across the floor. A tank above a Memorial bedroom, or above a Spring Branch closet, sends the water through the ceiling. A townhome on Long Point and a rebuilt two-story house off Memorial Drive are different buildings. We look at the heater in this house.',
+          },
+        ],
+      },
+      {
+        heading: 'Warning signs',
+        blocks: [
+          {
+            type: 'p',
+            text: 'A brown or yellow ring on an upstairs ceiling is the sign most people see first. It may sit under the attic hatch, inside a closet, or in a room that is not directly below the tank, because water can run along a joist before it comes through the drywall. At the heater, look for rust at the base of the tank, a drip pan that is full or already rusty, and water spots around the attic access.',
+          },
+          {
+            type: 'p',
+            text: 'A secondary drain line that is dripping, or a temperature-and-pressure relief line that drips on an ordinary day, means water is leaving the heater. That T&P line should not be a steady drip. If the ceiling is sagging, stay out from under it. Do not climb into the attic if the deck looks soft. A flashlight from the hatch is enough to see a full pan. Photograph it before anyone wipes it.',
+          },
+        ],
+      },
+      {
+        heading: 'The first hour',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Shut the cold supply valve at the heater if you can reach it without standing in water near a light or a junction box. Then shut the gas, or switch off the breaker for an electric heater, so it is not firing while the tank empties. If the attic is not safe, shut the main for the house and leave the heater off. Open a downstairs faucet so the lines can drain.',
+          },
+          {
+            type: 'p',
+            text: 'Catch what is still falling with a bucket, towels, and plastic over furniture and closet rods. Move clothes, photos, and anything on the floor below. Do not pull the ceiling down. Take photos and a short video before you wipe: the tank, the pan, the relief line, the stain, the floor, and the closet. A tank that split overnight and a stain that has been painted over are different events. If you open a claim, your insurer will ask for those files.',
+          },
+        ],
+      },
+      {
+        heading: 'What usually gets damaged below',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Ceiling drywall takes the water first, then the insulation above it. Upstairs flooring is next. Carpet and pad hold the water. Wood cups along the edges. Vinyl can look almost ordinary while the layer under it is wet. Closets under the tank are a common path. Clothes and shelves get wet, and the drywall inside the closet wicks past the bedroom stain.',
+          },
+          {
+            type: 'p',
+            text: 'On a second floor the water can show up in a room that is not under the heater. On a Spring Branch ranch that was opened up, or given part of a second story, the path can cross from the newer work into the original ceiling. The stain is a clue. We follow the wet material.',
+          },
+        ],
+      },
+      {
+        heading: 'Drying, the ceiling, and the floor',
+        blocks: [
+          {
+            type: 'p',
+            text: 'We stop water that is still moving, then we find the wet edge with a meter. Wet insulation comes out. Soft or sagging ceiling drywall comes out back to board that is still sound. What can dry in place stays open until the readings say it is dry. A box fan in the hall does not dry a closed ceiling in Houston humidity. We set air movers and dehumidifiers, and we check the closet and the floor beside the stain.',
+          },
+          {
+            type: 'p',
+            text: 'The ceiling is repaired after the cavity is dry. Texture is blended into the orange peel or the knockdown already there, and a stain-blocking primer goes on before paint. We use Sherwin-Williams paint on the ceilings we close. A new square in the middle of an old ceiling will show, so we say when the whole plane should be painted.',
+          },
+          {
+            type: 'p',
+            text: 'Flooring that swelled, cupped, or sat on a wet pad is replaced, not covered. Wet carpet pad comes out with the carpet. Wood that cupped across a bedroom may mean replacing that run, not a quick sanding. We look under vinyl before anyone orders a new plank. A new floor does not go over a damp subfloor. A different floor from the one the leak damaged stays separate from the repair.',
+          },
+        ],
+      },
+      {
+        heading: 'A sudden burst and a slow leak',
+        blocks: [
+          {
+            type: 'p',
+            text: 'A sudden water heater burst is often handled on a homeowners claim. A slow leak may not be. Many policies consider a sudden and accidental discharge, and leave out seepage over time. That is the plain distinction. It is not a promise, and it is not a reading of your policy. A rusty pan and a ceiling that was already stained can point to a slow leak. A tank that split overnight, into a ceiling that was dry the day before, points to a sudden release. We photograph what we can see. We do not rename a slow seep as a burst.',
+          },
+          {
+            type: 'p',
+            text: 'If insurance is part of the job, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment. Ask how they want notice, and do not wait on that call to shut the water off.',
+          },
+        ],
+      },
+      {
+        heading: 'Prevention that is worth doing',
+        blocks: [
+          {
+            type: 'p',
+            text: 'A drip pan under an attic or upstairs heater needs a drain that leaves the house. A line that ends in the insulation is not a drain. A leak sensor in the pan can call you while the pan is filling, earlier than a stain on the ceiling. The label on the tank shows the manufacture date. A date you cannot read is a reason to have the heater looked at. Flushing sediment is ordinary maintenance, not a repair of a tank that is already leaking.',
+          },
+          {
+            type: 'p',
+            text: 'Call (713) 909-0034. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. We schedule Memorial and Spring Branch from our office in west Houston. If the ceiling is dripping, say so on the call.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              { href: '/water-damage-restoration-memorial-tx', label: 'Water damage in Memorial' },
+              {
+                href: '/water-damage-restoration-spring-branch-tx',
+                label: 'Water damage in Spring Branch',
+              },
+              { href: '/painting-drywall-repair', label: 'Drywall and paint after a leak' },
+              { href: '/vinyl-flooring', label: 'Vinyl flooring' },
+              { href: '/wood-flooring', label: 'Wood flooring' },
+              { href: '/oak-forest-tx', label: 'One-story slab houses in Oak Forest' },
+              {
+                href: '/houston-leaks-pipes-heater-dishwasher-toilet',
+                label: 'Pipes, heaters, dishwashers, and toilets',
+              },
+              {
+                href: '/first-24-hours-water-damage-houston',
+                label: 'The first 24 hours after water damage',
+              },
+              {
+                href: '/drywall-repair-after-a-leak-houston',
+                label: 'Drywall repair after a leak',
+              },
+              { href: '/insurance-claims', label: 'Insurance claim help' },
               { href: '/contact', label: 'Contact' },
             ],
           },

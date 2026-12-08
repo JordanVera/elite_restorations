@@ -314,7 +314,11 @@ export const houstonPostsA: Article[] = [
     ctaTitle: 'Water still moving?',
     ctaBody:
       'Call (713) 909-0034. Shut the supply off if you can do it safely. Your insurer decides coverage.',
-    related: ['first-24-hours-water-damage-houston', 'houston-flood-damage-repair'],
+    related: [
+      'first-24-hours-water-damage-houston',
+      'houston-flood-damage-repair',
+      'attic-water-heater-leak-memorial-spring-branch',
+    ],
     faqs: [
       {
         q: 'Which shutoff do I use?',

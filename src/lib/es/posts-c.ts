@@ -335,7 +335,11 @@ export const esPostsC: Article[] = [
     service: 'painting-drywall-repair',
     ctaTitle: '¿La mancha sigue creciendo?',
     ctaBody: `Llame al ${phone} para pedir un estimado. Si el agua sigue entrando, dígalo. Buscamos el material mojado antes de pintar. Empresa familiar en Houston desde 1993.`,
-    related: ['first-24-hours-water-damage-houston', 'houston-flood-damage-repair'],
+    related: [
+      'first-24-hours-water-damage-houston',
+      'houston-flood-damage-repair',
+      'attic-water-heater-leak-memorial-spring-branch',
+    ],
     faqs: [
       {
         q: '¿Puedo pintar la mancha y no abrir el muro?',
@@ -1791,6 +1795,170 @@ export const esPostsC: Article[] = [
                 href: '/es/blog/kitchen-backsplash-cinco-ranch-katy',
                 label: 'El backsplash después de las cubiertas',
               },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'attic-water-heater-leak-memorial-spring-branch',
+    title: 'Fugas de calentador en el ático en Memorial y Spring Branch',
+    metaTitle: 'Calentador del ático en Memorial',
+    crumb: 'Calentador en el ático',
+    lines: ['El tanque está arriba.', 'El cielo lo muestra.'],
+    description:
+      'Fugas de calentador en el ático en Memorial y Spring Branch: señales, la primera hora, el daño de abajo y cómo un reventón difiere de una fuga lenta.',
+    lede: 'El 8 de diciembre de 2026, muchas casas de dos pisos a lo largo de Memorial Drive, y muchos ranchos remodelados en Spring Branch, todavía tienen el calentador en el ático o en un clóset de arriba. Cuando ese tanque se suelta, la primera señal suele ser una mancha en el cielo de abajo, no un charco junto al calentador.',
+    image: '/images/wind-damage/wind-damage-ceiling-water-stain.webp',
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: '¿Gotea un cielo de arriba?',
+    ctaBody: `Llame al ${phone}. Cierre el agua fría si puede hacerlo sin riesgo, y diga si el calentador está en el ático o en un clóset de arriba. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+      'drywall-repair-after-a-leak-houston',
+      'first-24-hours-water-damage-houston',
+    ],
+    faqs: [
+      {
+        q: '¿Dónde está la llave de un calentador en el ático?',
+        a: 'La válvula del agua fría, en la línea que entra al tanque, detiene el agua nueva si todavía gira. Cierre el gas, o el interruptor si es eléctrico, para que el tanque no siga calentando mientras se vacía. Si no puede llegar al ático sin riesgo, use la llave general. No se pare en el agua junto a los contactos o al tablero.',
+      },
+      {
+        q: '¿Qué hago con una charola llena o oxidada?',
+        a: 'Tómela como agua que ya salió del tanque o de una conexión. Una charola sin drenaje, un drenaje que termina en el aislamiento, o una línea secundaria que gotea, piden atención ahora. Fotografíe la charola, la base del tanque y el goteo antes de vaciarla.',
+      },
+      {
+        q: '¿El seguro de la casa paga esta fuga?',
+        a: 'Un reventón repentino a menudo se atiende en un reclamo del seguro de la casa. Una fuga lenta puede no entrar. Las pólizas no son iguales, así que esto no es una promesa sobre la suya. Léala o pregúntele a su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago.',
+      },
+      {
+        q: '¿El piso puede volver antes de que el cielo esté seco?',
+        a: 'No. El aislamiento mojado y la tablaroca mojada encima de un piso nuevo siguen metiendo humedad al cuarto. Secamos lo que el medidor marca como húmedo, reparamos el cielo y cambiamos el piso que no se puede salvar.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Dónde quedan estos calentadores',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Memorial es el tramo de lotes grandes sobre Memorial Drive. Las casas son sobre todo de dos pisos, de los cincuenta a los ochenta, con renovaciones y algunas reconstrucciones. El calentador suele estar en el ático o en un clóset de arriba. Spring Branch, al oeste del Loop por Long Point, mezcla ranchos de la posguerra con townhomes nuevos. Esos ranchos a menudo se remodelaron, y una adición puede no compartir la cimentación original. Ahí el calentador también suele quedar arriba.',
+          },
+          {
+            type: 'p',
+            text: 'En un rancho de un piso sobre losa, la casa habitual de Oak Forest, la fuga corre por el piso. Un tanque encima de una recámara en Memorial, o de un clóset en Spring Branch, moja el cielo. Un townhome en Long Point y una reconstrucción de dos pisos junto a Memorial Drive son edificios distintos. Vemos el calentador de esta casa.',
+          },
+        ],
+      },
+      {
+        heading: 'Señales de aviso',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Un aro café o amarillo en el cielo de arriba es la señal que más se ve. Puede estar bajo la escotilla del ático, dentro de un clóset, o en un cuarto que no queda justo debajo del tanque, porque el agua corre por una viga antes de salir. En el calentador, busque óxido en la base del tanque, una charola llena o ya oxidada, y manchas de agua alrededor del acceso al ático.',
+          },
+          {
+            type: 'p',
+            text: 'Una línea de drenaje secundario que gotea, o la línea de alivio de temperatura y presión que gotea en un día normal, significa que el agua está saliendo del calentador. Esa línea no debería ser un goteo constante. Si el cielo está vencido, no se quede debajo. No suba al ático si el piso se ve blando. Una linterna desde la escotilla basta para ver una charola llena. Fotografíe antes de limpiar.',
+          },
+        ],
+      },
+      {
+        heading: 'La primera hora',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cierre la válvula del agua fría en el calentador si puede alcanzarla sin pararse en agua junto a una luz o una caja de conexiones. Después cierre el gas, o apague el interruptor si es eléctrico, para que no siga prendido mientras el tanque se vacía. Si el ático no es seguro, cierre la llave general y deje el calentador apagado. Abra una llave de abajo para que las líneas se vacíen.',
+          },
+          {
+            type: 'p',
+            text: 'Recoja lo que cae con una cubeta, toallas y plástico sobre los muebles. Mueva la ropa, las fotos y lo que esté en el piso. No arranque el cielo. Tome fotos y un video corto antes de limpiar: el tanque, la charola, la línea de alivio, la mancha, el piso y el clóset. Un reventón de la noche y una mancha ya pintada son hechos distintos. Si abre un reclamo, su aseguradora va a pedir esos archivos.',
+          },
+        ],
+      },
+      {
+        heading: 'Qué se daña abajo',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La tablaroca del cielo recibe el agua primero, y después el aislamiento de encima. Luego sigue el piso de arriba. La alfombra y el acolchonado guardan el agua. La madera se curva en las orillas. El vinil puede verse casi normal mientras la capa de abajo está mojada. Los clósets bajo el tanque son un camino común. La ropa y los estantes se mojan, y la tablaroca del clóset sube más allá de la mancha de la recámara.',
+          },
+          {
+            type: 'p',
+            text: 'En un segundo piso el agua puede aparecer en un cuarto que no está bajo el calentador. En un rancho de Spring Branch que se abrió, o al que se le añadió parte de un segundo piso, el camino puede cruzar de la obra nueva al cielo original. La mancha es una pista. Seguimos el material mojado.',
+          },
+        ],
+      },
+      {
+        heading: 'El secado, el cielo y el piso',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Paramos el agua que todavía se mueve y buscamos el borde húmedo con un medidor. Sale el aislamiento mojado. La tablaroca blanda o vencida se corta hasta la tabla que sigue firme. Lo que puede secar en su lugar se queda abierto hasta que las lecturas digan que está seco. Ponemos ventiladores de secado y deshumidificadores, y revisamos el clóset y el piso junto a la mancha.',
+          },
+          {
+            type: 'p',
+            text: 'El cielo se repara cuando la cavidad está seca. La textura se funde con la cáscara de naranja o el knockdown que ya está, y un primer que bloquea la mancha va antes de la pintura. Usamos pintura Sherwin-Williams en los cielos que cerramos. Si un cuadro nuevo se va a notar, pintamos todo el paño.',
+          },
+          {
+            type: 'p',
+            text: 'El piso que se hinchó, se curvó o se quedó sobre un acolchonado mojado se cambia. No se tapa. El acolchonado mojado sale con la alfombra. La madera curvada en una recámara puede pedir el cambio de esa hilera, no un lijado rápido. Miramos debajo del vinil antes de pedir tabla nueva. Un piso nuevo no va sobre un contrapiso húmedo. Un piso distinto del que dañó la fuga queda aparte de la reparación.',
+          },
+        ],
+      },
+      {
+        heading: 'Un reventón y una fuga lenta',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Un reventón repentino del calentador a menudo se atiende en un reclamo del seguro de la casa. Una fuga lenta puede no entrar. Muchas pólizas consideran una descarga súbita y accidental, y dejan fuera una filtración que siguió con el tiempo. No es una promesa ni una lectura de su póliza. Una charola oxidada y un cielo ya manchado pueden señalar una fuga lenta. Un tanque que se partió en la noche, sobre un cielo seco el día anterior, señala una salida repentina. Fotografiamos lo que se ve. No llamamos reventón a una filtración lenta.',
+          },
+          {
+            type: 'p',
+            text: 'Si el seguro entra en el trabajo, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. Pregunte cómo quieren el aviso, y no espere esa llamada para cerrar el agua.',
+          },
+        ],
+      },
+      {
+        heading: 'Prevención que sí conviene',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Una charola bajo un calentador de ático necesita un drenaje que salga de la casa. Una línea que termina en el aislamiento no es un drenaje. Un sensor de fuga en la charola puede avisarle mientras se llena, antes de que aparezca la mancha en el cielo. La etiqueta del tanque muestra la fecha de fabricación. Si la fecha no se puede leer, conviene que revisen el calentador. Purgar el sedimento es mantenimiento, no la reparación de un tanque que ya gotea.',
+          },
+          {
+            type: 'p',
+            text: 'Llame al (713) 909-0034. La oficina abre de lunes a sábado, de 8:00 AM a 6:00 PM. Agendamos Memorial y Spring Branch desde nuestra oficina del oeste de Houston. Si el cielo está goteando, dígalo en la llamada.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+              { href: '/water-damage-restoration-memorial-tx', label: 'Daño de agua en Memorial' },
+              {
+                href: '/water-damage-restoration-spring-branch-tx',
+                label: 'Daño de agua en Spring Branch',
+              },
+              { href: '/es/painting-drywall-repair', label: 'Pintura y reparación de tablaroca' },
+              { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+              { href: '/es/wood-flooring', label: 'Pisos de madera' },
+              { href: '/es/oak-forest-tx', label: 'Casas de un piso en Oak Forest' },
+              {
+                href: '/es/blog/houston-leaks-pipes-heater-dishwasher-toilet',
+                label: 'Fugas de tubos y aparatos',
+              },
+              {
+                href: '/es/blog/first-24-hours-water-damage-houston',
+                label: 'Las primeras 24 horas',
+              },
+              {
+                href: '/es/blog/drywall-repair-after-a-leak-houston',
+                label: 'Tablaroca después de una fuga',
+              },
+              { href: '/es/insurance-claims', label: 'Ayuda con reclamos de seguro' },
               { href: '/es/contact', label: 'Contacto' },
             ],
           },
