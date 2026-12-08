@@ -59,16 +59,12 @@ const galleryShift: Record<string, number> = {
   'laminate-flooring': 9,
 };
 
-/** In-progress Cypress floor photos. Hidden on flooring services and kitchen remodeling. */
-const hiddenDuringPhotos = new Set([
+/** In-progress Cypress floor photos. Kept on the project page and on non-flooring services. */
+const hiddenOnFlooringPages = new Set([
   '/images/projects/cypress/01-before-floors-torn-out.jpg',
   '/images/projects/cypress/02-during-room-prepped.jpg',
   '/images/projects/cypress/03-during-self-leveler.jpg',
 ]);
-
-function hidesDuringPhotos(service: Service) {
-  return service.group === 'Floors' || service.slug === 'kitchen-remodeling';
-}
 
 function photographsFor(service: Service) {
   const all = imagesForService(service.slug);
@@ -86,7 +82,7 @@ function photographsFor(service: Service) {
   const shown = new Set(masonry.map((item) => item.image.src));
   const stories = storyItemsForService(service.slug).filter((item) => {
     if (shown.has(item.image.src) || used.has(item.image.src)) return false;
-    return !(hidesDuringPhotos(service) && hiddenDuringPhotos.has(item.image.src));
+    return !(service.group === 'Floors' && hiddenOnFlooringPages.has(item.image.src));
   });
   return { localPhoto, masonry: [...masonry, ...stories] };
 }
