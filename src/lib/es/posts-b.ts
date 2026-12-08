@@ -461,7 +461,11 @@ export const esPostsB: Article[] = [
     emergency: true,
     ctaTitle: '¿Necesita a alguien el primer día?',
     ctaBody: `Llame al ${phone} si el agua llegó a los muros o a los pisos. Su aseguradora decide la cobertura. Somos una empresa familiar desde 1993.`,
-    related: ['houston-leaks-pipes-heater-dishwasher-toilet', 'houston-flood-damage-repair'],
+    related: [
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+      'houston-flood-damage-repair',
+      'attic-water-heater-leak-memorial-spring-branch',
+    ],
     faqs: [
       {
         q: '¿Espero al ajustador antes de secar?',

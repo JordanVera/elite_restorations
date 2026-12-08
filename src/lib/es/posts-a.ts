@@ -312,7 +312,11 @@ export const esPostsA: Article[] = [
     emergency: true,
     ctaTitle: '¿El agua sigue avanzando?',
     ctaBody: `Llame al ${phone}. Cierre el suministro si puede hacerlo sin riesgo. Su aseguradora decide la cobertura.`,
-    related: ['first-24-hours-water-damage-houston', 'houston-flood-damage-repair'],
+    related: [
+      'first-24-hours-water-damage-houston',
+      'houston-flood-damage-repair',
+      'attic-water-heater-leak-memorial-spring-branch',
+    ],
     faqs: [
       {
         q: '¿Qué llave cierro?',
