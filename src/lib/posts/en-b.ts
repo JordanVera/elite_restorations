@@ -420,7 +420,7 @@ export const houstonPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Permits follow the city. Houston, Friendswood, Humble, and Tomball each have their own, and some Spring addresses are the county. We pull what the address requires. An association letter, if you need one, should be in hand before the shingles land. We\'ve been family-owned since 1993. The crew is scheduled from our office in west Houston (77082), not from a storm trailer that will be gone next month.',
+            text: 'Permits follow the city. Houston, Friendswood, Humble, and Tomball each have their own, and some Spring addresses are the county. We pull what the address requires. An association letter, if you need one, should be in hand before the shingles land. We\'ve been family-owned since 1993. The crew is scheduled from our office in west Houston, not from a storm trailer that will be gone next month.',
           },
           {
             type: 'links',
@@ -750,7 +750,7 @@ export const houstonPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'If a storm or a burst pipe is why the walls are open, document that damage before the new layout covers the evidence. Your insurer decides the claim. The beam in the former kitchen wall, if you want it, is a remodel. We can write them as separate scopes so you can see which dollars are which. We\'ve been family-owned in Houston since 1993. Visits are scheduled from our office in west Houston (77082), and the ranch is wherever you send us.',
+            text: 'If a storm or a burst pipe is why the walls are open, document that damage before the new layout covers the evidence. Your insurer decides the claim. The beam in the former kitchen wall, if you want it, is a remodel. We can write them as separate scopes so you can see which dollars are which. We\'ve been family-owned in Houston since 1993. Visits are scheduled from our office in west Houston, and the ranch is wherever you send us.',
           },
         ],
       },
@@ -887,7 +887,7 @@ export const houstonPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'If a storm has already taken the old cover or gazebo down, photograph the posts, the wall, and what is left of the roof before anyone hauls it off, and call (713) 909-0034. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and the amount. Rot that was already in the posts stays rot, even if wind passed through the same week. We have been family-owned, serving Houston since 1993. Visits are scheduled from our office in west Houston (77082).',
+            text: 'If a storm has already taken the old cover or gazebo down, photograph the posts, the wall, and what is left of the roof before anyone hauls it off, and call (713) 909-0034. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and the amount. Rot that was already in the posts stays rot, even if wind passed through the same week. We have been family-owned, serving Houston since 1993. Visits are scheduled from our office in west Houston.',
           },
           {
             type: 'links',

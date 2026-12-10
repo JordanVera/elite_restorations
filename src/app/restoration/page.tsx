@@ -123,7 +123,7 @@ const faqs = [
   },
   {
     q: 'Which parts of Houston do you restore?',
-    a: 'Greater Houston, with visits scheduled from our office in west Houston (77082). The neighborhoods beside the office, and the city pages for water damage, are linked below.',
+    a: 'Greater Houston, with visits scheduled from our office in west Houston. The neighborhoods beside the office, and the city pages for water damage, are linked below.',
   },
   ...extraRestorationFaqs,
 ];
@@ -242,7 +242,7 @@ export default function RestorationPage() {
               about what is worth changing.
             </p>
             <p>
-              Visits are scheduled from our office in west Houston (77082). We come to the house for the visit.
+              Visits are scheduled from our office in west Houston. We come to the house for the visit.
             </p>
             <p>
               The services and the city pages are listed on our{' '}

@@ -956,12 +956,12 @@ function scheduleAnswer(area: AreaProfile, service: string, locale: 'en' | 'es')
     const urgent = emergency
       ? `Si sigue entrando agua, llame al ${phone} antes de hacer otra cosa. `
       : '';
-    return `${urgent}Las visitas en ${area.name} se fijan en nuestra oficina en el oeste de Houston (77082). La línea recta hasta ${area.landmark} es de unas ${miles} millas ${dir}. El camino habitual es ${area.roads}. Llame al ${phone}, de lunes a sábado, de 8 AM a 6 PM. Elite Restorations es una empresa familiar y atiende Houston desde 1993.`;
+    return `${urgent}Las visitas en ${area.name} se fijan en nuestra oficina en el oeste de Houston. La línea recta hasta ${area.landmark} es de unas ${miles} millas ${dir}. El camino habitual es ${area.roads}. Llame al ${phone}, de lunes a sábado, de 8 AM a 6 PM. Elite Restorations es una empresa familiar y atiende Houston desde 1993.`;
   }
   const urgent = emergency
     ? `If water is still coming in, call ${phone} before you do anything else. `
     : '';
-  return `${urgent}Visits in ${area.name} are set from our office in west Houston (77082). A straight line to ${area.landmark} is about ${miles} miles ${area.direction}. The usual route is ${area.roads}. Call ${phone}, Monday through Saturday, 8 AM to 6 PM. Elite Restorations is family-owned and has been serving Houston since 1993.`;
+  return `${urgent}Visits in ${area.name} are set from our office in west Houston. A straight line to ${area.landmark} is about ${miles} miles ${area.direction}. The usual route is ${area.roads}. Call ${phone}, Monday through Saturday, 8 AM to 6 PM. Elite Restorations is family-owned and has been serving Houston since 1993.`;
 }
 
 function housesAnswer(area: AreaProfile, locale: 'en' | 'es') {
@@ -1054,7 +1054,7 @@ function cityServiceLinks(area: AreaProfile, service: string, locale: 'en' | 'es
 const closerEn =
   'Elite Restorations is family-owned and has been serving Houston since 1993. Bathroom remodeling and kitchen remodeling are scheduled from the same office in west Houston (77082).';
 const closerEs =
-  'Elite Restorations es una empresa familiar y atiende Houston desde 1993. La remodelación de baños y de cocinas se agenda en la misma oficina, nuestra oficina en el oeste de Houston (77082).';
+  'Elite Restorations es una empresa familiar y atiende Houston desde 1993. La remodelación de baños y de cocinas se agenda en la misma oficina, nuestra oficina en el oeste de Houston.';
 
 function photos(projectSlug: string, srcs: readonly string[]) {
   const project = getProject(projectSlug);
@@ -1348,8 +1348,8 @@ function review(extra: CityPageExtra, area: AreaProfile, service: string, locale
   }
   const office =
     locale === 'es'
-      ? 'nuestra oficina en el oeste de Houston (77082)'
-      : 'our office in west Houston (77082)';
+      ? 'nuestra oficina en el oeste de Houston'
+      : 'our office in west Houston';
   const hours =
     locale === 'es' ? 'de lunes a sábado, de 8 AM a 6 PM' : 'Monday through Saturday, 8 AM to 6 PM';
   if (!visible.includes(office)) errors.push(`${label} missing office`);

@@ -40,7 +40,7 @@ export const site = {
   sameAs: [
     facebookUrl,
     'https://www.linkedin.com/company/eliterestorations',
-    'https://www.instagram.com/elite_restorations_/',
+    'https://www.instagram.com/eliterestorationstx/',
     'https://www.tiktok.com/@eliterestorationstx',
     'https://www.youtube.com/@eliterestorationstx',
     'https://www.pinterest.com/eliterestorationstx/',

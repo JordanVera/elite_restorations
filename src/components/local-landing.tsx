@@ -666,7 +666,7 @@ export function LocalLandingView({
         body={
           es
             ? service.emergency
-              ? `Llame al ${site.phone.display} si sigue entrando agua. Este trabajo en ${area.name} se agenda desde nuestra oficina en el oeste de Houston (77082).`
+              ? `Llame al ${site.phone.display} si sigue entrando agua. Este trabajo en ${area.name} se agenda desde nuestra oficina en el oeste de Houston.`
               : `Llame al ${site.phone.display} para hablar de ${serviceName.toLowerCase()} en ${area.name}. El alcance sale de la visita. Atendemos de lunes a sábado, de 8 AM a 6 PM.`
             : service.emergency
               ? `Call ${site.phone.display} if water is coming in. We schedule this work in ${area.name} from our Houston office.`

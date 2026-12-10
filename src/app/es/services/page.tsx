@@ -151,7 +151,7 @@ export default function SpanishServicesPage() {
             Áreas que atendemos
           </h2>
           <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-            Las visitas se agendan desde nuestra oficina en el oeste de Houston (77082).
+            Las visitas se agendan desde nuestra oficina en el oeste de Houston.
             Westchase, Alief y el Energy Corridor quedan al lado. Cada página de
             servicio también cubre el área de Houston.
           </p>

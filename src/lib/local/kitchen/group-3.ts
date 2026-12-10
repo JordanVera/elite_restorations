@@ -32,7 +32,7 @@ function katy(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Spread across Harris, Fort Bend, and Waller counties, so a map label is not automatically the permit desk.` },
         { label: `Houses`, value: `Newer post-tension stock along I-10 and the Grand Parkway, often open two-story plans, while the older town center is another kind of building.` },
         { label: `Weather`, value: `Detention ponds absorb heavy rain, yet low streets can flood and certain creek-side blocks have taken storm water without describing every house.` },
-        { label: `From the office`, value: `Departing our office in west Houston (77082), crews cover a ${miles}-mile line west to downtown Katy on I-10 or the Westpark Tollway.` },
+        { label: `From the office`, value: `Departing our office in west Houston, crews cover a ${miles}-mile line west to downtown Katy on I-10 or the Westpark Tollway.` },
       ],
     },
     es: {
@@ -60,7 +60,7 @@ function katy(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Repartido entre los condados de Harris, Fort Bend y Waller, así que una etiqueta del mapa no es automáticamente el escritorio del permiso.` },
         { label: `Casas`, value: `Inventario más nuevo y postensado sobre el corredor de la I-10 y del Grand Parkway, a menudo planos abiertos de dos plantas, mientras el centro viejo es otro tipo de edificio.` },
         { label: `Clima`, value: `Los estanques de detención absorben lluvia fuerte, pero las calles bajas se pueden inundar y ciertas cuadras junto al arroyo han recibido agua de tormenta sin que eso describa cada casa.` },
-        { label: `Desde la oficina`, value: `Partiendo, nuestra oficina en el oeste de Houston (77082), cuadrillas cubren ${miles} millas, rumbo oeste, hasta el centro de Katy por la I-10 o el Westpark Tollway.` },
+        { label: `Desde la oficina`, value: `Partiendo, nuestra oficina en el oeste de Houston, cuadrillas cubren ${miles} millas, rumbo oeste, hasta el centro de Katy por la I-10 o el Westpark Tollway.` },
       ],
     },
   };
@@ -95,7 +95,7 @@ function sugarLand(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Wholly contained by Fort Bend County, with the city limit inside that one county.` },
         { label: `Houses`, value: `Two-story slab plans from the 1980s into the 2010s, newer pours often post-tension, cooking rooms originally built large.` },
         { label: `Weather`, value: `Runoff aims toward Oyster Creek and, farther west, the Brazos, with some sections closer to a floodplain than the section beside them.` },
-        { label: `From the office`, value: `Exiting our office in west Houston (77082), drivers face a ${miles}-mile trip south to Sugar Land Town Square on Highway 6 or the Fort Bend Tollway.` },
+        { label: `From the office`, value: `Exiting our office in west Houston, drivers face a ${miles}-mile trip south to Sugar Land Town Square on Highway 6 or the Fort Bend Tollway.` },
       ],
     },
     es: {
@@ -124,7 +124,7 @@ function sugarLand(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Enteramente contenido por el condado de Fort Bend, con el límite de la ciudad dentro de ese solo condado.` },
         { label: `Casas`, value: `Planos de losa de dos plantas desde los ochenta hasta los dos mil diez, coladas más nuevas a menudo postensadas, cuartos de cocinar construidos grandes desde el origen.` },
         { label: `Clima`, value: `El escurrimiento apunta a Oyster Creek y, más al oeste, al Brazos, con algunas secciones más cerca de una llanura de inundación que la sección de al lado.` },
-        { label: `Desde la oficina`, value: `Saliendo, nuestra oficina en el oeste de Houston (77082), conductores enfrentan un viaje de ${miles} millas al sur hasta Sugar Land Town Square por la Highway 6 o el Fort Bend Tollway.` },
+        { label: `Desde la oficina`, value: `Saliendo, nuestra oficina en el oeste de Houston, conductores enfrentan un viaje de ${miles} millas al sur hasta Sugar Land Town Square por la Highway 6 o el Fort Bend Tollway.` },
       ],
     },
   };
@@ -158,7 +158,7 @@ function pearland(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Mostly Brazoria County, while portions also reach Harris County and Fort Bend County.` },
         { label: `Houses`, value: `Later slab subdivisions, commonly post-tension with open first floors, alongside older Broadway streets from an earlier build-out.` },
         { label: `Weather`, value: `Clear Creek drains part of the city. Some neighborhoods took tropical-storm water, and plenty of houses stayed dry through those same storms.` },
-        { label: `From the office`, value: `Beyond our office in west Houston (77082), Pearland Town Center sits ${miles} miles southeast by Beltway 8 or the southern freeways.` },
+        { label: `From the office`, value: `Beyond our office in west Houston, Pearland Town Center sits ${miles} miles southeast by Beltway 8 or the southern freeways.` },
       ],
     },
     es: {
@@ -186,7 +186,7 @@ function pearland(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Sobre todo el condado de Brazoria, aunque porciones también llegan al condado de Harris y al de Fort Bend.` },
         { label: `Casas`, value: `Subdivisiones de losa posteriores, comúnmente postensadas y con plantas bajas abiertas, junto a calles viejas de Broadway de una construcción anterior.` },
         { label: `Clima`, value: `Clear Creek drena parte de la ciudad. Algunos vecindarios recibieron agua de tormenta tropical, y bastantes casas siguieron secas en esas mismas tormentas.` },
-        { label: `Desde la oficina`, value: `Pearland Town Center queda ${miles} millas hacia el sureste de nuestra oficina en el oeste de Houston (77082), por el Beltway 8 o las autopistas del sur.` },
+        { label: `Desde la oficina`, value: `Pearland Town Center queda ${miles} millas hacia el sureste de nuestra oficina en el oeste de Houston, por el Beltway 8 o las autopistas del sur.` },
       ],
     },
   };
@@ -220,7 +220,7 @@ function richmond(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Seat of Fort Bend County, and the courthouse is the point we measure distance to.` },
         { label: `Houses`, value: `Nineteenth-century rooms by the courthouse, plus newer slabs that are often post-tension toward the Grand Parkway.` },
         { label: `Weather`, value: `Brazos water sits to the west. Floodplain questions are live on some tracts and moot on others.` },
-        { label: `From the office`, value: `Leaving our office in west Houston (77082), the courthouse run is ${miles} miles southwest on US-90A or the Grand Parkway.` },
+        { label: `From the office`, value: `Leaving our office in west Houston, the courthouse run is ${miles} miles southwest on US-90A or the Grand Parkway.` },
       ],
     },
     es: {
@@ -248,7 +248,7 @@ function richmond(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Sede condal de Fort Bend, y el palacio de justicia es el punto al que medimos la distancia.` },
         { label: `Casas`, value: `Cuartos del siglo diecinueve junto al palacio de justicia, más losas más nuevas que a menudo son postensadas hacia el Grand Parkway.` },
         { label: `Clima`, value: `El agua del Brazos queda al oeste. Las preguntas de llanura de inundación están vivas en algunos tramos y no aplican en otros.` },
-        { label: `Desde la oficina`, value: `Dejando, nuestra oficina en el oeste de Houston (77082), corre el trayecto al palacio de justicia por ${miles} millas al suroeste en la US-90A o el Grand Parkway.` },
+        { label: `Desde la oficina`, value: `Dejando, nuestra oficina en el oeste de Houston, corre el trayecto al palacio de justicia por ${miles} millas al suroeste en la US-90A o el Grand Parkway.` },
       ],
     },
   };
@@ -280,7 +280,7 @@ function rosenberg(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Placed in Fort Bend County, on the railroad side of the Brazos plain.` },
         { label: `Houses`, value: `Older wood and brick, some on piers, plus newer two-story slabs along FM 2218, FM 762, and the outer loop.` },
         { label: `Weather`, value: `Low ground nearer the Brazos and Seabourne Creek has taken floodwater, while many later streets only pond.` },
-        { label: `From the office`, value: `Launching our office in west Houston (77082) covers a ${miles}-mile southwest haul to Rosenberg City Hall along Interstate 69.` },
+        { label: `From the office`, value: `Launching our office in west Houston covers a ${miles}-mile southwest haul to Rosenberg City Hall along Interstate 69.` },
       ],
     },
     es: {
@@ -306,7 +306,7 @@ function rosenberg(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Colocado en Fort Bend, del lado ferrocarril, sobre la planicie del Brazos.` },
         { label: `Casas`, value: `Madera y ladrillo más viejos, algunos sobre pilotes, más losas recientes de dos niveles siguiendo la FM 2218, la FM 762 y el anillo exterior.` },
         { label: `Clima`, value: `El terreno bajo más cerca del Brazos y de Seabourne Creek ha recibido agua de inundación, mientras muchas calles posteriores solo hacen charco.` },
-        { label: `Desde la oficina`, value: `Arrancando nuestra oficina en el oeste de Houston (77082) cubre un acarreo de ${miles} millas al suroeste hasta el ayuntamiento de Rosenberg por la Interstate 69.` },
+        { label: `Desde la oficina`, value: `Arrancando nuestra oficina en el oeste de Houston cubre un acarreo de ${miles} millas al suroeste hasta el ayuntamiento de Rosenberg por la Interstate 69.` },
       ],
     },
   };
@@ -338,7 +338,7 @@ function fulshear(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Situated in Fort Bend County, along FM 1093, as its own city.` },
         { label: `Houses`, value: `Newer two-story slabs, much of the concrete post-tension, with a small older town still in the mix.` },
         { label: `Weather`, value: `Flat clay, creeks, and the Brazos farther west. Some lots sit in the floodplain and many newer ones do not.` },
-        { label: `From the office`, value: `Opening our office in west Houston (77082) begins a ${miles}-mile west drive to FM 1093 in Fulshear.` },
+        { label: `From the office`, value: `Opening our office in west Houston begins a ${miles}-mile west drive to FM 1093 in Fulshear.` },
       ],
     },
     es: {
@@ -364,7 +364,7 @@ function fulshear(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Asentado en Fort Bend, en el eje de la FM 1093, como ciudad propia.` },
         { label: `Casas`, value: `Losas más nuevas de dos plantas, mucho del concreto postensado, con un pueblo viejo chico todavía en la mezcla.` },
         { label: `Clima`, value: `Arcilla plana, arroyos y el Brazos más al oeste. Algunos lotes están en la llanura de inundación y muchos de los más nuevos no.` },
-        { label: `Desde la oficina`, value: `Abriendo nuestra oficina en el oeste de Houston (77082) inicia rumbo poniente, ${miles} millas, hacia la FM 1093 en Fulshear.` },
+        { label: `Desde la oficina`, value: `Abriendo nuestra oficina en el oeste de Houston inicia rumbo poniente, ${miles} millas, hacia la FM 1093 en Fulshear.` },
       ],
     },
   };
@@ -396,7 +396,7 @@ function stafford(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Straddling Fort Bend County and Harris County, with its own city hall.` },
         { label: `Houses`, value: `Mixed-age slab houses: a 1970s ranch and a later two-story are both common on modest lots.` },
         { label: `Weather`, value: `Flat streets take heavy rain through ditches or bayous, and curb ponding is not the same as water that entered a house.` },
-        { label: `From the office`, value: `Using our office in west Houston (77082) puts Stafford City Hall ${miles} miles south by Highway 6 or US-90A.` },
+        { label: `From the office`, value: `Using our office in west Houston puts Stafford City Hall ${miles} miles south by Highway 6 or US-90A.` },
       ],
     },
     es: {
@@ -422,7 +422,7 @@ function stafford(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `A horcajadas de Fort Bend y de Harris, con ayuntamiento propio.` },
         { label: `Casas`, value: `Viviendas sobre losa, de edades mezcladas: un rancho de los setenta y una de dos plantas posterior son comunes en lotes modestos.` },
         { label: `Clima`, value: `Las calles planas reciben lluvia fuerte por zanjas o bayous, y un charco en la banqueta no es lo mismo que agua que entró a una casa.` },
-        { label: `Desde la oficina`, value: `Usando nuestra oficina en el oeste de Houston (77082) pone el ayuntamiento de Stafford a ${miles} millas al sur usando Highway 6, o bien la US-90A.` },
+        { label: `Desde la oficina`, value: `Usando nuestra oficina en el oeste de Houston pone el ayuntamiento de Stafford a ${miles} millas al sur usando Highway 6, o bien la US-90A.` },
       ],
     },
   };
@@ -454,7 +454,7 @@ function missouriCity(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Chiefly Fort Bend County, plus a Harris County share inside the same city.` },
         { label: `Houses`, value: `Older Quail Valley slabs from the 1960s through the 1980s, and later two-story plans, many post-tension.` },
         { label: `Weather`, value: `Flat Fort Bend clay. Some bayou lots have taken storm water, and many streets only pond in a hard rain.` },
-        { label: `From the office`, value: `Tracking our office in west Houston (77082) shows the city hall ${miles} miles southeast along Highway 6, else the Fort Bend Parkway.` },
+        { label: `From the office`, value: `Tracking our office in west Houston shows the city hall ${miles} miles southeast along Highway 6, else the Fort Bend Parkway.` },
       ],
     },
     es: {
@@ -480,7 +480,7 @@ function missouriCity(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Principalmente Fort Bend, más una parte de Harris dentro de la misma ciudad.` },
         { label: `Casas`, value: `Losas viejas de Quail Valley de los sesenta a los ochenta, y planos posteriores de dos plantas, muchas postensadas.` },
         { label: `Clima`, value: `Suelo plano y arcilloso. Algunos lotes de bayou ya tomaron agua de tormenta, y muchas calles solo hacen charco en una lluvia dura.` },
-        { label: `Desde la oficina`, value: `Rastreando nuestra oficina en el oeste de Houston (77082) muestra el ayuntamiento ${miles} millas, con rumbo sureste, siguiendo Highway 6; si no, el Fort Bend Parkway.` },
+        { label: `Desde la oficina`, value: `Rastreando nuestra oficina en el oeste de Houston muestra el ayuntamiento ${miles} millas, con rumbo sureste, siguiendo Highway 6; si no, el Fort Bend Parkway.` },
       ],
     },
   };
@@ -512,7 +512,7 @@ function sienna(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Inside Missouri City and Fort Bend County, along the parkway that names the community.` },
         { label: `Houses`, value: `Nineteen-nineties master-planned houses: earlier ones near Highway 6 can be more closed, later kitchens open, later pours often hiding tendons.` },
         { label: `Weather`, value: `Steep Bank Creek drains the south. Lakes detain rain on flat Fort Bend clay, which still moves with moisture.` },
-        { label: `From the office`, value: `Plotting our office in west Houston (77082) places Highway 6 at Sienna Parkway ${miles} miles southeast, south on Highway 6.` },
+        { label: `From the office`, value: `Plotting our office in west Houston places Highway 6 at Sienna Parkway ${miles} miles southeast, south on Highway 6.` },
       ],
     },
     es: {
@@ -538,7 +538,7 @@ function sienna(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Dentro de Missouri City y de Fort Bend, sobre el parkway que nombra la comunidad.` },
         { label: `Casas`, value: `Casas planeadas de los noventa: las más tempranas cerca de la Highway 6 pueden ser más cerradas, las cocinas posteriores abiertas, las coladas posteriores a menudo esconden tendones.` },
         { label: `Clima`, value: `Steep Bank Creek drena el sur. Los lagos detienen la lluvia sobre barro plano de la zona, que todavía trabaja con el agua del suelo.` },
-        { label: `Desde la oficina`, value: `Trazando nuestra oficina en el oeste de Houston (77082) ubica la Highway 6 en Sienna Parkway ${miles} millas de separación al sureste, bajando por la Highway 6.` },
+        { label: `Desde la oficina`, value: `Trazando nuestra oficina en el oeste de Houston ubica la Highway 6 en Sienna Parkway ${miles} millas de separación al sureste, bajando por la Highway 6.` },
       ],
     },
   };
@@ -570,7 +570,7 @@ function cincoRanch(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Largely Fort Bend County, though part of the ground crosses into Harris County.` },
         { label: `Houses`, value: `Master-planned slab houses from the early 1990s on, open kitchens, two-story plans, post-tension typical.` },
         { label: `Weather`, value: `Detention ponds take ordinary rain without rendering a lot flood-proof, so each lot still has its own storm story.` },
-        { label: `From the office`, value: `Counting our office in west Houston (77082) gives a ${miles}-mile west line to Cinco Ranch Boulevard at Fry Road.` },
+        { label: `From the office`, value: `Counting our office in west Houston gives a ${miles}-mile west line to Cinco Ranch Boulevard at Fry Road.` },
       ],
     },
     es: {
@@ -596,7 +596,7 @@ function cincoRanch(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `En gran medida Fort Bend, aunque parte del suelo cruza al condado de Harris.` },
         { label: `Casas`, value: `Casas de losa de comunidad planeada desde principios de los noventa, cocinas abiertas, planos de dos plantas, postensado típico.` },
         { label: `Clima`, value: `Esos vasos de retención reciben la lluvia ordinaria sin volver un lote inmune al agua, así que cada lote sigue con su propia historia de tormenta.` },
-        { label: `Desde la oficina`, value: `Contando nuestra oficina en el oeste de Houston (77082) da ${miles} millas, con rumbo oeste, hasta Cinco Ranch Boulevard en Fry Road.` },
+        { label: `Desde la oficina`, value: `Contando nuestra oficina en el oeste de Houston da ${miles} millas, con rumbo oeste, hasta Cinco Ranch Boulevard en Fry Road.` },
       ],
     },
   };

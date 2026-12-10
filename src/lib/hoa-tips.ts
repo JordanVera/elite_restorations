@@ -142,7 +142,7 @@ export const hoaTips: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Be careful with anyone who knocks on your door right after a storm, asks for a large deposit up front, or offers to cover your deductible, which is illegal in Texas. Hire a local company you can call back, and check references. We work from our office in west Houston (77082).',
+            text: 'Be careful with anyone who knocks on your door right after a storm, asks for a large deposit up front, or offers to cover your deductible, which is illegal in Texas. Hire a local company you can call back, and check references. We work from our office in west Houston.',
           },
           {
             type: 'p',

@@ -560,7 +560,7 @@ export const projects: Project[] = [
       },
       {
         q: 'Where do you schedule a shower renovation?',
-        a: 'From our office in west Houston (77082). Call (713) 909-0034. We serve Houston, including the neighborhoods around that office.',
+        a: 'From our office in west Houston. Call (713) 909-0034. We serve Houston, including the neighborhoods around that office.',
       },
     ],
   },
@@ -961,7 +961,7 @@ export const projects: Project[] = [
       'Wood-look floors in a Katy, Texas home, finished in 2026. Living room, kitchen, dining area, and bedrooms, with clean doorway transitions.',
     summary: [
       'Elite Restorations installed wood-look floors in a home in Katy, Texas, in 2026. The floors run through the living room, the kitchen, the dining area, and the bedrooms, with a clean transition at every doorway.',
-      'Elite Restorations is family-owned and has been serving Houston since 1993. Visits are scheduled from our office in west Houston (77082). Call (713) 909-0034 to request an estimate.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. Visits are scheduled from our office in west Houston. Call (713) 909-0034 to request an estimate.',
     ],
     notes: [
       'Wood-look floors in the living room',

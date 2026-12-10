@@ -22,8 +22,8 @@ function cityCopy(area: AreaProfile): KitchenCityCopy {
   return build(area);
 }
 
-const enOffice = 'our office in west Houston (77082)';
-const esOffice = 'nuestra oficina en el oeste de Houston (77082)';
+const enOffice = 'our office in west Houston';
+const esOffice = 'nuestra oficina en el oeste de Houston';
 
 function bodyText(body: KitchenBody) {
   return [

@@ -394,8 +394,8 @@ function bathCost(locale: Locale): NonNullable<InteriorClusterCopy['cost']> {
 
 function officeLine(locale: Locale) {
   return locale === 'es'
-    ? ' Las visitas salen de nuestra oficina en el oeste de Houston (77082). Elite Restorations es una empresa familiar y sirve a Houston desde 1993. Llame al (713) 909-0034, de lunes a sábado, de 8:00 AM a 6:00 PM.'
-    : ' Visits are scheduled from our office in west Houston (77082). Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.';
+    ? ' Las visitas salen de nuestra oficina en el oeste de Houston. Elite Restorations es una empresa familiar y sirve a Houston desde 1993. Llame al (713) 909-0034, de lunes a sábado, de 8:00 AM a 6:00 PM.'
+    : ' Visits are scheduled from our office in west Houston. Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.';
 }
 
 function hubKitchen(locale: Locale): InteriorClusterCopy {

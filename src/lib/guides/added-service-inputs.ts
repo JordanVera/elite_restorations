@@ -80,7 +80,7 @@ export const addedServiceInputs = [
       { q: "Do you handle HOA fences?", a: "We ask whether an association has to approve the style. When a review applies, we wait for that answer before we start." },
       { q: "What about the property line?", a: "We build where you show us. If the line is disputed, a survey comes before the holes." },
       { q: "Can you photograph a fence a storm knocked down?", a: "Yes. Photos and a rebuild estimate. Your insurer decides coverage and whether it pays." },
-      { q: "How do I request the work?", a: "Call or text " + phone + ". Visits are scheduled from our office in west Houston (77082), Monday through Saturday, 8:00 AM to 6:00 PM." },
+      { q: "How do I request the work?", a: "Call or text " + phone + ". Visits are scheduled from our office in west Houston, Monday through Saturday, 8:00 AM to 6:00 PM." },
     ],
     related: ["patios", "decks", "siding", "commercial-storm-restoration"],
     links: [
@@ -148,7 +148,7 @@ export const addedServiceInputs = [
       heading: "Hard rain on flat lots and tree-filled yards.",
       body: [
         "Alief, Westchase, and much of Katy are flat. A gutter that overflows hits the slab and stays. Memorial and The Woodlands add oak and pine debris, so a stretch that was clear in March is full by June.",
-        "Hurricane season, June 1 through November 30, is when a damaged eave meets the rain that tests it. We hang gutters from our office in west Houston (77082). Family-owned since 1993. Call " + phone + ". A quiet clog is a cleaning. A stretch the wind pulled off the board is the replacement we estimate.",
+        "Hurricane season, June 1 through November 30, is when a damaged eave meets the rain that tests it. We hang gutters from our office in west Houston. Family-owned since 1993. Call " + phone + ". A quiet clog is a cleaning. A stretch the wind pulled off the board is the replacement we estimate.",
         "We also repair apartment and low commercial gutters when we can reach them safely. A manager can use the same number. We do not work for the insurance company.",
       ],
       conditions: [
@@ -205,7 +205,7 @@ export const addedServiceInputs = [
       body: [
         "Lots in Alief, Westchase, and much of the Energy Corridor do not show a slope to the eye. A patio can still slope an inch the wrong way and pond at the threshold. We check the fall.",
         "Memorial and Bellaire yards are tighter, with trees that lift edges. Katy and Sugar Land lots are often wider and hotter. The surface can be the same product and still want a different joint and a different conversation about shade.",
-        "Hurricane season is June 1 through November 30, and summer storms the rest of the year are enough to test a flat pad. We are family-owned, working from our office in west Houston (77082), since 1993. Call or text " + phone + ". A patio visit is usually Monday through Saturday, 8:00 AM to 6:00 PM. If a storm undermined the slab, photograph it before anyone breaks it out. Bring the gate width up on the call so we know whether a buggy fits.",
+        "Hurricane season is June 1 through November 30, and summer storms the rest of the year are enough to test a flat pad. We are family-owned, working from our office in west Houston, since 1993. Call or text " + phone + ". A patio visit is usually Monday through Saturday, 8:00 AM to 6:00 PM. If a storm undermined the slab, photograph it before anyone breaks it out. Bring the gate width up on the call so we know whether a buggy fits.",
       ],
       conditions: [
         { title: "The threshold", body: "The patio stays below the door. Water and the slab edge are the constraint, not the catalog height." },
@@ -314,7 +314,7 @@ export const addedServiceInputs = [
       heading: "Humidity under the boards, wind on the rail.",
       body: [
         "Live oaks in Memorial, Bellaire, and The Woodlands keep a deck damp. A west-facing deck in Katy or Sugar Land splits and fades. The frame still has to stay dry at the house wall either way.",
-        "Clay footings move between drought and a tropical rain. Hurricane season, June 1 through November 30, tests a loose rail. We build from our office in west Houston (77082), family-owned since 1993.",
+        "Clay footings move between drought and a tropical rain. Hurricane season, June 1 through November 30, tests a loose rail. We build from our office in west Houston, family-owned since 1993.",
         "If a storm opened the wall where the deck meets the house, call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM. A planned deck is a visit Monday through Saturday, 8:00 AM to 6:00 PM. You can text the same number. We serve houses across Greater Houston and we will say when a patio on the ground makes more sense than a raised deck. Stairs, rails, and the board that ties the deck to the house are priced on the first walk, not added after the boards are ordered. Composite and wood are priced as different walking surfaces on the same frame. If a side gate is too narrow for the lumber, we ask about that before we schedule the build.",
       ],
       conditions: [
@@ -348,7 +348,7 @@ export const addedServiceInputs = [
     ],
     faqs: [
       { q: "Who is this for?", a: "Property managers, HOA boards, and owners of apartment communities and commercial buildings in Greater Houston. Homeowners can use the house pages for the same trades." },
-      { q: "When can I call?", a: "Call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston (77082) is open those hours for scheduled visits." },
+      { q: "When can I call?", a: "Call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston is open those hours for scheduled visits." },
       { q: "Can you work while units are occupied?", a: "Yes, with the access you arrange. We do not enter a unit on our own, and we do not dry a whole building because one ceiling is stained." },
       { q: "Will you promise the claim is covered?", a: "We document the damage, limit more damage, estimate, and repair. Flood and a homeowners policy may differ. Check your policy." },
       { q: "Can the same company rebuild?", a: "Yes. Drywall, roofing, and related finishes can stay here after the structure is dry." },
@@ -368,7 +368,7 @@ export const addedServiceInputs = [
       heading: "One building, many ceilings.",
       body: [
         "Garden apartments in the Energy Corridor and retail fronts in Westchase do not fail the same way. We list the wet units and the openings, then cover and dry those, not a guess about the whole property.",
-        "Family-owned in Houston since 1993. Visits are scheduled from our office in west Houston (77082). Call or text " + phone + ".",
+        "Family-owned in Houston since 1993. Visits are scheduled from our office in west Houston. Call or text " + phone + ".",
       ],
       conditions: [
         { title: "Roofs", body: "Low-slope commercial roofs pond under a loose tarp. We anchor for that or we wait until it is safe." },
@@ -391,7 +391,7 @@ export const addedServiceInputs = [
     emergency: true,
     intro: [
       "After the fire department says the building is safe to enter, the clock is on soot and on the water used to put the fire out. Soot is acidic. It marks metal, stone, and finished wood the longer it sits. Hose water does not dry itself in Houston humidity.",
-      "We photograph the openings and the rooms, board what is open, clean what can be saved, dry the structure, and rebuild what you hire. Family-owned, serving Houston since 1993. The work is scheduled from our office in west Houston (77082). Call " + phone + " if the house is open or still wet.",
+      "We photograph the openings and the rooms, board what is open, clean what can be saved, dry the structure, and rebuild what you hire. Family-owned, serving Houston since 1993. The work is scheduled from our office in west Houston. Call " + phone + " if the house is open or still wet.",
     ],
     includes: [
       "Photos before openings are covered",
@@ -435,7 +435,7 @@ export const addedServiceInputs = [
       heading: "Soot and hose water in a humid city.",
       body: [
         "Houston fire losses we see are a kitchen that stayed in the kitchen, a room that opened the roof, or smoke that traveled down a hall. The houses sit in wet air, so a wall that looks dry can still hold moisture from the hoses, and soot keeps etching metal while you wait on a callback.",
-        "We measure before we remove more than we have to. Repairs start when the readings say the structure is dry. Family-owned since 1993. Visits leave from our office in west Houston (77082).",
+        "We measure before we remove more than we have to. Repairs start when the readings say the structure is dry. Family-owned since 1993. Visits leave from our office in west Houston.",
       ],
       conditions: [
         {
@@ -467,7 +467,7 @@ export const addedServiceInputs = [
     emergency: true,
     intro: [
       "A Houston hailstorm can bruise a roof that still looks even from the yard. Soft metal tells on it sooner: gutters, vent caps, and screens. The shingles have to be seen from the roof, when it is safe to be up there, before anyone calls the whole thing a replacement.",
-      "We inspect, photograph the slopes for your records and any claim, and say whether a repair will hold. Gutters and siding from the same storm are part of the walk. Your insurer decides coverage. Family-owned since 1993, from our office in west Houston (77082).",
+      "We inspect, photograph the slopes for your records and any claim, and say whether a repair will hold. Gutters and siding from the same storm are part of the walk. Your insurer decides coverage. Family-owned since 1993, from our office in west Houston.",
     ],
     includes: [
       "Roof inspection when it is safe to be up there",
@@ -516,7 +516,7 @@ export const addedServiceInputs = [
       heading: "Spring hail on roofs that already take the sun.",
       body: [
         "Spring storms drop hail from Meyerland and Oak Forest out to Cypress, Tomball, Kingwood, Katy, and The Woodlands. Hurricane season, June 1 through November 30, is wind and driven rain. We do not treat those calendars as the same loss.",
-        "The south and west slopes are already the ones the sun ages. Hail can land on that wear. We separate the two in the photos. Water from a dented gutter still has to leave the slab. That check is part of the visit, scheduled from our office in west Houston (77082).",
+        "The south and west slopes are already the ones the sun ages. Hail can land on that wear. We separate the two in the photos. Water from a dented gutter still has to leave the slab. That check is part of the visit, scheduled from our office in west Houston.",
       ],
       conditions: [
         {

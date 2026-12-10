@@ -148,7 +148,7 @@ export const restorationGuides: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Call (713) 909-0034, or use the contact form. Say where the water came from and whether it is still coming in. Elite Restorations is family-owned and works from our office in west Houston (77082), and has been restoring and remodeling Houston houses since 1993. We dry the structure and, when you want us to, rebuild the drywall, floors, and finishes. Coverage is a decision for your insurer. The visit is about the house.',
+            text: 'Call (713) 909-0034, or use the contact form. Say where the water came from and whether it is still coming in. Elite Restorations is family-owned and works from our office in west Houston, and has been restoring and remodeling Houston houses since 1993. We dry the structure and, when you want us to, rebuild the drywall, floors, and finishes. Coverage is a decision for your insurer. The visit is about the house.',
           },
         ],
       },
@@ -289,7 +289,7 @@ export const restorationGuides: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Call (713) 909-0034, or use the contact form. If water is coming in, say so at the start of the call. We tarp when it is safe, photograph the damage, and then repair or replace the roof the house actually needs. Elite Restorations is family-owned and has served Houston since 1993. Visits are scheduled from our office in west Houston (77082), and the work is scheduled from there.',
+            text: 'Call (713) 909-0034, or use the contact form. If water is coming in, say so at the start of the call. We tarp when it is safe, photograph the damage, and then repair or replace the roof the house actually needs. Elite Restorations is family-owned and has served Houston since 1993. Visits are scheduled from our office in west Houston, and the work is scheduled from there.',
           },
         ],
       },
@@ -392,7 +392,7 @@ export const restorationGuides: Article[] = [
           },
           {
             type: 'p',
-            text: 'We do that work as a family-owned company that has been in Houston since 1993, scheduled from our office in west Houston (77082). Elite Restorations is a [restoration company in Houston](/restoration-company-houston). You can hire the company you want. A visit from us does not lock you into the work.',
+            text: 'We do that work as a family-owned company that has been in Houston since 1993, scheduled from our office in west Houston. Elite Restorations is a [restoration company in Houston](/restoration-company-houston). You can hire the company you want. A visit from us does not lock you into the work.',
           },
         ],
       },
@@ -597,7 +597,7 @@ export const restorationGuides: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Call (713) 909-0034, or use the contact form. Before a storm, we can look at the roof while the weather allows it. After a storm, tell us if the roof is open or if water is inside. Elite Restorations is family-owned and works from our office in west Houston (77082), and has served Houston since 1993.',
+            text: 'Call (713) 909-0034, or use the contact form. Before a storm, we can look at the roof while the weather allows it. After a storm, tell us if the roof is open or if water is inside. Elite Restorations is family-owned and works from our office in west Houston, and has served Houston since 1993.',
           },
         ],
       },

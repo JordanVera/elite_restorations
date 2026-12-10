@@ -3,7 +3,7 @@ import { getProject } from '@/lib/projects';
 import { fitDescription, titleFits } from '@/lib/seo';
 
 const phone = '(713) 909-0034';
-const office = 'Salimos de nuestra oficina en el oeste de Houston (77082).';
+const office = 'Salimos de nuestra oficina en el oeste de Houston.';
 const family = 'Somos una empresa familiar y servimos a Houston desde 1993.';
 
 type Link = { href: string; label: string };
@@ -596,7 +596,7 @@ for (const item of esProjectPages) {
     ...(item.alts ?? []),
     item.videoAlt ?? '',
   ].join('\n');
-  if (!blob.includes('nuestra oficina en el oeste de Houston (77082)')) {
+  if (!blob.includes('nuestra oficina en el oeste de Houston')) {
     throw new Error(`${item.slug} is missing the office line`);
   }
   assertCopyAllowed(item.path, blob);

@@ -57,7 +57,7 @@ const westchase: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `District geography: Harris County, on the west side of the county.` },
         { label: `Houses`, value: `Housing here mixes slab townhomes with detached ranches.` },
         { label: `Weather`, value: `Barker-side weather: hard rain ponds on flat pavement, and low ground has taken storm water while higher pads have not all matched that history.` },
-        { label: `From the office`, value: `A line to the Westchase core along Richmond measures ${miles} miles and points east. Trucks take Westheimer or Richmond. Richmond dispatch runs from our office in west Houston (77082) when a Westchase visit is set.` },
+        { label: `From the office`, value: `A line to the Westchase core along Richmond measures ${miles} miles and points east. Trucks take Westheimer or Richmond. Richmond dispatch runs from our office in west Houston when a Westchase visit is set.` },
       ],
     },
     es: {
@@ -111,7 +111,7 @@ const westchase: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Geografía del distrito: el condado de Harris, del lado oeste de ese condado.` },
         { label: `Casas`, value: `La vivienda de aquí mezcla townhomes de losa con ranchos separados.` },
         { label: `Clima`, value: `Clima del lado de Barker: la lluvia fuerte se encharca en el pavimento plano, y el terreno bajo ha recibido agua de tormenta mientras los pads más altos no han igualado todos esa historia.` },
-        { label: `Desde la oficina`, value: `Una línea hasta el núcleo de Westchase sobre Richmond mide ${miles} millas y apunta al este. Los camiones toman Westheimer o Richmond. El despacho de Richmond parte desde nuestra oficina en el oeste de Houston (77082) cuando se fija una visita de Westchase.` },
+        { label: `Desde la oficina`, value: `Una línea hasta el núcleo de Westchase sobre Richmond mide ${miles} millas y apunta al este. Los camiones toman Westheimer o Richmond. El despacho de Richmond parte desde nuestra oficina en el oeste de Houston cuando se fija una visita de Westchase.` },
       ],
     },
   };
@@ -172,7 +172,7 @@ const alief: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `This southwest community is placed in Harris County.` },
         { label: `Houses`, value: `Ranch houses and two-story homes on seventies-to-nineties slabs fill these lots.` },
         { label: `Weather`, value: `Keegans and Brays carry storm runoff. Streets flood in heavy rain, and only some low blocks have had water inside.` },
-        { label: `From the office`, value: `Bellaire Boulevard at Dairy Ashford lies ${miles} miles south. Bellaire Boulevard or Beechnut is the drive. The southwest calendar sits at our office in west Houston (77082) for Alief measuring days.` },
+        { label: `From the office`, value: `Bellaire Boulevard at Dairy Ashford lies ${miles} miles south. Bellaire Boulevard or Beechnut is the drive. The southwest calendar sits at our office in west Houston for Alief measuring days.` },
       ],
     },
     es: {
@@ -226,7 +226,7 @@ const alief: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Esta comunidad del suroeste está asentada en el condado Harris.` },
         { label: `Casas`, value: `Ranchos y casas de dos pisos sobre losas de los setenta a los noventa llenan estos lotes.` },
         { label: `Clima`, value: `Keegans y Brays cargan el escurrimiento. Las calles se inundan con lluvia fuerte, y solo algunas cuadras bajas han tenido agua adentro.` },
-        { label: `Desde la oficina`, value: `Bellaire Boulevard en Dairy Ashford queda a ${miles} millas al sur. El manejo es Bellaire Boulevard o Beechnut. El calendario del suroeste permanece en nuestra oficina en el oeste de Houston (77082) para los días de medición de Alief.` },
+        { label: `Desde la oficina`, value: `Bellaire Boulevard en Dairy Ashford queda a ${miles} millas al sur. El manejo es Bellaire Boulevard o Beechnut. El calendario del suroeste permanece en nuestra oficina en el oeste de Houston para los días de medición de Alief.` },
       ],
     },
   };
@@ -287,7 +287,7 @@ const energyCorridor: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `Corridor addresses fall in Harris County.` },
         { label: `Houses`, value: `Expect 1960s and 1970s houses, later townhomes, infill, and apartments, on slabs.` },
         { label: `Weather`, value: `Buffalo Bayou and Terry Hershey Park mark the low ground that has flooded, including when upstream reservoirs released.` },
-        { label: `From the office`, value: `Interstate 10 at Eldridge Parkway sits ${miles} miles north. Highway 6 north to I-10 is the drive. Corridor bookings pass through our office in west Houston (77082) before anyone drives north.` },
+        { label: `From the office`, value: `Interstate 10 at Eldridge Parkway sits ${miles} miles north. Highway 6 north to I-10 is the drive. Corridor bookings pass through our office in west Houston before anyone drives north.` },
       ],
     },
     es: {
@@ -341,7 +341,7 @@ const energyCorridor: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Las direcciones del corredor corresponden al condado de Harris.` },
         { label: `Casas`, value: `Espere casas de los sesenta y los setenta, townhomes posteriores, relleno y apartamentos, sobre losas.` },
         { label: `Clima`, value: `Buffalo Bayou y Terry Hershey Park marcan el terreno bajo que se ha inundado, incluso cuando los reservorios de aguas arriba soltaron agua.` },
-        { label: `Desde la oficina`, value: `La Interestatal 10 en Eldridge Parkway se sienta a ${miles} millas rumbo al norte. La vía es Highway 6 norte hasta la I-10 es el manejo. Las reservas del corredor cruzan por nuestra oficina en el oeste de Houston (77082) antes de que alguien maneje al norte.` },
+        { label: `Desde la oficina`, value: `La Interestatal 10 en Eldridge Parkway se sienta a ${miles} millas rumbo al norte. La vía es Highway 6 norte hasta la I-10 es el manejo. Las reservas del corredor cruzan por nuestra oficina en el oeste de Houston antes de que alguien maneje al norte.` },
       ],
     },
   };
@@ -402,7 +402,7 @@ const memorial: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `Large Memorial lots lie in Harris County, beside village cities that keep separate permit desks.` },
         { label: `Houses`, value: `Large two-story houses, mostly 1950s through 1980s slabs, with renovations and some rebuilds.` },
         { label: `Weather`, value: `When Buffalo Bayou rose, low ground flooded. Higher houses on the same street did not necessarily take water. Oaks add shade, not a flood map.` },
-        { label: `From the office`, value: `Memorial City is ${miles} miles east. Memorial Drive or I-10 is the wheel path. Memorial City trips begin via our office in west Houston (77082) ahead of the eastbound drive.` },
+        { label: `From the office`, value: `Memorial City is ${miles} miles east. Memorial Drive or I-10 is the wheel path. Memorial City trips begin via our office in west Houston ahead of the eastbound drive.` },
       ],
     },
     es: {
@@ -456,7 +456,7 @@ const memorial: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Los lotes grandes de Memorial yacen en el condado Harris, junto a ciudades que guardan escritorios de permiso aparte.` },
         { label: `Casas`, value: `Casas grandes de dos pisos, sobre todo losas de los cincuenta a los ochenta, con renovaciones y algunas reconstrucciones.` },
         { label: `Clima`, value: `Cuando Buffalo Bayou creció, el terreno bajo se inundó. Las casas más altas de la misma calle no necesariamente recibieron agua. Los encinos agregan sombra, no un mapa de inundación.` },
-        { label: `Desde la oficina`, value: `Memorial City está a ${miles} millas al este. Memorial Drive o la I-10 es el camino de las ruedas. Los viajes a Memorial City arrancan vía nuestra oficina en el oeste de Houston (77082) previo al manejo hacia el este.` },
+        { label: `Desde la oficina`, value: `Memorial City está a ${miles} millas al este. Memorial Drive o la I-10 es el camino de las ruedas. Los viajes a Memorial City arrancan vía nuestra oficina en el oeste de Houston previo al manejo hacia el este.` },
       ],
     },
   };
@@ -512,7 +512,7 @@ const springBranch: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `Postwar ranches and the infill sit inside Harris County limits.` },
         { label: `Houses`, value: `Postwar ranch houses, some pier-and-beam and many early slabs, plus newer infill townhomes.` },
         { label: `Weather`, value: `Clay soil and flat grades are the condition under these floors. We read the slab or the piers at the house.` },
-        { label: `From the office`, value: `Long Point at Gessner is ${miles} miles northeast. The drive uses I-10 toward Gessner. Long Point appointments depart our office in west Houston (77082) toward Gessner.` },
+        { label: `From the office`, value: `Long Point at Gessner is ${miles} miles northeast. The drive uses I-10 toward Gessner. Long Point appointments depart our office in west Houston toward Gessner.` },
       ],
     },
     es: {
@@ -561,7 +561,7 @@ const springBranch: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Los ranchos de posguerra y el relleno se sientan dentro de los límites del condado de Harris.` },
         { label: `Casas`, value: `Ranchos de posguerra, algunos de pilotes y muchas losas tempranas, más townhomes de relleno más nuevos.` },
         { label: `Clima`, value: `La arcilla y las pendientes planas son la condición bajo estos pisos. Leemos la losa o los pilotes en la casa.` },
-        { label: `Desde la oficina`, value: `Long Point en Gessner está a ${miles} millas al noreste. El manejo usa la I-10 hacia Gessner. Las citas de Long Point se programan tras nuestra oficina en el oeste de Houston (77082) rumbo a Gessner.` },
+        { label: `Desde la oficina`, value: `Long Point en Gessner está a ${miles} millas al noreste. El manejo usa la I-10 hacia Gessner. Las citas de Long Point se programan tras nuestra oficina en el oeste de Houston rumbo a Gessner.` },
       ],
     },
   };
@@ -617,7 +617,7 @@ const galleriaArea: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `Post Oak and Westheimer addresses belong to Harris County.` },
         { label: `Houses`, value: `Townhomes, older houses, and high-rise streets, mostly slab from mid-century through later infill.` },
         { label: `Weather`, value: `Wind, hail, and hard rain are the pattern overhead. Ask where water entered this building before guessing a cause.` },
-        { label: `From the office`, value: `The Galleria is ${miles} miles east by Westheimer. Galleria Area crews exit our office in west Houston (77082) onto Westheimer.` },
+        { label: `From the office`, value: `The Galleria is ${miles} miles east by Westheimer. Galleria Area crews exit our office in west Houston onto Westheimer.` },
       ],
     },
     es: {
@@ -666,7 +666,7 @@ const galleriaArea: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Las direcciones de Post Oak y Westheimer pertenecen al condado Harris.` },
         { label: `Casas`, value: `Townhomes, casas más viejas y calles de torre, en su mayoría losa desde mediados de siglo hasta el relleno posterior.` },
         { label: `Clima`, value: `Viento, granizo y lluvia fuerte son el patrón de arriba. Pregunte por dónde entró el agua a este edificio antes de adivinar una causa.` },
-        { label: `Desde la oficina`, value: `El Galleria está a ${miles} millas al este por Westheimer. Las cuadrillas del Galleria Area avanzan con nuestra oficina en el oeste de Houston (77082) sobre Westheimer.` },
+        { label: `Desde la oficina`, value: `El Galleria está a ${miles} millas al este por Westheimer. Las cuadrillas del Galleria Area avanzan con nuestra oficina en el oeste de Houston sobre Westheimer.` },
       ],
     },
   };
@@ -722,7 +722,7 @@ const bearCreek: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `Park-side blocks are in Harris County, some inside Houston and some on the unincorporated edge.` },
         { label: `Houses`, value: `Suburban slab houses, largely seventies and nineties, on ordinary lots with driveways.` },
         { label: `Weather`, value: `In extreme storms, Addicks and Barker pools have risen into nearby subdivisions. Not every street was inside that pool.` },
-        { label: `From the office`, value: `Bear Creek Pioneers Park is ${miles} miles north. Highway 6 toward Clay Road is the drive. Park-side arrangements leave our office in west Houston (77082) up Highway 6.` },
+        { label: `From the office`, value: `Bear Creek Pioneers Park is ${miles} miles north. Highway 6 toward Clay Road is the drive. Park-side arrangements leave our office in west Houston up Highway 6.` },
       ],
     },
     es: {
@@ -771,7 +771,7 @@ const bearCreek: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Las cuadras junto al parque están en el condado de Harris, unas dentro de Houston y otras en el borde no incorporado.` },
         { label: `Casas`, value: `Casas suburbanas de losa, sobre todo de los setenta y los noventa, en lotes ordinarios con driveway.` },
         { label: `Clima`, value: `En tormentas extremas, las reservas de Addicks y Barker han subido hacia subdivisiones cercanas. No cada calle estuvo dentro de esa reserva.` },
-        { label: `Desde la oficina`, value: `Bear Creek Pioneers Park está a ${miles} millas al norte. Highway 6 hacia Clay Road es el manejo. Los arreglos junto al parque despegan de nuestra oficina en el oeste de Houston (77082) subiendo por Highway 6.` },
+        { label: `Desde la oficina`, value: `Bear Creek Pioneers Park está a ${miles} millas al norte. Highway 6 hacia Clay Road es el manejo. Los arreglos junto al parque despegan de nuestra oficina en el oeste de Houston subiendo por Highway 6.` },
       ],
     },
   };
@@ -827,7 +827,7 @@ const copperfield: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `Brick streets here are Harris County land, and Houston is the city around them.` },
         { label: `Houses`, value: `Brick houses from the late 1970s and the 1980s on conventional concrete slabs, without post-tension cable.` },
         { label: `Weather`, value: `Neighborhood lakes and greenbelts hold rain. Storm water has skipped many streets. The Addicks pool is south of Clay Road.` },
-        { label: `From the office`, value: `Highway 6 at Clay Road measures ${miles} miles northward. The longer drive is Highway 6 north past Interstate 10 to Clay Road. Clay Road logs use our office in west Houston (77082) as their starting point.` },
+        { label: `From the office`, value: `Highway 6 at Clay Road measures ${miles} miles northward. The longer drive is Highway 6 north past Interstate 10 to Clay Road. Clay Road logs use our office in west Houston as their starting point.` },
       ],
     },
     es: {
@@ -876,7 +876,7 @@ const copperfield: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Las calles de ladrillo de aquí son terreno del condado Harris, y Houston es la ciudad alrededor.` },
         { label: `Casas`, value: `Casas de ladrillo de un piso y de dos, de finales de los setenta y de los ochenta, sobre losas de concreto convencional.` },
         { label: `Clima`, value: `Los lagos del barrio y los cinturones verdes guardan la lluvia. El agua de tormenta se ha saltado muchas calles. La reserva de Addicks queda al sur de Clay Road.` },
-        { label: `Desde la oficina`, value: `Highway 6 en Clay Road mide ${miles} millas hacia el norte. El manejo más largo es Highway 6 norte, pasado la Interestatal 10, hasta Clay Road. Los registros de Clay Road consultan nuestra oficina en el oeste de Houston (77082) como punto de salida.` },
+        { label: `Desde la oficina`, value: `Highway 6 en Clay Road mide ${miles} millas hacia el norte. El manejo más largo es Highway 6 norte, pasado la Interestatal 10, hasta Clay Road. Los registros de Clay Road consultan nuestra oficina en el oeste de Houston como punto de salida.` },
       ],
     },
   };
@@ -933,7 +933,7 @@ const kingwood: KitchenBuilder = (area: AreaProfile) => {
         { label: `County`, value: `These pine sections are Harris County land on the northeast side, inside Houston.` },
         { label: `Houses`, value: `Pines shade slab houses built from the seventies through the 2000s.` },
         { label: `Weather`, value: `River and lake low ground went under in tropical storms already recorded. Pads set higher did not all receive that water.` },
-        { label: `From the office`, value: `Kingwood Town Center lies ${miles} miles northeast by Interstate 69 north. Pine-belt schedules reach our office in west Houston (77082) in advance of that haul.` },
+        { label: `From the office`, value: `Kingwood Town Center lies ${miles} miles northeast by Interstate 69 north. Pine-belt schedules reach our office in west Houston in advance of that haul.` },
       ],
     },
     es: {
@@ -983,7 +983,7 @@ const kingwood: KitchenBuilder = (area: AreaProfile) => {
         { label: `Condado`, value: `Estas secciones de pinos son terreno del condado de Harris en el lado noreste, dentro de Houston.` },
         { label: `Casas`, value: `Los pinos dan sombra a casas de losa construidas de los setenta hasta los años 2000, tanto de planta baja como de dos niveles.` },
         { label: `Clima`, value: `El terreno bajo del río y del lago se fue bajo el agua en tormentas tropicales ya registradas. No todos los pads en altura recibieron esa agua.` },
-        { label: `Desde la oficina`, value: `Kingwood Town Center queda a ${miles} millas al noreste por la Interestatal 69 norte. Los calendarios del cinturón de pinos arriban a nuestra oficina en el oeste de Houston (77082) delante de ese trayecto.` },
+        { label: `Desde la oficina`, value: `Kingwood Town Center queda a ${miles} millas al noreste por la Interestatal 69 norte. Los calendarios del cinturón de pinos arriban a nuestra oficina en el oeste de Houston delante de ese trayecto.` },
       ],
     },
   };

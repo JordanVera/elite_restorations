@@ -56,7 +56,7 @@ function hub(
         eyebrow: "Lo que sigue",
         heading: "Qué puede esperar",
         paragraphs: [
-          `Vemos la casa o el edificio, le decimos qué hace falta y qué puede quedarse, y lo escribimos antes de quitar de más. Trabajamos desde nuestra oficina en el oeste de Houston (77082). Elite Restorations es una empresa familiar desde 1993.`,
+          `Vemos la casa o el edificio, le decimos qué hace falta y qué puede quedarse, y lo escribimos antes de quitar de más. Trabajamos desde nuestra oficina en el oeste de Houston. Elite Restorations es una empresa familiar desde 1993.`,
           claimHubs.has(slug)
             ? `Si hay seguro de por medio, ayudamos con fotos, un estimado de la reparación y, si usted quiere, estamos cuando llegue el ajustador. La aseguradora decide si paga. No somos ajustadores públicos. Revise su póliza, y llame o envíe un texto al ${phone}.`
             : `Llame o envíe un texto al ${phone} para pedir un estimado, y agendamos la visita de lunes a sábado. Si el trabajo no le conviene, se lo decimos en la casa, antes de empezar.`,
@@ -77,7 +77,7 @@ function hub(
       },
       {
         q: "¿Dónde están?",
-        a: "Nuestra oficina en el oeste de Houston (77082). Trabajamos en el área de Houston, incluyendo Katy, Sugar Land, Memorial, The Woodlands y los vecindarios junto a la oficina.",
+        a: "Nuestra oficina en el oeste de Houston. Trabajamos en el área de Houston, incluyendo Katy, Sugar Land, Memorial, The Woodlands y los vecindarios junto a la oficina.",
       },
     ],
   };
@@ -220,7 +220,7 @@ const esHubInputs: readonly EsHub[] = [
     "Techos",
     "Techo",
     "Un techo en Houston es la teja, la membrana de abajo, el metal que sella el agua y la ventilación. Después de granizo o un huracán, a veces lo primero es una lona.",
-    "Revisamos el techo y le decimos si una reparación aguanta o si hay que cambiarlo. Para decirlo hay que subir. Desde la calle no se ve. Atendemos casas, apartamentos y techos comerciales bajos cuando se puede subir con seguridad. La temporada de huracanes es del 1 de junio al 30 de noviembre. Si el techo va a ser CertainTeed, hay una página sobre las líneas Landmark, el granizo y el tiempo de un cambio. Nuestra [empresa de restauración en Houston](/es/restoration-company-houston) agenda ese trabajo de tormenta desde nuestra oficina en el oeste de Houston (77082).",
+    "Revisamos el techo y le decimos si una reparación aguanta o si hay que cambiarlo. Para decirlo hay que subir. Desde la calle no se ve. Atendemos casas, apartamentos y techos comerciales bajos cuando se puede subir con seguridad. La temporada de huracanes es del 1 de junio al 30 de noviembre. Si el techo va a ser CertainTeed, hay una página sobre las líneas Landmark, el granizo y el tiempo de un cambio. Nuestra [empresa de restauración en Houston](/es/restoration-company-houston) agenda ese trabajo de tormenta desde nuestra oficina en el oeste de Houston.",
     [
       { q: "¿Reparan o solo cambian el techo?", a: "Las dos. En la visita le decimos cuál. Un cambio incluye quitar lo viejo, revisar la madera de abajo, la membrana, el metal que sella el agua y la ventilación." },
       { q: "¿Ayudan con el reclamo?", a: "Con fotos y un estimado de la reparación. Su aseguradora decide. No somos ajustadores públicos." },
@@ -400,7 +400,7 @@ const esHubInputs: readonly EsHub[] = [
     "Restauración por fuego y humo",
     "Fuego",
     "Después de que los bomberos entregan la casa, el reloj corre sobre el hollín y sobre el agua de las mangueras.",
-    "El hollín es ácido. Marca el metal, la piedra y la madera terminada mientras se queda. El agua con la que apagaron el fuego no se seca sola con la humedad de Houston. Fotografiamos, ponemos tablas en lo que está abierto, limpiamos lo que se puede salvar, secamos la estructura y reconstruimos lo que usted contrata. Una cocina que se quedó en la cocina y un techo abierto son tamaños distintos. El orden es el mismo. En una losa de Spring Branch, Westchase o Katy el agua corre bajo el piso. En muchas casas viejas de The Heights también puede caer al espacio de abajo. El humo llega a los clósets aunque la llama se haya quedado en un cuarto. Trabajamos desde nuestra oficina en el oeste de Houston (77082).",
+    "El hollín es ácido. Marca el metal, la piedra y la madera terminada mientras se queda. El agua con la que apagaron el fuego no se seca sola con la humedad de Houston. Fotografiamos, ponemos tablas en lo que está abierto, limpiamos lo que se puede salvar, secamos la estructura y reconstruimos lo que usted contrata. Una cocina que se quedó en la cocina y un techo abierto son tamaños distintos. El orden es el mismo. En una losa de Spring Branch, Westchase o Katy el agua corre bajo el piso. En muchas casas viejas de The Heights también puede caer al espacio de abajo. El humo llega a los clósets aunque la llama se haya quedado en un cuarto. Trabajamos desde nuestra oficina en el oeste de Houston.",
     [
       { q: "¿Puedo entrar a recoger papeles?", a: "No, hasta que los bomberos digan que el edificio es seguro. El humo, un piso blando y un fuego que no está apagado lastiman gente después de que bajan las llamas." },
       { q: "¿La limpieza es un fin de semana con producto de casa?", a: "No. Es quitar lo que no se salva, limpiar lo que sí, y secar por donde se fue el agua de los bomberos. Un trapo mojado puede embarrar el hollín en la pintura y en la piedra." },
@@ -412,7 +412,7 @@ const esHubInputs: readonly EsHub[] = [
     "Reparación de techos por granizo",
     "Techo",
     "Una granizada en Houston puede magullar un techo que desde el jardín todavía se ve parejo.",
-    "El metal blando lo enseña antes: canaletas, tapas y mosquiteros. Las tejas hay que verlas desde el techo, cuando se puede subir sin riesgo. Inspeccionamos, fotografiamos las pendientes para su registro y para cualquier reclamo, y decimos si una reparación aguanta o si el techo tiene que salir. Canaletas y siding del mismo evento van en la misma visita, con precio aparte. La primavera es cuando el granizo cruza el condado de Harris, de Meyerland y Oak Forest hasta Cypress, Tomball, Spring y Kingwood, y también en Katy, Memorial, Pearland y The Woodlands. La temporada de huracanes, del 1 de junio al 30 de noviembre, es otro calendario: viento y lluvia empujada. No los tratamos como la misma pérdida. Trabajamos desde nuestra oficina en el oeste de Houston (77082).",
+    "El metal blando lo enseña antes: canaletas, tapas y mosquiteros. Las tejas hay que verlas desde el techo, cuando se puede subir sin riesgo. Inspeccionamos, fotografiamos las pendientes para su registro y para cualquier reclamo, y decimos si una reparación aguanta o si el techo tiene que salir. Canaletas y siding del mismo evento van en la misma visita, con precio aparte. La primavera es cuando el granizo cruza el condado de Harris, de Meyerland y Oak Forest hasta Cypress, Tomball, Spring y Kingwood, y también en Katy, Memorial, Pearland y The Woodlands. La temporada de huracanes, del 1 de junio al 30 de noviembre, es otro calendario: viento y lluvia empujada. No los tratamos como la misma pérdida. Trabajamos desde nuestra oficina en el oeste de Houston.",
     [
       { q: "¿El granizo siempre significa techo nuevo?", a: "No. Puede marcar el metal y dejar un techo que se repara. Un techo gastado puede tener que salir aunque la última tormenta haya hecho poco. La pendiente se inspecciona." },
       { q: "¿Me subo a confirmarlo?", a: "No. Tejas mojadas y una pendiente empinada lastiman. Desde el jardín anote abolladuras, piezas faltantes y manchas en el cielo. Nosotros vemos el techo cuando es seguro." },
@@ -444,6 +444,49 @@ function withHailExample(hub: EsHub): EsHub {
   };
 }
 
+const westHoustonEs: Partial<Record<EsHub["slug"], { metaTitle: string; description: string }>> = {
+  "kitchen-remodeling": {
+    metaTitle: "Remodelación de cocinas, oeste Houston",
+    description:
+      "Remodelación de cocinas en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "bathroom-remodeling": {
+    metaTitle: "Remodelación de baños, oeste Houston",
+    description:
+      "Remodelación de baños en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "wood-flooring": {
+    metaTitle: "Pisos de madera, oeste de Houston",
+    description:
+      "Pisos de madera en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "tile-flooring": {
+    metaTitle: "Pisos de loseta, oeste de Houston",
+    description:
+      "Pisos de loseta en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "vinyl-flooring": {
+    metaTitle: "Pisos de vinil, oeste de Houston",
+    description:
+      "Pisos de vinil en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "laminate-flooring": {
+    metaTitle: "Pisos laminados, oeste de Houston",
+    description:
+      "Pisos laminados en el oeste de Houston para recámaras, pasillos y salas secas. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "water-damage-restoration": {
+    metaTitle: "Restauración de agua, oeste Houston",
+    description:
+      "Restauración por daño de agua en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  roofing: {
+    metaTitle: "Techos en el oeste de Houston",
+    description:
+      "Techos en el oeste de Houston: inspección, reparación y cambio. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+};
+
 export const esHubs: readonly EsHub[] = esHubInputs.map((hub) => {
   const extra = esServiceFaqs[hub.slug];
   if (!extra) throw new Error(`Missing Spanish FAQs: ${hub.slug}`);
@@ -452,18 +495,20 @@ export const esHubs: readonly EsHub[] = esHubInputs.map((hub) => {
   if (repeated.length > 0) {
     throw new Error(`/es/${hub.slug} repeats FAQ: ${repeated.join(" | ")}`);
   }
-  if (hub.slug !== "laminate-flooring") return withHailExample({ ...hub, faqs });
-  return withHailExample({
-    ...hub,
-    description:
-      "Instalación de pisos laminados en Houston para recámaras, pasillos y salas secas. Empresa familiar desde 1993. Llame al (713) 909-0034.",
-    sections: hub.sections.map((section, index) =>
-      index === 0
-        ? { ...section, heading: "Servicio de pisos laminados en Houston" }
-        : section,
-    ),
-    faqs,
-  });
+  const built =
+    hub.slug === "laminate-flooring"
+      ? withHailExample({
+          ...hub,
+          sections: hub.sections.map((section, index) =>
+            index === 0
+              ? { ...section, heading: "Servicio de pisos laminados en Houston" }
+              : section,
+          ),
+          faqs,
+        })
+      : withHailExample({ ...hub, faqs });
+  const tuned = westHoustonEs[hub.slug];
+  return tuned ? { ...built, metaTitle: tuned.metaTitle, description: tuned.description } : built;
 });
 
 export function getEsHub(slug: string) {

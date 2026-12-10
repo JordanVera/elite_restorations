@@ -89,7 +89,7 @@ const sherwinEn = {
       heading: "Timing, claims, and where we paint.",
       paragraphs: [
         `A few rooms are often a day or two once the walls are ready. A whole interior, or a two-story exterior, takes longer, and drying, repairs, and rain add days we will name after we see the house. Exterior work pauses for storms. When wind or water damaged the walls, we photograph the damage and the repair. The estimate is the price of the prep and the Sherwin-Williams paint. If insurance is involved, we work with your insurance company as your contractor and handle the claim scope with the adjuster.`,
-        `Visits are scheduled from our office in west Houston (77082). Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We paint houses across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
+        `Visits are scheduled from our office in west Houston. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We paint houses across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
       ],
     },
   ],
@@ -120,7 +120,7 @@ const sherwinEn = {
     },
     {
       q: "How long does a repaint take, and where do you work?",
-      a: `A few ready rooms are often a day or two. A whole house takes longer, and rain or drying adds days. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.`,
+      a: `A few ready rooms are often a day or two. A whole house takes longer, and rain or drying adds days. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.`,
     },
   ],
   related: [
@@ -203,7 +203,7 @@ const floorEn = {
       heading: "How long a floor takes, and where we work.",
       paragraphs: [
         "A dry, flat room of click-together LVP is often a day once the old floor is out. Leveling, a moisture problem, tile, or a whole first floor adds days, and we separate the drying time from the install time so the calendar is honest. Furniture moving is part of the conversation before the day starts. Stairs and landings are their own pieces. We protect the rooms we are not flooring.",
-        `Visits are scheduled from our office in west Houston (77082). Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these floors across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
+        `Visits are scheduled from our office in west Houston. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these floors across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
       ],
     },
   ],
@@ -234,7 +234,7 @@ const floorEn = {
     },
     {
       q: "How long does the installation take, and where do you work?",
-      a: "A dry, flat room of click-together LVP is often a day once the old floor is out. Leveling, moisture, and tile add days. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
+      a: "A dry, flat room of click-together LVP is often a day once the old floor is out. Leveling, moisture, and tile add days. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
   related: [
@@ -317,7 +317,7 @@ const stoneEn = {
       heading: "How long a counter takes, and where we work.",
       paragraphs: [
         "A straight kitchen is often one install day once the pieces are cut. The wait is the template appointment and the fabrication, and a seam, a waterfall, or a second bath adds to both. We tell you those steps after we see the cabinets. Removal of an old top is its own hour, and an old tile top that was mud-set can take longer than a screwed-down laminate top. We protect floors and appliances.",
-        `Visits are scheduled from our office in west Houston (77082). Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these tops across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
+        `Visits are scheduled from our office in west Houston. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these tops across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
       ],
     },
   ],
@@ -348,7 +348,7 @@ const stoneEn = {
     },
     {
       q: "How long does a counter take, and where do you work?",
-      a: "A straight kitchen is often one install day once the pieces are cut. Templating and fabrication are the wait before that day. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
+      a: "A straight kitchen is often one install day once the pieces are cut. Templating and fabrication are the wait before that day. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
   related: [
@@ -430,7 +430,7 @@ const sherwinEs = {
       heading: "Tiempos, reclamos y dónde pintamos.",
       paragraphs: [
         "Unos cuantos cuartos suelen ser un día o dos cuando las paredes están listas. Un interior completo, o un exterior de dos pisos, tarda más, y el secado, las reparaciones y la lluvia añaden días que nombramos después de ver la casa. El exterior se detiene con las tormentas. Cuando el viento o el agua dañó las paredes, fotografiamos el daño y la reparación. El estimado es el precio de la preparación y de la pintura Sherwin-Williams. Si hay seguro de por medio, trabajamos con su aseguradora como su contratista y atendemos el alcance del reclamo con el ajustador.",
-        `Trabajamos desde nuestra oficina en el oeste de Houston (77082). Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Pintamos casas en Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
+        `Trabajamos desde nuestra oficina en el oeste de Houston. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Pintamos casas en Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
       ],
     },
   ],
@@ -461,7 +461,7 @@ const sherwinEs = {
     },
     {
       q: "¿Cuánto tarda un repinte y dónde trabajan?",
-      a: "Unos cuartos listos suelen ser un día o dos. Una casa completa tarda más, y la lluvia o el secado añaden días. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Unos cuartos listos suelen ser un día o dos. Una casa completa tarda más, y la lluvia o el secado añaden días. Trabajamos desde nuestra oficina en el oeste de Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [
@@ -544,7 +544,7 @@ const floorEs = {
       heading: "Cuánto tarda un piso, y dónde trabajamos.",
       paragraphs: [
         "Un cuarto seco y plano de LVP de ensamble suele ser un día cuando el piso viejo ya salió. Nivelar, un problema de humedad, loseta o toda una planta baja añaden días, y separamos el tiempo de secado del tiempo de instalación para que el calendario sea honesto. Mover los muebles se habla antes de que empiece el día. Las escaleras y los descansos son piezas aparte. Protegemos los cuartos que no estamos pisando.",
-        `Trabajamos desde nuestra oficina en el oeste de Houston (77082). Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estos pisos en Houston, incluidos Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
+        `Trabajamos desde nuestra oficina en el oeste de Houston. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estos pisos en Houston, incluidos Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
       ],
     },
   ],
@@ -575,7 +575,7 @@ const floorEs = {
     },
     {
       q: "¿Cuánto tarda la instalación y dónde trabajan?",
-      a: "Un cuarto seco y plano de LVP de ensamble suele ser un día cuando el piso viejo ya salió. Nivelar, la humedad y la loseta añaden días. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Un cuarto seco y plano de LVP de ensamble suele ser un día cuando el piso viejo ya salió. Nivelar, la humedad y la loseta añaden días. Trabajamos desde nuestra oficina en el oeste de Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [
@@ -658,7 +658,7 @@ const stoneEs = {
       heading: "Cuánto tarda una cubierta, y dónde trabajamos.",
       paragraphs: [
         "Una cocina recta suele ser un día de instalación cuando las piezas ya están cortadas. La espera es la cita de la plantilla y el trabajo del taller, y una unión, una cascada o un segundo baño alargan las dos cosas. Esos pasos se los decimos después de ver los gabinetes. Quitar una cubierta vieja es su propio tiempo, y una cubierta de loseta asentada en mezcla puede tardar más que un laminado atornillado. Protegemos pisos y aparatos.",
-        `Trabajamos desde nuestra oficina en el oeste de Houston (77082). Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estas cubiertas en Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
+        `Trabajamos desde nuestra oficina en el oeste de Houston. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estas cubiertas en Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
       ],
     },
   ],
@@ -689,7 +689,7 @@ const stoneEs = {
     },
     {
       q: "¿Cuánto tarda una cubierta y dónde trabajan?",
-      a: "Una cocina recta suele ser un día de instalación cuando las piezas ya están cortadas. La plantilla y el taller son la espera antes de ese día. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Una cocina recta suele ser un día de instalación cuando las piezas ya están cortadas. La plantilla y el taller son la espera antes de ese día. Trabajamos desde nuestra oficina en el oeste de Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [

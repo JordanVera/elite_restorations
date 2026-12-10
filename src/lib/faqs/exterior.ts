@@ -170,7 +170,7 @@ export const exteriorFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How do I ask for a yard visit?",
-      a: `Call or text ${phone}. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. If a storm just opened the house, say that first. Visits are scheduled from our office in west Houston (77082).`,
+      a: `Call or text ${phone}. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. If a storm just opened the house, say that first. Visits are scheduled from our office in west Houston.`,
     },
   ],
   "painting-drywall-repair": [
@@ -238,7 +238,7 @@ export const exteriorFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How do I request a hail inspection?",
-      a: "Call or text " + phone + ". If water is coming in, say so and we will tell you the next safe step. A closed roof is a scheduled visit, Monday through Saturday, 8:00 AM to 6:00 PM, from our office in west Houston (77082). The form on this site asks for a callback. It does not reserve a truck.",
+      a: "Call or text " + phone + ". If water is coming in, say so and we will tell you the next safe step. A closed roof is a scheduled visit, Monday through Saturday, 8:00 AM to 6:00 PM, from our office in west Houston. The form on this site asks for a callback. It does not reserve a truck.",
     },
   ],
 };

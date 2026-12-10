@@ -104,7 +104,7 @@ export const tarpBrief: Brief = {
     {
       q: 'How fast can you reach {name}?',
       answers: [
-        'Call {phone}. We dispatch from our office in west Houston (77082). {landmark} is about {miles} miles {direction} in a straight line, and the drive follows {roads}. Traffic and the weather decide the arrival. Your arrival time is a window. We will tell you whether we can be on that roof safely.',
+        'Call {phone}. We dispatch from our office in west Houston. {landmark} is about {miles} miles {direction} in a straight line, and the drive follows {roads}. Traffic and the weather decide the arrival. Your arrival time is a window. We will tell you whether we can be on that roof safely.',
         '{name} is on the emergency list from the 77082 office. Closer roofs can be the same day when the sky allows. Farther ones, including the coast, are a longer drive. Call and describe the opening. If you cannot call, the emergency form reaches the same team.',
       ],
     },
@@ -214,7 +214,7 @@ export const sidingBrief: Brief = {
     {
       q: 'How do you schedule siding work in {name}?',
       answers: [
-        'Call {phone}. {name} is scheduled from our office in west Houston (77082). {landmark} is about {miles} miles {direction} in a straight line, by {roads}. Tell us if you want a match or a new front.',
+        'Call {phone}. {name} is scheduled from our office in west Houston. {landmark} is about {miles} miles {direction} in a straight line, by {roads}. Tell us if you want a match or a new front.',
         'Call {phone} for a look at the wall. The {name} visit decides repair or replacement and whether a review has to happen before the order.',
       ],
     },

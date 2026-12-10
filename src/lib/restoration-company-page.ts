@@ -24,7 +24,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
       paragraphs: [
         'Searching for a restoration company in Houston usually starts with water, a storm stain, or an open roof. Restoration companies in Houston do not all take the same work. A Houston restoration company that also remodels can stay from the dry-out through the rooms that come back.',
         'Water damage, fire and smoke, storms, and insurance claims are the restoration work. Roof repair can be part of a storm. Remodeling starts once the house is dry.',
-        'We schedule both from our office in west Houston (77082). The visit is at the property. There is not a second storefront in each neighborhood. Monday through Saturday the office is open from 8:00 AM to 6:00 PM. If water is still coming in, or a roof is open, call (713) 909-0034. You can text the same number when a call is hard.',
+        'We schedule both from our office in west Houston. The visit is at the property. There is not a second storefront in each neighborhood. Monday through Saturday the office is open from 8:00 AM to 6:00 PM. If water is still coming in, or a roof is open, call (713) 909-0034. You can text the same number when a call is hard.',
         'The street address is 511 Crestwater Ct, Houston, TX 77082. The company name is Elite Restorations. The website is https://eliterestorations.com. Family-owned, serving Houston since 1993. Sunday the office is closed. The visit is still at the house, the apartment, or the building.',
       ],
     },
@@ -159,7 +159,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   areasEyebrow: 'Where we work',
   areasHeading: 'Cities, neighborhoods, and service areas.',
   areasIntro:
-    'Every city and neighborhood page is listed below. Those pages describe the houses. The service-area list is the communities we cover from our office in west Houston (77082). Westchase, Alief, and the Energy Corridor have their own area pages, because they sit beside the office. Every other community links to its water-damage page, which is the restoration visit we schedule there.',
+    'Every city and neighborhood page is listed below. Those pages describe the houses. The service-area list is the communities we cover from our office in west Houston. Westchase, Alief, and the Energy Corridor have their own area pages, because they sit beside the office. Every other community links to its water-damage page, which is the restoration visit we schedule there.',
   citiesLabel: 'City and neighborhood pages',
   areasLabel: 'Service areas',
   faqEyebrow: 'Questions',
@@ -175,7 +175,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
     },
     {
       q: 'Where is the office, and when is it open?',
-      a: 'Our office in west Houston (77082) is at 511 Crestwater Ct, Houston, TX 77082. Call (713) 909-0034. Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed. The visit is at your property.',
+      a: 'Our office in west Houston is at 511 Crestwater Ct, Houston, TX 77082. Call (713) 909-0034. Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed. The visit is at your property.',
     },
     {
       q: 'Do you only work near the office?',
@@ -208,7 +208,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
 assertHubCopy(restorationCompanyEn, {
   min: 1200,
   max: 1800,
-  officePhrase: 'our office in west Houston (77082)',
+  officePhrase: 'our office in west Houston',
   adjusterPhrase: 'We are not public adjusters.',
   negotiates: /negotiates the claim scope/,
 });

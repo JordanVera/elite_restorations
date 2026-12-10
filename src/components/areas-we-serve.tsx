@@ -22,7 +22,7 @@ export function AreasWeServe({ serviceSlug }: { serviceSlug: string }) {
           Areas we serve
         </h2>
         <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-          {service.name} is scheduled from our office in west Houston (77082). The closest
+          {service.name} is scheduled from our office in west Houston. The closest
           neighborhoods have their own pages. Every community below has a page
           for this service.
         </p>

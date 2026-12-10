@@ -1752,7 +1752,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'We do not lock a count of days until we see the kitchen. A same-place swap with sound boxes takes less time than one that moves the sink or repairs a floor. The grout and the seams need time before daily use, and we say how much from the products on the job. Call (713) 909-0034 with the address and a photo of the cabinet run. We schedule Copperfield from our office in west Houston (77082), Monday through Saturday, 8:00 AM to 6:00 PM.',
+            text: 'We do not lock a count of days until we see the kitchen. A same-place swap with sound boxes takes less time than one that moves the sink or repairs a floor. The grout and the seams need time before daily use, and we say how much from the products on the job. Call (713) 909-0034 with the address and a photo of the cabinet run. We schedule Copperfield from our office in west Houston, Monday through Saturday, 8:00 AM to 6:00 PM.',
           },
           {
             type: 'links',

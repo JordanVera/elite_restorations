@@ -30,7 +30,7 @@ export const homeownerEn = {
   },
   areas: {
     q: "What areas do you serve?",
-    a: `Houston and the surrounding cities within about 50 minutes of west Houston. That includes Katy, Sugar Land, Cypress, Richmond, Missouri City, Fulshear, Pearland, Bellaire, Memorial, and Spring Branch. Visits are scheduled from our office in west Houston (77082). Call ${phone}.`,
+    a: `Houston and the surrounding cities within about 50 minutes of west Houston. That includes Katy, Sugar Land, Cypress, Richmond, Missouri City, Fulshear, Pearland, Bellaire, Memorial, and Spring Branch. Visits are scheduled from our office in west Houston. Call ${phone}.`,
   },
   spanish: {
     q: "Do you speak Spanish?",
@@ -86,7 +86,7 @@ export const homeownerEs = {
   },
   areas: {
     q: "¿Qué zonas atienden?",
-    a: `Houston y las ciudades de alrededor, a unos 50 minutos del oeste de Houston. Incluye Katy, Sugar Land, Cypress, Richmond, Missouri City, Fulshear, Pearland, Bellaire, Memorial y Spring Branch. Las visitas salen de nuestra oficina en el oeste de Houston (77082). Llame al ${phone}.`,
+    a: `Houston y las ciudades de alrededor, a unos 50 minutos del oeste de Houston. Incluye Katy, Sugar Land, Cypress, Richmond, Missouri City, Fulshear, Pearland, Bellaire, Memorial y Spring Branch. Las visitas salen de nuestra oficina en el oeste de Houston. Llame al ${phone}.`,
   },
   spanish: {
     q: "¿Hablan español?",

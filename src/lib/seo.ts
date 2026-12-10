@@ -181,7 +181,8 @@ export function localBusinessSchema(extra?: Record<string, unknown>) {
     "@id": `${site.url}/#business`,
     name: site.name,
     url: site.url,
-    description: site.description,
+    description:
+      "Kitchen, bathroom, and flooring remodeling in west Houston, then water damage restoration and roofing. Family-owned, serving Houston since 1993.",
     telephone: site.phone.e164,
     email: site.email,
     foundingDate: String(site.founded),

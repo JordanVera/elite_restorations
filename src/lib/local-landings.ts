@@ -533,24 +533,28 @@ function pageTitle(service: Service, area: ServiceArea) {
   const names = shortNames[service.slug] ?? [service.metaTitle ?? service.name];
   const place = postalPlaceLabel(area.name, area.slug);
   const neighborhood = isHoustonNeighborhoodSlug(area.slug);
+  const zip = area.slug === 'westchase' ? ' 77042' : '';
   const candidates = names.flatMap((name) =>
     neighborhood
       ? [
-          `${name} in ${place}`,
-          `${name} in ${area.name}, Houston`,
-          `${name} in ${area.name}`,
-          `${name}, ${area.name}`,
+          `${name} in ${place}${zip}`,
+          `${name} in ${area.name}, Houston${zip}`,
+          `${name} in ${area.name}${zip}`,
+          `${name}, ${area.name}${zip}`,
         ]
       : [
-          `${name} in ${area.name}, TX`,
-          `${name} in ${area.name}`,
-          `${name}, ${area.name} TX`,
-          `${name}, ${area.name}`,
+          `${name} in ${area.name}, TX${zip}`,
+          `${name} in ${area.name}${zip}`,
+          `${name}, ${area.name} TX${zip}`,
+          `${name}, ${area.name}${zip}`,
         ],
   );
   const fit = candidates.find((candidate) => titleFits(candidate));
   if (!fit) {
     throw new Error(`No title fits for ${service.slug} in ${area.name}`);
+  }
+  if (area.slug === 'westchase' && !fit.includes('77042')) {
+    throw new Error(`Westchase title dropped 77042: ${service.slug} ${fit}`);
   }
   return fit;
 }
@@ -558,15 +562,22 @@ function pageTitle(service: Service, area: ServiceArea) {
 function pageDescription(service: Service, area: ServiceArea, blurb: string, n: number) {
   const tail = ` Call ${site.phone.display}.`;
   const place = postalPlaceLabel(area.name, area.slug);
+  const westchase = area.slug === 'westchase';
+  const named = westchase ? `${area.name} 77042` : place;
+  const located = westchase ? `${place} (77042)` : place;
   const options = [
-    `${service.name} in ${place}. ${blurb}${tail}`,
-    `${blurb} For houses in ${place}.${tail}`,
-    `${service.name} for a house in ${place}. ${blurb}${tail}`,
+    `${service.name} in ${located}. ${blurb}${tail}`,
+    `${blurb} For houses in ${named}.${tail}`,
+    `${service.name} for a house in ${named}. ${blurb}${tail}`,
   ];
   const ordered = rotate(options, n);
   const fit = ordered.find((item) => item.replace(/\s+/g, ' ').trim().length <= 155);
-  const text = (fit ?? `${service.name} in ${place}.${tail}`).replace(/\s+/g, ' ').trim();
-  return text.length <= 155 ? text : fitDescription(text);
+  const text = (fit ?? `${service.name} in ${named}.${tail}`).replace(/\s+/g, ' ').trim();
+  const trimmed = text.length <= 155 ? text : fitDescription(text);
+  if (westchase && !trimmed.includes('77042')) {
+    throw new Error(`Westchase description dropped 77042: ${service.slug}`);
+  }
+  return trimmed;
 }
 
 function buildLanding(service: Service, area: ServiceArea): LocalLanding {

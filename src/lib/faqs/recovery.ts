@@ -238,7 +238,7 @@ export const recoveryFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How do I ask for a gazebo visit?",
-      a: `Call or text ${phone}. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. We work from our office in west Houston (77082). If wind already dropped one, say that. We photograph what is left. Your insurer decides any claim.`,
+      a: `Call or text ${phone}. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. We work from our office in west Houston. If wind already dropped one, say that. We photograph what is left. Your insurer decides any claim.`,
     },
   ],
   decks: [

@@ -103,7 +103,7 @@ export const insuranceBrief: Brief = {
     {
       q: 'How do you schedule claims help in {name}?',
       answers: [
-        'Call {phone}. If water is still coming in, say so. {name} is scheduled from our office in west Houston (77082). {landmark} is about {miles} miles {direction} in a straight line, by {roads}. The photo log on this site is there if you want to start the record tonight.',
+        'Call {phone}. If water is still coming in, say so. {name} is scheduled from our office in west Houston. {landmark} is about {miles} miles {direction} in a straight line, by {roads}. The photo log on this site is there if you want to start the record tonight.',
         'Call {phone} or use the emergency form when the loss is active. A calmer {name} documentation visit can be scheduled in ordinary hours. Either way, coverage stays with your insurer.',
       ],
     },
@@ -213,7 +213,7 @@ export const paintBrief: Brief = {
     {
       q: 'How do you schedule painting and drywall repair in {name}?',
       answers: [
-        'Call {phone}. {name} is scheduled from our office in west Houston (77082). {landmark} is about {miles} miles {direction} in a straight line, by {roads}. Say if this is after a leak or the end of a remodel.',
+        'Call {phone}. {name} is scheduled from our office in west Houston. {landmark} is about {miles} miles {direction} in a straight line, by {roads}. Say if this is after a leak or the end of a remodel.',
         'Call {phone} or use the estimate form. The {name} visit looks at texture, size, and whether the wall is dry. Color samples can wait until the prep is known.',
       ],
     },

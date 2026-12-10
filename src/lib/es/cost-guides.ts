@@ -7,7 +7,7 @@ import { titleFits } from '@/lib/seo';
 export type EsCostGuide = CostGuide & { englishPath: string };
 
 const phone = '(713) 909-0034';
-const office = 'nuestra oficina en el oeste de Houston (77082)';
+const office = 'nuestra oficina en el oeste de Houston';
 const rangeLine = 'un rango para planear, no una cotización';
 
 export const esCostGuides: readonly EsCostGuide[] = [
@@ -220,7 +220,7 @@ export const esCostGuides: readonly EsCostGuide[] = [
         heading: 'Qué está cotizando la visita',
         paragraphs: [
           'Caminamos el cuarto, lo medimos y miramos el muro mojado, el piso y cualquier muro que usted quiera abrir. El número que recibe es de ese alcance. No es una revisión del rango de esta página, y el rango no es una oferta a la que nos pueda atar. Si la demolición después enseña pudrición, una fuga anterior o un cableado que no puede servir a los aparatos nuevos, paramos y se lo enseñamos antes de que el trabajo crezca.',
-          'Llame al (713) 909-0034 o pida un estimado. Empresa familiar en Houston desde 1993. Trabajamos desde nuestra oficina en el oeste de Houston (77082). Lo que sirve de preparación es una lista de lo que tiene que quedarse y de lo que usted está dispuesto a mover. Los números de modelo de los aparatos ayudan si ya los compró.',
+          'Llame al (713) 909-0034 o pida un estimado. Empresa familiar en Houston desde 1993. Trabajamos desde nuestra oficina en el oeste de Houston. Lo que sirve de preparación es una lista de lo que tiene que quedarse y de lo que usted está dispuesto a mover. Los números de modelo de los aparatos ayudan si ya los compró.',
         ],
       },
       {
@@ -464,7 +464,7 @@ export const esCostGuides: readonly EsCostGuide[] = [
         heading: 'Cómo usar el rango antes de llamar',
         paragraphs: [
           'Elija la fila que coincide con la distribución, no la fila que coincide con una foto que guardó. Si no sabe si el drenaje se puede mover, suponga la regadera de la misma distribución hasta que miremos. Traiga la loseta o el mueble que de verdad le interesa, o solo el uso del cuarto: quién lo usa, si la tina se quiere y si el giro de la puerta ya es un problema.',
-          'El precio sale del baño que usted tiene. Llame al (713) 909-0034. Estos rangos no van a ser la factura. Están aquí para que un movimiento completo de plomería no lo sorprenda como si fuera una llave nueva. Empresa familiar desde 1993. Salimos de nuestra oficina en el oeste de Houston (77082).',
+          'El precio sale del baño que usted tiene. Llame al (713) 909-0034. Estos rangos no van a ser la factura. Están aquí para que un movimiento completo de plomería no lo sorprenda como si fuera una llave nueva. Empresa familiar desde 1993. Salimos de nuestra oficina en el oeste de Houston.',
         ],
       },
       {
@@ -653,7 +653,7 @@ export const esCostGuides: readonly EsCostGuide[] = [
         paragraphs: [
           'Un reemplazo completo en la ciudad de Houston, por lo general, lleva permiso. Una reparación chica a menudo no. Si la ciudad postal dice Houston, usted puede estar en Bellaire, West University Place, Southside Place o un pueblo de Memorial, cada uno con su propio departamento de construcción. Sugar Land y Pearland dan sus propios permisos. Mucho de Katy es la ciudad de Katy, el condado de Harris o el condado de Fort Bend. The Woodlands no es un municipio. Una dirección ahí suele ser condado de Montgomery o condado de Harris. Igualamos el permiso con la dirección legal antes de agendar el desmonte.',
           'Los escombros, el permiso y la membrana son parte de planear el trabajo. No se inventan después de que la teja nueva ya está puesta. El clima es el otro dato del calendario. La temporada de huracanes es del 1 de junio al 30 de noviembre. Si una tormenta está cerca, el techo se queda cerrado, y ponemos lona en una abertura cuando es seguro, en lugar de dejar la madera descubierta. Llame al (713) 909-0034. Inspeccionamos, decimos si la reparación o el reemplazo es el trabajo honesto, y cotizamos ese techo.',
-          'Si usted está comparando dos estimados, compare el desmonte, la reparación de madera, el flashing, la ventilación y el permiso, no solo el nombre de la teja. Un número más bajo que deja la cubierta vieja en su lugar es otro techo. Los rangos de arriba suponen que la cubierta sale para que esa madera se pueda ver. Empresa familiar desde 1993. Las visitas salen de nuestra oficina en el oeste de Houston (77082).',
+          'Si usted está comparando dos estimados, compare el desmonte, la reparación de madera, el flashing, la ventilación y el permiso, no solo el nombre de la teja. Un número más bajo que deja la cubierta vieja en su lugar es otro techo. Los rangos de arriba suponen que la cubierta sale para que esa madera se pueda ver. Empresa familiar desde 1993. Las visitas salen de nuestra oficina en el oeste de Houston.',
         ],
       },
       {
@@ -701,7 +701,7 @@ export const esCostGuides: readonly EsCostGuide[] = [
         heading: 'El seguro paga lo que paga la póliza',
         paragraphs: [
           'Su aseguradora decide la cobertura, el deducible y cualquier depreciación que la forma retenga. Muchas pólizas de Texas tratan el viento y el granizo bajo un deducible distinto del de una fuga de plomería, a veces un porcentaje del límite de la vivienda. No conocemos su forma. Un pago de reclamo y nuestro precio son números distintos, y no cerramos la diferencia llamándolo cobertura.',
-          'Fotografiamos el techo y construimos el techo que usted contrata. Mandamos nuestro estimado a su aseguradora para que lo apruebe y lo trabajamos con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. Llame al (713) 909-0034 para una inspección. El rango de esta página no va a ser el contrato. Somos una empresa familiar desde 1993, y las visitas salen de nuestra oficina en el oeste de Houston (77082).',
+          'Fotografiamos el techo y construimos el techo que usted contrata. Mandamos nuestro estimado a su aseguradora para que lo apruebe y lo trabajamos con el ajustador. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. Llame al (713) 909-0034 para una inspección. El rango de esta página no va a ser el contrato. Somos una empresa familiar desde 1993, y las visitas salen de nuestra oficina en el oeste de Houston.',
         ],
       },
       {

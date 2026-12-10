@@ -100,7 +100,7 @@ const trades: readonly Trade[] = [
       },
       {
         q: '¿Cuándo hay que llamar?',
-        a: 'Cuando quiera el baño en el calendario. Llame al (713) 909-0034. Salimos de nuestra oficina en el oeste de Houston (77082).',
+        a: 'Cuando quiera el baño en el calendario. Llame al (713) 909-0034. Salimos de nuestra oficina en el oeste de Houston.',
       },
     ],
   },
@@ -692,27 +692,34 @@ function fill(text: string, name: string, kind: string, service: string) {
 
 function pageTitle(trade: Trade, areaName: string, areaSlug: string) {
   const place = postalPlaceLabel(areaName, areaSlug);
+  const zip = areaSlug === 'westchase' ? ' 77042' : '';
   const candidates = [
-    `${trade.short} en ${place}`,
-    `${trade.short} en ${areaName}`,
-    `${esServiceNames[trade.slug]} en ${areaName}`,
-    `${trade.short}, ${areaName}`,
+    `${trade.short} en ${place}${zip}`,
+    `${trade.short} en ${areaName}${zip}`,
+    `${esServiceNames[trade.slug]} en ${areaName}${zip}`,
+    `${trade.short}, ${areaName}${zip}`,
   ];
   const fit = candidates.find((candidate) => titleFits(candidate));
   if (!fit) throw new Error(`No Spanish title fits for ${trade.slug} in ${areaName}`);
+  if (areaSlug === 'westchase' && !fit.includes('77042')) {
+    throw new Error(`Westchase Spanish title dropped 77042: ${trade.slug} ${fit}`);
+  }
   return fit;
 }
 
 function pageDescription(trade: Trade, areaName: string, areaSlug: string) {
   const tail = ' Llame al (713) 909-0034.';
   const place = postalPlaceLabel(areaName, areaSlug);
+  const westchase = areaSlug === 'westchase';
+  const named = westchase ? `${areaName} 77042` : areaName;
+  const located = westchase ? `${place} (77042)` : place;
   const options = [
-    `${trade.short} en ${place}. ${trade.blurb}${tail}`,
-    `${trade.blurb} Para una casa en ${areaName}.${tail}`,
-    `${trade.short} en ${areaName}. ${trade.blurb}${tail}`,
+    `${trade.short} en ${located}. ${trade.blurb}${tail}`,
+    `${trade.blurb} Para una casa en ${named}.${tail}`,
+    `${trade.short} en ${named}. ${trade.blurb}${tail}`,
   ];
   const fit = options.find((item) => item.length <= 155);
-  if (!fit) {
+  if (!fit || (westchase && !fit.includes('77042'))) {
     throw new Error(
       `No Spanish description fits for ${trade.slug} in ${areaName}: ${options[0]?.length}`,
     );
@@ -921,7 +928,7 @@ function assertSpanish(pages: readonly LocalLanding[]) {
       ...page.cityServiceLinks.map((link) => link.label),
       ...(page.bullets ?? []),
     ].join('\n');
-    if (!blob.includes('nuestra oficina en el oeste de Houston (77082)')) {
+    if (!blob.includes('nuestra oficina en el oeste de Houston')) {
       errors.push(`${page.path} is missing the office line`);
     }
     if (!blob.includes('(713) 909-0034')) errors.push(`${page.path} is missing the phone`);

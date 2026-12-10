@@ -103,7 +103,7 @@ export const roofingBrief: Brief = {
     {
       q: 'How do you schedule roofing in {name}?',
       answers: [
-        'Call {phone}. {name} is scheduled from our office in west Houston (77082). {landmark} is about {miles} miles {direction} in a straight line, by {roads}. If the roof is open, say so. The roof cost page on this site is about replacement ranges, not a bid for this house.',
+        'Call {phone}. {name} is scheduled from our office in west Houston. {landmark} is about {miles} miles {direction} in a straight line, by {roads}. If the roof is open, say so. The roof cost page on this site is about replacement ranges, not a bid for this house.',
         'Call {phone} for an inspection. We look at the {name} roof and say repair or replace. Color and material come after that, especially where an association has a list.',
       ],
     },
@@ -213,7 +213,7 @@ export const replacementBrief: Brief = {
     {
       q: 'How do you schedule a roof replacement in {name}?',
       answers: [
-        'Call {phone}. We inspect the {name} roof from a schedule based at our office in west Houston (77082). {landmark} is about {miles} miles {direction} in a straight line, by {roads}. Replacement is recommended only if repair will not hold.',
+        'Call {phone}. We inspect the {name} roof from a schedule based at our office in west Houston. {landmark} is about {miles} miles {direction} in a straight line, by {roads}. Replacement is recommended only if repair will not hold.',
         'Call {phone} for the inspection first. The {name} visit produces photographs and a recommendation. Tear-off is scheduled after that, with the permit path identified.',
       ],
     },
