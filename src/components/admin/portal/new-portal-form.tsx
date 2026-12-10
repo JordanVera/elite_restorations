@@ -5,6 +5,7 @@ import { unstable_rethrow } from 'next/navigation';
 import { useId, useState, useTransition } from 'react';
 
 import { Badge, Button, Card, CardHeader, Field, Notice, SelectInput, TextArea, TextInput } from '@/components/admin/ui';
+import { formatPortalExpiryInput } from '@/lib/selections/expiry';
 import { formatMoney } from '@/lib/activity-labels';
 import type { Suggestion } from '@/lib/selections/suggest';
 import { cn } from '@/lib/utils';
@@ -260,7 +261,14 @@ export function NewPortalForm({
                 onChange={(event) => setWelcome(event.target.value)}
               />
             </Field>
-            <Field label="Link expires" htmlFor={`${formId}-expires`} hint="Optional. Leave blank to keep the link working until revoked.">
+            <Field
+              label="Link expires"
+              htmlFor={`${formId}-expires`}
+              hint={
+                formatPortalExpiryInput(expiresAt) ??
+                'Optional. Leave blank to keep the link working until revoked. A date stays open through 11:59 PM Central that day.'
+              }
+            >
               <TextInput id={`${formId}-expires`} type="date" value={expiresAt} onChange={(event) => setExpiresAt(event.target.value)} />
             </Field>
             <label className="flex items-start gap-3 text-sm">

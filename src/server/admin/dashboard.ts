@@ -1,7 +1,8 @@
 import "server-only";
 
-import { db } from "@/server/db/client";
+import { portalExpiryStoredLowerBound } from "@/lib/selections/expiry";
 import { isComplete, type SelectionStatus } from "@/lib/selections/status";
+import { db } from "@/server/db/client";
 
 export type DashboardStats = {
   customers: number;
@@ -24,7 +25,7 @@ export type AttentionItem = {
 };
 
 function activePortalWhere(now: Date) {
-  return { status: "PUBLISHED" as const, OR: [{ expiresAt: null }, { expiresAt: { gt: now } }] };
+  return { status: "PUBLISHED" as const, OR: [{ expiresAt: null }, { expiresAt: { gte: portalExpiryStoredLowerBound(now) } }] };
 }
 
 export async function dashboardStats(now = new Date()): Promise<DashboardStats> {

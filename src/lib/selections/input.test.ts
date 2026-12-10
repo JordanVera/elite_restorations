@@ -78,11 +78,13 @@ test("progress counts submitted and approved", () => {
   assert.deepEqual(progress([]), { done: 0, total: 0, percent: 0 });
 });
 
-test("portalAccess opens only published, unexpired portals", () => {
+test("portalAccess opens only published portals that are still inside their Chicago expiry day", () => {
   const now = new Date("2026-06-01T12:00:00Z");
   assert.equal(portalAccess({ status: "PUBLISHED", expiresAt: null }, now), "open");
   assert.equal(portalAccess({ status: "PUBLISHED", expiresAt: new Date("2026-06-02T00:00:00Z") }, now), "open");
-  assert.equal(portalAccess({ status: "PUBLISHED", expiresAt: new Date("2026-06-01T12:00:00Z") }, now), "expired");
+  // Noon UTC on the expiry date is morning in Chicago. The link stays open until midnight Central.
+  assert.equal(portalAccess({ status: "PUBLISHED", expiresAt: new Date("2026-06-01T12:00:00Z") }, now), "open");
+  assert.equal(portalAccess({ status: "PUBLISHED", expiresAt: new Date("2026-06-01T12:00:00Z") }, new Date("2026-06-02T05:00:00Z")), "expired");
   assert.equal(portalAccess({ status: "DRAFT", expiresAt: null }, now), "unpublished");
   assert.equal(portalAccess({ status: "REVOKED", expiresAt: null }, now), "revoked");
 });

@@ -7,6 +7,7 @@ import { RequirementList } from '@/components/admin/portal/requirement-list';
 import { SourceBadge } from '@/components/admin/records';
 import { Badge, Card, CardHeader, Notice, PageHeader } from '@/components/admin/ui';
 import { activityLabel, actorLabel, formatDate, relativeTime } from '@/lib/activity-labels';
+import { formatPortalExpiry, portalLinkExpired } from '@/lib/selections/expiry';
 import { categorySlugForRequirement } from '@/lib/selections/resources';
 import { isComplete, type SelectionStatus } from '@/lib/selections/status';
 import { can } from '@/server/auth/policy';
@@ -27,7 +28,7 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
   const editable = canManage && portal.status !== 'REVOKED';
   const statuses = portal.requirements.map((r) => (r.selection?.status ?? 'NOT_STARTED') as SelectionStatus);
   const done = statuses.filter(isComplete).length;
-  const expired = Boolean(portal.expiresAt && portal.expiresAt < new Date());
+  const expired = portalLinkExpired(portal.expiresAt);
 
   return (
     <>
@@ -57,9 +58,16 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
             <SourceBadge source={portal.quote.source} />
           </span>
         }
-        description={`${done} of ${statuses.length} selections submitted or approved${
-          portal.createdBy ? ` · Created by ${portal.createdBy.name}` : ''
-        } · ${formatDate(portal.createdAt)}`}
+        description={
+          <>
+            {`${done} of ${statuses.length} selections submitted or approved${
+              portal.createdBy ? ` · Created by ${portal.createdBy.name}` : ''
+            } · ${formatDate(portal.createdAt)}`}
+            {portal.expiresAt && portal.status !== 'REVOKED' ? (
+              <span className="mt-1 block">{formatPortalExpiry(portal.expiresAt)}</span>
+            ) : null}
+          </>
+        }
       />
 
       {portal.status === 'REVOKED' ? (

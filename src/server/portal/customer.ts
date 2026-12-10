@@ -66,6 +66,8 @@ export type CustomerPortalView = {
   title: string;
   welcomeMessage: string;
   propertyAddress: string | null;
+  /** Stored expiry instant. Null when the link does not expire. */
+  expiresAt: Date | null;
   resources: PortalResource[];
   items: CustomerItem[];
 };
@@ -111,6 +113,7 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
     select: {
       title: true,
       welcomeMessage: true,
+      expiresAt: true,
       showAllowances: true,
       resourcesCustomized: true,
       resourceSlugs: true,
@@ -177,6 +180,7 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
     title: portal.title,
     welcomeMessage: portal.welcomeMessage,
     propertyAddress: portal.quote.propertyAddress,
+    expiresAt: portal.expiresAt,
     resources: resourcesFromSlugs(catalog, resourceSlugs),
     items: portal.requirements.map((req) => {
       const sel = req.selection;

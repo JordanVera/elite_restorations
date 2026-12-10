@@ -7,6 +7,7 @@ import { isUploadPathFor, isUploadType, MAX_UPLOAD_BYTES } from "@/lib/selection
 import { db } from "@/server/db/client";
 import { isRateLimited } from "@/server/rate-limit";
 import { resolvePortal, type CustomerAttachment, type PortalRef } from "@/server/portal/customer";
+import { scheduleStaffSubmissionNotice } from "@/server/portal/notify";
 import { removeAttachment, saveSelection, type SelectionWriteResult } from "@/server/portal/selections";
 import { deleteFiles, statFile, storageMode } from "@/server/portal/storage";
 import { recordAttachment } from "@/server/portal/uploads";
@@ -38,6 +39,7 @@ export async function saveSelectionAction(
   if (typeof portal === "string") return { ok: false, message: portal };
   const result = await saveSelection(portal, requirementId, input, Number(expectedVersion), intent === "submit" ? "submit" : "draft");
   if (result.ok) refreshAdmin(portal.id);
+  if (result.ok && intent === "submit") scheduleStaffSubmissionNotice(portal.id, String(requirementId));
   return result;
 }
 

@@ -6,7 +6,8 @@ import { Pagination, SourceBadge } from '@/components/admin/records';
 import { Badge, ButtonLink, Card, CardHeader, EmptyState, PageHeader, Table, Td, Th } from '@/components/admin/ui';
 import { ResourceCards } from '@/components/portal/resource-cards';
 import { SupplierMark } from '@/components/portal/supplier-mark';
-import { formatDate, relativeTime } from '@/lib/activity-labels';
+import { relativeTime } from '@/lib/activity-labels';
+import { formatPortalExpiry } from '@/lib/selections/expiry';
 import { listHref } from '@/lib/admin/list-params';
 import { can } from '@/server/auth/policy';
 import { requireAdmin } from '@/server/auth/session';
@@ -130,8 +131,8 @@ export default async function PortalsPage({ searchParams }: { searchParams: Prom
                       ) : (
                         <Badge tone="success">Published</Badge>
                       )}
-                      {row.expiresAt && row.status === 'PUBLISHED' && !row.expired ? (
-                        <div className="mt-1 text-[0.75rem] text-muted-foreground">Until {formatDate(row.expiresAt)}</div>
+                      {row.expiresAt && row.status === 'PUBLISHED' ? (
+                        <div className="mt-1 text-[0.75rem] text-muted-foreground">{formatPortalExpiry(row.expiresAt)}</div>
                       ) : null}
                     </Td>
                     <Td>

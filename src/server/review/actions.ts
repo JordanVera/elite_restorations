@@ -6,6 +6,7 @@ import { transition, type SelectionEventType } from "@/lib/selections/status";
 import { logActivity } from "@/server/activity";
 import { assertAdmin } from "@/server/auth/session";
 import { db } from "@/server/db/client";
+import { scheduleCustomerChangesNotice } from "@/server/portal/notify";
 
 export type ReviewDecisionInput = "APPROVE" | "REQUEST_CHANGES" | "REOPEN" | "NOTE";
 export type ReviewActionResult = { ok: boolean; message: string };
@@ -112,6 +113,7 @@ export async function reviewSelectionAction(input: {
     revalidatePath("/admin/selections");
     if (result.portalId) revalidatePath(`/admin/portals/${result.portalId}`);
     revalidatePath("/admin");
+    if (input.decision === "REQUEST_CHANGES") scheduleCustomerChangesNotice(String(input.selectionId));
   }
   return { ok: result.ok, message: result.message };
 }
