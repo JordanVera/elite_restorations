@@ -79,7 +79,8 @@ function Unavailable({ expired }: { expired: boolean }) {
       <PortalHeader />
       <main
         id="main"
-        className="mx-auto max-w-xl px-4 py-16 text-center sm:px-6"
+        tabIndex={-1}
+        className="mx-auto max-w-xl px-4 py-16 text-center outline-none sm:px-6"
       >
         <h1 className="text-2xl font-semibold tracking-tight">
           {expired ? 'This link has expired' : 'This link isn’t available'}
@@ -126,7 +127,7 @@ export default async function CustomerPortalPage({
   return (
     <>
       <PortalHeader />
-      <main id="main" className="mx-auto max-w-3xl px-4 pt-8 sm:px-6">
+      <main id="main" tabIndex={-1} className="mx-auto max-w-3xl px-4 pt-8 outline-none sm:px-6">
         <h1 className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
           {view.title}
         </h1>

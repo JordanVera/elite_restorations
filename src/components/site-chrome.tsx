@@ -24,7 +24,10 @@ export function SiteChrome({
   children: React.ReactNode;
 }) {
   const app = isAppPath(usePathname() || '/');
-  if (app) return <main id="main" tabIndex={-1} className="outline-none">{children}</main>;
+  // Admin and portal pages render their own <main id="main">. Wrapping them
+  // again nests two mains with the same id, so skip-to-content and screen
+  // readers land on the outer shell instead of the page.
+  if (app) return children;
   return (
     <>
       {header}
