@@ -1,6 +1,7 @@
 import "server-only";
 
 import { PAGE_SIZE } from "@/lib/admin/list-params";
+import { portalLinkExpired } from "@/lib/selections/expiry";
 import { categorySlugForRequirement, resolveResourceSlugs, resourcesFromSlugs } from "@/lib/selections/resources";
 import { isComplete, type SelectionStatus } from "@/lib/selections/status";
 import { suggestSelections } from "@/lib/selections/suggest";
@@ -57,7 +58,7 @@ export async function listPortals({ q, status, page }: { q: string; status: stri
         .filter((slug): slug is string => Boolean(slug));
       return {
         ...row,
-        expired: Boolean(row.expiresAt && row.expiresAt < now),
+        expired: portalLinkExpired(row.expiresAt, now),
         done: statuses.filter(isComplete).length,
         submitted: statuses.filter((s) => s === "SUBMITTED").length,
         changes: statuses.filter((s) => s === "CHANGES_REQUESTED").length,

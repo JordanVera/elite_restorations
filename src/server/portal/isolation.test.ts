@@ -177,7 +177,8 @@ describe("customer portal isolation (database)", { skip: url ? false : "TEST_DAT
   });
 
   it("closes the link when the portal is revoked or expired", async () => {
-    await m.db().customerPortal.update({ where: { id: portalA.id }, data: { expiresAt: new Date(Date.now() - 1000) } });
+    // Noon UTC of a past calendar day. A timestamp a few seconds ago is still that Chicago day.
+    await m.db().customerPortal.update({ where: { id: portalA.id }, data: { expiresAt: new Date("2020-01-15T12:00:00.000Z") } });
     assert.equal((await m.customer.resolvePortal(portalA.token)).access, "expired");
     await m.db().customerPortal.update({ where: { id: portalA.id }, data: { status: "REVOKED", expiresAt: null } });
     assert.equal((await m.customer.resolvePortal(portalA.token)).access, "revoked");

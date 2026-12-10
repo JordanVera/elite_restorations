@@ -4,6 +4,7 @@ import { after } from 'next/server';
 
 import { ResourceCards } from '@/components/portal/resource-cards';
 import { PortalSelections } from '@/components/portal/portal-selections';
+import { formatPortalExpiry } from '@/lib/selections/expiry';
 import { site } from '@/lib/site';
 import {
   getCustomerPortal,
@@ -135,6 +136,9 @@ export default async function CustomerPortalPage({
           <p className="mt-1 text-sm text-muted-foreground">
             {view.propertyAddress}
           </p>
+        ) : null}
+        {view.expiresAt ? (
+          <p className="mt-2 text-sm text-muted-foreground">{formatPortalExpiry(view.expiresAt)}</p>
         ) : null}
         <p className="mt-4 leading-relaxed whitespace-pre-line text-foreground/85">
           {view.welcomeMessage}

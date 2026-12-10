@@ -1,6 +1,7 @@
 import "server-only";
 
 import { PAGE_SIZE, type CustomerSort, type PortalFilter, type QuoteSort } from "@/lib/admin/list-params";
+import { portalLinkExpired } from "@/lib/selections/expiry";
 import { isComplete, type SelectionStatus } from "@/lib/selections/status";
 import { db, type Prisma } from "@/server/db/client";
 
@@ -85,7 +86,7 @@ export function summarizePortal(portal: PortalSummaryRow | undefined, now = new 
   return {
     id: portal.id,
     status: portal.status,
-    expired: Boolean(portal.expiresAt && portal.expiresAt < now),
+    expired: portalLinkExpired(portal.expiresAt, now),
     done: statuses.filter(isComplete).length,
     submitted: statuses.filter((s) => s === "SUBMITTED").length,
     total: statuses.length,

@@ -6,6 +6,7 @@ import { useId, useState, useTransition } from 'react';
 
 import { ActionButton } from '@/components/admin/action-button';
 import { Button, Card, CardHeader, Field, Notice, TextArea, TextInput } from '@/components/admin/ui';
+import { formatPortalExpiryInput } from '@/lib/selections/expiry';
 import {
   deleteDraftPortalAction,
   getPortalLinkAction,
@@ -199,7 +200,14 @@ export function PortalSettingsCard({
             onChange={(e) => setValues({ ...values, welcomeMessage: e.target.value })}
           />
         </Field>
-        <Field label="Link expires" htmlFor={`${id}-exp`} hint="Optional.">
+        <Field
+          label="Link expires"
+          htmlFor={`${id}-exp`}
+          hint={
+            formatPortalExpiryInput(values.expiresAt) ??
+            'Optional. If you set a date, the link works through 11:59 PM Central that day.'
+          }
+        >
           <TextInput id={`${id}-exp`} type="date" value={values.expiresAt} onChange={(e) => setValues({ ...values, expiresAt: e.target.value })} />
         </Field>
         {canSeeMoney ? (

@@ -7,6 +7,7 @@ import { logActivity } from "@/server/activity";
 import { can } from "@/server/auth/policy";
 import { assertAdmin, type AdminIdentity } from "@/server/auth/session";
 import { db, type Db, type Prisma } from "@/server/db/client";
+import { portalLinkExpired } from "@/lib/selections/expiry";
 import { sanitizeResourceSlugs } from "@/lib/selections/resources";
 import { listPortalResources } from "@/server/portal/resources";
 import {
@@ -289,7 +290,7 @@ export async function publishPortalAction(portalId: string): Promise<PortalActio
     if (!portal) return { ok: false, message: "Portal not found." };
     if (portal.status !== "DRAFT") return { ok: false, message: "Only draft portals can be published." };
     if (portal._count.requirements === 0) return { ok: false, message: "Add at least one selection before publishing." };
-    if (portal.expiresAt && portal.expiresAt < new Date()) return { ok: false, message: "The expiration date is in the past. Change it first." };
+    if (portalLinkExpired(portal.expiresAt)) return { ok: false, message: "The expiration date is in the past. Change it first." };
     await tx.customerPortal.update({ where: { id: portalId }, data: { status: "PUBLISHED", publishedAt: new Date() } });
     await logActivity({ ...actor(admin), action: "portal.published", entityType: "CustomerPortal", entityId: portalId, portalId }, tx);
     return { ok: true, message: "Published. Copy the link and send it to the customer." };
