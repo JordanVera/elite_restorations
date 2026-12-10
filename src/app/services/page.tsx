@@ -13,6 +13,7 @@ import { neighborhoods } from '@/lib/neighborhoods';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { servicePath, servicesInDisplayOrder } from '@/lib/services';
 import { compareServicesPageOrder } from '@/lib/service-nav';
+import { servicesIndexCardPhoto } from '@/lib/services-index-photos';
 import { homeownerEnList } from '@/lib/faqs/homeowner';
 import { discoverServicesEn, homeRestorationEn } from '@/lib/seo-sections';
 
@@ -67,6 +68,7 @@ export default function ServicesPage() {
           <ul className="border-t border-border">
             {ordered.map((service) => {
                   const number = displayNumber.get(service.slug) ?? 0;
+                  const cardImage = service.image ?? servicesIndexCardPhoto[service.slug];
                   return (
                     <li key={service.slug} className="border-b border-border">
                       <Link
@@ -96,10 +98,10 @@ export default function ServicesPage() {
                             {service.summary}
                           </span>
                         </span>
-                        {service.image ? (
+                        {cardImage ? (
                           <ImageReveal className="relative hidden aspect-[4/3] sm:block">
                             <Photo
-                              image={service.image}
+                              image={cardImage}
                               sizes="14rem"
                               className="transition-transform duration-[1200ms] ease-out-expo group-hover:scale-105"
                             />

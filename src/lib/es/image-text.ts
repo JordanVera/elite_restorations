@@ -159,6 +159,8 @@ const sentences: Record<string, string> = {
     'Casa de ladrillo en Houston con tejas faltantes',
   'Roofer on a ladder installing underlayment on a Houston roof':
     'Techador en una escalera instalando la capa bajo las tejas en un techo de Houston',
+  'Roofers installing white underlayment on a Houston house, one on a ladder at the eave and another standing on the roof':
+    'Techadores instalando la capa blanca bajo las tejas en una casa de Houston, uno en una escalera en el alero y otro de pie sobre el techo',
   'Stone-veneer Houston home with a gabled shingle roof':
     'Casa de Houston con revestimiento de piedra y techo de teja a dos aguas',
   'Two-story stone Houston home with a shingle roof':
