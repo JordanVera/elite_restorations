@@ -18,6 +18,7 @@ import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { discoverServicesEs, homeRestorationEs } from '@/lib/seo-sections';
 import { servicesInDisplayOrder } from '@/lib/services';
 import { compareServicesPageOrder } from '@/lib/service-nav';
+import { servicesIndexCardPhoto } from '@/lib/services-index-photos';
 
 const ledeBySlug = new Map<string, string>(esHubs.map((hub) => [hub.slug, hub.lede]));
 
@@ -79,6 +80,7 @@ export default function SpanishServicesPage() {
                       ? esServiceNames[service.slug as keyof typeof esServiceNames]
                       : service.name;
                   const summary = ledeBySlug.get(service.slug);
+                  const cardImage = service.image ?? servicesIndexCardPhoto[service.slug];
                   return (
                     <li key={service.slug} className="border-b border-border">
                       <Link
@@ -109,10 +111,10 @@ export default function SpanishServicesPage() {
                             </span>
                           ) : null}
                         </span>
-                        {service.image ? (
+                        {cardImage ? (
                           <ImageReveal className="relative hidden aspect-[4/3] sm:block">
                             <Photo
-                              image={withSpanishImage(service.image)}
+                              image={withSpanishImage(cardImage)}
                               sizes="14rem"
                               className="transition-transform duration-[1200ms] ease-out-expo group-hover:scale-105"
                             />

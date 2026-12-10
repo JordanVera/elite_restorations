@@ -61,6 +61,7 @@ export default function HomePage() {
     <>
       <HomeHero />
       <HomeManifesto />
+      <ServiceIndex services={indexServices} coreLinks={coreLinks} />
       <HomeRestorationSection
         id="home-restoration-heading"
         eyebrow={homeRestorationEn.eyebrow}
@@ -68,7 +69,6 @@ export default function HomePage() {
         paragraphs={homeRestorationEn.paragraphs}
         links={homeRestorationEn.links}
       />
-      <ServiceIndex services={indexServices} coreLinks={coreLinks} />
       <DiscoverLinks
         id="home-discover-heading"
         heading={discoverEn.heading}

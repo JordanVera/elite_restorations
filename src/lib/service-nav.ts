@@ -11,9 +11,8 @@ export type ServiceGroup =
   | 'Recovery';
 
 /**
- * Menus and the services index walk groups in this order.
- * Recovery leads so water damage restoration is the first group.
- * Floors come before interiors so flooring is ahead of kitchen remodeling.
+ * Group order for grouped lists such as the restoration company page.
+ * The header, footer, mobile menu, and services index are flat lists and do not use this.
  */
 export const serviceGroups: ServiceGroup[] = [
   'Recovery',
@@ -23,7 +22,8 @@ export const serviceGroups: ServiceGroup[] = [
 ];
 
 /**
- * Standing order for flat lists (homepage grid, header, footer, mobile).
+ * Standing order for compareServiceOrder (city lists, related services, grouped lists).
+ * Header, footer, and mobile menus use the services-page order instead.
  * There is no single flooring page. The four flooring services are that slot.
  * Everything else keeps its catalog order after these.
  */
@@ -92,7 +92,8 @@ export function compareServiceOrder(a: string, b: string) {
 }
 
 /**
- * Homepage only. Menus, the services index, and city lists keep compareServiceOrder.
+ * Homepage grid only. City lists and related services keep compareServiceOrder.
+ * The services index and the header, footer, and mobile menus use compareServicesPageOrder.
  * Kitchen, bathroom, and flooring lead. Water damage and the other
  * restoration, storm, and roofing work follow. Everything else keeps display order.
  */
@@ -127,7 +128,8 @@ export function compareHomeServiceOrder(a: string, b: string) {
 }
 
 /**
- * Services index only. Same sequence as the homepage core links, then every
+ * Services index and the header, footer, and mobile menus.
+ * Same sequence as the homepage core links, then every
  * other trade in the standing catalog order.
  */
 const servicesPageLeadSlugs = [
@@ -155,8 +157,9 @@ export function compareServicesPageOrder(a: string, b: string) {
   return aRank - bRank;
 }
 
+/** Header dropdown, footer services column, and mobile services list. */
 export function orderedServiceNav() {
-  return [...serviceNav].sort((a, b) => compareServiceOrder(a.slug, b.slug));
+  return [...serviceNav].sort((a, b) => compareServicesPageOrder(a.slug, b.slug));
 }
 
 const flooringSlugs = new Set([
