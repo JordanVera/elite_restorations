@@ -204,7 +204,7 @@ export function AdminShell({
             Demo data, not from Jobber. Customers and quotes shown here are mock records until Jobber is connected and synced.
           </div>
         ) : null}
-        <main id="main" className="mx-auto w-full max-w-[1400px] px-4 py-6 md:px-8 md:py-8">
+        <main id="main" tabIndex={-1} className="mx-auto w-full max-w-[1400px] px-4 py-6 outline-none md:px-8 md:py-8">
           {children}
         </main>
       </div>

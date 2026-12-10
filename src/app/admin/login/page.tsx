@@ -15,7 +15,7 @@ export default async function AdminLoginPage({ searchParams }: { searchParams: P
   if (configured && (await getAdmin())) redirect(safeAdminRedirect(next));
 
   return (
-    <div className="grid min-h-dvh lg:grid-cols-[1fr_1.1fr]">
+    <main id="main" tabIndex={-1} className="grid min-h-dvh outline-none lg:grid-cols-[1fr_1.1fr]">
       <div className="relative hidden overflow-hidden bg-[#111] lg:block">
         <Image
           src="/images/projects/kitchens/coffered-ceiling-island.jpg"
@@ -52,6 +52,6 @@ export default async function AdminLoginPage({ searchParams }: { searchParams: P
           </div>
         </div>
       </div>
-    </div>
+    </main>
   );
 }
