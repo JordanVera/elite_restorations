@@ -6,23 +6,17 @@ export type TrustLocale = 'en' | 'es';
 /**
  * Homepage trust-bar facts.
  *
- * Registration: this repository has no Texas contractor license number and
- * no registration number. Texas does not issue a general state residential
- * remodeling or roofing license. `registrationNumber` stays null until George
- * supplies a verified number. Do not invent one.
- *
- * Crew photo: `public/` has no crew or team portrait. Photos in
- * `public/images/about/` are family pictures, and project photos (including
- * any vanity photo) are not a crew photo. `crewPhotoSrc` stays null until
- * George supplies a real crew photo. Do not generate one.
+ * Only verified facts are shown: years serving Houston, the Google review
+ * score and count, and the work the company leads with. This site has no
+ * verified contractor registration number. Texas does not issue a general
+ * state residential remodeling or roofing license. `public/` has no crew
+ * portrait. Do not invent either.
  */
 export const trustBar = {
   founded: site.founded,
   reviewScore: googleReviews.score,
   reviewCount: googleReviews.count,
   reviewHref: googleReviews.href,
-  registrationNumber: null,
-  crewPhotoSrc: null,
 } as const;
 
 export function yearsServingHouston(year = new Date().getFullYear()) {
@@ -44,15 +38,6 @@ export function trustBarCopy(locale: TrustLocale, year = new Date().getFullYear(
       workKicker: 'La remodelación\nva primero',
       workTitle: 'Remodelación, restauración y techos',
       workDetail: 'Cocinas, baños y pisos, luego el techo',
-      registrationKicker: 'Registro',
-      registrationTitle: 'Número pendiente',
-      registrationDetail: 'Marcador para George',
-      registrationNote:
-        'No hay un número de licencia ni de registro verificado en el sitio. Texas no expide una licencia general estatal para remodelación residencial o techos.',
-      crewLabel: 'Foto del equipo',
-      crewDetail: 'Marcador para George',
-      crewNote:
-        'Espacio para una foto real del equipo. George todavía tiene que enviarla. Esto no es una fotografía de personas.',
     };
   }
 
@@ -68,14 +53,5 @@ export function trustBarCopy(locale: TrustLocale, year = new Date().getFullYear(
     workKicker: 'Remodel first',
     workTitle: 'Remodeling, restoration & roofing',
     workDetail: 'Kitchens, baths, and floors, then the roof',
-    registrationKicker: 'Registration',
-    registrationTitle: 'Number pending',
-    registrationDetail: 'Placeholder for George',
-    registrationNote:
-      'No verified contractor license or registration number is on this site. Texas does not issue a general state residential remodeling or roofing license.',
-    crewLabel: 'Crew photo',
-    crewDetail: 'Placeholder for George',
-    crewNote:
-      'Open slot for a real crew photo. George still needs to supply one. This is not a photograph of people.',
   };
 }
