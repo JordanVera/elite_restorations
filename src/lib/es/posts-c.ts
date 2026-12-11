@@ -1683,9 +1683,9 @@ export const esPostsC: Article[] = [
     ctaTitle: '¿Quiere que midamos los gabinetes y las cubiertas?',
     ctaBody: `Llame al ${phone} para pedir un estimado. Vemos las cajas, el piso y el muro detrás de la estufa antes de pedir nada. Empresa familiar en Houston desde 1993.`,
     related: [
+      'copperfield-primary-bathroom-shower-vanity-floor',
       'houston-kitchen-remodel-ideas',
       'quartz-vs-granite-countertops-houston',
-      'remodeling-a-houston-ranch-house',
     ],
     faqs: [
       {
@@ -1783,6 +1783,10 @@ export const esPostsC: Article[] = [
               { href: '/es/backsplash', label: 'Backsplash' },
               { href: '/es/copperfield-tx', label: 'Copperfield' },
               { href: '/bathroom-remodeling-copperfield-tx', label: 'Remodelación de baños en Copperfield' },
+              {
+                href: '/es/blog/copperfield-primary-bathroom-shower-vanity-floor',
+                label: 'El baño principal en Copperfield',
+              },
               { href: '/es/expo-stone-countertops-houston', label: 'Cubiertas de Expo Stone' },
               {
                 href: '/es/blog/houston-kitchen-remodel-ideas',
@@ -1796,6 +1800,152 @@ export const esPostsC: Article[] = [
                 href: '/es/blog/kitchen-backsplash-cinco-ranch-katy',
                 label: 'El backsplash después de las cubiertas',
               },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'copperfield-primary-bathroom-shower-vanity-floor',
+    title: 'Regadera, mueble y piso de loseta en un baño de Copperfield',
+    metaTitle: 'Baño principal en Copperfield',
+    crumb: 'Baño principal',
+    lines: ['Una regadera,', 'luego el mueble y la loseta.'],
+    description:
+      'Remodelar el baño principal en Copperfield: regadera, mueble y piso de loseta, y qué deciden el plato viejo y la losa.',
+    lede: 'Copperfield son casas de ladrillo de fines de los setenta y de los ochenta, sobre losa de concreto convencional, entre la Highway 6, Clay Road, FM 529 y Barker Cypress Road. El baño principal y el baño de pasillo, más chico, a menudo se renovaron una pieza a la vez, igual que las cocinas. Una regadera para entrar caminando, un mueble nuevo y un piso de loseta son un paso natural después de los gabinetes y las cubiertas. El orden sigue importando más que el catálogo.',
+    image: '/images/projects/bathrooms/patterned-floor-marble-shower.jpg',
+    service: 'bathroom-remodeling',
+    ctaTitle: '¿Quiere que midamos el baño principal?',
+    ctaBody: `Llame al ${phone} para pedir un estimado. Vemos la regadera, el muro del mueble y el piso antes de pedir nada. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'copperfield-kitchen-cabinet-countertop-replacement',
+      'houston-bathroom-remodel-guide',
+      'sugar-land-tub-to-shower-conversion',
+    ],
+    faqs: [
+      {
+        q: '¿La regadera nueva puede quedarse en el drenaje viejo?',
+        a: 'Muchas veces, sí. La losa es de concreto convencional, sin post-tensado, así que no hay cable que ubicar. Armar la regadera sobre el drenaje de la tina evita el corte. Moverlo significa cortar ese concreto. Escogemos antes de desarmar el baño.',
+      },
+      {
+        q: '¿Cabe un lavabo doble en este baño?',
+        a: 'A veces. Medimos el muro, el giro de la puerta y el espacio junto al inodoro antes de pedir un segundo lavabo. Un lavabo apretado es peor que un mueble que deja el paso libre. Si el muro alcanza, el gabinete se nivela y la cubierta se plantilla desde el cuarto.',
+      },
+      {
+        q: '¿El piso de loseta va antes que el mueble?',
+        a: 'Primero se decide si el piso pasa bajo el mueble o se detiene en él. Eso fija la altura del gabinete. La loseta entra después de la demolición y de impermeabilizar, para que el piso encuentre el bordillo en una línea limpia. El mueble sigue esa altura.',
+      },
+      {
+        q: '¿Puedo quedarme en la casa durante la obra?',
+        a: 'Sí, si el baño de pasillo sigue en uso, o si nombramos los días sin agua cuando este es el único. Cerramos el baño principal y dejamos un paso. Un acabado en el mismo lugar suele quedarse del lado del acabado. Mover el drenaje es otra cosa. Copperfield está en la Ciudad de Houston, así que cualquier permiso viene de Houston. Revisamos la dirección y el alcance antes de empezar.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Por qué estos baños se cambian por piezas',
+        blocks: [
+          {
+            type: 'p',
+            text: 'En estos planos de ladrillo, de uno o de dos pisos, quedó un baño principal y un baño de pasillo más chico. Con los años, muchos se renovaron como las cocinas: loseta nueva en una década, un mueble en otra, una tina del primer dueño. Es una forma normal de vivir en una casa. También significa que lo viejo y lo nuevo tienen que encontrarse. Un mueble nuevo sobre un piso que se cambiará el año próximo, o una regadera enlosetada antes de decidir si el drenaje se queda, hace más difícil el segundo paso.',
+          },
+          {
+            type: 'p',
+            text: 'Por eso la primera pregunta no es qué loseta le gustó en una foto. Es qué piezas salen ahora y cuáles se quedan. Lo anotamos, y solo tocamos lo que usted enlista. No le imponemos un solo paquete a un baño que nunca se rehizo todo de una vez. Si hay baño de pasillo, ese cuarto puede seguir en uso mientras el principal es la obra. La nota de gabinetes y cubiertas es la página de la cocina de la misma casa. Esta página se queda con el baño principal.',
+          },
+        ],
+      },
+      {
+        heading: 'La regadera, y después el mueble y el piso',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La regadera es el muro mojado, así que se decide antes del mueble y del piso. La loseta es el acabado. El plato y la impermeabilización mantienen el agua fuera del muro. Una puerta de vidrio no hace impermeable la regadera. Impermeabilizamos el plato, los muros, las esquinas, el bordillo y el nicho, y después asentamos la loseta. La válvula entra con el muro abierto, a la profundidad que pide el terminado. Compramos las válvulas y los herrajes en Ferguson, y Elite los instala. Una pieza comprada después de cerrar el muro no endereza una válvula torcida.',
+          },
+          {
+            type: 'p',
+            text: 'La losa en Copperfield es de concreto convencional, sin post-tensado, así que no hay cable que ubicar antes de considerar un drenaje. Mover el drenaje significa cortar ese concreto. Armar la regadera sobre el drenaje de la tina evita el corte, y escogemos entre los dos antes de desarmar el baño. Un bordillo conserva ese drenaje y deja el piso de afuera a la altura que ya tiene. Un piso sin bordillo tiene que caer hacia el drenaje, y eso suele pedir un drenaje más bajo y un corte. Si la tina todavía se usa, puede quedarse.',
+          },
+        ],
+      },
+      {
+        heading: 'Qué muestran el revestimiento viejo y la losa',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Al quitar el revestimiento viejo se ve lo que el cuarto ha estado haciendo. En la válvula, junto a la tina y en la base de los postes buscamos madera blanda, un piso manchado y una base húmeda. Un muro que se ve bien puede esconder una fuga lenta y vieja. Lo podrido se saca y lo mojado se seca antes del plato nuevo. No se instala una regadera nueva sobre un muro mojado. En un plano de dos pisos, una mancha en el cielo de abajo entra en la misma revisión. Estas casas no tienen espacio bajo el piso, así que el agua está en el muro y sobre la losa.',
+          },
+          {
+            type: 'p',
+            text: 'Si el agua de una fuga llega al baño y entra el seguro, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. La regadera, el mueble y la loseta que usted quiera después del secado son una remodelación que usted elige.',
+          },
+        ],
+      },
+      {
+        heading: 'La altura del mueble y el piso de loseta',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Medimos el muro del mueble antes de pedir un lavabo doble. El baño principal es el más grande de los dos, y hay que medirlo. Un segundo lavabo puede apretar la puerta, el inodoro y el bordillo. Un mueble firme, con una luz de verdad, puede quedar mejor. Si el muro alcanza para dos lavabos, ponemos las cajas a nivel y plantillamos la cubierta con el cuarto tal como queda, igual que la cubierta de la cocina espera a los gabinetes. Pedir la piedra antes del mueble es cortar a ojo. Si la cubierta es de piedra, los clientes la escogen en el patio de Expo Stone, en 1055 W Sam Houston Pkwy N en Houston, y Elite la instala.',
+          },
+          {
+            type: 'p',
+            text: 'Antes de pedir el mueble, decida si el piso nuevo pasa por debajo o se detiene en él. Eso cambia la altura del gabinete y del zoclo. La losa ya tiene edad para no estar pareja, y la alfombra escondió lomos durante décadas. La loseta grande pide un piso más parejo que la alfombra. Revisamos el plano en la visita y nivelamos el área de la loseta. El vinil también enseña un lomo que la alfombra escondió, cuando el concreto está parejo y seco. El laminado no va en este baño. El piso entra después del polvo y de la impermeabilización, para que la loseta encuentre el bordillo en una línea limpia. Los contactos y la luz se deciden antes de quedar detrás del acabado.',
+          },
+        ],
+      },
+      {
+        heading: 'Permisos, la asociación y vivir la obra',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Copperfield está en la Ciudad de Houston, así que el permiso que el trabajo requiera viene de Houston. Mover el drenaje o cambiar la plomería es distinto de un acabado en el mismo lugar. Muchas calles tienen una asociación que revisa el exterior. El baño por dentro normalmente queda fuera de esa revisión, pero no todas las calles tienen el mismo grupo, así que preguntamos por la suya. Una cerca o el color del frente son más su tema que una regadera.',
+          },
+          {
+            type: 'p',
+            text: 'No fijamos un número de días hasta ver el baño. El orden se mantiene: proteger la casa, abrir la regadera, reparar lo que se ve, impermeabilizar, poner el piso y la loseta del muro, poner el mueble y después medir el vidrio con la abertura terminada. La humedad de Houston no seca una regadera sola, así que el extractor saca el vapor fuera de la casa, no al ático. La junta necesita tiempo antes del uso diario, y le decimos cuánto según los productos de la obra. Llame al (713) 909-0034 con la dirección y una foto de la tina y del muro del mueble. Programamos Copperfield desde nuestra oficina en el oeste de Houston, de lunes a sábado, de 8:00 AM a 6:00 PM.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/bathroom-remodeling', label: 'Remodelación de baños' },
+              {
+                href: '/bathroom-remodeling-copperfield-tx',
+                label: 'Remodelación de baños en Copperfield',
+              },
+              {
+                href: '/bathroom-remodeling-houston-tx',
+                label: 'Remodelación de baños en Houston',
+              },
+              { href: '/es/tile-flooring', label: 'Piso de loseta' },
+              { href: '/es/copperfield-tx', label: 'Copperfield' },
+              {
+                href: '/es/blog/copperfield-kitchen-cabinet-countertop-replacement',
+                label: 'Gabinetes y cubiertas en una cocina de Copperfield',
+              },
+              {
+                href: '/kitchen-remodeling-copperfield-tx',
+                label: 'Remodelación de cocinas en Copperfield',
+              },
+              {
+                href: '/es/blog/houston-bathroom-remodel-guide',
+                label: 'Guía de baños en Houston',
+              },
+              {
+                href: '/es/blog/sugar-land-tub-to-shower-conversion',
+                label: 'De tina a regadera en Sugar Land',
+              },
+              {
+                href: '/es/blog/houston-flooring-for-humidity',
+                label: 'Pisos y humedad en Houston',
+              },
+              {
+                href: '/es/floor-and-decor-flooring-installation-houston',
+                label: 'Loseta de Floor & Decor',
+              },
+              { href: '/es/expo-stone-countertops-houston', label: 'Cubiertas de Expo Stone' },
               { href: '/es/contact', label: 'Contacto' },
             ],
           },
