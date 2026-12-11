@@ -1,6 +1,7 @@
 import path from 'node:path';
 import type { NextConfig } from 'next';
 
+import { legacyRedirects } from './src/lib/legacy-redirects';
 import { houstonPostSlugs, legacyArticleSlugs } from './src/lib/locale-paths';
 
 const nextConfig: NextConfig = {
@@ -123,8 +124,14 @@ const nextConfig: NextConfig = {
         '/top-5-benefits-of-remodeling-your-kitchen-in-2025',
         '/kitchen-remodel-benefits',
       ),
+      // Old service names and area URLs that omit `-tx`. These sit ahead of
+      // `/services/:slug` so `/services/kitchens` and
+      // `/services/bathroom-remodeling-houston` reach the final page in one hop.
+      ...legacyRedirects.beforeServicesSlug,
       permanent('/services/:slug', '/:slug'),
       permanent('/services/:slug/', '/:slug'),
+      permanent('/es/services/:slug', '/es/:slug'),
+      permanent('/es/services/:slug/', '/es/:slug'),
       // English guides live at /:slug. Old /blog/:slug addresses jump there.
       // Spanish guides stay at /es/blog/:slug.
       ...[...houstonPostSlugs, ...legacyArticleSlugs].flatMap((slug) =>
@@ -139,6 +146,10 @@ const nextConfig: NextConfig = {
       permanent('/feed/:rest*/', '/'),
       permanent('/:prefix+/feed/:rest*', '/'),
       permanent('/:prefix+/feed/:rest*/', '/'),
+      // Category, tag, date, and team archives, plus `/feed` with nothing after it.
+      ...legacyRedirects.archives,
+      // `/{area}` and `/{service}-{area}` (and `/es/...`) without the `-tx` suffix.
+      ...legacyRedirects.rootMissingTx,
       // One-hop slash strip. wp-admin, wp-*.php, and xmlrpc.php are excluded
       // so proxy.ts can answer 410 without a redirect in front of it.
       {
