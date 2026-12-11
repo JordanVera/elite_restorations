@@ -18,6 +18,31 @@
   scale: 1 1;
 }
 
+/*
+  buttonVariants and ThemeToggle both set inline-flex. cx() does not drop that
+  when a caller also passes hidden, and the later display utility wins, so the
+  estimate button and theme switch stayed visible on small screens and shoved
+  the menu past the right edge. These rules restore the intended breakpoints.
+*/
+@media (max-width: 1023px) {
+  .site-header a[data-slot="button"] {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1535px) {
+  .site-header a[data-slot="button"] {
+    padding-inline: 0.7rem;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .site-header .theme-switch {
+    display: none;
+  }
+}
+
 /* Open menu paints a solid bar over the scrolled glass treatment. */
 .site-header:has([data-nav-item]:is(:hover, :focus-within, [data-open])) {
   border-color: var(--border);
