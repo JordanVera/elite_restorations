@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { IconArrowUpRight } from '@/components/icons';
 
+import { AreaConsultationPopup } from '@/components/area-consultation-popup';
 import { CtaBand } from '@/components/cta-band';
 import { Faq } from '@/components/faq';
 import { JsonLd } from '@/components/json-ld';
@@ -264,6 +265,7 @@ export function AreaPageView({
           mainEntity: { '@id': `${site.url}/#business` },
         }}
       />
+      <AreaConsultationPopup areaName={page.name} locale={locale} />
     </>
   );
 }

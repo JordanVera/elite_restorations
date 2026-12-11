@@ -20,7 +20,19 @@ export const metadata: Metadata = pageMetadata({
   languages: languageAlternates("/contact", "/es/contact"),
 });
 
-export default function SpanishContactPage() {
+type SearchParams = Promise<{
+  note?: string | string[];
+}>;
+
+export default async function SpanishContactPage({
+  searchParams,
+}: {
+  searchParams: SearchParams;
+}) {
+  const params = await searchParams;
+  const raw = params.note;
+  const note = (Array.isArray(raw) ? raw[0] : raw)?.slice(0, 500);
+
   return (
     <>
       <PageHero
@@ -90,7 +102,7 @@ export default function SpanishContactPage() {
               El formulario está en inglés, el mismo de la página de contacto en inglés, y su solicitud llega al mismo lugar.
             </p>
             <div id="request" className="relative mt-8 scroll-mt-28">
-              <LeadForm locale="es" />
+              <LeadForm locale="es" key={note ?? ""} defaultMessage={note} />
             </div>
           </Reveal>
         </div>
