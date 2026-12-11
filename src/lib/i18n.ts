@@ -71,6 +71,7 @@ const staticSpanishPaths: Record<string, string> = {
   "/insurance-log": "/es/insurance-log",
   "/privacy": "/es/privacy",
   "/terms": "/es/terms",
+  "/warranty": "/es/warranty",
   "/water-heater-flood": "/es/water-heater-flood",
   "/kitchen-remodel-case-study": "/es/kitchen-remodel-case-study",
 };

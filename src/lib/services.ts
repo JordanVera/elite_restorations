@@ -5,6 +5,12 @@ import type { ServiceGuide } from '@/lib/guides/types';
 import { img, type Img } from '@/lib/images';
 import { processSteps } from '@/lib/process';
 import { compareServiceOrder, serviceNav, type ServiceGroup } from '@/lib/service-nav';
+import {
+  fiveYearWarrantyLink,
+  fiveYearWarrantySlugs,
+  oneYearWarrantyLink,
+  oneYearWarrantySlugs,
+} from '@/lib/warranty-links';
 import { wordCount } from '@/lib/words';
 
 export type { ServiceGroup } from '@/lib/service-nav';
@@ -1920,12 +1926,27 @@ export function isCityIndexedService(slug: string) {
   return cityIndexedServiceSlugs.has(slug);
 }
 
+const oneYearWarrantySlugSet = new Set<string>(oneYearWarrantySlugs);
+const fiveYearWarrantySlugSet = new Set<string>(fiveYearWarrantySlugs);
+
+function withWarrantyLink<T extends { slug: string; links?: { href: string; label: string }[] }>(
+  service: T,
+): T {
+  const link = oneYearWarrantySlugSet.has(service.slug)
+    ? oneYearWarrantyLink
+    : fiveYearWarrantySlugSet.has(service.slug)
+      ? fiveYearWarrantyLink
+      : undefined;
+  if (!link) return service;
+  return { ...service, links: [link, ...(service.links ?? [])] };
+}
+
 export const services: Service[] = serviceInputs.map((service) => {
   const guide = serviceGuides[service.slug];
   if (!guide) throw new Error(`Missing service guide: ${service.slug}`);
   const extra = extraServiceFaqs[service.slug];
   if (!extra) throw new Error(`Missing customer FAQs: ${service.slug}`);
-  return { ...service, faqs: [...service.faqs, ...extra], guide };
+  return { ...withWarrantyLink(service), faqs: [...service.faqs, ...extra], guide };
 });
 
 services.forEach((service, index) => {

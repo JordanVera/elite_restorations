@@ -210,6 +210,11 @@ export function SiteFooter() {
                   {es ? 'Términos' : 'Terms'}
                 </Link>
               </li>
+              <li>
+                <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                  {es ? 'Garantía' : 'Warranty'}
+                </Link>
+              </li>
             </ul>
           </nav>
         </div>
@@ -286,6 +291,9 @@ export function SiteFooter() {
               </Link>
               <Link href="/terms" className={linkClass}>
                 {es ? 'Términos' : 'Terms'}
+              </Link>
+              <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                {es ? 'Garantía' : 'Warranty'}
               </Link>
             </div>
           </div>
