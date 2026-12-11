@@ -521,4 +521,38 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
       },
     ],
   },
+  {
+    areaSlug: 'rice-village',
+    name: 'Rice Village',
+    schemaName: 'Rice Village, Houston, TX',
+    description:
+      'Remodelación en Rice Village: cocinas, baños y pisos en 77005, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Rice Village, en 77005, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Rice Village empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
+      'Rice Village son las calles comerciales cerca de Rice Boulevard y Kirby, en el condado de Harris, al este de nuestra oficina en el oeste de Houston. 77005 es el código de esta página. Las casas alrededor de esas tiendas están en Houston. West University Place es la ciudad de al lado y da sus propios permisos. Confirmamos la dirección antes de tratar el trabajo como un permiso de Houston.',
+      'Las casas viejas aquí suelen ser cottages y bungalows sobre pilotes, con moldura original y cuartos que no se construyeron como un solo espacio abierto. La obra nueva de al lado puede ser un townhome sobre losa. Las cocinas a menudo siguen chicas, y los muros viejos no siempre están a escuadra. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'El camino es el Westpark Tollway o la US 59 desde nuestra oficina en el oeste de Houston. Las calles del Village están ocupadas por gente que va de compras. No hay un local en Rice Village. La visita es en la propiedad. El acopio se planea para el lote del cottage, no para un cierre de calle. Muchas cuadras tienen un carácter viejo sin estar en un distrito histórico formal. Comprobamos la cuadra antes de pedir materiales de exterior.',
+      'Brays Bayou no queda lejos, al sur. El terreno bajo más cerca del bayou ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del bayou no todas vieron la misma agua. Una fuga bajo un cottage sobre pilotes y el agua que subió de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en Rice Village, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué código postal usa esta página de Rice Village?',
+        a: '77005. Rice Village son las calles comerciales cerca de Rice Boulevard y Kirby, en Houston, junto a West University Place. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan cocinas, baños y pisos en Rice Village?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de Rice Village, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+      },
+      {
+        q: '¿Quién da el permiso en Rice Village?',
+        a: 'La ciudad de Houston, cuando el trabajo pide permiso. West University Place, al lado, da sus propios permisos, y ese mostrador no es esta dirección. Muchas cuadras tienen un carácter viejo sin estar en un distrito histórico formal. Comprobamos la cuadra antes de pedir materiales de exterior.',
+      },
+      {
+        q: '¿Cómo atienden el daño de agua en Rice Village?',
+        a: 'Empezamos por dónde entró el agua a esta casa. Una fuga bajo un cottage sobre pilotes y el agua de Brays Bayou pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
 ];

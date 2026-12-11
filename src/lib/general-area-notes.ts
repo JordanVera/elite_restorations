@@ -16,6 +16,7 @@ export const generalAreaSlugs = [
   'west-university',
   'river-oaks',
   'pearland',
+  'rice-village',
 ] as const;
 
 export type GeneralAreaSlug = (typeof generalAreaSlugs)[number];
@@ -505,6 +506,38 @@ export const generalAreaNotes: Record<GeneralAreaSlug, GeneralAreaNote> = {
       {
         q: 'What should a water call in Pearland include?',
         a: 'Where the water entered this house. Clear Creek is the drainage corridor. A supply leak and water that came from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'rice-village': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Rice Village, in 77005, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'Rice Village remodeling for kitchens, baths, and floors in 77005, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Rice Village remodeling starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'Rice Village is the shopping streets near Rice Boulevard and Kirby, in Harris County, east of our office in west Houston. 77005 is the ZIP code for this page. The houses around those shops are in Houston. West University Place is the city next door and issues its own permits. We confirm the address before we treat the job as a Houston permit.',
+      'Older houses here are commonly pier-and-beam cottages and bungalows, with original trim and rooms that were not built as one open plan. Newer infill next door may be a slab townhome. Kitchens are often still small, and older walls are not always square. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive is the Westpark Tollway or US-59 from our office in west Houston. Village streets are busy with shoppers. There is no Rice Village storefront. The visit is at the property. A material drop is planned for the cottage lot, not for a cul-de-sac. Many blocks have an older character without sitting in a formal historic district. We check the block before exterior materials are ordered.',
+      'Brays Bayou is not far south. Low ground nearer the bayou has taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A leak under a pier cottage and water that rose outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The links below open kitchens, baths, and floors in Rice Village first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'What ZIP code is this Rice Village page for?',
+        a: '77005. Rice Village is the shopping streets near Rice Boulevard and Kirby, in Houston, beside West University Place. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in Rice Village?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have a Rice Village page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in Rice Village?',
+        a: 'The City of Houston, when the work needs a permit. West University Place next door issues its own permits, and that desk is not this address. Many blocks have an older character without sitting in a formal historic district. We check the block before exterior materials are ordered.',
+      },
+      {
+        q: 'How do you handle water damage in Rice Village?',
+        a: 'We start with where the water entered this house. A leak under a pier cottage and water from Brays Bayou can be different policies. Your insurer decides. We dry and repair what you hire.',
       },
     ],
   },
