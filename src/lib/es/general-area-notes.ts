@@ -385,4 +385,140 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
       },
     ],
   },
+  {
+    areaSlug: 'the-heights',
+    name: 'The Heights',
+    schemaName: 'The Heights, Houston, TX',
+    description:
+      'Remodelación en The Heights: cocinas, baños y pisos en 77008 y 77009, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en The Heights, incluidos 77008 y 77009, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en The Heights empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
+      'The Heights es un vecindario de Houston dentro del Loop, al norte del centro y al este de nuestra oficina en el oeste de Houston. 77008 y 77009 son los códigos de esta página. Está dentro de la ciudad de Houston. El permiso, cuando el trabajo lo pide, es de la ciudad de Houston. En las cuadras designadas también hay una revisión de distrito histórico. Confirmamos la dirección y preguntamos en qué cuadra está la casa antes de pedir materiales de exterior.',
+      'La calle mezcla bungalows y casas nuevas de dos pisos. El cuarto de un bungalow a menudo es chico y no está a escuadra. Una casa nueva de dos pisos en la misma cuadra es otro plano. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'El camino desde nuestra oficina en el oeste de Houston cruza la ciudad por la Interestatal 10 y después al norte del centro, hacia la calle 19 y Yale. No hay un local en The Heights. La visita es en la propiedad. La remodelación interior suele quedar fuera de la revisión del distrito histórico. La fachada, en una cuadra designada, es la parte que esa revisión mira.',
+      'White Oak Bayou queda cerca. El terreno bajo más cerca del bayou ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del bayou no todas vieron la misma agua. Una fuga de suministro y el agua que subió de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los enlaces abren primero cocinas, baños y pisos en The Heights, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de The Heights nombra esta página?',
+        a: '77008 y 77009. The Heights es un vecindario de Houston dentro del Loop, al norte del centro. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan cocinas, baños y pisos en The Heights?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de The Heights, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+      },
+      {
+        q: '¿Quién da el permiso en The Heights?',
+        a: 'La ciudad de Houston, cuando el trabajo pide permiso. Las cuadras designadas también tienen una revisión de distrito histórico, sobre todo para el exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. Confirmamos la dirección antes de pedir materiales de exterior.',
+      },
+      {
+        q: '¿Cómo atienden el daño de agua en The Heights?',
+        a: 'Empezamos por dónde entró el agua a esta casa. White Oak Bayou es el drenaje de al lado. Una fuga de adentro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'west-university',
+    name: 'West University',
+    schemaName: 'West University Place, TX',
+    description:
+      'Remodelación en West University: cocinas, baños y pisos en 77005, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en West University, en 77005, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en West University empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
+      'West University Place es su propia ciudad en el condado de Harris, dentro del Loop, cerca de Rice Village y Bellaire, al este de nuestra oficina en el oeste de Houston. 77005 es el código de esta página. West University Place da sus propios permisos. Ese mostrador no es el de la ciudad de Houston. Confirmamos la dirección antes de tratar el trabajo como un permiso de Houston.',
+      'Las cuadras son calles residenciales ya establecidas, en lotes más chicos. Una casa vieja y una casa posterior en el lote de al lado son planos distintos. Los cuartos a menudo son compactos, y los muros viejos no siempre están a escuadra. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'El camino es el Westpark Tollway al este desde nuestra oficina en el oeste de Houston. Las calles son justas. No hay un local en West University. La visita es en la propiedad. La remodelación interior igual se mide en la casa. El permiso de la ciudad, cuando el trabajo lo pide, sigue esta dirección.',
+      'Brays Bayou es el corredor de drenaje. El terreno bajo más cerca del bayou ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del bayou no todas vieron la misma agua. Una fuga de suministro y el agua que subió de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los enlaces abren primero cocinas, baños y pisos en West University, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué código postal usa esta página de West University?',
+        a: '77005. West University Place es su propia ciudad dentro del Loop, cerca de Rice Village y Bellaire. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan cocinas, baños y pisos en West University?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de West University, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+      },
+      {
+        q: '¿Quién da el permiso en West University Place?',
+        a: 'West University Place da sus propios permisos cuando el trabajo los pide. Ese mostrador no es el de la ciudad de Houston. Confirmamos la dirección. La remodelación interior igual se mide en la casa.',
+      },
+      {
+        q: '¿Cómo atienden el daño de agua en West University?',
+        a: 'Empezamos por dónde entró el agua a esta casa. Brays Bayou es el corredor de drenaje. Una fuga de adentro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'river-oaks',
+    name: 'River Oaks',
+    schemaName: 'River Oaks, Houston, TX',
+    description:
+      'Remodelación en River Oaks: cocinas, baños y pisos en 77019 y 77027, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en River Oaks, incluidos 77019 y 77027, se agenda desde nuestra oficina en el oeste de Houston. La restauración por agua sigue cuando el trabajo es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en River Oaks empieza por la cocina, el baño y los pisos. La restauración por daño de agua sigue cuando la estructura tiene que secarse antes de terminar un cuarto.',
+      'River Oaks es un vecindario de Houston dentro del Loop, al este de nuestra oficina en el oeste de Houston. 77019 y 77027 son los códigos de esta página. Está dentro de la ciudad de Houston. El permiso, cuando el trabajo lo pide, es de la ciudad de Houston. Algunas propiedades también tienen una restricción de escritura o una revisión arquitectónica del propietario. Leemos la dirección y preguntamos antes de pedir materiales de exterior.',
+      'Las casas son grandes, hechas a la medida, y también hay casas viejas más amplias, con cuartos formales y más detalle de madera que un plano de suburbio. Medimos el cuarto antes de planear gabinetes, cubiertas o una regadera. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. El piso es madera, loseta, vinil o laminado, después de ver el piso que está ahora.',
+      'El camino es Westheimer o San Felipe, hacia River Oaks Boulevard. No hay un showroom en River Oaks. La visita es en la propiedad. Una cocina o un baño por dentro suele quedar fuera de la revisión de la escritura. Lo que se ve desde la calle es la parte que esa revisión suele mirar.',
+      'Buffalo Bayou queda cerca. El terreno bajo junto al bayou ha recibido agua cuando el bayou subió. Las casas más lejos del bayou no todas vieron la misma agua. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en River Oaks, y después el daño de agua y los techos.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de River Oaks nombra esta página?',
+        a: '77019 y 77027. River Oaks es un vecindario de Houston dentro del Loop. Si la dirección usa otro código, llame y confirmamos la visita desde nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Pueden remodelar cocina, baño y pisos en River Oaks?',
+        a: 'Sí. Esos son los primeros enlaces: remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado, cada uno con una página de River Oaks. La restauración por daño de agua y los techos van después. Las páginas del servicio en Houston están al lado.',
+      },
+      {
+        q: '¿Quién da el permiso de un trabajo en River Oaks?',
+        a: 'La ciudad de Houston, cuando el trabajo pide permiso. Algunas propiedades también tienen una restricción de escritura o una revisión arquitectónica del propietario, sobre todo para lo que se ve desde la calle. Una cocina o un baño por dentro suele quedar fuera de esa revisión. Leemos la dirección antes de pedir materiales de exterior.',
+      },
+      {
+        q: '¿Qué sigue a la remodelación en una visita de River Oaks?',
+        a: 'La restauración por daño de agua: por dónde entró, el secado y la reparación que usted contrata. Buffalo Bayou es el drenaje de al lado. El techo es uno de los oficios más abajo. Su aseguradora decide el reclamo. Llame al (713) 909-0034 para pedir un estimado.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'pearland',
+    name: 'Pearland',
+    schemaName: 'Pearland, TX',
+    description:
+      'Remodelación en Pearland: cocinas, baños y pisos en 77581, 77584 y 77588, luego restauración. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Pearland, incluidos 77581, 77584 y 77588, se agenda desde nuestra oficina en el oeste de Houston. La restauración por agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Pearland empieza en la cocina, el baño y los pisos. La restauración y el daño de agua se agendan cuando el agua es el motivo de la visita.',
+      'Pearland es su propia ciudad al sur de Houston, y al sur de nuestra oficina en el oeste de Houston. Queda en su mayor parte en el condado de Brazoria, con partes en Fort Bend y Harris. 77581, 77584 y 77588 son los códigos de esta página. Pearland da sus propios permisos. Confirmamos la dirección y el condado antes de tratar el trabajo como un permiso de Houston.',
+      'Hay muchas casas nuevas sobre losa, con la planta baja abierta. Una cocina son gabinetes, cubiertas y el piso, planeados juntos. Un baño se impermeabiliza antes de la loseta de acabado. Madera, loseta, vinil y laminado son las opciones de piso, y la losa decide cuál queda parejo.',
+      'El camino desde nuestra oficina en el oeste de Houston es más largo que el de Sugar Land, por el Beltway 8 y las autopistas del sur. No hay un local en Pearland. La visita es en la propiedad. Unas secciones planeadas revisan el color exterior, el techo y las cercas. Una cocina o un baño por dentro suele quedar fuera de esa revisión.',
+      'Clear Creek es el corredor de drenaje. El terreno bajo más cerca del arroyo ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del arroyo no todas vieron la misma agua. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces empiezan por cocinas, baños y pisos en Pearland, y después el daño de agua y el resto.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de Pearland usa esta página?',
+        a: '77581, 77584 y 77588. Pearland es su propia ciudad, en su mayor parte en el condado de Brazoria, con partes en Fort Bend y Harris. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Cocinas, baños y pisos van antes que la restauración en Pearland?',
+        a: 'En esta página, sí. Remodelación de cocinas, remodelación de baños y las páginas de piso son los primeros enlaces, cada uno de Pearland, con la página del servicio en Houston al lado. La restauración por daño de agua es el grupo siguiente, y después los techos y los otros oficios. La visita igual sigue lo que usted pidió.',
+      },
+      {
+        q: '¿Quién da el permiso en Pearland?',
+        a: 'La ciudad de Pearland, cuando el trabajo pide permiso. Ese mostrador no es el de la ciudad de Houston. Confirmamos la dirección y el condado. La remodelación interior igual se mide en la casa.',
+      },
+      {
+        q: '¿Qué debe incluir una llamada de agua en Pearland?',
+        a: 'Por dónde entró el agua a esta casa. Clear Creek es el corredor de drenaje. Una fuga de suministro y el agua que vino de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
 ];

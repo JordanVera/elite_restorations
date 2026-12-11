@@ -12,6 +12,10 @@ export const generalAreaSlugs = [
   'memorial',
   'spring-branch',
   'cinco-ranch',
+  'the-heights',
+  'west-university',
+  'river-oaks',
+  'pearland',
 ] as const;
 
 export type GeneralAreaSlug = (typeof generalAreaSlugs)[number];
@@ -373,6 +377,134 @@ export const generalAreaNotes: Record<GeneralAreaSlug, GeneralAreaNote> = {
       {
         q: 'What about water damage in Cinco Ranch?',
         a: 'That visit starts with where the water entered. Detention ponds handle ordinary rain. They do not tell us what this house has seen. A supply leak and water from outside can be different policies. Your insurer decides coverage. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'the-heights': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in The Heights, including 77008 and 77009, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'The Heights remodeling for kitchens, baths, and floors in 77008 and 77009, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Remodeling in The Heights starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'The Heights is an inner-loop Houston neighborhood, north of downtown and east of our office in west Houston. 77008 and 77009 are the ZIP codes for this page. It is inside the City of Houston. A permit, when the work needs one, is a City of Houston permit. Designated blocks also have a historic-district review. We confirm the address and ask which block this house is on before exterior materials are ordered.',
+      'The street mixes bungalows and newer two-story houses. A bungalow room is often small and not square. A newer two-story house on the same block is a different plan. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive from our office in west Houston is Interstate 10 across town, then north of downtown toward 19th Street and Yale. There is no storefront in The Heights. The visit is at the property. A kitchen or a bathroom inside the house is usually outside a historic-district review.',
+      'White Oak Bayou runs nearby. Low ground nearer the bayou has taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A supply leak and water that rose outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. The links below open kitchens, baths, and floors in The Heights first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'Which Heights ZIP codes does this page name?',
+        a: '77008 and 77009. The Heights is an inner-loop Houston neighborhood north of downtown. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in The Heights?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have a Heights page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in The Heights?',
+        a: 'The City of Houston, when the work needs a permit. Designated blocks also have a historic-district review, mostly for the exterior. A kitchen or a bathroom inside the house is usually outside that review. We confirm the address before exterior materials are ordered.',
+      },
+      {
+        q: 'How do you handle water damage in The Heights?',
+        a: 'We start with where the water entered this house. White Oak Bayou is the drainage nearby. A leak inside and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'west-university': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in West University, in 77005, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'West University remodeling for kitchens, baths, and floors in 77005, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'West University remodeling starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'West University Place is its own city in Harris County, inside the Loop, near Rice Village and Bellaire, east of our office in west Houston. 77005 is the ZIP code for this page. West University Place issues its own permits. That desk is not the City of Houston counter. We confirm the address before we treat the job as a Houston permit.',
+      'The blocks are established residential streets on smaller lots. An older house and a later house on the next lot are different plans. Rooms are often compact, and older walls are not always square. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive is the Westpark Tollway east from our office in west Houston. Streets are tight. There is no West University storefront. The visit is at the property. Interior remodeling is still measured at the house. The city permit, when the work needs one, follows this address.',
+      'Brays Bayou is the drainage corridor. Low ground nearer the bayou has taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A supply leak and water that rose outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. The links below open kitchens, baths, and floors in West University first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'What ZIP code is this West University page for?',
+        a: '77005. West University Place is its own city inside the Loop, near Rice Village and Bellaire. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in West University?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have a West University page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in West University Place?',
+        a: 'West University Place issues its own permits when the work needs one. That desk is separate from the City of Houston. We confirm the address. Interior remodeling is still measured at the house.',
+      },
+      {
+        q: 'How do you handle water damage in West University?',
+        a: 'We start with where the water entered this house. Brays Bayou is the drainage corridor. A leak inside and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'river-oaks': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in River Oaks, including 77019 and 77027, is scheduled from our office in west Houston. Water damage restoration is next when a leak or storm water is the job.',
+    description:
+      'River Oaks remodeling for kitchens, baths, and floors in 77019 and 77027, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'River Oaks remodeling leads with the kitchen, the bathroom, and the floors. Water damage restoration follows when the structure has to dry before a room is finished.',
+      'River Oaks is a Houston neighborhood inside the Loop, east of our office in west Houston. 77019 and 77027 are the ZIP codes for this page. It is inside the City of Houston. A permit, when the work needs one, is a City of Houston permit. Some properties also have a deed restriction or a property-owner architectural review. We read the address and ask before exterior materials are ordered.',
+      'Houses here are large custom homes and older estate houses, with formal rooms and more wood trim than a typical suburban plan. We measure the room before we plan cabinets, counters, or a shower. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Flooring is wood, tile, vinyl, or laminate, after we check the floor that is there now.',
+      'The drive is Westheimer or San Felipe, toward River Oaks Boulevard. There is no River Oaks showroom. The visit is at the property. A kitchen or a bathroom inside the house is usually outside that review.',
+      'Buffalo Bayou runs nearby. Low ground along the bayou has taken water when the bayou rose. Houses set farther from the bayou did not all see the same water. A supply leak and water from outside can be different insurance policies. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The links below open kitchens, baths, and floors in River Oaks first, then water damage and roofing.',
+    ],
+    faqs: [
+      {
+        q: 'Which River Oaks ZIP codes does this page name?',
+        a: '77019 and 77027. River Oaks is a Houston neighborhood inside the Loop. If the address uses another ZIP code, call and we will confirm the visit from our office in west Houston.',
+      },
+      {
+        q: 'Can you remodel a River Oaks kitchen, bath, and floors?',
+        a: 'Yes. Those are the first links: kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate, each with a River Oaks page. Water damage restoration and roofing are linked after them. The Houston service pages are listed beside the city pages.',
+      },
+      {
+        q: 'Who permits a River Oaks job?',
+        a: 'The City of Houston, when the work needs a permit. Some properties also have a deed restriction or a property-owner architectural review, mostly for what the street sees. A kitchen or a bathroom inside the house is usually outside that review. We read the address before exterior materials are ordered.',
+      },
+      {
+        q: 'What comes after the remodel on a River Oaks visit?',
+        a: 'Water damage restoration: where the water entered, drying, and the repair you hire. Buffalo Bayou is the drainage nearby. Roofing is one of the trades linked further down. Your insurer decides any claim. Call (713) 909-0034 to schedule an estimate.',
+      },
+    ],
+  },
+  pearland: {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Pearland, including 77581, 77584, and 77588, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the call.',
+    description:
+      'Pearland remodeling for kitchens, baths, and floors in 77581, 77584, and 77588, then restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Pearland remodeling starts in the kitchen, the bathroom, and the floors. Restoration and water damage are scheduled when water is the reason for the visit.',
+      'Pearland is its own city south of Houston, and south of our office in west Houston. It sits mainly in Brazoria County, with parts in Fort Bend County and Harris County. 77581, 77584, and 77588 are the ZIP codes for this page. Pearland issues its own permits. We confirm the address and the county before we treat the job as a Houston permit.',
+      'Many of the houses are newer slab homes with open first floors. A kitchen is cabinets, counters, and the floor, planned together. A bathroom is waterproofed before the finish tile. Wood, tile, vinyl, and laminate are the flooring choices, and the slab decides which one will lie flat.',
+      'The drive from our office in west Houston is longer than the drive to Sugar Land, on Beltway 8 and the south freeways. There is no Pearland storefront. The visit is at the property. Some planned sections review exterior color, roofing, and fences. A kitchen or a bathroom inside the house is usually outside that review.',
+      'Clear Creek is the drainage corridor. Low ground nearer the creek has taken storm water in past tropical storms. Blocks farther from the creek did not all see the same water. A supply leak and water from outside can be different insurance policies. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The service links start with kitchens, baths, and floors in Pearland, then water damage and the rest of the trades.',
+    ],
+    faqs: [
+      {
+        q: 'Which Pearland ZIP codes are on this page?',
+        a: '77581, 77584, and 77588. Pearland is its own city, mainly in Brazoria County, with parts in Fort Bend County and Harris County. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do kitchens, baths, and floors come before restoration in Pearland?',
+        a: 'On this page, yes. Kitchen remodeling, bathroom remodeling, and the flooring pages are the first links, each for Pearland, with the Houston service page beside them. Water damage restoration is the next group, then roofing and the other trades. The visit still follows what you called about.',
+      },
+      {
+        q: 'Who permits work in Pearland?',
+        a: 'The City of Pearland, when the work needs a permit. That desk is not the City of Houston counter. We confirm the address and the county. Interior remodeling is still measured at the house.',
+      },
+      {
+        q: 'What should a water call in Pearland include?',
+        a: 'Where the water entered this house. Clear Creek is the drainage corridor. A supply leak and water that came from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
       },
     ],
   },

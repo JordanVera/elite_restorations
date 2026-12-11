@@ -112,6 +112,10 @@ export const areaOverviewSlugs = [
   'memorial-tx',
   'spring-branch-tx',
   'cinco-ranch-tx',
+  'the-heights-tx',
+  'west-university-tx',
+  'river-oaks-tx',
+  'pearland-tx',
 ] as const;
 
 export const waterCauseSlugs = [
