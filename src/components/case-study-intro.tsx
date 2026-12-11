@@ -12,7 +12,7 @@ export function CaseStudyIntro({ locale = 'en' }: { locale?: 'en' | 'es' }) {
         <div className="lg:col-span-4">
           <p className="eyebrow text-accent-ink">{es ? 'Proyectos' : 'Projects'}</p>
           <h2 id={es ? 'proyectos-terminados' : 'finished-jobs-heading'} className="font-display t-lg mt-4 max-w-[12ch]">
-            {es ? 'Cuatro trabajos terminados.' : 'Four finished jobs.'}
+            {es ? 'Cinco trabajos terminados.' : 'Five finished jobs.'}
           </h2>
         </div>
         <p className="measure text-lg leading-relaxed text-muted-foreground lg:col-span-7 lg:col-start-6">

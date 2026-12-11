@@ -85,6 +85,11 @@ describe('legacy redirects', () => {
     assert.equal(isPublicRedirectSource('/the-heights'), true);
     assert.equal(isPublicRedirectSource('/the-heights/'), true);
     assert.equal(isPublicRedirectSource('/portfolio'), true);
+    assert.equal(isPublicRedirectSource('/flooring-remodel'), true);
+    assert.equal(isPublicRedirectSource('/flooring-remodel/'), true);
+    assert.equal(isPublicRedirectSource('/es/flooring-remodel'), true);
+    assert.equal(isPublicRedirectSource('/cypress-flooring-remodel'), false);
+    assert.equal(isPublicRedirectSource('/es/cypress-flooring-remodel'), false);
     assert.equal(isPublicRedirectSource('/blog/kitchen-remodel-benefits'), true);
     assert.equal(isPublicRedirectSource('/category/services'), true);
     assert.equal(isPublicRedirectSource('/tag/art'), true);
