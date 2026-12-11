@@ -158,6 +158,14 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href={es ? '/es/restoration-vs-remodel' : '/restoration-vs-remodel'}
+                  className={linkClass}
+                >
+                  {es ? 'Restauración o remodelación' : 'Restoration or a remodel'}
+                </Link>
+              </li>
+              <li>
                 <Link href={es ? '/es/houston-storm-damage' : '/houston-storm-damage'} className={linkClass}>
                   {es ? 'Daño por tormenta' : 'Storm damage'}
                 </Link>

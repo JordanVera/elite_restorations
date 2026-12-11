@@ -214,6 +214,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   ],
   relatedHeading: 'También en este sitio',
   related: [
+    { href: '/es/restoration-vs-remodel', label: 'Restauración o remodelación' },
     { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
     { href: '/es/emergency', label: 'Emergencia' },
     { href: '/es/contact', label: 'Contacto' },

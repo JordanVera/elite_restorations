@@ -93,6 +93,11 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/lib/restoration-company-page.ts',
     'src/components/restoration-company-view.tsx',
   ],
+  '/restoration-vs-remodel': [
+    'src/app/restoration-vs-remodel/page.tsx',
+    'src/lib/restoration-vs-remodel.ts',
+    'src/components/restoration-vs-remodel-view.tsx',
+  ],
   '/insurance-claims/companies': ['src/app/insurance-claims/companies/page.tsx', 'src/lib/insurers.ts'],
   '/es': ['src/app/es/page.tsx'],
   '/es/restoration': ['src/app/es/restoration/page.tsx'],
@@ -108,6 +113,11 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/app/es/restoration-company-houston/page.tsx',
     'src/lib/es/restoration-company-page.ts',
     'src/components/restoration-company-view.tsx',
+  ],
+  '/es/restoration-vs-remodel': [
+    'src/app/es/restoration-vs-remodel/page.tsx',
+    'src/lib/restoration-vs-remodel.ts',
+    'src/components/restoration-vs-remodel-view.tsx',
   ],
   '/privacy': ['src/app/privacy/page.tsx', 'src/lib/legal.ts'],
   '/terms': ['src/app/terms/page.tsx', 'src/lib/legal.ts'],
@@ -189,6 +199,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/blog',
     '/houston-storm-damage',
     '/restoration-company-houston',
+    '/restoration-vs-remodel',
     '/insurance-claims/companies',
   ];
   const spanishRoutes = [
@@ -212,6 +223,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/insurance-claims/companies',
     '/es/houston-storm-damage',
     '/es/restoration-company-houston',
+    '/es/restoration-vs-remodel',
     ...spanishServiceSlugs.map((slug) => `/es/${slug}`),
   ];
   return [

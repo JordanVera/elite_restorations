@@ -47,13 +47,22 @@ export default function SpanishServicesPage() {
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Servicios', path: '/es/services' }]}
       >
-        <Link
-          href="/es/restoration"
-          className="mt-8 inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
-        >
-          Restauración en Houston
-          <ArrowUpRight className="size-4" aria-hidden />
-        </Link>
+        <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+          <Link
+            href="/es/restoration"
+            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Restauración en Houston
+            <ArrowUpRight className="size-4" aria-hidden />
+          </Link>
+          <Link
+            href="/es/restoration-vs-remodel"
+            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Restauración o remodelación
+            <ArrowUpRight className="size-4" aria-hidden />
+          </Link>
+        </div>
       </PageHero>
 
       <section
