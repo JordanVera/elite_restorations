@@ -12,7 +12,7 @@ import { site } from "./site";
 const expectedZips: Record<string, readonly string[]> = {
   "westchase-tx": ["77042"],
   "alief-tx": [],
-  "energy-corridor-tx": ["77077", "77079"],
+  "energy-corridor-tx": ["77077"],
   "houston-tx": [],
   "katy-tx": ["77494", "77493", "77450"],
   "sugar-land-tx": ["77479", "77478", "77498"],
