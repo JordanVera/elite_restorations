@@ -10,6 +10,7 @@ import { bleedPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
 import { ProjectVideo } from "@/components/project-video";
 import { StoryCopy } from "@/components/story-copy";
+import { spanishImageText } from "@/lib/es/image-text";
 import { esProjectPages, getEsProjectPage } from "@/lib/es/project-pages";
 import { getProject } from "@/lib/projects";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
@@ -49,7 +50,7 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
 
   const images = project.gallery.map((image, index) => ({
     ...image,
-    alt: page.alts?.[index] ?? `${page.title}. Foto del trabajo de Elite Restorations en Houston.`,
+    alt: page.alts?.[index] ?? spanishImageText(image.alt),
   }));
   const cover = images.find((image) => image.src === project.cover.src) ?? images[0];
   const coverIndex = images.findIndex((image) => image.src === cover?.src);

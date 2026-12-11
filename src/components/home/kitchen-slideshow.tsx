@@ -10,17 +10,17 @@ const slides = [
   {
     src: 'kitchens/vaulted-waterfall-island.jpg',
     position: '60% 50%',
-    alt: 'Kitchen remodel in Houston with a vaulted ceiling and a waterfall island',
+    alt: 'Kitchen remodeling in Houston with a vaulted beamed ceiling and a waterfall quartz island',
   },
   {
     src: 'kitchens/crystal-pendants-marble-island.jpg',
     position: '55% 50%',
-    alt: 'Houston kitchen remodel with a marble island and crystal pendants',
+    alt: 'Kitchen remodeling in Houston with crystal pendants over a marble island, white cabinets, and a marble floor',
   },
   {
     src: 'fireplaces/linear-marble-wall.jpg',
     position: '55% 50%',
-    alt: 'Linear marble fireplace wall in a Houston living room',
+    alt: 'Tile fireplace in a Houston living room, a white marble wall with a linear gas fire',
   },
 ];
 

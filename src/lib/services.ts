@@ -131,7 +131,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/kitchen-remodeling.jpg',
-      'Houston kitchen remodel with a coffered ceiling, marble island and pendant lighting',
+      'Kitchen remodeling in Houston with a coffered ceiling, white cabinets, marble counters, and two islands with upholstered stools',
     ),
     local: {
       heading: 'A kitchen planned around how you live.',
@@ -243,7 +243,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/bathroom-remodeling.jpg',
-      'Houston bathroom remodel with a marble shower and frameless glass door',
+      'Bathroom remodeling in Houston with a marble walk-in shower, a tiled bench, and a frameless glass door',
     ),
     local: {
       heading: 'The bath you use every day, rebuilt.',
@@ -336,7 +336,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/backsplash.webp',
-      'Ceramic tile backsplash above a marble counter in a Houston kitchen',
+      'Kitchen remodeling in Houston with an arabesque tile backsplash above a marble counter',
     ),
     local: {
       heading: 'The wall that finishes the kitchen.',
@@ -422,7 +422,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/countertops.jpg',
-      'Quartz kitchen island in a Houston kitchen remodel',
+      'Kitchen remodeling in Houston with a quartz island, woven window shades, and gold lantern pendants',
     ),
     local: {
       heading: 'Stone cut to the kitchen you have.',
@@ -517,7 +517,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/wood-flooring.jpg',
-      'Light wood plank flooring in a Houston home',
+      'Wood flooring in a Houston home, light wide planks in an empty room with black-framed French doors',
     ),
     local: {
       heading: 'A floor that holds the whole house.',
@@ -603,7 +603,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/tile-flooring.jpg',
-      'Patterned tile floor in a Houston home',
+      'Tile flooring in a Houston home, black-and-white patterned squares seen through a doorway',
     ),
     local: {
       heading: 'Pattern and stone, laid for the room.',
@@ -692,7 +692,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/vinyl-flooring.jpg',
-      'Wood-look vinyl plank flooring in a Houston home',
+      'Flooring in a Houston home, wide planks beside black-framed windows and a white kitchen island',
     ),
     local: {
       heading: 'Wood look, chosen for the room.',
@@ -791,7 +791,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/laminate-flooring.jpg',
-      'Chevron laminate flooring in a Houston home',
+      'Flooring in a Houston home, a close view of light wood planks laid in a chevron',
     ),
     local: {
       heading: 'Laminate floor installation in Houston.',
@@ -873,7 +873,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/carpentry.jpg',
-      'Staircase millwork in a Houston home',
+      'Carpentry in a Houston home, a stair with wood treads and geometric wall panels',
     ),
     local: {
       heading: 'Trim that belongs to the house.',
@@ -949,7 +949,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     related: ['backsplash', 'tile-flooring', 'carpentry'],
     image: img(
       '/images/services/tile-fireplaces.jpg',
-      'Tile fireplace surround in a Houston living room',
+      'Tile fireplace in a Houston living room, a white marble wall with a linear gas fire',
     ),
     local: {
       heading: 'The wall the living room is built around.',
@@ -1073,7 +1073,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/projects/roofing/brick-home-multi-gable.webp',
-      'Brick Houston home with a multi-gable shingle roof',
+      'Roofing in Houston, a finished multi-gable architectural shingle roof on a brick home',
     ),
     local: {
       heading: 'The roof the house shows, and the one it needs.',
@@ -1213,7 +1213,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/roof-replacement.webp',
-      'Finished roof on a brick home in Houston',
+      'Roofing in Houston, a finished multi-gable architectural shingle roof on a brick home',
     ),
     local: {
       heading: 'The roof the house shows, and the one it needs.',
@@ -1329,7 +1329,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/roofing-emergency-tarp-repair.jpg',
-      'Emergency roof tarp secured on a Houston home after storm damage',
+      'Emergency roofing in Houston, an aerial view of a blue tarp covering a whole residential roof',
     ),
     local: {
       heading: 'The first dry night after a storm.',
@@ -1414,7 +1414,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/siding.jpg',
-      'Board-and-batten siding on a Houston home',
+      'Siding on a Houston home, white board-and-batten over a brick base during exterior work',
     ),
     local: {
       heading: 'The front of the house, not just a wall covering.',
@@ -1491,7 +1491,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     related: ['siding', 'carpentry', 'roofing'],
     image: img(
       '/images/projects/siding/rear-deck-glass-doors.jpg',
-      'Rear deck and glass doors on a Houston home',
+      'Siding on a Houston home, a wood porch and glass doors in a white board-and-batten wall',
     ),
     local: {
       heading: 'Outside the back door.',
@@ -1666,7 +1666,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/services/water-damage-restoration.jpg',
-      'Air movers drying a Houston home during water damage restoration',
+      'Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened',
     ),
     local: {
       heading: 'Dry the structure before you rebuild it.',
@@ -1781,7 +1781,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/projects/roofing/brick-house-missing-shingles.webp',
-      'Brick Houston house with missing roof shingles',
+      'Roofing in Houston, a brick home with the old shingles off and underlayment going on',
     ),
     local: {
       heading: 'A record of what the storm or the leak did.',
@@ -1863,7 +1863,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     ],
     image: img(
       '/images/projects/bathrooms/powder-room-charcoal-walls.jpg',
-      'Painted powder room in a Houston home after drywall repair',
+      'Bathroom remodeling in Houston, a powder room with charcoal walls, a dark wood vanity, and a marble floor',
     ),
     local: {
       heading: 'The finish you notice when the work is done.',
