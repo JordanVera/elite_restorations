@@ -1677,7 +1677,7 @@ export const esPostsC: Article[] = [
     lines: ['Gabinetes nuevos,', 'cubiertas nuevas, en orden.'],
     description:
       'Cambiar gabinetes y cubiertas de cocina en una casa de Copperfield: qué va primero, qué muestran las cajas viejas y la losa, y cuándo se corta la piedra.',
-    lede: 'Copperfield son casas de ladrillo de fines de los setenta y de los ochenta, sobre losa de concreto convencional, entre la Highway 6, Clay Road, FM 529 y Barker Cypress Road. Muchas de sus cocinas se renovaron una pieza a la vez, así que los gabinetes, las cubiertas y el piso pueden venir de décadas distintas. Cuando llega el momento de cambiar los gabinetes, las cubiertas o los dos, el orden del trabajo importa más que el catálogo.',
+    lede: 'En Copperfield las casas son de ladrillo, de finales de los setenta y de los ochenta, sobre losa de concreto convencional, entre la Highway 6, Clay Road, la FM 529 y Barker Cypress Road. Muchas cocinas se remodelaron por partes, así que los gabinetes, las cubiertas y el piso pueden ser de décadas distintas. Cuando toca cambiar los gabinetes, las cubiertas o los dos, el orden de la remodelación importa más que el catálogo.',
     image: '/images/projects/kitchens/shaker-diagonal-tile-floor.jpg',
     service: 'kitchen-remodeling',
     ctaTitle: '¿Quiere que midamos los gabinetes y las cubiertas?',
@@ -1689,33 +1689,33 @@ export const esPostsC: Article[] = [
     ],
     faqs: [
       {
-        q: '¿Puedo dejar mis gabinetes y cambiar solo las cubiertas?',
-        a: 'A veces. Las cajas tienen que estar firmes, a escuadra y a nivel, porque la piedra se corta con los gabinetes tal como están. Una caja blanda por una fuga vieja, o una hilera que se separó del muro, se arregla o se cambia primero. Una cubierta nueva sobre una caja mala se mueve y la unión se abre.',
+        q: '¿Puedo conservar mis gabinetes y cambiar solo las cubiertas?',
+        a: 'A veces. Las cajas tienen que estar firmes, a escuadra y a nivel, porque la piedra se corta a la medida de los gabinetes, tal como están. Una caja reblandecida por una fuga vieja, o una hilera que se despegó del muro, se repara o se cambia primero. Una cubierta nueva sobre una caja en mal estado se bambolea, y la junta se abre.',
       },
       {
         q: '¿Qué va primero, los gabinetes o las cubiertas?',
-        a: 'Los gabinetes. La cubierta se plantilla cuando las cajas están puestas y a nivel, y se corta con esa plantilla. Pedir la piedra antes de que existan los gabinetes es cortar a ojo. El backsplash va después de la cubierta, para que la unión quede en una línea limpia.',
+        a: 'Los gabinetes. La cubierta se plantilla cuando las cajas ya están puestas y a nivel, y la piedra se corta con esa plantilla. Pedir la piedra antes de que existan los gabinetes es cortar a ojo. El backsplash va después de la cubierta, para que la junta quede en una línea limpia.',
       },
       {
-        q: '¿Cambiar la cubierta o los gabinetes pide permiso?',
-        a: 'Cambiar gabinetes y cubiertas en el mismo lugar normalmente se queda del lado del acabado. Mover el fregadero, agregar un circuito o cambiar la plomería es otra cosa. Copperfield está en la Ciudad de Houston, así que cualquier permiso viene de Houston. Revisamos la dirección y el alcance antes de empezar.',
+        q: '¿Cambiar la cubierta o la hilera de gabinetes requiere permiso?',
+        a: 'Cambiar gabinetes y cubiertas en el mismo lugar normalmente se queda en el acabado. Mover el fregadero, agregar un circuito o cambiar la plomería es otra cosa. Copperfield está en la Ciudad de Houston, así que cualquier permiso viene de Houston. Revisamos la dirección y el alcance antes de empezar.',
       },
       {
         q: '¿Puedo quedarme en la casa durante la obra?',
-        a: 'Sí, si puede cocinar en otro lado los días que el fregadero y la estufa están fuera. Cerramos la cocina hacia el resto de la casa, dejamos un paso y le decimos qué días no hay agua. La cocina es la obra hasta que el fregadero vuelva a guardar agua.',
+        a: 'Sí, si puede cocinar en otro lado los días en que el fregadero y la estufa no se pueden usar. Cerramos la cocina para separarla del resto de la casa, dejamos un paso y le decimos qué días no hay agua. La cocina es la obra hasta que el fregadero vuelva a guardar agua.',
       },
     ],
     sections: [
       {
-        heading: 'Por qué estas cocinas se cambian por piezas',
+        heading: 'Por qué estas cocinas se cambian por partes',
         blocks: [
           {
             type: 'p',
-            text: 'En Copperfield muchas cocinas quedaron como cuarto aparte, separado de la sala familiar. Con los años, muchas se renovaron una pieza a la vez: una cubierta nueva en una década, un piso nuevo en otra, gabinetes que se quedaron del primer dueño. Es una forma normal de vivir en una casa. También significa que lo viejo y lo nuevo tienen que encontrarse. Una cubierta nueva cortada para gabinetes que se hundieron, o un piso puesto alrededor de cajas que se cambiarán el año próximo, hace más difícil el segundo paso.',
+            text: 'En Copperfield muchas cocinas se quedaron como un cuarto propio, aparte de la sala familiar. Con los años, muchas se remodelaron por partes: una cubierta nueva en una década, un piso nuevo en otra, y gabinetes que se quedaron del primer dueño. Es una forma normal de vivir en una casa. También significa que lo viejo y lo nuevo tienen que empatar. Una cubierta nueva cortada para gabinetes que se pandearon, o un piso puesto alrededor de cajas que se van a cambiar el año que viene, complica el siguiente paso.',
           },
           {
             type: 'p',
-            text: 'Por eso la primera pregunta no es qué estilo de puerta quiere. Es qué piezas salen ahora y cuáles se quedan. Lo anotamos cuarto por cuarto, y solo tocamos lo que usted enlista. No le imponemos un solo paquete a una cocina que nunca se rehízo toda de una vez.',
+            text: 'Por eso la primera pregunta de la remodelación no es qué estilo de puerta quiere. Es qué sale ahora y qué se queda. Lo anotamos cuarto por cuarto, y solo tocamos lo que usted ponga en la lista. No le imponemos un paquete completo a una cocina que nunca se remodeló toda de una vez.',
           },
         ],
       },
@@ -1724,11 +1724,11 @@ export const esPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Los gabinetes van primero porque la piedra depende de ellos. Cuando las cajas están puestas, a plomo y a nivel, la cubierta se plantilla con la cocina tal como queda: el fregadero, la estufa, el voladizo donde alguien acerca un banco y la unión puesta donde no se vea. La losa se corta con esa plantilla. Un rectángulo de fábrica pedido de antemano deja una rendija que la luz de la tarde encuentra enseguida.',
+            text: 'Los gabinetes van primero porque la piedra depende de ellos. Cuando las cajas están puestas, a plomo y a nivel, la cubierta se plantilla a partir de la cocina tal como queda: el fregadero, la estufa, el voladizo donde se arrima un banco, y la junta donde no quede a la vista. La losa se corta con esa plantilla. Un rectángulo de fábrica pedido de antemano deja una rendija que la luz de la tarde encuentra enseguida.',
           },
           {
             type: 'p',
-            text: 'Los clientes escogen la losa en el patio de Expo Stone, en 1055 W Sam Houston Pkwy N en Houston, y Elite instala las cubiertas. El inventario cambia, así que la losa que tiene enfrente es la que hay que juzgar, no un nombre en una muestra chica. El cuarzo y el granito se comportan distinto, y el artículo sobre cuarzo o granito en Houston lo explica. Esta página se queda con el orden del trabajo.',
+            text: 'Los clientes eligen la losa en el patio de Expo Stone, en 1055 W Sam Houston Pkwy N, en Houston, y Elite instala las cubiertas. El patio cambia, así que la losa que tiene enfrente es la que hay que juzgar, no un nombre en una muestra chica. El cuarzo y el granito no se comportan igual, y el artículo sobre cuarzo o granito en Houston lo explica. En esta página nos quedamos con el orden del trabajo.',
           },
         ],
       },
@@ -1737,15 +1737,15 @@ export const esPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Al quitar los gabinetes viejos se ve lo que el cuarto ha estado haciendo. Debajo del fregadero y del lavaplatos buscamos madera blanda, un piso manchado y una base que se quedó húmeda. Un gabinete que se ve bien desde el cuarto puede esconder una fuga lenta y vieja. Lo podrido se saca y lo mojado se seca antes de poner las cajas nuevas. No se instala un gabinete nuevo sobre un piso mojado.',
+            text: 'Al quitar los gabinetes viejos se ve cómo ha estado el cuarto. Debajo del fregadero y del lavavajillas buscamos madera blanda, un piso manchado y una base que se quedó húmeda. Un gabinete que se ve bien desde el cuarto puede esconder una fuga lenta y vieja. Lo podrido se saca y lo mojado se seca antes de poner las cajas nuevas. No se instala un gabinete nuevo sobre un piso mojado.',
           },
           {
             type: 'p',
-            text: 'La losa en Copperfield es de concreto convencional, sin post-tensado, así que no hay cable que ubicar antes de considerar un drenaje. El concreto sigue siendo lo bastante viejo como para estar disparejo. Una cresta bajo las cajas se marca en las puertas y en la cubierta. Revisamos el plano en la visita y nivelamos la hilera donde se apoyan las cajas. Mover el fregadero significa cortar ese concreto. Dejar el lavabo sobre su drenaje evita el corte, y escogemos entre los dos antes de que alguien desarme la cocina.',
+            text: 'La losa en Copperfield es de concreto convencional, no postensado, así que no hay cable que localizar antes de pensar en un drenaje. El concreto ya tiene edad suficiente para estar disparejo. Un lomo bajo las cajas se nota en las puertas y en la cubierta. En la visita vemos si la losa está pareja y nivelamos el tramo donde se apoyan las cajas. Mover el fregadero significa cortar ese concreto. Dejar el lavabo sobre su drenaje evita el corte, y elegimos entre los dos antes de que alguien desarme la cocina.',
           },
           {
             type: 'p',
-            text: 'Si el agua de una fuga llega a los gabinetes y entra el seguro, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. Los gabinetes y las cubiertas nuevas que usted quiera después del secado son una remodelación que usted elige.',
+            text: 'Si el agua de una fuga llega a los gabinetes y el seguro entra en el trabajo, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. Los gabinetes y las cubiertas nuevas que usted quiera después del secado son una remodelación que usted elige.',
           },
         ],
       },
@@ -1754,11 +1754,11 @@ export const esPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Antes de pedir los gabinetes, decida si el piso nuevo pasa por debajo de ellos o se detiene en ellos. Cambia la altura de las cajas y del zoclo, y decide si el lavaplatos todavía sale deslizando. El muro detrás de la cubierta se repara y se pinta antes de poner el backsplash. El backsplash va al final, después de la cubierta, para que la loseta se una con la piedra en una línea limpia. El artículo del backsplash en Katy y Cinco Ranch explica ese paso con más detalle.',
+            text: 'Antes de pedir los gabinetes, decida si el piso nuevo de la remodelación pasa por debajo de ellos o se detiene en ellos. Eso cambia la altura de las cajas y del zoclo del gabinete, y define si el lavavajillas todavía sale al jalarlo. El muro detrás de la cubierta se repara y se pinta antes de poner el backsplash. El backsplash va al final, después de la cubierta, para que la loseta se encuentre con la piedra en una línea limpia. El artículo del backsplash en Katy y Cinco Ranch explica ese paso con más detalle.',
           },
           {
             type: 'p',
-            text: 'Los contactos, la campana y la placa del apagador se deciden antes de que desaparezcan detrás del acabado. Mover un contacto es trabajo eléctrico y forma parte del alcance, no una sorpresa el último día.',
+            text: 'Los contactos, la campana y la placa del interruptor se deciden antes de que el acabado los tape. Mover un contacto es trabajo eléctrico y forma parte del alcance, no una sorpresa el último día.',
           },
         ],
       },
@@ -1767,22 +1767,27 @@ export const esPostsC: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Copperfield está en la Ciudad de Houston, así que el permiso que el trabajo requiera viene de Houston. Muchas calles también tienen una asociación que revisa el exterior de la casa. La cocina por dentro normalmente queda fuera de esa revisión, pero no todas las calles tienen el mismo grupo, así que preguntamos por la suya. Una cerca o el color del frente son más su tema que una cubierta.',
+            text: 'Copperfield está en la Ciudad de Houston, así que el permiso que el trabajo requiera viene de Houston. Muchas calles también tienen una asociación que revisa el exterior de la casa. La cocina por dentro normalmente queda fuera de esa revisión, pero no todas las calles tienen el mismo grupo, así que preguntamos por la suya. Les importa más una cerca o el color del frente que una cubierta.',
           },
           {
             type: 'p',
-            text: 'No fijamos un número de días hasta ver la cocina. Un cambio en el mismo lugar con cajas firmes toma menos tiempo que uno que mueve el fregadero o repara un piso. La lechada y las uniones necesitan tiempo antes del uso diario, y le decimos cuánto según los productos de la obra. Llame al (713) 909-0034 con la dirección y una foto de la hilera de gabinetes. Programamos Copperfield desde nuestra oficina del oeste de Houston, de lunes a sábado, de 8:00 AM a 6:00 PM.',
+            text: 'No fijamos un número de días hasta ver la cocina. Un cambio en el mismo lugar, con cajas firmes, toma menos tiempo que uno que mueve el fregadero o repara el piso. La lechada y las juntas necesitan tiempo antes del uso diario, y le decimos cuánto según los productos de la obra. Llame al (713) 909-0034 con la dirección y una foto de la hilera de gabinetes. Agendamos Copperfield desde nuestra oficina en el oeste de Houston, de lunes a sábado, de 8:00 AM a 6:00 PM.',
           },
           {
             type: 'links',
             items: [
               { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
               { href: '/kitchen-remodeling-copperfield-tx', label: 'Remodelación de cocinas en Copperfield' },
+              { href: '/es/bathroom-remodeling', label: 'Remodelación de baños' },
+              { href: '/bathroom-remodeling-copperfield-tx', label: 'Remodelación de baños en Copperfield' },
+              { href: '/es/wood-flooring', label: 'Pisos de madera' },
+              { href: '/es/tile-flooring', label: 'Pisos de loseta' },
+              { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+              { href: '/es/laminate-flooring', label: 'Pisos laminados' },
               { href: '/es/countertops', label: 'Cubiertas' },
               { href: '/countertops-copperfield-tx', label: 'Cubiertas en Copperfield' },
               { href: '/es/backsplash', label: 'Backsplash' },
               { href: '/es/copperfield-tx', label: 'Copperfield' },
-              { href: '/bathroom-remodeling-copperfield-tx', label: 'Remodelación de baños en Copperfield' },
               { href: '/es/expo-stone-countertops-houston', label: 'Cubiertas de Expo Stone' },
               {
                 href: '/es/blog/houston-kitchen-remodel-ideas',
@@ -1795,6 +1800,10 @@ export const esPostsC: Article[] = [
               {
                 href: '/es/blog/kitchen-backsplash-cinco-ranch-katy',
                 label: 'El backsplash después de las cubiertas',
+              },
+              {
+                href: '/es/kitchen-remodel-cost-houston',
+                label: 'Qué cambia el costo de remodelar una cocina',
               },
               { href: '/es/contact', label: 'Contacto' },
             ],

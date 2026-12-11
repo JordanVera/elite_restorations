@@ -31,6 +31,7 @@ const extraHrefs = new Set([
   '/gazebos',
   '/es/expo-stone-countertops-houston',
   '/es/floor-and-decor-flooring-installation-houston',
+  '/es/kitchen-remodel-cost-houston',
 ]);
 
 function withPath(article: Article): EsPost {
