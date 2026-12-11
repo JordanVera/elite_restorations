@@ -15,7 +15,8 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   crumb: 'Restoration company',
   callLabel: 'Call (713) 909-0034',
   textLabel: 'Text us',
-  imageAlt: 'Air movers drying a water-damaged room in a Houston home',
+  imageAlt:
+    'Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened',
   sections: [
     {
       id: 'company',
@@ -192,6 +193,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   ],
   relatedHeading: 'Also on this site',
   related: [
+    { href: '/restoration-vs-remodel', label: 'Restoration or a remodel' },
     { href: '/houston-storm-damage', label: 'Houston storm damage' },
     { href: '/emergency', label: 'Emergency help' },
     { href: '/contact', label: 'Contact' },

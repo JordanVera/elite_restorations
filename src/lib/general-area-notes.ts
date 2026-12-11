@@ -1,6 +1,7 @@
-/** Copy for area pages outside the three neighborhoods beside the office. */
+/** Copy for area pages outside Westchase and Alief. */
 
 export const generalAreaSlugs = [
+  'energy-corridor',
   'houston',
   'katy',
   'sugar-land',
@@ -16,6 +17,7 @@ export const generalAreaSlugs = [
   'west-university',
   'river-oaks',
   'pearland',
+  'rice-village',
 ] as const;
 
 export type GeneralAreaSlug = (typeof generalAreaSlugs)[number];
@@ -505,6 +507,70 @@ export const generalAreaNotes: Record<GeneralAreaSlug, GeneralAreaNote> = {
       {
         q: 'What should a water call in Pearland include?',
         a: 'Where the water entered this house. Clear Creek is the drainage corridor. A supply leak and water that came from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'energy-corridor': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in the Energy Corridor, in 77077, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'Energy Corridor remodeling for kitchens, baths, and floors in 77077, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Remodeling in the Energy Corridor starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'The Energy Corridor is the west Houston district along Interstate 10, in Harris County, north of our office in west Houston. 77077 is the ZIP code for this page. Houses, townhomes, and apartments sit between the office parks, from Eldridge toward Highway 6. It is inside the City of Houston. A permit, when the work needs one, is a City of Houston permit. We confirm the address.',
+      'The blocks mix single-family houses, townhomes, and apartments. Many of the houses date from the 1960s and 1970s, with later townhomes and newer houses on older lots. Slabs are the usual foundation. A townhome shares a wall. A single-family house on the next block does not. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive from our office in west Houston is Highway 6 north to Interstate 10. Interstate 10 at Eldridge Parkway is the landmark for this district. There is no storefront in the Energy Corridor. The visit is at the property. Many townhome communities have an association that reviews exterior color, fences, and sometimes a roof. A kitchen or a bathroom inside the house is usually outside that review.',
+      'Terry Hershey Park and Buffalo Bayou run through the district. Low ground along the bayou has taken storm water in past tropical storms. Houses and apartments on higher ground did not all see the same water. A supply leak and water that rose outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The links below open kitchens, baths, and floors in the Energy Corridor first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'Which Energy Corridor ZIP code does this page name?',
+        a: '77077. The Energy Corridor is the west Houston district along Interstate 10, north of our office in west Houston. If the address uses another ZIP code, call and we will confirm the visit from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in the Energy Corridor?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have an Energy Corridor page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in the Energy Corridor?',
+        a: 'The City of Houston, when the work needs a permit. Many townhome communities also have an association that reviews the exterior. A kitchen or a bathroom inside the house is usually outside that review. We confirm the address before exterior materials are ordered.',
+      },
+      {
+        q: 'How do you handle water damage in the Energy Corridor?',
+        a: 'We start with where the water entered this house. Buffalo Bayou is the drainage through the district. A leak inside and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'rice-village': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Rice Village, in 77005, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'Rice Village remodeling for kitchens, baths, and floors in 77005, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Rice Village remodeling starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'Rice Village is the shopping streets near Rice Boulevard and Kirby, in Harris County, east of our office in west Houston. 77005 is the ZIP code for this page. The houses around those shops are in Houston. West University Place is the city next door and issues its own permits. We confirm the address before we treat the job as a Houston permit.',
+      'Older houses here are commonly pier-and-beam cottages and bungalows, with original trim and rooms that were not built as one open plan. Newer infill next door may be a slab townhome. Kitchens are often still small, and older walls are not always square. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive is the Westpark Tollway or US-59 from our office in west Houston. Village streets are busy with shoppers. There is no Rice Village storefront. The visit is at the property. A material drop is planned for the cottage lot, not for a cul-de-sac. Many blocks have an older character without sitting in a formal historic district. We check the block before exterior materials are ordered.',
+      'Brays Bayou is not far south. Low ground nearer the bayou has taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A leak under a pier cottage and water that rose outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The links below open kitchens, baths, and floors in Rice Village first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'What ZIP code is this Rice Village page for?',
+        a: '77005. Rice Village is the shopping streets near Rice Boulevard and Kirby, in Houston, beside West University Place. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in Rice Village?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have a Rice Village page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in Rice Village?',
+        a: 'The City of Houston, when the work needs a permit. West University Place next door issues its own permits, and that desk is not this address. Many blocks have an older character without sitting in a formal historic district. We check the block before exterior materials are ordered.',
+      },
+      {
+        q: 'How do you handle water damage in Rice Village?',
+        a: 'We start with where the water entered this house. A leak under a pier cottage and water from Brays Bayou can be different policies. Your insurer decides. We dry and repair what you hire.',
       },
     ],
   },

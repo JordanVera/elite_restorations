@@ -38,7 +38,7 @@ function cause(
       input.image ??
       img(
         "/images/services/water-damage-restoration.jpg",
-        "Air movers drying a Houston property during water damage restoration",
+        "Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened",
       ),
   };
 }

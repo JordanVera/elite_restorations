@@ -1,7 +1,9 @@
 import type { Img } from '@/lib/images';
+import { photoAltSpanish } from '@/lib/project-photo-alts';
 
 /** Spanish alt text for photographs shown on Spanish pages. English alts stay on English pages. */
 const sentences: Record<string, string> = {
+  ...photoAltSpanish,
   'Houston kitchen remodel with a coffered ceiling, twin marble islands and pendant lighting':
     'Remodelación de cocina en Houston con plafón artesonado, dos islas de mármol y luz de colgantes',
   'Houston bathroom remodel with a white double vanity, marble wall and oval mirrors':

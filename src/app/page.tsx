@@ -1,12 +1,14 @@
 import type { Metadata } from 'next';
 import dynamic from 'next/dynamic';
 
+import { FaqSection } from '@/components/faq-section';
 import { HomeFinalCta } from '@/components/home/home-final-cta';
 import { HomeHero } from '@/components/home/home-hero';
 import { HomeManifesto } from '@/components/home/home-manifesto';
 import { HomeTestimonials } from '@/components/home/home-testimonials';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import type { IndexService } from '@/components/home/service-index';
+import { homeFaqsEn } from '@/lib/faqs/home';
 import { servicesInDisplayOrder } from '@/lib/services';
 import { compareHomeServiceOrder } from '@/lib/service-nav';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
@@ -36,6 +38,7 @@ export default function HomePage() {
     { href: '/tile-flooring', label: 'Tile flooring' },
     { href: '/vinyl-flooring', label: 'Vinyl flooring' },
     { href: '/laminate-flooring', label: 'Laminate flooring' },
+    { href: '/restoration-vs-remodel', label: 'Restoration or a remodel' },
     { href: '/water-damage-restoration', label: 'Water damage restoration' },
     { href: '/roofing', label: 'Roofing' },
     { href: '/restoration', label: 'Houston restoration services' },
@@ -77,6 +80,12 @@ export default function HomePage() {
       />
       <HomeProcess />
       <HomeTestimonials />
+      <FaqSection
+        id="home-faq-heading"
+        title="Good to know."
+        items={homeFaqsEn}
+        inLanguage="en"
+      />
       <HomeFinalCta />
     </>
   );

@@ -8,7 +8,7 @@ import { getServiceArea } from '@/lib/service-areas';
 import { getService, isCityIndexedService, servicePath, services } from '@/lib/services';
 
 /** Neighborhoods beside the office in west Houston. Slugs match `site.serviceArea`. */
-export const nearOfficeSlugs = ['westchase', 'alief', 'energy-corridor'] as const;
+export const nearOfficeSlugs = ['westchase', 'alief'] as const;
 
 export type AreaPage = {
   slug: string;
@@ -29,6 +29,11 @@ export type AreaPage = {
   aboutEyebrow?: string;
   /** Schema place name. Near-office pages keep "{name}, Houston, TX". */
   schemaName?: string;
+  /**
+   * ZIP codes this hub serves. When set, schema uses this list instead of
+   * codes mentioned in the copy. The office ZIP is never a service target.
+   */
+  postalCodes?: readonly string[];
 };
 
 /**
@@ -126,39 +131,6 @@ const notes: Record<
       },
     ],
   },
-  'energy-corridor': {
-    lede:
-      'The Energy Corridor is the west Houston district along Interstate 10, north of our office in west Houston. We schedule work here from our office in west Houston.',
-    description:
-      'Energy Corridor 77077 and 77079, Houston, TX, along Interstate 10 near our office in west Houston. Remodeling, then restoration.',
-    paragraphs: [
-      'The Energy Corridor is the I-10 district from the office parks near Eldridge toward Highway 6, with houses, townhomes, and apartments between the towers. A townhome with a shared wall and a single-family house on the next block are different jobs. The district name does not choose the work.',
-      'Residential stock mixes 1960s and 1970s houses, later townhomes, and newer houses on older lots. Slabs are the normal foundation. Moving a shower or a sink means cutting concrete unless the fixture stays on its drain. Newer slabs are often post-tension, with cables that have to be located before anyone cuts. The corridor mixes decades, and we treat each house on its own.',
-      'Interstate 10 at Eldridge Parkway is about 6 miles north of our office in west Houston in a straight line. The drive is Highway 6 north to the freeway. The office is in Crestwater, near George Bush Park, south of the corridor. There is no corridor showroom.',
-      'Terry Hershey Park and Buffalo Bayou run through the district. Low ground along the bayou has flooded in past tropical storms, including when the upstream reservoirs released. Houses and apartments on higher ground did not all take water. A second-floor supply leak is a different problem from bayou water. We ask which one happened. Wind and hail still belong in any roof conversation, separate from rising water. Your insurer decides which policy applies.',
-      'Many townhome communities have an association that reviews exterior changes: roof color, siding, fences, and sometimes a deck. A kitchen or a bath inside the house is usually outside that review. This is Houston, so there is no zoning, and a permit depends on whether plumbing, electrical, or structure changes. We confirm the address before we treat a townhome rule as if it were the city.',
-      'Roofs sit on houses and on townhomes, so staging and debris are planned for the one you have. Siding shows up on house walls and on the back of townhomes. Patios may be a court or a yard, and water still has to leave the wall, especially on lower ground near the bayou. Interior floors need a flat slab. A ridge will show through vinyl or large tile. Wood acclimates in the house. Showers are waterproofed before the finish tile.',
-      'Every service we schedule in the corridor has its own page in the list below. Use those for the trade. Use this page for where the office sits relative to the district and for the housing the visits actually see.',
-    ],
-    faqs: [
-      {
-        q: 'Where is the office relative to the Energy Corridor?',
-        a: 'At our office in west Houston, in Crestwater near George Bush Park, south of Interstate 10. Interstate 10 at Eldridge is about 6 miles north in a straight line. The usual drive is Highway 6 up to the freeway. Corridor work is scheduled from that office. There is not a separate showroom in the district.',
-      },
-      {
-        q: 'Are Energy Corridor homes all the same age?',
-        a: 'No. The district mixes 1960s and 1970s houses, later townhomes, and newer houses on older lots. Slabs are the usual foundation. Some newer slabs are post-tension, which changes whether a drain can move. Townhomes add shared walls and, often, an association that reviews the exterior. We identify the building on the visit.',
-      },
-      {
-        q: 'How does Buffalo Bayou affect restoration in the Energy Corridor?',
-        a: 'Low ground along the bayou has flooded in past tropical storms, including after reservoir releases. That is not every house in the district. We start with where water entered this building. A roof leak, a supply line, and bayou water are different jobs, and they can be different insurance policies. Your insurer decides coverage. We map, dry, and repair what you hire.',
-      },
-      {
-        q: 'Do you work on Energy Corridor townhomes?',
-        a: 'Yes. A townhome bath shares a wall and a stack. A townhome roof may have rules about color and about where debris can sit. A single-family house nearby does not have those limits. Both are scheduled from our office in west Houston. The page for each trade describes how the work changes. The visit confirms which building you have.',
-      },
-    ],
-  },
 };
 
 function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
@@ -168,9 +140,7 @@ function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
   const title =
     areaSlug === 'westchase'
       ? 'Westchase 77042, Houston, TX'
-      : areaSlug === 'energy-corridor'
-        ? 'Energy Corridor, Houston 77077, 77079'
-        : postalPlaceLabel(area.name, area.slug);
+      : postalPlaceLabel(area.name, area.slug);
   if (!titleFits(title)) throw new Error(`Area title does not fit: ${title}`);
   return {
     slug: `${area.slug}-tx`,
@@ -191,12 +161,6 @@ function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
         href: '/laminate-flooring',
         label: 'Laminate floor installation in Houston',
       },
-      ...(areaSlug === 'energy-corridor'
-        ? [
-            { href: '/copperfield-tx', label: 'Copperfield' },
-            { href: '/jersey-village-tx', label: 'Jersey Village' },
-          ]
-        : []),
     ],
   };
 }

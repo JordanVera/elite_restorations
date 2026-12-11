@@ -70,6 +70,11 @@ describe('legacy redirects', () => {
       '/wood-flooring',
       '/blog',
       '/projects',
+      '/warranty',
+      '/es/warranty',
+      '/restoration-vs-remodel',
+      '/es/restoration-vs-remodel',
+      '/rice-village-tx',
     ]) {
       assert.equal(paths.has(path), false, path);
       assert.equal(isPublicRedirectSource(path), false, path);
