@@ -6,7 +6,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   path: '/es/restoration-company-houston',
   metaTitle: 'Empresa de restauración en Houston',
   description:
-    'Empresa de restauración en Houston por agua, tormenta y fuego, y remodelación. Familiar desde 1993. Oeste de Houston (77082). Llame al (713) 909-0034.',
+    'Empresa de restauración en Houston por agua, tormenta y fuego, y remodelación. Familiar desde 1993. Oeste de Houston. Llame al (713) 909-0034.',
   eyebrow: 'Houston',
   title: ['Empresa de restauración', 'en Houston, TX'],
   h1: 'Empresa de restauración en Houston, TX',
@@ -23,7 +23,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
       heading: 'Una oficina para el daño y para la remodelación.',
       paragraphs: [
         'Buscar una empresa de restauración en Houston suele empezar con agua, una mancha después de la tormenta, o un techo abierto. Las empresas de restauración en Houston no hacen el mismo trabajo. Una empresa que también remodela puede seguir desde el secado hasta los cuartos que vuelven a usarse.',
-        'Las dos cosas se programan desde nuestra oficina en el oeste de Houston (77082). La visita es en la propiedad. No hay un segundo local en cada vecindario. De lunes a sábado la oficina abre de 8:00 a. m. a 6:00 p. m. Si sigue entrando agua, o el techo está abierto, llame al (713) 909-0034. Puede enviar un texto al mismo número cuando no pueda hablar.',
+        'Las dos cosas se programan desde nuestra oficina en el oeste de Houston. La visita es en la propiedad. No hay un segundo local en cada vecindario. De lunes a sábado la oficina abre de 8:00 a. m. a 6:00 p. m. Si sigue entrando agua, o el techo está abierto, llame al (713) 909-0034. Puede enviar un texto al mismo número cuando no pueda hablar.',
         'La dirección es 511 Crestwater Ct, Houston, TX 77082. El nombre de la empresa es Elite Restorations. El sitio es https://eliterestorations.com. Empresa familiar, en Houston desde 1993. El domingo la oficina está cerrada. La visita sigue siendo en la casa, el apartamento o el edificio.',
       ],
     },
@@ -181,7 +181,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   areasEyebrow: 'Dónde trabajamos',
   areasHeading: 'Ciudades, vecindarios y zonas de servicio.',
   areasIntro:
-    'Abajo está cada página de ciudad y de vecindario. Esas páginas describen las casas. La lista de zonas reúne las comunidades que cubrimos desde nuestra oficina en el oeste de Houston (77082). Westchase, Alief y el Energy Corridor tienen su propia página de zona, porque quedan junto a la oficina. Las demás comunidades enlazan a su página de daño de agua, que es la visita de restauración que programamos ahí.',
+    'Abajo está cada página de ciudad y de vecindario. Esas páginas describen las casas. La lista de zonas reúne las comunidades que cubrimos desde nuestra oficina en el oeste de Houston. Westchase, Alief y el Energy Corridor tienen su propia página de zona, porque quedan junto a la oficina. Las demás comunidades enlazan a su página de daño de agua, que es la visita de restauración que programamos ahí.',
   citiesLabel: 'Páginas de ciudades y vecindarios',
   areasLabel: 'Zonas de servicio',
   faqEyebrow: 'Preguntas',
@@ -197,7 +197,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
     },
     {
       q: '¿Dónde está la oficina y a qué hora abre?',
-      a: 'Nuestra oficina en el oeste de Houston (77082) está en 511 Crestwater Ct, Houston, TX 77082. Llame al (713) 909-0034. De lunes a sábado, de 8:00 a. m. a 6:00 p. m. El domingo la oficina está cerrada. La visita es en su propiedad.',
+      a: 'Nuestra oficina en el oeste de Houston está en 511 Crestwater Ct, Houston, TX 77082. Llame al (713) 909-0034. De lunes a sábado, de 8:00 a. m. a 6:00 p. m. El domingo la oficina está cerrada. La visita es en su propiedad.',
     },
     {
       q: '¿Solo trabajan cerca de la oficina?',
@@ -230,7 +230,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
 assertHubCopy(restorationCompanyEs, {
   min: 1100,
   max: 2200,
-  officePhrase: 'nuestra oficina en el oeste de Houston (77082)',
+  officePhrase: 'nuestra oficina en el oeste de Houston',
   adjusterPhrase: 'No somos ajustadores públicos.',
   negotiates: /negocia el alcance del reclamo/,
 });

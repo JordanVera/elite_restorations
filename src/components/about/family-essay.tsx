@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import { DriftPhoto } from '@/components/about/drift-photo';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { Photo } from '@/components/photo';
@@ -60,6 +62,47 @@ export function FamilyEssay({ locale = 'en' }: { locale?: 'en' | 'es' }) {
                 {es
                   ? 'Empezamos como remodeladores y crecimos hacia la restauración porque las dos están muy cerca. Saber cómo se arma una casa nos hace mejores para repararla después de una tormenta o una fuga, y saber cómo falla nos hace mejores para volver a construirla.'
                   : 'We began as remodelers and grew into restoration because the two are closely related. Knowing how a house goes together makes us better at repairing it after a storm or a leak, and knowing how it fails makes us better at building it back.'}
+              </p>
+            </Reveal>
+            <Reveal>
+              <p className="measure">
+                {es ? (
+                  <>
+                    Ese trabajo sigue siendo la{' '}
+                    <Link
+                      href="/es/kitchen-remodeling"
+                      className="text-foreground underline decoration-foreground/30 underline-offset-4"
+                    >
+                      remodelación de cocinas
+                    </Link>{' '}
+                    y la{' '}
+                    <Link
+                      href="/es/bathroom-remodeling"
+                      className="text-foreground underline decoration-foreground/30 underline-offset-4"
+                    >
+                      remodelación de baños
+                    </Link>
+                    .
+                  </>
+                ) : (
+                  <>
+                    That work is still{' '}
+                    <Link
+                      href="/kitchen-remodeling"
+                      className="text-foreground underline decoration-foreground/30 underline-offset-4"
+                    >
+                      kitchen remodeling
+                    </Link>{' '}
+                    and{' '}
+                    <Link
+                      href="/bathroom-remodeling"
+                      className="text-foreground underline decoration-foreground/30 underline-offset-4"
+                    >
+                      bathroom remodeling
+                    </Link>
+                    .
+                  </>
+                )}
               </p>
             </Reveal>
           </div>

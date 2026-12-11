@@ -18,18 +18,18 @@ const details: Record<string, { setting: string; clause: string }> = {
   },
   Westchase: {
     setting:
-      'Westchase is the west Houston district of offices, townhomes, and houses along Westheimer and the Beltway. Our office in west Houston (77082) is a short drive from the district, near George Bush Park.',
-    clause: 'townhomes and single-family houses around the 77082 office',
+      'Westchase is the west Houston district of offices, townhomes, and houses along Westheimer and the Beltway. Our office in west Houston is a short drive from the district, near George Bush Park.',
+    clause: 'townhomes and single-family houses around the office in west Houston',
   },
   Alief: {
     setting:
-      'Alief is a southwest Houston community of ranch houses and two-story homes, usually on slabs, where kitchens and baths have often been updated one piece at a time. It sits just south of our office ZIP, 77082.',
+      'Alief is a southwest Houston community of ranch houses and two-story homes, usually on slabs, where kitchens and baths have often been updated one piece at a time. It sits just south of our office in west Houston.',
     clause: 'ranch houses and two-story homes just south of the office',
   },
   'Energy Corridor': {
     setting:
-      'The Energy Corridor is the west Houston district along Interstate 10, beside our office in 77082. It mixes single-family houses, townhomes, and apartments with the offices the corridor is named for.',
-    clause: 'houses and townhomes along Interstate 10, beside the 77082 office',
+      'The Energy Corridor is the west Houston district along Interstate 10, beside our office in west Houston. It mixes single-family houses, townhomes, and apartments with the offices the corridor is named for.',
+    clause: 'houses and townhomes along Interstate 10, beside the office in west Houston',
   },
   Katy: {
     setting:

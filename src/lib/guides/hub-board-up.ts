@@ -55,7 +55,7 @@ export const emergencyBoardUpGuide: ServiceGuide = {
       heading: "What temporary protection includes.",
       paragraphs: [
         "We measure the opening, photograph it, and fasten a rigid cover to framing that can hold it. Windows, doors, and broken wall sections get a cover that sheds water away from the interior. On a house the board may sit until the glass is available. On an apartment or a storefront we note the unit so the photos match the opening.",
-        "If we cannot reach the building safely, we wait. Night, standing water, or a live electrical hazard can mean waiting for daylight. Call (713) 909-0034 anyway. For an active storm or water emergency we answer Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM. Use the form, and we'll call you back as soon as we can.",
+        "If we cannot reach the building safely, we wait. Night, standing water, or a live electrical hazard can mean waiting for daylight. Call (713) 909-0034 anyway. For an active storm or water emergency we answer Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM. Use the form, and we'll call you back as soon as we can.",
       ],
       points: [
         {
@@ -112,7 +112,7 @@ export const emergencyBoardUpGuide: ServiceGuide = {
         },
         {
           title: "Family company",
-          body: "Elite Restorations is family-owned in Houston since 1993. Visits are scheduled from our office in west Houston (77082). That is the fact we stand on. You hire us directly, and your insurer decides the claim.",
+          body: "Elite Restorations is family-owned in Houston since 1993. Visits are scheduled from our office in west Houston. That is the fact we stand on. You hire us directly, and your insurer decides the claim.",
         },
       ],
     },

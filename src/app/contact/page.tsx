@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { Clock, Mail, MapPin } from 'lucide-react';
 
 import { ContactPathCards } from '@/components/contact-path-cards';
@@ -13,7 +14,7 @@ import { site } from '@/lib/site';
 export const metadata: Metadata = pageMetadata({
   title: 'Contact Houston Restoration',
   description:
-    'Call (713) 909-0034 for restoration or remodeling in Houston. Visits are scheduled from our office in west Houston (77082), or you can request an estimate.',
+    'Call (713) 909-0034 for restoration or remodeling in Houston. Visits are scheduled from our office in west Houston, or you can request an estimate.',
   path: '/contact',
   languages: languageAlternates('/contact', '/es/contact'),
 });
@@ -117,7 +118,21 @@ export default async function ContactPage({
                   <p className="mt-4">
                     We come to homes across Greater Houston, including{' '}
                     {site.serviceArea.slice(0, 8).join(', ')}, and the
-                    neighborhoods around them.
+                    neighborhoods around them. For{' '}
+                    <Link
+                      href="/kitchen-remodeling"
+                      className="text-foreground underline decoration-foreground/30 underline-offset-4"
+                    >
+                      kitchen remodeling
+                    </Link>{' '}
+                    or{' '}
+                    <Link
+                      href="/bathroom-remodeling"
+                      className="text-foreground underline decoration-foreground/30 underline-offset-4"
+                    >
+                      bathroom remodeling
+                    </Link>
+                    , call and we set the visit.
                   </p>
                 </dd>
               </div>

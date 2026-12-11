@@ -121,7 +121,7 @@ const certainteedEn: BrandPage = {
       heading: "Wind, hail, and what we will not promise.",
       paragraphs: [
         "CertainTeed's literature describes wind resistance for Landmark shingles, including a published 110 mph figure and a higher figure, up to 160 mph in that literature, when CertainTeed starter and hip-and-ridge are used. Read the current sheet. Those figures assume the instructions were followed. They describe the product. They are not a promise about one Houston storm, and they are not something we unlock.",
-        `We install the nailing pattern in the instructions, starter at the eaves, and hip and ridge. Wind-driven rain in Memorial, Bellaire, and West University usually enters at a valley, a rake, or the metal against brick, not through the middle of an intact slope. Class 4 and Class 3 are reasons to pick a line, not a forecast. Any insurer credit for an impact-rated roof is between you and that insurer. Visits are scheduled from our office in west Houston (77082), Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate.`,
+        `We install the nailing pattern in the instructions, starter at the eaves, and hip and ridge. Wind-driven rain in Memorial, Bellaire, and West University usually enters at a valley, a rake, or the metal against brick, not through the middle of an intact slope. Class 4 and Class 3 are reasons to pick a line, not a forecast. Any insurer credit for an impact-rated roof is between you and that insurer. Visits are scheduled from our office in west Houston, Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate.`,
       ],
     },
   ],
@@ -156,7 +156,7 @@ const certainteedEn: BrandPage = {
     },
     {
       q: "Where do you install CertainTeed roofs?",
-      a: `From our office in west Houston (77082), across Houston and nearby cities including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
+      a: `From our office in west Houston, across Houston and nearby cities including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
     },
   ],
   related: [
@@ -239,7 +239,7 @@ const hardieEn: BrandPage = {
       heading: "What to expect, and how long the wall takes.",
       paragraphs: [
         `A matched section is often a day or two once the boards are here. A one-story house with HardieTrim is often several days after the material arrives. Two stories, many windows, and rotten sheathing add days. A ColorPlus color that must be ordered is a lead time before those days. A whole-house re-side in the City of Houston can require a permit. A small repair often does not. Bellaire, West University, Sugar Land, Katy, and The Woodlands are different counters. We check the address.`,
-        `Visits are scheduled from our office in west Houston (77082). Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate, or text the same number if you cannot talk. We are family-owned here since 1993. The visit is at the house, in Houston and in the cities linked below, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.`,
+        `Visits are scheduled from our office in west Houston. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate, or text the same number if you cannot talk. We are family-owned here since 1993. The visit is at the house, in Houston and in the cities linked below, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.`,
       ],
     },
   ],
@@ -274,7 +274,7 @@ const hardieEn: BrandPage = {
     },
     {
       q: "How long does James Hardie siding take, and where do you work?",
-      a: `A section is often a day or two on site once the boards arrive. A whole house takes longer, and a ColorPlus color has its own lead time. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.`,
+      a: `A section is often a day or two on site once the boards arrive. A whole house takes longer, and a ColorPlus color has its own lead time. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.`,
     },
   ],
   related: [
@@ -355,7 +355,7 @@ const certainteedEs: BrandPage = {
       heading: "Viento y granizo, sin una promesa.",
       paragraphs: [
         "La literatura de CertainTeed describe la resistencia al viento de Landmark, con una cifra de 110 mph y otra más alta, hasta 160 mph en esa literatura, cuando el arranque y la cumbrera son de CertainTeed. Lea la hoja actual. Esas cifras suponen que se siguieron las instrucciones. Describen el producto. No son una promesa sobre una tormenta de Houston, y no son algo que nosotros desbloqueamos.",
-        `Instalamos el clavado de las instrucciones, el arranque y la cumbrera. La lluvia con viento en Memorial, Bellaire y West University suele entrar por un valle, un borde o el metal contra el ladrillo. La Clase 4 y la Clase 3 son razones para elegir una línea, no un pronóstico. Un crédito de la aseguradora, si existe, es entre usted y ellos. Trabajamos desde nuestra oficina en el oeste de Houston (77082), de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado.`,
+        `Instalamos el clavado de las instrucciones, el arranque y la cumbrera. La lluvia con viento en Memorial, Bellaire y West University suele entrar por un valle, un borde o el metal contra el ladrillo. La Clase 4 y la Clase 3 son razones para elegir una línea, no un pronóstico. Un crédito de la aseguradora, si existe, es entre usted y ellos. Trabajamos desde nuestra oficina en el oeste de Houston, de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado.`,
       ],
     },
   ],
@@ -390,7 +390,7 @@ const certainteedEs: BrandPage = {
     },
     {
       q: "¿Dónde instalan techos CertainTeed?",
-      a: "Desde la oficina en nuestra oficina en el oeste de Houston (77082), en Houston y en ciudades cercanas: Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.",
+      a: "Desde nuestra oficina en el oeste de Houston, en Houston y en ciudades cercanas: Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.",
     },
   ],
   related: [
@@ -473,7 +473,7 @@ const hardieEs: BrandPage = {
       heading: "Qué puede esperar, y cuánto tarda la pared.",
       paragraphs: [
         `Un tramo igualado suele ser un día o dos cuando las tablas ya están aquí. Una casa de un piso, con HardieTrim, suele ser varios días de instalación después de que llega el material. Dos pisos, muchas ventanas, gabletes y triplay podrido añaden días. Un color ColorPlus que hay que pedir es un tiempo de espera antes de esos días. Separamos la espera del trabajo en el muro cuando hablamos. Cambiar el siding de toda una casa en la ciudad de Houston puede pedir permiso. Una reparación chica muchas veces no. Bellaire, West University, Sugar Land y los condados de Katy y The Woodlands son mostradores distintos. Confirmamos la dirección.`,
-        `Trabajamos desde nuestra oficina en el oeste de Houston (77082). Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado, o envíe un texto al mismo número si no puede hablar. Somos una empresa familiar aquí desde 1993. La visita es en la casa, en Houston y en las ciudades de abajo, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.`,
+        `Trabajamos desde nuestra oficina en el oeste de Houston. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado, o envíe un texto al mismo número si no puede hablar. Somos una empresa familiar aquí desde 1993. La visita es en la casa, en Houston y en las ciudades de abajo, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.`,
       ],
     },
   ],
@@ -508,7 +508,7 @@ const hardieEs: BrandPage = {
     },
     {
       q: "¿Cuánto tarda el siding James Hardie y dónde trabajan?",
-      a: "Un tramo suele ser un día o dos en el sitio cuando llegan las tablas. Una casa completa tarda más, y un color ColorPlus tiene su propio tiempo de espera. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluyendo Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Un tramo suele ser un día o dos en el sitio cuando llegan las tablas. Una casa completa tarda más, y un color ColorPlus tiene su propio tiempo de espera. Trabajamos desde nuestra oficina en el oeste de Houston, incluyendo Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [
@@ -727,7 +727,13 @@ for (const page of brandPages) {
     if (!blob.includes(mark)) brandErrors.push(`${page.path} is missing ${mark}`);
   }
   if (!blob.includes(phone)) brandErrors.push(`${page.path} is missing the phone`);
-  if (!blob.includes("77082")) brandErrors.push(`${page.path} is missing the office area`);
+  const officeMark =
+    page.locale === "es"
+      ? "nuestra oficina en el oeste de Houston"
+      : "our office in west Houston";
+  if (!blob.toLowerCase().includes(officeMark.toLowerCase())) {
+    brandErrors.push(`${page.path} is missing the office area`);
+  }
   if (page.locale === "en" && !/not public adjusters/i.test(blob)) {
     brandErrors.push(`${page.path} does not say we are not public adjusters`);
   }

@@ -408,7 +408,7 @@ export const waterDamage: ServiceGuide = {
         },
         {
           title: 'Reach us',
-          body: 'Call (713) 909-0034 and say whether water is still coming in. If you cannot call, use the emergency form. We will call you back as soon as we can. The office address is our office in west Houston (77082).',
+          body: 'Call (713) 909-0034 and say whether water is still coming in. If you cannot call, use the emergency form. We will call you back as soon as we can. The office address is our office in west Houston.',
         },
       ],
     },

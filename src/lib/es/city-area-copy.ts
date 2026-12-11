@@ -16,7 +16,7 @@ export type EsAreaCopy = {
 };
 
 const office =
-  'Salimos de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993. Atendemos de lunes a sábado, de 8 AM a 6 PM. Llame al (713) 909-0034.';
+  'Salimos de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Atendemos de lunes a sábado, de 8 AM a 6 PM. Llame al (713) 909-0034.';
 
 export const esAreaCopy: Record<string, EsAreaCopy> = {
   copperfield: {

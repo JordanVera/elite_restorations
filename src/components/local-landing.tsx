@@ -13,7 +13,7 @@ import { editedPhotoSet, usesEditedCityPhotos, type EditedShot } from '@/lib/edi
 import { withSpanishImage } from '@/lib/es/image-text';
 import { esGroupNames, esServiceNames } from '@/lib/i18n';
 import { katyKitchenPhotos } from '@/lib/katy-kitchen-photos';
-import { neighborhoodSlugs } from '@/lib/locale-paths';
+import { areaOverviewSlugs, neighborhoodSlugs } from '@/lib/locale-paths';
 import { imagesForService, type ServiceGalleryItem } from '@/lib/projects';
 import { cityHeroPools, pickFromPool } from '@/lib/topic-photos';
 import {
@@ -30,14 +30,14 @@ import { absoluteUrl } from '@/lib/seo';
 import { getService, servicePath } from '@/lib/services';
 import { emergencyHref, site } from '@/lib/site';
 
-const nearOfficeOverviews = new Set(['westchase-tx', 'alief-tx', 'energy-corridor-tx']);
+const areaOverview = new Set<string>(areaOverviewSlugs);
 
 function overviewHref(areaSlug: string, locale: 'en' | 'es') {
   const slug = `${areaSlug}-tx`;
-  const neighborhood = (neighborhoodSlugs as readonly string[]).includes(slug);
-  if (locale === 'es') return neighborhood ? `/es/${slug}` : null;
-  if (neighborhood || nearOfficeOverviews.has(slug)) return `/${slug}`;
-  return null;
+  const known =
+    (neighborhoodSlugs as readonly string[]).includes(slug) || areaOverview.has(slug);
+  if (!known) return null;
+  return locale === 'es' ? `/es/${slug}` : `/${slug}`;
 }
 
 type ShownPhoto = { key: string; image: ServiceGalleryItem['image']; href?: string };
@@ -666,7 +666,7 @@ export function LocalLandingView({
         body={
           es
             ? service.emergency
-              ? `Llame al ${site.phone.display} si sigue entrando agua. Este trabajo en ${area.name} se agenda desde nuestra oficina en el oeste de Houston (77082).`
+              ? `Llame al ${site.phone.display} si sigue entrando agua. Este trabajo en ${area.name} se agenda desde nuestra oficina en el oeste de Houston.`
               : `Llame al ${site.phone.display} para hablar de ${serviceName.toLowerCase()} en ${area.name}. El alcance sale de la visita. Atendemos de lunes a sábado, de 8 AM a 6 PM.`
             : service.emergency
               ? `Call ${site.phone.display} if water is coming in. We schedule this work in ${area.name} from our Houston office.`

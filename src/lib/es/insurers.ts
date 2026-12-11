@@ -15,7 +15,7 @@ export type EsInsurerPage = {
 };
 
 const phone = "(713) 909-0034";
-const office = "nuestra oficina en el oeste de Houston (77082)";
+const office = "nuestra oficina en el oeste de Houston";
 
 function insurer(
   slug: string,
@@ -52,7 +52,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Trabajamos para la persona que nos llama.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a State Farm. No somos un contratista de State Farm. Trabajamos para quien nos contrata, no para State Farm, y su logotipo no es nuestro para usarlo. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston que están asegurados por State Farm a documentar daño de agua, de tormenta o de techo. State Farm decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo State Farm puede decir si un reclamo se aprueba o se paga.",
-          "Mucha gente en el área de Houston tiene una póliza de casa de State Farm por medio de un agente local. Su agente, su deducible, y si esta pérdida es viento, agua o desgaste de todos los días, están en la página de declaraciones y en la conversación que usted tenga con State Farm. Las visitas salen de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993. Llame al (713) 909-0034 si está entrando agua o si el techo quedó abierto.",
+          "Mucha gente en el área de Houston tiene una póliza de casa de State Farm por medio de un agente local. Su agente, su deducible, y si esta pérdida es viento, agua o desgaste de todos los días, están en la página de declaraciones y en la conversación que usted tenga con State Farm. Las visitas salen de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Llame al (713) 909-0034 si está entrando agua o si el techo quedó abierto.",
         ],
       },
       {
@@ -77,7 +77,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Casas sobre losa, techos con granizo y edificios de muchas unidades.",
         paragraphs: [
           "La mayoría de las casas que secamos están sobre concreto. Un asegurado de State Farm en Memorial, con una fuga de ático, y otro en Katy, con una línea de suministro bajo la losa, necesitan el mapa de la humedad. No se adivina desde la mancha del plafón. Los administradores de apartamentos y los dueños de comercios asegurados por State Farm usan el mismo teléfono. Listamos las unidades mojadas. Un solo plafón manchado no es razón para secar todo el complejo, ni para abrir puertas que siguen secas.",
-          "Llame o envíe un texto al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., si hay una emergencia activa. El horario de oficina para una visita programada es de lunes a sábado, de 8:00 AM a 6:00 PM. State Farm es la aseguradora. Nosotros somos la empresa de restauración. El trabajo se programa desde nuestra oficina en el oeste de Houston (77082). El nombre que aparece en la póliza no cambia el orden: fotos, protección cuando es segura, secado y después la reparación que usted contrata.",
+          "Llame o envíe un texto al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., si hay una emergencia activa. El horario de oficina para una visita programada es de lunes a sábado, de 8:00 AM a 6:00 PM. State Farm es la aseguradora. Nosotros somos la empresa de restauración. El trabajo se programa desde nuestra oficina en el oeste de Houston. El nombre que aparece en la póliza no cambia el orden: fotos, protección cuando es segura, secado y después la reparación que usted contrata.",
         ],
       },
       {
@@ -148,7 +148,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Su póliza, su aseguradora, y usted elige al contratista.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a Allstate. No somos un contratista de Allstate. Trabajamos para quien nos contrata, no para Allstate, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por Allstate a documentar daño de agua, de tormenta o de techo. Allstate decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo Allstate puede decir si un reclamo se aprueba o se paga.",
-          "La gente llega a Allstate por caminos distintos: un agente, una aplicación, o un teléfono impreso en la póliza. Pregúntele a Allstate qué puerta quiere que use, y escriba la respuesta junto al número de reclamo. Nuestro trabajo empieza cuando el edificio está mojado o abierto, haya ocurrido ya esa llamada o no. Haga las dos llamadas. Un plafón se puede llenar mientras el papeleo espera. Las visitas salen de nuestra oficina en el oeste de Houston (77082).",
+          "La gente llega a Allstate por caminos distintos: un agente, una aplicación, o un teléfono impreso en la póliza. Pregúntele a Allstate qué puerta quiere que use, y escriba la respuesta junto al número de reclamo. Nuestro trabajo empieza cuando el edificio está mojado o abierto, haya ocurrido ya esa llamada o no. Haga las dos llamadas. Un plafón se puede llenar mientras el papeleo espera. Las visitas salen de nuestra oficina en el oeste de Houston.",
         ],
       },
       {
@@ -170,9 +170,9 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         eyebrow: "Houston",
-        heading: "De la oficina en 77082 a la costa y a los suburbios.",
+        heading: "De la oficina en el oeste de Houston a la costa y a los suburbios.",
         paragraphs: [
-          "Programamos desde nuestra oficina en el oeste de Houston (77082). Las llamadas de granizo y de viento llegan de Katy, Cypress y The Woodlands. Las llamadas de viento de la costa llegan de Clear Lake y de Galveston. Las fugas de losa y las fallas de aparatos aparecen en Westchase, Alief, Bellaire y Memorial igual que en cualquier otro lado. Las pólizas de apartamento y de comercio de Allstate, cuando eso es lo que carga el dueño, reciben los mismos hábitos de documentación y una lista de unidades.",
+          "Programamos desde nuestra oficina en el oeste de Houston. Las llamadas de granizo y de viento llegan de Katy, Cypress y The Woodlands. Las llamadas de viento de la costa llegan de Clear Lake y de Galveston. Las fugas de losa y las fallas de aparatos aparecen en Westchase, Alief, Bellaire y Memorial igual que en cualquier otro lado. Las pólizas de apartamento y de comercio de Allstate, cuando eso es lo que carga el dueño, reciben los mismos hábitos de documentación y una lista de unidades.",
           "Somos una empresa familiar y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. Las emergencias activas de tormenta y de agua se atienden lunes a sábado, de 8 a.m. a 6 p.m. El horario de oficina es de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Allstate. Una página con su nombre en nuestro sitio es una guía para quien nos contrata, no un letrero de ellos.",
         ],
       },
@@ -244,7 +244,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Una aseguradora de membresía sigue siendo otra empresa.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a USAA. No somos un contratista de USAA. Trabajamos para quien nos contrata, no para USAA, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por USAA a documentar daño de agua, de tormenta o de techo. USAA decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo USAA puede decir si un reclamo se aprueba o se paga.",
-          "La membresía de USAA, en general, está ligada a la comunidad militar. Eso es público, y importa en una pérdida porque la persona de la póliza puede no ser quien está parado en el cuarto mojado. Un cónyuge, un padre, una madre o un administrador puede ser quien nos llama. Igual necesitamos el número de reclamo de quien lo abra con USAA, y no vamos a hablar en nombre de USAA. Las visitas salen de nuestra oficina en el oeste de Houston (77082).",
+          "La membresía de USAA, en general, está ligada a la comunidad militar. Eso es público, y importa en una pérdida porque la persona de la póliza puede no ser quien está parado en el cuarto mojado. Un cónyuge, un padre, una madre o un administrador puede ser quien nos llama. Igual necesitamos el número de reclamo de quien lo abra con USAA, y no vamos a hablar en nombre de USAA. Las visitas salen de nuestra oficina en el oeste de Houston.",
         ],
       },
       {
@@ -268,7 +268,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         eyebrow: "Houston",
         heading: "La casa en Houston mientras el miembro no está.",
         paragraphs: [
-          "Trabajamos en el área de Houston desde nuestra oficina en el oeste de Houston (77082), incluidos Katy, Spring, Clear Lake y los vecindarios más cerca de la oficina, en Westchase y Alief. Las comunidades de apartamentos y las casas son llamadas comunes. Llame al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., por una fuga activa o un techo abierto. Díganos quién puede aprobar el trabajo si el miembro no está en la ciudad. Un código de portón y un número de unidad van en el primer mensaje si la pérdida es un apartamento.",
+          "Trabajamos en el área de Houston desde nuestra oficina en el oeste de Houston, incluidos Katy, Spring, Clear Lake y los vecindarios más cerca de la oficina, en Westchase y Alief. Las comunidades de apartamentos y las casas son llamadas comunes. Llame al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., por una fuga activa o un techo abierto. Díganos quién puede aprobar el trabajo si el miembro no está en la ciudad. Un código de portón y un número de unidad van en el primer mensaje si la pérdida es un apartamento.",
           "Somos una empresa familiar y servimos a Houston desde 1993. Envíe un texto al mismo número. El horario de oficina es de lunes a sábado, de 8:00 AM a 6:00 PM, para una visita que no es emergencia. No somos USAA. No hace falta un número de membresía para que salgamos. Hace falta una dirección, una persona que pueda abrir, y saber si el agua sigue moviéndose.",
         ],
       },
@@ -277,7 +277,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Un registro que el miembro pueda leer desde otro lugar.",
         paragraphs: [
           "Cuando el miembro no está en la casa, el valor de la visita es un registro llano: fotos antes de que la lona suba, nombres de unidad o de cuarto, notas de humedad, y un estimado de reparación que diga qué se va a reconstruir. Podemos enviar ese conjunto por texto o por correo a la persona que tiene la póliza de USAA. No lo entregamos nosotros a USAA, salvo que usted esté ahí y lo entregue. El registro de fotos es una herramienta que la persona en el lugar puede llenar el mismo día, cuarto por cuarto, sin esperar el vuelo.",
-          "El secado no espera un vuelo de regreso. La tablaroca mojada sobre una losa de Houston empeora con la humedad. Empezamos los pasos que limitan más daño cuando alguien con autoridad nos contrata, y dejamos el nombre de la aseguradora del miembro fuera del nombre de nuestra empresa. Llame al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., por una emergencia activa de agua o de tormenta. Nuestra oficina en el oeste de Houston (77082) abre de lunes a sábado, de 8:00 AM a 6:00 PM, cuando la visita puede esperar. Envíe un texto al mismo número si una llamada es difícil desde donde usted está. La humedad del Golfo no se detiene porque el titular esté en otro huso horario.",
+          "El secado no espera un vuelo de regreso. La tablaroca mojada sobre una losa de Houston empeora con la humedad. Empezamos los pasos que limitan más daño cuando alguien con autoridad nos contrata, y dejamos el nombre de la aseguradora del miembro fuera del nombre de nuestra empresa. Llame al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., por una emergencia activa de agua o de tormenta. Nuestra oficina en el oeste de Houston abre de lunes a sábado, de 8:00 AM a 6:00 PM, cuando la visita puede esperar. Envíe un texto al mismo número si una llamada es difícil desde donde usted está. La humedad del Golfo no se detiene porque el titular esté en otro huso horario.",
         ],
       },
     ],
@@ -340,7 +340,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Una relación con un agente no es nuestra relación.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a Farmers. No somos un contratista de Farmers. Trabajamos para quien nos contrata, no para Farmers, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por Farmers a documentar daño de agua, de tormenta o de techo. Farmers decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo Farmers puede decir si un reclamo se aprueba o se paga.",
-          "No sabemos qué agente de Farmers usa usted, y no vamos a llamarnos parte de esa agencia. Pregúntele a Farmers cómo quiere el aviso. Anote el número de reclamo. Nuestro trabajo es el edificio en la dirección que usted nos da. Las visitas salen de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993.",
+          "No sabemos qué agente de Farmers usa usted, y no vamos a llamarnos parte de esa agencia. Pregúntele a Farmers cómo quiere el aviso. Anote el número de reclamo. Nuestro trabajo es el edificio en la dirección que usted nos da. Las visitas salen de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993.",
         ],
       },
       {
@@ -381,7 +381,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Qué puede esperar de nosotros quien tiene Farmers.",
         paragraphs: [
           "Secar una losa de Houston significa medidores, sacar el agua, ventiladores y deshumidificadores, porque el aire de afuera a menudo está demasiado húmedo para terminar el trabajo solo. Dejamos un muro abierto hasta que esté seco, aunque un inquilino quiera pintura esa misma noche. Las reparaciones, la tablaroca, los pisos y el techo empiezan cuando las lecturas lo sostienen. El precio que damos es por esa construcción. Un pago de Farmers, si llega, es un evento aparte. Los dos números no tienen que coincidir.",
-          "Los vecindarios que de verdad manejamos: Houston, Westchase, Alief, el Energy Corridor, Katy, Sugar Land, Bellaire, Memorial, The Woodlands, Pearland y Clear Lake. Las visitas se programan desde nuestra oficina en el oeste de Houston (77082). Si usted solo quería el hábito de las fotos y no una cuadrilla, el registro de fotos de este sitio no crea cobertura con Farmers ni con nadie más. Una lona, un cierre con madera y un secado pueden ocurrir el mismo día y seguir siendo tres líneas en el estimado. Las rotulamos así para que un archivo de Farmers se pueda leer sin adivinar. Una mancha no es el precio de todo el edificio.",
+          "Los vecindarios que de verdad manejamos: Houston, Westchase, Alief, el Energy Corridor, Katy, Sugar Land, Bellaire, Memorial, The Woodlands, Pearland y Clear Lake. Las visitas se programan desde nuestra oficina en el oeste de Houston. Si usted solo quería el hábito de las fotos y no una cuadrilla, el registro de fotos de este sitio no crea cobertura con Farmers ni con nadie más. Una lona, un cierre con madera y un secado pueden ocurrir el mismo día y seguir siendo tres líneas en el estimado. Las rotulamos así para que un archivo de Farmers se pueda leer sin adivinar. Una mancha no es el precio de todo el edificio.",
         ],
       },
     ],
@@ -444,7 +444,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Marca nacional, edificio local, empresas distintas.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a Liberty Mutual. No somos un contratista de Liberty Mutual. Trabajamos para quien nos contrata, no para Liberty Mutual, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por Liberty Mutual a documentar daño de agua, de tormenta o de techo. Liberty Mutual decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo Liberty Mutual puede decir si un reclamo se aprueba o se paga.",
-          "Los lemas de Liberty Mutual, los deducibles y los guiones del centro de reclamos no son nuestros para citarlos. Usted llama al número de su póliza para el aviso. Usted llama al (713) 909-0034 por el techo abierto o el piso mojado. Las dos llamadas pueden ocurrir en la misma hora. Las visitas salen de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993.",
+          "Los lemas de Liberty Mutual, los deducibles y los guiones del centro de reclamos no son nuestros para citarlos. Usted llama al número de su póliza para el aviso. Usted llama al (713) 909-0034 por el techo abierto o el piso mojado. Las dos llamadas pueden ocurrir en la misma hora. Las visitas salen de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993.",
         ],
       },
       {
@@ -469,7 +469,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "El calor, las losas y el deducible que no adivinamos.",
         paragraphs: [
           "La gente nos pide rebajar el deducible, o decir si Liberty Mutual usa un porcentaje para el viento. Ese número está en su página de declaraciones. Lo que sí decimos es si el techo que tenemos enfrente se puede reparar o hay que quitarlo, y hasta dónde llegó el agua en la losa. Un porcentaje de viento, si la póliza lo usa, se lo señala Liberty Mutual en su propio texto. Dejamos esa frase como ellos la escribieron.",
-          "Trabajamos desde nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. El horario es lunes a sábado, de 8 a.m. a 6 p.m. Visitas de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Liberty Mutual. La humedad de Houston no espera el calendario de una inspección.",
+          "Trabajamos desde nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. El horario es lunes a sábado, de 8 a.m. a 6 p.m. Visitas de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Liberty Mutual. La humedad de Houston no espera el calendario de una inspección.",
         ],
       },
       {
@@ -485,7 +485,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Una casa con Liberty Mutual sigue siendo un trabajo normal de Houston.",
         paragraphs: [
           "Lo que tenemos es el edificio, no un manual de Liberty Mutual. Usted puede contratarnos antes de que Liberty Mutual haya fijado un número, y también puede decidir no hacerlo. Los pasos que limitan más daño son a menudo lo que una póliza espera. Eso no es un recibo que Liberty Mutual haya prometido pagar. Le cobramos a la persona que firma el trabajo. El estimado de Liberty Mutual, si escriben uno, se puede comparar con el nuestro como dos descripciones de la construcción. Explicamos el nuestro. Una disputa, si usted la tiene, la maneja usted.",
-          "Llame o envíe un texto al (713) 909-0034. Nuestra oficina en el oeste de Houston (77082) abre de lunes a sábado, de 8:00 AM a 6:00 PM, para una visita tranquila. El agua activa y los techos abiertos se contestan lunes a sábado, de 8 a.m. a 6 p.m., también para administradores de apartamentos y dueños de comercios que resultan estar asegurados por Liberty Mutual. Secamos un muro mojado el día que nos contratan, porque la humedad no espera un calendario. El seguro no está pintado en el camión. La losa se mide igual.",
+          "Llame o envíe un texto al (713) 909-0034. Nuestra oficina en el oeste de Houston abre de lunes a sábado, de 8:00 AM a 6:00 PM, para una visita tranquila. El agua activa y los techos abiertos se contestan lunes a sábado, de 8 a.m. a 6 p.m., también para administradores de apartamentos y dueños de comercios que resultan estar asegurados por Liberty Mutual. Secamos un muro mojado el día que nos contratan, porque la humedad no espera un calendario. El seguro no está pintado en el camión. La losa se mide igual.",
         ],
       },
     ],
@@ -548,7 +548,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Póliza de casa o póliza de edificio: sigue siendo otra empresa.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a Travelers. No somos un contratista de Travelers. Trabajamos para quien nos contrata, no para Travelers, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por Travelers a documentar daño de agua, de tormenta o de techo. Travelers decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo Travelers puede decir si un reclamo se aprueba o se paga.",
-          "Una póliza de casa y una póliza de edificio son documentos distintos. Díganos cuál cree tener, y después confírmelo con Travelers. No vamos a tratar la póliza de un local y la póliza de una casa como el mismo reclamo solo porque el techo filtró. Las visitas salen de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993.",
+          "Una póliza de casa y una póliza de edificio son documentos distintos. Díganos cuál cree tener, y después confírmelo con Travelers. No vamos a tratar la póliza de un local y la póliza de una casa como el mismo reclamo solo porque el techo filtró. Las visitas salen de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993.",
         ],
       },
       {
@@ -572,7 +572,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         eyebrow: "Houston",
         heading: "El área de Houston, una oficina, sin cambiar de logotipo.",
         paragraphs: [
-          "Trabajamos desde nuestra oficina en el oeste de Houston (77082) en Houston, el Energy Corridor, Katy, Sugar Land, Clear Lake y The Woodlands. Somos una empresa familiar y servimos a Houston desde 1993. Una casa asegurada por Travelers y un local asegurado por Travelers pueden llamar ambos al (713) 909-0034. El trabajo no se va a ver igual, y no lo forzamos a verse igual. Una abertura de viento en Clear Lake y un techo de granizo en Katy se escriben como los techos que son.",
+          "Trabajamos desde nuestra oficina en el oeste de Houston en Houston, el Energy Corridor, Katy, Sugar Land, Clear Lake y The Woodlands. Somos una empresa familiar y servimos a Houston desde 1993. Una casa asegurada por Travelers y un local asegurado por Travelers pueden llamar ambos al (713) 909-0034. El trabajo no se va a ver igual, y no lo forzamos a verse igual. Una abertura de viento en Clear Lake y un techo de granizo en Katy se escriben como los techos que son.",
           "Envíe un texto al mismo número. Emergencias activas, lunes a sábado, de 8 a.m. a 6 p.m. Horario de oficina de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Travelers. Si alguien le dijo que estábamos en una lista de proveedores de Travelers, estaba equivocado. Usted puede contratarnos de todos modos. Travelers sigue decidiendo el reclamo.",
         ],
       },
@@ -589,7 +589,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "El archivo de la casa y el del edificio se quedan aparte.",
         paragraphs: [
           "Travelers puede asegurar la casa en la que usted vive o un edificio que usted posee. Preguntamos cuál, porque una oficina de arrendamiento y una cocina no se documentan igual. Los dos reciben fotos antes de la limpieza. Ninguno lleva nuestro nombre impreso como si Travelers nos hubiera enviado. El clima de Houston sigue mandando en el trabajo: viento y granizo en teja asfáltica, lluvia de huracán por los tapajuntas de junio a noviembre, una helada que parte una línea del ático, un calentador que se vacía sobre la losa del garaje. Decimos cuál de esos vemos.",
-          "Una fuga de mantenimiento se queda como fuga de mantenimiento, aunque una tormenta haya pasado el mismo mes. El concreto de aquí guarda agua después de que el charco se fue, y lo medimos antes de reconstruir. Si el plafón debajo de un baño de arriba está manchado, ese plafón es parte de la visita hasta que un medidor diga que está seco. Travelers no recibe un medidor distinto. La dirección sí. Trabajamos desde nuestra oficina en el oeste de Houston (77082). Llame o envíe un texto al (713) 909-0034. Si solo necesita el hábito de fotografiar una pérdida, use el registro de fotos. Contratarnos es aparte, y la decisión de Travelers es aparte otra vez.",
+          "Una fuga de mantenimiento se queda como fuga de mantenimiento, aunque una tormenta haya pasado el mismo mes. El concreto de aquí guarda agua después de que el charco se fue, y lo medimos antes de reconstruir. Si el plafón debajo de un baño de arriba está manchado, ese plafón es parte de la visita hasta que un medidor diga que está seco. Travelers no recibe un medidor distinto. La dirección sí. Trabajamos desde nuestra oficina en el oeste de Houston. Llame o envíe un texto al (713) 909-0034. Si solo necesita el hábito de fotografiar una pérdida, use el registro de fotos. Contratarnos es aparte, y la decisión de Travelers es aparte otra vez.",
         ],
       },
     ],
@@ -652,7 +652,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Sin marca compartida y sin autoridad compartida.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a Nationwide. No somos un contratista de Nationwide. Trabajamos para quien nos contrata, no para Nationwide, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por Nationwide a documentar daño de agua, de tormenta o de techo. Nationwide decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo Nationwide puede decir si un reclamo se aprueba o se paga.",
-          "No vamos a usar el lenguaje publicitario de Nationwide ni a insinuar que la empresa nos envió. Si un agente le recomendó llamar a un contratista, eso es una sugerencia del agente, no un despacho nuestro. Llegamos como Elite Restorations. Las visitas salen de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993.",
+          "No vamos a usar el lenguaje publicitario de Nationwide ni a insinuar que la empresa nos envió. Si un agente le recomendó llamar a un contratista, eso es una sugerencia del agente, no un despacho nuestro. Llegamos como Elite Restorations. Las visitas salen de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993.",
         ],
       },
       {
@@ -676,7 +676,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         eyebrow: "Houston",
         heading: "Empresa familiar, con la aseguradora fuera del camión.",
         paragraphs: [
-          "Elite Restorations es una empresa familiar. Trabajamos desde nuestra oficina en el oeste de Houston (77082) y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. Contestamos emergencias activas de tormenta y de agua, lunes a sábado, de 8 a.m. a 6 p.m., en casas, apartamentos y edificios comerciales. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Una visita tranquila de entre semana cabe en ese horario.",
+          "Elite Restorations es una empresa familiar. Trabajamos desde nuestra oficina en el oeste de Houston y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. Contestamos emergencias activas de tormenta y de agua, lunes a sábado, de 8 a.m. a 6 p.m., en casas, apartamentos y edificios comerciales. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Una visita tranquila de entre semana cabe en ese horario.",
           "No somos Nationwide. Una página con su nombre en nuestro sitio es una guía para nuestros clientes, no una insignia. El vecindario no elige la cobertura, y nosotros tampoco la elegimos. Describimos el agua. Ellos deciden la póliza. Llame al (713) 909-0034 si el plafón sigue goteando. Un administrador con una póliza de edificio de Nationwide usa ese mismo número y debe tener la lista de unidades lista antes de que lleguemos, incluidas las que ya tienen el plafón mojado.",
         ],
       },
@@ -693,7 +693,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "La visita, sin un guion de Nationwide.",
         paragraphs: [
           "Si está mirando un plafón abierto, llame al (713) 909-0034. Envíe fotos por texto si eso es más fácil. Le diremos qué no hacer antes de que lleguemos, incluido quedarse fuera del techo. Podemos empezar sin número de reclamo si usted nos contrata para detener el daño. Consiga el número para su archivo en cuanto Nationwide lo abra. Abrir el reclamo es su llamada a ellos.",
-          "El área de Houston se atiende desde la oficina 77082. Una página no es un despacho. Si Nationwide ya envió un ajustador, caminamos lo que se secó y lo explicamos. Si no lo ha enviado, el registro de hoy es la prueba. En los dos casos el nombre de Nationwide se queda fuera del estimado. Traiga la lista de unidades si el daño está en un edificio, para abrir las puertas correctas y no las secas. Trabajamos desde nuestra oficina en el oeste de Houston (77082). El horario de una visita que puede esperar es de lunes a sábado, de 8:00 AM a 6:00 PM.",
+          "El área de Houston se atiende desde la oficina en el oeste de Houston. Una página no es un despacho. Si Nationwide ya envió un ajustador, caminamos lo que se secó y lo explicamos. Si no lo ha enviado, el registro de hoy es la prueba. En los dos casos el nombre de Nationwide se queda fuera del estimado. Traiga la lista de unidades si el daño está en un edificio, para abrir las puertas correctas y no las secas. Trabajamos desde nuestra oficina en el oeste de Houston. El horario de una visita que puede esperar es de lunes a sábado, de 8:00 AM a 6:00 PM.",
         ],
       },
     ],
@@ -756,7 +756,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Separe la póliza del carro de la póliza de la casa.",
         paragraphs: [
           "Elite Restorations es un contratista independiente y no estamos afiliados a Progressive. No somos un contratista de Progressive. Trabajamos para quien nos contrata, no para Progressive, y su logotipo no es nuestro. Ayudamos a dueños de casa, administradores y dueños de edificios en Houston asegurados por Progressive a documentar daño de agua, de tormenta o de techo. Progressive decide la cobertura, el deducible y el pago según la póliza. Revise esa póliza. No somos ajustadores públicos. Solo Progressive puede decir si un reclamo se aprueba o se paga.",
-          "Un techo o una pérdida de agua se quedan en la póliza de la propiedad, no en un reclamo de auto. Qué empresa de Progressive emitió la póliza de casa está escrito en la página de declaraciones. Pregúntele a Progressive cómo quiere el aviso en la póliza de la propiedad. Llame al (713) 909-0034 por el edificio mojado. Son llamadas distintas a propósito. Las visitas salen de nuestra oficina en el oeste de Houston (77082).",
+          "Un techo o una pérdida de agua se quedan en la póliza de la propiedad, no en un reclamo de auto. Qué empresa de Progressive emitió la póliza de casa está escrito en la página de declaraciones. Pregúntele a Progressive cómo quiere el aviso en la póliza de la propiedad. Llame al (713) 909-0034 por el edificio mojado. Son llamadas distintas a propósito. Las visitas salen de nuestra oficina en el oeste de Houston.",
         ],
       },
       {
@@ -778,9 +778,9 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         eyebrow: "Houston",
-        heading: "Casas y edificios, desde 77082.",
+        heading: "Casas y edificios, desde el oeste de Houston.",
         paragraphs: [
-          "Somos una empresa familiar. Trabajamos desde nuestra oficina en el oeste de Houston (77082) y servimos a Houston desde 1993. Secamos y reconstruimos casas, apartamentos y edificios comerciales en Houston, Katy, Sugar Land, The Woodlands, Clear Lake y los vecindarios junto a la oficina. Una póliza de casa de Progressive no cambia la losa ni la humedad. Las casas de losa en Alief y Westchase guardan el agua en el concreto. Las casas de dos pisos en Katy y The Woodlands dejan caer una fuga de arriba a un plafón de abajo.",
+          "Somos una empresa familiar. Trabajamos desde nuestra oficina en el oeste de Houston y servimos a Houston desde 1993. Secamos y reconstruimos casas, apartamentos y edificios comerciales en Houston, Katy, Sugar Land, The Woodlands, Clear Lake y los vecindarios junto a la oficina. Una póliza de casa de Progressive no cambia la losa ni la humedad. Las casas de losa en Alief y Westchase guardan el agua en el concreto. Las casas de dos pisos en Katy y The Woodlands dejan caer una fuga de arriba a un plafón de abajo.",
           "Llame o envíe un texto al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., por una emergencia activa de agua o de tormenta. El horario de oficina es de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Progressive, y esta no es una página de reparación de autos. El viento de la costa hacia Clear Lake abre tapajuntas. El granizo marca la pendiente oeste. Una helada, cuando llega, es la línea del ático. Escribimos la que ocurrió.",
         ],
       },
@@ -797,7 +797,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "Solo el edificio, aunque Progressive sea el nombre en las dos tarjetas.",
         paragraphs: [
           "Esa separación mantiene legible el archivo de propiedad de Progressive. Una casa en Houston y un carro en la entrada no son una sola reparación, aunque haya sido la misma tormenta. Traiga las preguntas del deducible a Progressive. Traiga el plafón abierto, la losa mojada y la ventana rota a nosotros. Podemos poner lona, cerrar con madera, secar y reconstruir. Una pérdida de propiedad se queda como pérdida de propiedad.",
-          "Trabajamos desde nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. El horario es lunes a sábado, de 8 a.m. a 6 p.m. No somos Progressive, y nada en esta página es una oferta de ellos. Si solo tiene el número que usa para el carro, pida el camino de la propiedad antes de mezclar los archivos. El menú del teléfono es de ellos. El techo, si se puede pisar, es el nuestro el día de la visita. Las fotos de la casa se toman el mismo día, antes de que una limpieza borre la fuente.",
+          "Trabajamos desde nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. El horario es lunes a sábado, de 8 a.m. a 6 p.m. No somos Progressive, y nada en esta página es una oferta de ellos. Si solo tiene el número que usa para el carro, pida el camino de la propiedad antes de mezclar los archivos. El menú del teléfono es de ellos. El techo, si se puede pisar, es el nuestro el día de la visita. Las fotos de la casa se toman el mismo día, antes de que una limpieza borre la fuente.",
         ],
       },
     ],

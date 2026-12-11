@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Clock, Mail, MapPin } from "lucide-react";
 
 import { ContactPathCards } from "@/components/contact-path-cards";
@@ -13,7 +14,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Contacto en Houston",
   description:
-    "Llame al (713) 909-0034 para restauración o remodelación en Houston. Trabajamos desde nuestra oficina en el oeste de Houston (77082), o pida un estimado.",
+    "Llame al (713) 909-0034 para restauración o remodelación en Houston. Trabajamos desde nuestra oficina en el oeste de Houston, o pida un estimado.",
   path: "/es/contact",
   locale: "es",
   languages: languageAlternates("/contact", "/es/contact"),
@@ -64,6 +65,23 @@ export default function SpanishContactPage() {
                 </dd>
               </div>
             </dl>
+            <p className="mt-6 max-w-xl text-sm leading-relaxed text-muted-foreground">
+              Para la{" "}
+              <Link
+                href="/es/kitchen-remodeling"
+                className="text-foreground underline decoration-foreground/30 underline-offset-4"
+              >
+                remodelación de cocinas
+              </Link>{" "}
+              o la{" "}
+              <Link
+                href="/es/bathroom-remodeling"
+                className="text-foreground underline decoration-foreground/30 underline-offset-4"
+              >
+                remodelación de baños
+              </Link>
+              , llame y agendamos la visita.
+            </p>
           </Reveal>
           <Reveal className="lg:col-span-7">
             <p className="eyebrow text-accent-ink">Estimado</p>

@@ -11,7 +11,7 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Cuándo pide permiso la Ciudad de Houston?", a: "Cubiertas nuevas y pintura, en el mismo plano, muchas veces no. Mover un muro, un drenaje o el cableado, casi siempre sí. Si la dirección es Bellaire, West University, Sugar Land, o un lote del condado en Katy o The Woodlands, no es el mismo mostrador. Lo nombramos según la dirección." },
     { q: "¿Por qué se pegan las puertas en el verano?", a: "La humedad del Golfo hincha las cajas baratas. Hablamos de gabinetes de triplay y un acabado que aguante agosto, antes de pedir la puerta bonita. Esa elección va en el precio." },
     { q: "¿Remodelan cocinas chicas en The Heights o West University?", a: "Sí. Esos cuartos suelen estar chuecos, y la plomería puede estar en el sótano de pilotes, no en la losa. Medimos antes de prometer que un muro o la tarja se pueden mover. Una casa abierta en Katy es otro problema." },
-    { q: "¿Cómo empiezo?", a: `Llame o envíe un texto al ${phone}. Nuestra oficina en el oeste de Houston (77082), abre de lunes a sábado, de 8:00 AM a 6:00 PM. La visita convierte un rango en un precio. Empresa familiar desde 1993.` },
+    { q: "¿Cómo empiezo?", a: `Llame o envíe un texto al ${phone}. Nuestra oficina en el oeste de Houston, abre de lunes a sábado, de 8:00 AM a 6:00 PM. La visita convierte un rango en un precio. Empresa familiar desde 1993.` },
   ],
   "bathroom-remodeling": [
     { q: "¿Tengo que estar en casa mientras rehacen el baño?", a: "Al principio sí, y cuando hay que decidir loseta o un mueble. No tiene que ver cada corte. Díganos cómo entrar y qué otro baño puede usar la casa mientras este está cerrado." },
@@ -51,7 +51,7 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Pueden lijar un cuarto y empatar el pasillo?", a: "A veces. Un cuarto quemado por el sol no va a igualar uno recién lijado a la perfección. Si el pasillo es la misma madera y tiene grosor, muchas veces lijamos hasta la puerta para que no quede una raya." },
     { q: "¿Hay que sacar los muebles?", a: "Sí, de los cuartos que lijamos o instalamos. A veces trabajamos un cuarto a la vez. Los pianos y los aparatos pesados necesitan un plan. Díganos qué no se puede mover." },
     { q: "¿Un piso de madera necesita permiso?", a: "El piso solito, casi nunca. Si también movemos un muro o reparamos estructura bajo una casa de pilotes, sí puede. La Ciudad de Houston y una dirección del condado no son la misma oficina." },
-    { q: "¿A quién llamo?", a: `Llame o envíe un texto al ${phone}. Las citas son de lunes a sábado, de 8:00 AM a 6:00 PM, en nuestra oficina en el oeste de Houston (77082). Si el piso está mojado ahora, dígalo. Se seca antes de poner madera nueva.` },
+    { q: "¿A quién llamo?", a: `Llame o envíe un texto al ${phone}. Las citas son de lunes a sábado, de 8:00 AM a 6:00 PM, en nuestra oficina en el oeste de Houston. Si el piso está mojado ahora, dígalo. Se seca antes de poner madera nueva.` },
   ],
   "tile-flooring": [
     { q: "¿Tengo que estar para un piso de loseta?", a: "Para el trazo, sí. La loseta grande y un patrón necesitan una línea de salida que usted haya visto. Después, alguien nos abre. No tiene que ver cada pieza. Las mascotas, fuera del adhesivo." },
@@ -151,7 +151,7 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Podemos usar el patio durante la obra?", a: "Una parte, si queda un paso seguro. El concreto, los huecos abiertos y las herramientas no son área de juego. Le decimos qué días la puerta de atrás debe quedarse cerrada." },
     { q: "¿Qué pasa si la misma tormenta pegó al deck y al techo?", a: "Pueden ser la misma semana y seguir siendo dos trabajos. Fotografiamos los dos y no metemos un deck podrido en un reclamo de techo para que la historia suene más fácil. Su aseguradora decide la cobertura. Nosotros documentamos lo que vemos y reparamos lo que usted contrata." },
     { q: "¿En esta página hacen gazebos?", a: "Esta página presenta patios y decks. Los gazebos, los patios a nivel de suelo y los decks de estructura tienen cada uno su página. Llame y díganos cuál está en el patio." },
-    { q: "¿Cómo pido una visita?", a: `Llame o envíe un texto al ${phone}. Las citas son de lunes a sábado, de 8:00 AM a 6:00 PM. Si una tormenta acaba de abrir la casa, diga eso primero. Trabajamos desde nuestra oficina en el oeste de Houston (77082).` },
+    { q: "¿Cómo pido una visita?", a: `Llame o envíe un texto al ${phone}. Las citas son de lunes a sábado, de 8:00 AM a 6:00 PM. Si una tormenta acaba de abrir la casa, diga eso primero. Trabajamos desde nuestra oficina en el oeste de Houston.` },
   ],
   "water-damage-restoration": [
     { q: "¿Tengo que estar mientras corren los ventiladores?", a: "Alguien nos abre para poner el equipo y para ver las lecturas. No tiene que sentarse junto a un ventilador todo el día. Si se va, necesitamos volver a entrar al día siguiente. Díganos de las mascotas. El equipo se queda hasta que los materiales están secos, no hasta que el cuarto se ve seco." },
@@ -201,7 +201,7 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿La puerta entra en el trabajo?", a: "Sí. La puerta es donde la cerca se usa todos los días. La tornillería va con el tramo, no como un extra que se descubre al final." },
     { q: "¿Una cerca puede atajar el agua contra la losa?", a: "Sí, si el bajo queda como un dique. Dejamos que el agua se aleje de la casa. Lo vemos en el patio, no en un dibujo." },
     { q: "¿El sol del oeste cambia el acabado?", a: "Una cerca a pleno sol del oeste se abre. Una cerca a la sombra se queda húmeda. Cada una lleva el acabado del sol que de verdad recibe. Memorial y The Woodlands añaden sombra y raíces." },
-    { q: "¿Cómo pido la visita de la cerca?", a: "Llame o envíe un texto al " + phone + ". Nuestra oficina en el oeste de Houston (77082) agenda de lunes a sábado, de 8:00 AM a 6:00 PM. Empresa familiar desde 1993." },
+    { q: "¿Cómo pido la visita de la cerca?", a: "Llame o envíe un texto al " + phone + ". Nuestra oficina en el oeste de Houston agenda de lunes a sábado, de 8:00 AM a 6:00 PM. Empresa familiar desde 1993." },
   ],
   gutters: [
     { q: "¿Las canaletas nuevas esperan al techo?", a: "Si el techo está por quitarse, sí. Unas canaletas nuevas se dañan si el techo se retira después. Las ordenamos con el techo cuando los dos van en el trabajo." },
@@ -217,7 +217,7 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Pueden corregir un patio que guarda agua?", a: "Si la pendiente va hacia la casa, un recubrimiento no lo arregla. Reconstruimos la caída para que el agua se aleje de la cimentación. No tapamos una losa agrietada que escurre al revés y lo llamamos arreglo." },
     { q: "¿La cubierta del patio va incluida?", a: "No en una losa sola. La cubierta es su propio trabajo: postes, vigas y un techo que tira el agua. Se cotiza aparte." },
     { q: "¿La asociación revisa un patio?", a: "Algunas sí, sobre todo las cubiertas. Preguntamos y esperamos cuando la revisión aplica. No inventamos la regla." },
-    { q: "¿La arcilla de Houston cambia la base?", a: "Sí. Alrededor de nuestra oficina en el oeste de Houston (77082) la arcilla se mueve entre semanas secas y una lluvia tropical. La base bajo el patio es el trabajo que no se ve." },
+    { q: "¿La arcilla de Houston cambia la base?", a: "Sí. Alrededor de nuestra oficina en el oeste de Houston la arcilla se mueve entre semanas secas y una lluvia tropical. La base bajo el patio es el trabajo que no se ve." },
     { q: "¿El patio tiene que quedar debajo de la puerta?", a: "Sí. El agua y el borde de la losa mandan, no la altura de un catálogo. Lo medimos en la puerta." },
     { q: "¿Los bajantes cruzan el patio nuevo?", a: "El agua del techo tiene que cruzar o rodear el patio nuevo sin caer contra el ladrillo. Lo planeamos con la pendiente." },
     { q: "¿Quitan una losa vieja que escurre hacia la casa?", a: "Cuando la vieja debe salir, sí. Dejarla y echarle encima no corrige la caída. Lo decimos en la visita." },
@@ -241,10 +241,10 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Revisan el tablón que une el deck a la casa?", a: "Primero. Ahí es donde los decks filtran y donde se separan de la casa. Las escaleras, los barandales y esa tabla se cotizan en la primera caminata." },
     { q: "¿La arcilla mueve los postes?", a: "Entre una sequía y una lluvia tropical, sí. La cimentación se hace para ese suelo. Un deck pegado al suelo húmedo se pudre. Dejamos paso al aire y al agua." },
     { q: "¿El deck de Katy y el de Memorial se cuidan igual?", a: "No. Los encinos de Memorial, Bellaire y The Woodlands mantienen el deck húmedo. El oeste de Katy lo seca y lo parte. La unión con la casa se cuida en los dos." },
-    { q: "¿Hay un deck de composite en Katy que pueda ver?", a: "Sí. Hay un deck de composite con plataforma para tina, terminado en Katy. Vea el proyecto. Para el suyo, llame al " + phone + ". Nuestra oficina en el oeste de Houston (77082)." },
+    { q: "¿Hay un deck de composite en Katy que pueda ver?", a: "Sí. Hay un deck de composite con plataforma para tina, terminado en Katy. Vea el proyecto. Para el suyo, llame al " + phone + ". Nuestra oficina en el oeste de Houston." },
   ],
   "commercial-storm-restoration": [
-    { q: "¿En qué horario contestan?", a: "Llame al " + phone + ", lunes a sábado, de 8 a.m. a 6 p.m. Nuestra oficina en el oeste de Houston (77082) abre en ese horario, para una visita que puede esperar." },
+    { q: "¿En qué horario contestan?", a: "Llame al " + phone + ", lunes a sábado, de 8 a.m. a 6 p.m. Nuestra oficina en el oeste de Houston abre en ese horario, para una visita que puede esperar." },
     { q: "¿Prometen que el reclamo esté cubierto?", a: "No. Documentamos el daño, limitamos más daño, cotizamos y reparamos. Una póliza de inundación y la de la casa pueden ser distintas. Revise la suya. No somos ajustadores públicos." },
     { q: "¿La misma empresa reconstruye?", a: "Sí. Tablaroca, techo y acabados relacionados pueden quedarse aquí cuando la estructura está seca. El secado y la reparación se escriben como lo que son." },
     { q: "¿Cubren techos con lona cuando es seguro?", a: "Sí. Un techo de poca pendiente sobre un pasillo y un techo inclinado sobre la casa club pueden estar en la misma propiedad. Fotografiamos cada abertura y listamos las unidades de abajo." },
@@ -271,7 +271,7 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Cuándo es la temporada de granizo en Houston?", a: "La primavera es cuando el granizo aparece en el condado de Harris. La temporada de huracanes, del 1 de junio al 30 de noviembre, es sobre todo viento y lluvia, y es otro daño de techo. Si acaba de pegar una tormenta, llame al " + phone + " y diga si está entrando agua." },
     { q: "¿Firmo con quien toca la puerta después del granizo?", a: "No. Las tormentas traen gente tocando. Tome fotos y tenga una revisión escrita del techo antes de firmar. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Trabajamos para quien nos contrata. No somos ajustadores públicos." },
     { q: "¿Tengo que estar en la inspección?", a: "Alguien debe abrir la reja y contestar el teléfono. No tiene que quedarse en el driveway. Díganos de los perros y de qué lado goteó. Si hay una mancha en el cielo, necesitamos entrar a la casa o al ático." },
-    { q: "¿Cómo pido la inspección?", a: "Llame o envíe un texto al " + phone + ". Si está entrando agua, dígalo. Un techo cerrado es una cita de lunes a sábado, de 8:00 AM a 6:00 PM, desde nuestra oficina en el oeste de Houston (77082). El formulario pide que le regresemos la llamada. No aparta una camioneta." },
+    { q: "¿Cómo pido la inspección?", a: "Llame o envíe un texto al " + phone + ". Si está entrando agua, dígalo. Un techo cerrado es una cita de lunes a sábado, de 8:00 AM a 6:00 PM, desde nuestra oficina en el oeste de Houston. El formulario pide que le regresemos la llamada. No aparta una camioneta." },
   ],
 };
 

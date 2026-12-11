@@ -140,9 +140,9 @@ const cityRestorationLinks = {
 
 function cityRestorationSentence(areaName: string, locale: 'en' | 'es') {
   if (locale === 'es') {
-    return `El secado en ${areaName} es parte de la restauración por daño de agua, con nuestra empresa de restauración en Houston. Restauración por fuego y humo, el daño por tormenta en Houston y la ayuda con el reclamo son el mismo trabajo, desde nuestra oficina en el oeste de Houston (77082). También está la restauración en Houston. Somos una empresa familiar y servimos a Houston desde 1993.`;
+    return `El secado en ${areaName} es parte de la restauración por daño de agua, con nuestra empresa de restauración en Houston. Restauración por fuego y humo, el daño por tormenta en Houston y la ayuda con el reclamo son el mismo trabajo, desde nuestra oficina en el oeste de Houston. También está la restauración en Houston. Somos una empresa familiar y servimos a Houston desde 1993.`;
   }
-  return `Drying in ${areaName} is part of our water damage restoration, scheduled by our restoration company in Houston. Fire and smoke restoration, Houston storm damage, and insurance claims help are the same restoration work, from our office in west Houston (77082). See also Houston restoration services. Elite Restorations is family-owned and has been serving Houston since 1993.`;
+  return `Drying in ${areaName} is part of our water damage restoration, scheduled by our restoration company in Houston. Fire and smoke restoration, Houston storm damage, and insurance claims help are the same restoration work, from our office in west Houston. See also Houston restoration services. Elite Restorations is family-owned and has been serving Houston since 1993.`;
 }
 
 for (const areaName of ['Katy', 'Copperfield', 'The Woodlands', 'West University']) {
@@ -182,7 +182,7 @@ export function CityRestorationLinks({
           <Link href={links[4].href} className={linkClass}>
             {links[4].label}
           </Link>{' '}
-          son el mismo trabajo, desde nuestra oficina en el oeste de Houston (77082). También está la{' '}
+          son el mismo trabajo, desde nuestra oficina en el oeste de Houston. También está la{' '}
           <Link href={links[5].href} className={linkClass}>
             {links[5].label}
           </Link>
@@ -210,7 +210,7 @@ export function CityRestorationLinks({
           <Link href={links[4].href} className={linkClass}>
             {links[4].label}
           </Link>{' '}
-          are the same restoration work, from our office in west Houston (77082). See also{' '}
+          are the same restoration work, from our office in west Houston. See also{' '}
           <Link href={links[5].href} className={linkClass}>
             {links[5].label}
           </Link>

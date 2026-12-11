@@ -59,9 +59,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'The room where everything happens, rebuilt around how you live.',
     summary:
       'We plan and build the layout, cabinets, counters, lighting and finishes as one job.',
-    metaTitle: 'Houston Kitchen Remodeling',
+    metaTitle: 'Kitchen Remodeling in West Houston',
     metaDescription:
-      'Kitchen remodeling in Houston: layouts, cabinets, counters, and lighting, built as one project. Call (713) 909-0034.',
+      'Kitchen remodeling in west Houston: layouts, cabinets, counters, and lighting, built as one project. Call (713) 909-0034.',
     intro: [
       'A Houston kitchen remodel touches nearly every trade at once: cabinets, counters, tile, flooring, electrical and plumbing. We coordinate those trades so you talk to one team, not six.',
       'We walk the space with you, measure, and talk through how you cook, gather and store. Layout, cabinets and finishes are settled before any walls come out, so the room that comes back matches how you live.',
@@ -93,7 +93,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       },
       {
         q: 'Do you remodel kitchens in Copperfield?',
-        a: 'Yes. Copperfield kitchen remodeling is scheduled from our office in west Houston (77082), at 511 Crestwater Ct, Houston, TX 77082. Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
+        a: 'Yes. Copperfield kitchen remodeling is scheduled from our office in west Houston, at 511 Crestwater Ct, Houston, TX 77082. Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
       },
     ],
     related: ['countertops', 'backsplash', 'wood-flooring', 'carpentry'],
@@ -166,9 +166,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'A quieter room, finished with the tile and fixtures you want.',
     summary:
       'Showers, vanities, tile and lighting, planned as one bathroom, with waterproofing done before the tile.',
-    metaTitle: 'Houston Bathroom & Shower Remodeling',
+    metaTitle: 'Bathroom Remodeling in West Houston',
     metaDescription:
-      'Bathroom remodeling in Houston, including showers, vanities, and tile. Family-owned since 1993. Call (713) 909-0034.',
+      'Bathroom remodeling in west Houston, including showers, vanities, and tile. Family-owned since 1993. Call (713) 909-0034.',
     intro: [
       'A bathroom remodel is a small room with a lot of decisions: the shower, the vanity, the tile and the light. We plan those with you and build them as one project.',
       'Waterproofing goes in before the finish tile, so the marble or porcelain you chose has a solid wall behind it. What you live with is the shower, the vanity and a room that finally works.',
@@ -200,7 +200,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       },
       {
         q: 'Do you remodel bathrooms in Copperfield?',
-        a: 'Yes. Bathroom remodeling in Copperfield is scheduled from our office in west Houston (77082), at 511 Crestwater Ct, Houston, TX 77082. We are family-owned and have been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
+        a: 'Yes. Bathroom remodeling in Copperfield is scheduled from our office in west Houston, at 511 Crestwater Ct, Houston, TX 77082. We are family-owned and have been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
       },
     ],
     related: [
@@ -457,9 +457,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'Hardwood that warms a room for decades.',
     summary:
       'Hardwood and engineered wood: installation, replacement, dustless refinishing, staining and sealing.',
-    metaTitle: 'Houston Wood Flooring',
+    metaTitle: 'Wood Flooring in West Houston',
     metaDescription:
-      'Wood flooring in Houston: hardwood and engineered wood, refinishing, staining, and dustless sanding. Call (713) 909-0034.',
+      'Wood flooring in west Houston: hardwood and engineered wood, refinishing, staining, and dustless sanding. Call (713) 909-0034.',
     intro: [
       'Wood floors change how a Houston house looks and sounds, from a sunlit living room to a stair landing. Getting them right depends on a flat layer under the floor and a finish chosen for the room.',
       'We install hardwood and engineered planks, replace damaged sections, and refinish existing floors, including dustless sanding so the rest of the house stays cleaner. The wood adjusts in the house before it is fastened down.',
@@ -552,9 +552,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'Pattern, stone and porcelain, laid flat and even.',
     summary:
       'Residential and commercial tile floors, with careful layout, grout and sealing.',
-    metaTitle: 'Houston Tile Flooring',
+    metaTitle: 'Tile Flooring in West Houston',
     metaDescription:
-      'Tile flooring in Houston: porcelain, stone-look, and patterned floors for homes and businesses. Call (713) 909-0034.',
+      'Tile flooring in west Houston: porcelain, stone-look, and patterned floors for homes and businesses. Call (713) 909-0034.',
     intro: [
       'Tile is the floor that can carry a pattern, a stone look, or a quiet span of large tile through an entry, a kitchen or a bath. It still has to be flat, and the layout has to be right from the first row.',
       'We install tile in homes and commercial spaces across Houston, prepare the surface underneath, and finish with grout and sealer suited to the room. Wet areas are waterproofed before the finish tile goes on.',
@@ -638,9 +638,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'The look of wood or stone, in a floor made for daily life.',
     summary:
       'Luxury vinyl plank, sheet and tile, clicked together, glued down or laid loose.',
-    metaTitle: 'Houston Vinyl Flooring',
+    metaTitle: 'Vinyl Flooring in West Houston',
     metaDescription:
-      'Vinyl flooring in Houston: luxury vinyl plank with a wood or stone look for kitchens and living areas. Call (713) 909-0034.',
+      'Vinyl flooring in west Houston: luxury vinyl plank with a wood or stone look for kitchens and living areas. Call (713) 909-0034.',
     intro: [
       'Luxury vinyl plank gives a Houston house the look of wood or stone in kitchens, playrooms and first floors where you want a durable finish and a straightforward install.',
       'We install vinyl plank, sheet and vinyl tile with the method that fits the layer underneath, and we repair or replace worn sections when a full floor is more than you need.',
@@ -728,9 +728,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'Laminate floor installation for bedrooms, halls, and living rooms that stay dry.',
     summary:
       'Laminate floor installation, repair, and replacement, including the pad underneath, for a wood look in dry rooms.',
-    metaTitle: 'Houston Laminate Floor Installation',
+    metaTitle: 'Laminate Flooring in West Houston',
     metaDescription:
-      'Laminate floor installation in Houston for bedrooms, halls, and living rooms. This laminate floor service is for dry rooms. Call (713) 909-0034.',
+      'Laminate flooring in west Houston for bedrooms, halls, and living rooms that stay dry. Call (713) 909-0034.',
     intro: [
       'Laminate floor installation in Houston gives a house the look of wood with straightforward upkeep. It is a practical upgrade for bedrooms, halls, and living rooms that stay dry.',
       'This laminate floor service covers click-lock or glued laminate over a flat floor, with the pad the product calls for. We replace damaged planks when a full floor is more than you need.',
@@ -765,7 +765,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       },
       {
         q: 'Where do you do laminate floor installation in Houston?',
-        a: 'Across the Houston area, scheduled from our office in west Houston (77082). Newer slab houses in Katy, Cinco Ranch, Pearland, and Magnolia are a common fit. The visit is at the house.',
+        a: 'Across the Houston area, scheduled from our office in west Houston. Newer slab houses in Katy, Cinco Ranch, Pearland, and Magnolia are a common fit. The visit is at the house.',
       },
     ],
     related: ['vinyl-flooring', 'wood-flooring', 'tile-flooring'],
@@ -985,12 +985,12 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'Repair or replacement, chosen for the house under the roof.',
     summary:
       'Inspections, repairs, tear-offs and new roofs, plus a tarp when a storm opens the roof.',
-    metaTitle: 'Houston Roof Repair & Replacement',
+    metaTitle: 'Roofing in West Houston',
     metaDescription:
-      'Roofing in Houston, TX: inspections, repairs, tear-off and replacement in asphalt, metal, tile or composite, and emergency tarping after storms.',
+      'Roofing in west Houston: inspections, repairs, tear-off and replacement, and emergency tarping after storms. Call (713) 909-0034.',
     intro: [
       'A Houston roof is one system: the shingles, the layer beneath, the metal joints and the vents. We inspect it and say whether a repair will hold or the roof needs to come off.',
-      'After a storm, the first job is often a tarp so the next round of weather stays outside. We photograph what we find for your records and any insurance claim. Your insurer decides coverage. The permanent roof is the step after the house is covered. Our [restoration company in Houston](/restoration-company-houston) schedules that storm work from our office in west Houston (77082).',
+      'After a storm, the first job is often a tarp so the next round of weather stays outside. We photograph what we find for your records and any insurance claim. Your insurer decides coverage. The permanent roof is the step after the house is covered. Our [restoration company in Houston](/restoration-company-houston) schedules that storm work from our office in west Houston.',
     ],
     includes: [
       'Roof assessment and photographs',
@@ -1521,19 +1521,19 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
   },
   {
     slug: 'water-damage-restoration',
-    metaTitle: 'Houston Water Damage Restoration',
+    metaTitle: 'Water Damage Restoration, West Houston',
     name: 'Water Damage Restoration',
     group: 'Recovery',
     tagline: 'Dry it properly, then rebuild it right.',
     summary:
       'Assessment, extraction, drying, cleaning and structural repair after a leak, flood or storm.',
     metaDescription:
-      'Houston water damage restoration for leaks, floods, storms, and insurance claims help. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
+      'Water damage restoration in west Houston for leaks, floods, storms, and insurance claims help. Family-owned since 1993. Call (713) 909-0034.',
     emergency: true,
     intro: [
       'Water damage in Houston gets worse by the hour. Humidity slows drying, and standing water in a slab home swells anything it touches.',
       'We find where the water went, remove it, dry the structure, clean and disinfect, and then rebuild. Recovery and the repairs stay with one team. We also handle fire and storm-related repairs as a [restoration company in Houston](/restoration-company-houston).',
-      'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston (77082), with insurance claims help when you want it. Call (713) 909-0034.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston, with insurance claims help when you want it. Call (713) 909-0034.',
     ],
     includes: [
       'Moisture assessment with meters and thermal imaging',

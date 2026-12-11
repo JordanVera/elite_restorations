@@ -6,7 +6,7 @@ import { spanishServiceSlugs } from '@/lib/i18n';
 import { titleFits } from '@/lib/seo';
 
 const phone = '(713) 909-0034';
-const office = 'nuestra oficina en el oeste de Houston (77082)';
+const office = 'nuestra oficina en el oeste de Houston';
 
 export type EsLegacyArticle = import('@/lib/articles').Article & { path: string };
 

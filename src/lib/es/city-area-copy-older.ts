@@ -1,7 +1,7 @@
 import type { EsAreaCopy } from '@/lib/es/city-area-copy';
 
 const office =
-  'Salimos de nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar y servimos a Houston desde 1993. Atendemos de lunes a sábado, de 8 AM a 6 PM. Llame al (713) 909-0034.';
+  'Salimos de nuestra oficina en el oeste de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Atendemos de lunes a sábado, de 8 AM a 6 PM. Llame al (713) 909-0034.';
 
 /** Older city pages. Facts follow the English area profiles. */
 export const olderEsAreaCopy: Record<string, EsAreaCopy> = {
@@ -68,7 +68,7 @@ export const olderEsAreaCopy: Record<string, EsAreaCopy> = {
       'Alief es parte de Houston, no una alcaldía aparte. En unas subdivisiones hay asociación y en otras no. El permiso, cuando el trabajo lo pide, es de la ciudad de Houston. Confirmamos la calle antes de asumir una revisión.',
     route: `Desde la oficina se baja por Bellaire Boulevard o Beechnut hasta Dairy Ashford. El camino es corto. No hay un local en Alief. ${office}`,
     more:
-      'Los lotes son de suburbio y casi siempre hay entrada para dejar materiales, cosa que una calle dentro del Loop no siempre permite. La casa al sur de 77082 es el alcance. Medimos la losa, el techo y el cuarto que está, no el nombre de Alief.',
+      'Los lotes son de suburbio y casi siempre hay entrada para dejar materiales, cosa que una calle dentro del Loop no siempre permite. La casa al sur de la oficina en el oeste de Houston es el alcance. Medimos la losa, el techo y el cuarto que está, no el nombre de Alief.',
     housesNote: 'Ranchos y casas de dos pisos de los setenta a los noventa, sobre losa.',
     climateNote: 'Keegans Bayou y Brays Bayou cruzan el suroeste. Las calles bajas se inundan.',
     kind: {

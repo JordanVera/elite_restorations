@@ -7,7 +7,7 @@ export const gazeboGuide: ServiceGuide = {
     { title: "Footings", body: "Posts need footings that suit clay soil and the wind this close to the Gulf. A gazebo set on loose pavers will twist in the first real storm." },
     { title: "Frame and roof", body: "The roof of a gazebo is a small roof: framing, underlayment, and a surface that sheds water away from the posts and away from the house if it is close." },
     { title: "Rails and floor", body: "If the gazebo has a raised floor or rails, they are built with the frame, not screwed on after the photos. Screens, if you want them, change airflow and wind load. We say that before we build them." },
-    { title: "Walk the yard", body: "We look at drainage around the footings after a hose test or the next rain plan. Family-owned in Houston since 1993. Visits are scheduled from our office in west Houston (77082)." },
+    { title: "Walk the yard", body: "We look at drainage around the footings after a hose test or the next rain plan. Family-owned in Houston since 1993. Visits are scheduled from our office in west Houston." },
   ],
   sections: [
     {
@@ -53,7 +53,7 @@ export const gazeboGuide: ServiceGuide = {
       eyebrow: "Houston",
       heading: "Wind, sun, and clay under the posts.",
       paragraphs: [
-        "A gazebo is a small building in hurricane country. Wind from a tropical storm or a spring squall is the design load that matters, along with the sun that fades any finish by the second summer. Clay soils around Houston, from our office in 77082 out through Alief, Westchase, the Energy Corridor, and Katy, move between dry spells and heavy rain. Footings have to respect that. We do not set a roofed structure on surface blocks and call it permanent.",
+        "A gazebo is a small building in hurricane country. Wind from a tropical storm or a spring squall is the design load that matters, along with the sun that fades any finish by the second summer. Clay soils around Houston, from our office in west Houston out through Alief, Westchase, the Energy Corridor, and Katy, move between dry spells and heavy rain. Footings have to respect that. We do not set a roofed structure on surface blocks and call it permanent.",
         "Hail can bruise a shingle roof on a gazebo the same way it bruises the house. Flooding can stand around the posts even when the roof is fine. Those are different repairs. Call or text (713) 909-0034. Scheduled design visits are Monday through Saturday, 8:00 AM to 6:00 PM. If a storm has just torn the structure loose, call, Monday through Saturday, 8:00 AM to 6:00 PM, and we will tell you whether anyone should be near it. Family-owned since 1993.",
       ],
       points: [

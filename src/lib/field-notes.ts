@@ -171,7 +171,7 @@ export const fieldNotes: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: `Call ${phone}, or use the contact form. Say whether water is still coming in. Elite Restorations is family-owned and works from our office in west Houston (77082), and has been restoring and remodeling Houston houses since 1993. We tarp when the roof is open, repair or replace the roofing, and dry what the leak wet downstairs. Coverage is a decision for your insurer.`,
+            text: `Call ${phone}, or use the contact form. Say whether water is still coming in. Elite Restorations is family-owned and works from our office in west Houston, and has been restoring and remodeling Houston houses since 1993. We tarp when the roof is open, repair or replace the roofing, and dry what the leak wet downstairs. Coverage is a decision for your insurer.`,
           },
         ],
       },
@@ -330,7 +330,7 @@ export const fieldNotes: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: `Call ${phone} if the water is still out or you are not sure how far it went. Elite Restorations is family-owned and works from our office in west Houston (77082), and has worked on Houston houses since 1993. We find the wet materials, dry what can be dried, and rebuild the drywall, trim, and floors when the readings support it.`,
+            text: `Call ${phone} if the water is still out or you are not sure how far it went. Elite Restorations is family-owned and works from our office in west Houston, and has worked on Houston houses since 1993. We find the wet materials, dry what can be dried, and rebuild the drywall, trim, and floors when the readings support it.`,
           },
         ],
       },
@@ -491,7 +491,7 @@ export const fieldNotes: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: `If the ceiling is already wet, call ${phone} and say so. If the roof only looks suspicious from the yard, call and we will look while the weather allows it. Elite Restorations is family-owned and works from our office in west Houston (77082), and has served Houston since 1993. We repair roofs, replace them, and dry the rooms a storm already wet.`,
+            text: `If the ceiling is already wet, call ${phone} and say so. If the roof only looks suspicious from the yard, call and we will look while the weather allows it. Elite Restorations is family-owned and works from our office in west Houston, and has served Houston since 1993. We repair roofs, replace them, and dry the rooms a storm already wet.`,
           },
         ],
       },
@@ -644,7 +644,7 @@ export const fieldNotes: Article[] = [
         blocks: [
           {
             type: 'p',
-            text: `Call ${phone} when water is still coming in, the roof is open, or you want the drying and the repairs done by the same company that is looking at the photos. The emergency form is there if you cannot call. Elite Restorations is family-owned and works from our office in west Houston (77082), and has been here since 1993. Bring the log. We will still look at the house ourselves.`,
+            text: `Call ${phone} when water is still coming in, the roof is open, or you want the drying and the repairs done by the same company that is looking at the photos. The emergency form is there if you cannot call. Elite Restorations is family-owned and works from our office in west Houston, and has been here since 1993. Bring the log. We will still look at the house ourselves.`,
           },
           {
             type: 'links',

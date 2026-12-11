@@ -224,7 +224,7 @@ export const emergencyTarp: ServiceGuide = {
       heading: 'Storms, photos, and the interior underneath.',
       paragraphs: [
         'The calls come from Clear Lake and Galveston after coastal wind, and from Katy, Cypress, and The Woodlands after hail and straight-line wind. The work is the same order: safe access, photos, a cover that stays on, then a plan. Live oaks throw limbs. Older roofs open at valleys and where metal meets a wall. Newer roofs open when a ridge vent or the rubber collar around a vent pipe gives up. We document the one you have.',
-        'Many Texas policies use a separate wind or hail deductible that is a percentage of the insured value of the house. That deductible is not the one on a plumbing leak, and it can be a large number. Whether this storm clears it is a question for your insurer. Our part is the photos and the protection. Call (713) 909-0034. Visits are scheduled from our office in west Houston (77082), and the form on this site reaches the same team. We\'ll call you back as soon as we can.',
+        'Many Texas policies use a separate wind or hail deductible that is a percentage of the insured value of the house. That deductible is not the one on a plumbing leak, and it can be a large number. Whether this storm clears it is a question for your insurer. Our part is the photos and the protection. Call (713) 909-0034. Visits are scheduled from our office in west Houston, and the form on this site reaches the same team. We\'ll call you back as soon as we can.',
       ],
       points: [
         { title: 'Photograph before cleanup', body: 'Wide shots and close shots, before belongings are thrown away and before the tarp hides the opening. We take our own set too.' },
@@ -237,7 +237,7 @@ export const emergencyTarp: ServiceGuide = {
       heading: 'Houses, apartments, and low commercial roofs.',
       paragraphs: [
         'The same storm that opens a house in Katy can open a stairwell roof on an apartment building in the Energy Corridor or a low commercial roof in Westchase. The sequence does not change because the building is bigger: stay off it until it is safe, photograph the opening, cover what we can reach, and note which ceilings are wet. A property manager usually needs those photos the same day.',
-        'Board-up is the wall and the glass. A tarp is the roof. A limb can make both true. We say which openings we can secure on that visit. Flat roofs pond, so a loose cover is worse than none. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM, for an active storm or water emergency. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled visit.',
+        'Board-up is the wall and the glass. A tarp is the roof. A limb can make both true. We say which openings we can secure on that visit. Flat roofs pond, so a loose cover is worse than none. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM, for an active storm or water emergency. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled visit.',
       ],
       points: [
         { title: 'Many units', body: 'Water in a top-floor ceiling can be one unit or a stack. We ask which ceilings are wet before we treat the building as a single room.' },
@@ -273,7 +273,7 @@ export const emergencyTarp: ServiceGuide = {
     },
     {
       q: 'Can a manager reach you after office hours?',
-      a: 'For an active storm or water emergency, call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM for scheduled visits. You can also text that number.',
+      a: 'For an active storm or water emergency, call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for scheduled visits. You can also text that number.',
     },
   ],
 };
@@ -324,7 +324,7 @@ export const insuranceClaims: ServiceGuide = {
       points: [
         { title: 'The claim stays yours', body: 'Hiring the drying or the repair does not assign the claim to us. You remain the person on the policy. We document the building.' },
         { title: 'Limiting more damage', body: 'A tarp and a dry-out have a cost even when you hope the policy pays them back. We price that work as work. Starting it is not a yes from the insurer.' },
-        { title: 'Get the number from the visit', body: 'Call (713) 909-0034 or request an estimate. We schedule the visit from our office in west Houston (77082). The visit is how the work, and then the price, gets decided.' },
+        { title: 'Get the number from the visit', body: 'Call (713) 909-0034 or request an estimate. We schedule the visit from our office in west Houston. The visit is how the work, and then the price, gets decided.' },
       ],
     },
     {

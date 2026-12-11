@@ -96,7 +96,18 @@ export const costGuideSlugs = [
   'roof-replacement-cost-houston',
 ] as const;
 
-export const areaOverviewSlugs = ['westchase-tx', 'alief-tx', 'energy-corridor-tx'] as const;
+export const areaOverviewSlugs = [
+  'westchase-tx',
+  'alief-tx',
+  'energy-corridor-tx',
+  'houston-tx',
+  'katy-tx',
+  'sugar-land-tx',
+  'atascocita-tx',
+  'league-city-tx',
+  'conroe-tx',
+  'the-woodlands-tx',
+] as const;
 
 export const waterCauseSlugs = [
   'burst-frozen-pipe-water-damage-houston',

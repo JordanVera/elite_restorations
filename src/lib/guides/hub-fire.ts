@@ -55,7 +55,7 @@ export const fireDamageGuide: ServiceGuide = {
       heading: "Board-up, soot, odor, firefighting water, and the rebuild.",
       paragraphs: [
         "We secure what is open, clean soot from surfaces that can be saved, and remove finishes that cannot. Odor lives in drywall paper, insulation, and the inside of cabinets. If the air handler pulled smoke through the ducts, we say so. Hose water is extracted and dried like any other sudden water in a Houston house.",
-        "Drywall, paint, flooring, and cabinets go back when the readings support closing the walls. A different kitchen layout is a separate scope from replacing what burned. Call (713) 909-0034. For an open building we answer Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM.",
+        "Drywall, paint, flooring, and cabinets go back when the readings support closing the walls. A different kitchen layout is a separate scope from replacing what burned. Call (713) 909-0034. For an open building we answer Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM.",
       ],
       points: [
         {
@@ -99,7 +99,7 @@ export const fireDamageGuide: ServiceGuide = {
       heading: "Humidity, slabs, and soot that should not sit.",
       paragraphs: [
         "A Houston summer is a poor drying climate. Outside air is often too wet to pull moisture out of a wall the hoses soaked. On a slab in Westchase, Alief, or Katy, that water sits on the concrete and wicks into the drywall. In many older Heights houses it can also drop into a crawl space. We map that. We do not chase only the stain.",
-        "Soot on metal, stone, and finished trim has a short clock, because humidity keeps the film damp. Family-owned, serving Houston since 1993. The visit is at the property. We schedule it from our office in west Houston (77082).",
+        "Soot on metal, stone, and finished trim has a short clock, because humidity keeps the film damp. Family-owned, serving Houston since 1993. The visit is at the property. We schedule it from our office in west Houston.",
       ],
       points: [
         {

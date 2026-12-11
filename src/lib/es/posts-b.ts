@@ -419,7 +419,7 @@ export const esPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Los permisos siguen la ciudad. Houston, Friendswood, Humble y Tomball tienen los suyos. Algunas direcciones de Spring son del condado. Sacamos lo que la dirección pide. Una carta de la asociación, si la necesita, debe estar en la mano antes de que llegue la teja. Empresa familiar desde 1993. La cuadrilla se agenda desde nuestra oficina en el oeste de Houston (77082), no desde un tráiler de tormenta que el mes que entra ya no está.',
+            text: 'Los permisos siguen la ciudad. Houston, Friendswood, Humble y Tomball tienen los suyos. Algunas direcciones de Spring son del condado. Sacamos lo que la dirección pide. Una carta de la asociación, si la necesita, debe estar en la mano antes de que llegue la teja. Empresa familiar desde 1993. La cuadrilla se agenda desde nuestra oficina en el oeste de Houston, no desde un tráiler de tormenta que el mes que entra ya no está.',
           },
           {
             type: 'links',
@@ -746,7 +746,7 @@ export const esPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si una tormenta o un tubo reventado es la razón de que los muros estén abiertos, documente ese daño antes de que el plano nuevo se coma la evidencia. No somos ajustadores públicos. Su aseguradora decide el reclamo. La viga en el muro que era la cocina, si la quiere, es una remodelación. Podemos escribirlos como alcances separados para que vea qué dólares son cuáles. Empresa familiar en Houston desde 1993. Trabajamos desde nuestra oficina en el oeste de Houston (77082). El rancho está donde usted nos mande.',
+            text: 'Si una tormenta o un tubo reventado es la razón de que los muros estén abiertos, documente ese daño antes de que el plano nuevo se coma la evidencia. No somos ajustadores públicos. Su aseguradora decide el reclamo. La viga en el muro que era la cocina, si la quiere, es una remodelación. Podemos escribirlos como alcances separados para que vea qué dólares son cuáles. Empresa familiar en Houston desde 1993. Trabajamos desde nuestra oficina en el oeste de Houston. El rancho está donde usted nos mande.',
           },
         ],
       },
@@ -889,7 +889,7 @@ export const esPostsB: Article[] = [
           },
           {
             type: 'p',
-            text: 'Si una tormenta ya tumbó la cubierta vieja o el gazebo, fotografíe los postes, el muro y lo que queda del techo antes de que alguien se lo lleve, y llame al (713) 909-0034. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el monto. La pudrición que ya estaba en los postes sigue siendo pudrición, aunque el viento haya pasado esa misma semana. Empresa familiar, en Houston desde 1993. Las visitas se programan desde nuestra oficina en el oeste de Houston (77082).',
+            text: 'Si una tormenta ya tumbó la cubierta vieja o el gazebo, fotografíe los postes, el muro y lo que queda del techo antes de que alguien se lo lleve, y llame al (713) 909-0034. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el monto. La pudrición que ya estaba en los postes sigue siendo pudrición, aunque el viento haya pasado esa misma semana. Empresa familiar, en Houston desde 1993. Las visitas se programan desde nuestra oficina en el oeste de Houston.',
           },
           {
             type: 'links',

@@ -82,10 +82,10 @@ for (const { area, copy } of pages) {
   if (!copy.en.paragraphs.some((p) => p.includes(area.name) || (area.name === 'Galleria Area' && /Galleria area/i.test(p)))) {
     errors.push(`${area.slug} missing city name`);
   }
-  if (!copy.en.lede.includes('our office in west Houston (77082)') && !copy.en.paragraphs.join(' ').includes('our office in west Houston (77082)') && !blob(copy.en).includes('our office in west Houston (77082)')) {
+  if (!copy.en.lede.includes('our office in west Houston') && !copy.en.paragraphs.join(' ').includes('our office in west Houston') && !blob(copy.en).includes('our office in west Houston')) {
     errors.push(`${area.slug} missing office`);
   }
-  if (!blob(copy.es).includes('nuestra oficina en el oeste de Houston (77082)')) errors.push(`${area.slug} missing es office`);
+  if (!blob(copy.es).includes('nuestra oficina en el oeste de Houston')) errors.push(`${area.slug} missing es office`);
   if (!blob(copy.en).includes('(713) 909-0034')) errors.push(`${area.slug} missing phone`);
   if (!blob(copy.es).includes('(713) 909-0034')) errors.push(`${area.slug} missing es phone`);
   try {

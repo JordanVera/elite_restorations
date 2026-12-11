@@ -20,9 +20,9 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Houston Remodeling & Restoration',
+  title: 'Kitchens, Baths, Floors in West Houston',
   description:
-    'Houston remodeling for kitchens, baths, and floors, then water damage restoration. Family-owned since 1993. Call (713) 909-0034.',
+    'Kitchen, bath, and floor remodeling in west Houston, then water damage restoration. Family-owned since 1993. Call (713) 909-0034.',
   path: '/',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/', '/es'),

@@ -164,7 +164,7 @@ export function placeFacts(area: AreaProfile) {
     { label: 'Weather', value: weatherFact(area.weather) },
     {
       label: 'From Houston',
-      value: `About ${areaMiles(area)} miles ${area.direction.replace(/ of the office$/, '')} of our office in west Houston (77082), measured to ${area.landmark}. The usual drive is ${area.roads}.`,
+      value: `About ${areaMiles(area)} miles ${area.direction.replace(/ of the office$/, '')} of our office in west Houston, measured to ${area.landmark}. The usual drive is ${area.roads}.`,
     },
   ];
 }

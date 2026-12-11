@@ -57,7 +57,7 @@ export const hailRoofGuide: ServiceGuide = {
       figure: hailTestSquareFigure,
       paragraphs: [
         "The inspection is on the roof, when it is safe, not from a photo at the curb. We look at shingles, flashing, pipe boots, and valleys, then say whether a repair will hold. Limited damage on a roof that still has life can be a repair. Bruises across the slopes, or soft wood underneath, is a replacement. Decking, flashing, and vents are part of that replacement.",
-        "If water is already inside, that leads. Do not cover an opening until it has been photographed. A tarp buys time. It is not the finished roof. Call (713) 909-0034. We do not climb in lightning. Our office in west Houston (77082) is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled look at a closed roof.",
+        "If water is already inside, that leads. Do not cover an opening until it has been photographed. A tarp buys time. It is not the finished roof. Call (713) 909-0034. We do not climb in lightning. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled look at a closed roof.",
       ],
       points: [
         {
@@ -101,7 +101,7 @@ export const hailRoofGuide: ServiceGuide = {
       heading: "Spring hail, then a long hurricane season.",
       paragraphs: [
         "Spring is when hail crosses Harris County, from Meyerland and Oak Forest out to Cypress, Tomball, Spring, Kingwood, Katy, and The Woodlands. Hurricane season, June 1 through November 30, is wind and rain, and often a different deductible. Ask your insurer which one applies. We do not have your declarations page, and we do not waive it.",
-        "A low slope is easy to misread from the yard. Associations in Cypress, Kingwood, and parts of The Woodlands may care about roof color. We ask before we order. Family-owned, serving Houston since 1993, from our office in west Houston (77082).",
+        "A low slope is easy to misread from the yard. Associations in Cypress, Kingwood, and parts of The Woodlands may care about roof color. We ask before we order. Family-owned, serving Houston since 1993, from our office in west Houston.",
       ],
       points: [
         {

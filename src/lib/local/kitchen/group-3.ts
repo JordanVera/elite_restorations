@@ -32,7 +32,7 @@ function katy(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Spread across Harris, Fort Bend, and Waller counties, so a map label is not automatically the permit desk.` },
         { label: `Houses`, value: `Newer post-tension stock along I-10 and the Grand Parkway, often open two-story plans, while the older town center is another kind of building.` },
         { label: `Weather`, value: `Detention ponds absorb heavy rain, yet low streets can flood and certain creek-side blocks have taken storm water without describing every house.` },
-        { label: `From the office`, value: `Departing our office in west Houston (77082), crews cover a ${miles}-mile line west to downtown Katy on I-10 or the Westpark Tollway.` },
+        { label: `From the office`, value: `Departing our office in west Houston, crews cover a ${miles}-mile line west to downtown Katy on I-10 or the Westpark Tollway.` },
       ],
     },
     es: {
@@ -60,7 +60,7 @@ function katy(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Repartido entre los condados de Harris, Fort Bend y Waller, así que una etiqueta del mapa no es automáticamente el escritorio del permiso.` },
         { label: `Casas`, value: `Inventario más nuevo y postensado sobre el corredor de la I-10 y del Grand Parkway, a menudo planos abiertos de dos plantas, mientras el centro viejo es otro tipo de edificio.` },
         { label: `Clima`, value: `Los estanques de detención absorben lluvia fuerte, pero las calles bajas se pueden inundar y ciertas cuadras junto al arroyo han recibido agua de tormenta sin que eso describa cada casa.` },
-        { label: `Desde la oficina`, value: `Partiendo, nuestra oficina en el oeste de Houston (77082), cuadrillas cubren ${miles} millas, rumbo oeste, hasta el centro de Katy por la I-10 o el Westpark Tollway.` },
+        { label: `Desde la oficina`, value: `Partiendo, nuestra oficina en el oeste de Houston, cuadrillas cubren ${miles} millas, rumbo oeste, hasta el centro de Katy por la I-10 o el Westpark Tollway.` },
       ],
     },
   };
@@ -95,7 +95,7 @@ function sugarLand(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Wholly contained by Fort Bend County, with the city limit inside that one county.` },
         { label: `Houses`, value: `Two-story slab plans from the 1980s into the 2010s, newer pours often post-tension, cooking rooms originally built large.` },
         { label: `Weather`, value: `Runoff aims toward Oyster Creek and, farther west, the Brazos, with some sections closer to a floodplain than the section beside them.` },
-        { label: `From the office`, value: `Exiting our office in west Houston (77082), drivers face a ${miles}-mile trip south to Sugar Land Town Square on Highway 6 or the Fort Bend Tollway.` },
+        { label: `From the office`, value: `Exiting our office in west Houston, drivers face a ${miles}-mile trip south to Sugar Land Town Square on Highway 6 or the Fort Bend Tollway.` },
       ],
     },
     es: {
@@ -124,7 +124,7 @@ function sugarLand(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Enteramente contenido por el condado de Fort Bend, con el límite de la ciudad dentro de ese solo condado.` },
         { label: `Casas`, value: `Planos de losa de dos plantas desde los ochenta hasta los dos mil diez, coladas más nuevas a menudo postensadas, cuartos de cocinar construidos grandes desde el origen.` },
         { label: `Clima`, value: `El escurrimiento apunta a Oyster Creek y, más al oeste, al Brazos, con algunas secciones más cerca de una llanura de inundación que la sección de al lado.` },
-        { label: `Desde la oficina`, value: `Saliendo, nuestra oficina en el oeste de Houston (77082), conductores enfrentan un viaje de ${miles} millas al sur hasta Sugar Land Town Square por la Highway 6 o el Fort Bend Tollway.` },
+        { label: `Desde la oficina`, value: `Saliendo, nuestra oficina en el oeste de Houston, conductores enfrentan un viaje de ${miles} millas al sur hasta Sugar Land Town Square por la Highway 6 o el Fort Bend Tollway.` },
       ],
     },
   };
@@ -158,7 +158,7 @@ function pearland(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Mostly Brazoria County, while portions also reach Harris County and Fort Bend County.` },
         { label: `Houses`, value: `Later slab subdivisions, commonly post-tension with open first floors, alongside older Broadway streets from an earlier build-out.` },
         { label: `Weather`, value: `Clear Creek drains part of the city. Some neighborhoods took tropical-storm water, and plenty of houses stayed dry through those same storms.` },
-        { label: `From the office`, value: `Beyond our office in west Houston (77082), Pearland Town Center sits ${miles} miles southeast by Beltway 8 or the southern freeways.` },
+        { label: `From the office`, value: `Beyond our office in west Houston, Pearland Town Center sits ${miles} miles southeast by Beltway 8 or the southern freeways.` },
       ],
     },
     es: {
@@ -168,7 +168,7 @@ function pearland(area: AreaProfile): KitchenCityCopy {
         `La ciudad exige un permiso de construcción para remodelar una estructura existente, y exige uno para trabajo mecánico, eléctrico o de plomería. Decisiones de acabado, como el estilo de un gabinete, siguen dentro de un trabajo que también puede mover un cable o un drenaje, y ahí el permiso entra al calendario. Pearland da sus propios permisos. Leemos la descripción legal para que un lote en el borde no se presente en la ciudad equivocada. Las inspecciones se reservan en Cityworks. En la visita también marcamos el circuito de la campana, el arco de la puerta del refri y un sitio donde soltar las bolsas de la compra, y luego nombramos el plazo mientras la cocina vieja todavía puede hacer la cena. Un gabinete de esquina que desperdicia un rincón muerto se señala entonces, antes de que el pedido lo deje fijo. Las cajas se especifican para la humedad del Golfo de modo que las hojas sigan cerrando a finales del verano. El backsplash se elige con la cubierta, y el desnivel donde la cocina pasa a la sala se escribe antes de hacer la plantilla de la piedra.`,
         `Las losas más nuevas son comúnmente postensadas. Escaneamos el acero antes de dibujar una zanja bajo una tarja corrida. Dejar la tarja quieta deja la colada entera, y la isla, la despensa y la iluminación pueden cambiar sin cortar el concreto con disco. Si la tarja de verdad tiene que moverse, el corte y el parche están en el precio antes de la demolición. La planicidad también importa en estas losas, porque la loseta va a mostrar el movimiento de la losa que el piso viejo escondió.`,
         `La cuenca de Clear Creek llega a partes de la ciudad. Algunos vecindarios les llegó agua de tormenta tropical, mientras muchas casas se quedaron secas. Los estanques de detención son comunes en las secciones posteriores y ayudan con la lluvia ordinaria. No son una promesa sobre cada lote. Preguntamos qué ha visto esta casa. La arcilla bajo una losa de Pearland todavía se mueve entre un mes empapado y uno seco, así que revisamos si las puertas rozan antes de pedir una hilera larga de gabinetes.`,
-        `El trayecto desde el escritorio del 77082 es más largo que una corrida a Sugar Land. El Beltway 8 o las autopistas del sur son las rutas habituales, y agendamos la visita como viaje propio. Medical Center, Clear Lake y Stafford son otros lugares que la gente junta con este lado. No son el mostrador de permisos de Pearland. Las asociaciones son lo normal dentro de los vecindarios planeados y revisan cambios exteriores. Si el vidrio sobre la tarja mira al acceso del frente, se le pregunta a la sección antes de comprar esa ventana. Una cocina de adentro suele planearla usted. TDI designa a todo el condado de Brazoria como área de catástrofe, y la mayor parte de esa área está en la región de escombros arrastrados por el viento. Solo la porción de Brazoria de esta ciudad queda dentro de esa área de condado. La porción de Harris y la de Fort Bend no. La inundación sigue siendo Clear Creek, revisada por la dirección. Los garajes y las entradas hacen sencillo el acopio, y todavía caminamos el camino que va a usar el camión de entrega.`,
+        `El trayecto desde la oficina en el oeste de Houston es más largo que una corrida a Sugar Land. El Beltway 8 o las autopistas del sur son las rutas habituales, y agendamos la visita como viaje propio. Medical Center, Clear Lake y Stafford son otros lugares que la gente junta con este lado. No son el mostrador de permisos de Pearland. Las asociaciones son lo normal dentro de los vecindarios planeados y revisan cambios exteriores. Si el vidrio sobre la tarja mira al acceso del frente, se le pregunta a la sección antes de comprar esa ventana. Una cocina de adentro suele planearla usted. TDI designa a todo el condado de Brazoria como área de catástrofe, y la mayor parte de esa área está en la región de escombros arrastrados por el viento. Solo la porción de Brazoria de esta ciudad queda dentro de esa área de condado. La porción de Harris y la de Fort Bend no. La inundación sigue siendo Clear Creek, revisada por la dirección. Los garajes y las entradas hacen sencillo el acopio, y todavía caminamos el camino que va a usar el camión de entrega.`,
       ],
       notes: [
         { title: `Tres épocas de casas`, body: `Las calles viejas de Broadway, Silverlake hacia la FM 518 y Cullen Parkway, y Shadow Creek Ranch al oeste de la Highway 288 son tres momentos distintos en Pearland. La planta baja abierta de una sección posterior es un problema de gabinetes y de luz. Una cocina vieja y cerrada también puede ser un problema de muro. Medimos las esquinas antes del pedido de gabinetes, porque la escuadra de un constructor de los dos mil todavía no promete noventa grados.` },
@@ -186,7 +186,7 @@ function pearland(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Sobre todo el condado de Brazoria, aunque porciones también llegan al condado de Harris y al de Fort Bend.` },
         { label: `Casas`, value: `Subdivisiones de losa posteriores, comúnmente postensadas y con plantas bajas abiertas, junto a calles viejas de Broadway de una construcción anterior.` },
         { label: `Clima`, value: `Clear Creek drena parte de la ciudad. Algunos vecindarios recibieron agua de tormenta tropical, y bastantes casas siguieron secas en esas mismas tormentas.` },
-        { label: `Desde la oficina`, value: `Pearland Town Center queda ${miles} millas hacia el sureste de nuestra oficina en el oeste de Houston (77082), por el Beltway 8 o las autopistas del sur.` },
+        { label: `Desde la oficina`, value: `Pearland Town Center queda ${miles} millas hacia el sureste de nuestra oficina en el oeste de Houston, por el Beltway 8 o las autopistas del sur.` },
       ],
     },
   };
@@ -220,7 +220,7 @@ function richmond(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Seat of Fort Bend County, and the courthouse is the point we measure distance to.` },
         { label: `Houses`, value: `Nineteenth-century rooms by the courthouse, plus newer slabs that are often post-tension toward the Grand Parkway.` },
         { label: `Weather`, value: `Brazos water sits to the west. Floodplain questions are live on some tracts and moot on others.` },
-        { label: `From the office`, value: `Leaving our office in west Houston (77082), the courthouse run is ${miles} miles southwest on US-90A or the Grand Parkway.` },
+        { label: `From the office`, value: `Leaving our office in west Houston, the courthouse run is ${miles} miles southwest on US-90A or the Grand Parkway.` },
       ],
     },
     es: {
@@ -248,7 +248,7 @@ function richmond(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Sede condal de Fort Bend, y el palacio de justicia es el punto al que medimos la distancia.` },
         { label: `Casas`, value: `Cuartos del siglo diecinueve junto al palacio de justicia, más losas más nuevas que a menudo son postensadas hacia el Grand Parkway.` },
         { label: `Clima`, value: `El agua del Brazos queda al oeste. Las preguntas de llanura de inundación están vivas en algunos tramos y no aplican en otros.` },
-        { label: `Desde la oficina`, value: `Dejando, nuestra oficina en el oeste de Houston (77082), corre el trayecto al palacio de justicia por ${miles} millas al suroeste en la US-90A o el Grand Parkway.` },
+        { label: `Desde la oficina`, value: `Dejando, nuestra oficina en el oeste de Houston, corre el trayecto al palacio de justicia por ${miles} millas al suroeste en la US-90A o el Grand Parkway.` },
       ],
     },
   };
@@ -280,7 +280,7 @@ function rosenberg(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Placed in Fort Bend County, on the railroad side of the Brazos plain.` },
         { label: `Houses`, value: `Older wood and brick, some on piers, plus newer two-story slabs along FM 2218, FM 762, and the outer loop.` },
         { label: `Weather`, value: `Low ground nearer the Brazos and Seabourne Creek has taken floodwater, while many later streets only pond.` },
-        { label: `From the office`, value: `Launching our office in west Houston (77082) covers a ${miles}-mile southwest haul to Rosenberg City Hall along Interstate 69.` },
+        { label: `From the office`, value: `Launching our office in west Houston covers a ${miles}-mile southwest haul to Rosenberg City Hall along Interstate 69.` },
       ],
     },
     es: {
@@ -306,7 +306,7 @@ function rosenberg(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Colocado en Fort Bend, del lado ferrocarril, sobre la planicie del Brazos.` },
         { label: `Casas`, value: `Madera y ladrillo más viejos, algunos sobre pilotes, más losas recientes de dos niveles siguiendo la FM 2218, la FM 762 y el anillo exterior.` },
         { label: `Clima`, value: `El terreno bajo más cerca del Brazos y de Seabourne Creek ha recibido agua de inundación, mientras muchas calles posteriores solo hacen charco.` },
-        { label: `Desde la oficina`, value: `Arrancando nuestra oficina en el oeste de Houston (77082) cubre un acarreo de ${miles} millas al suroeste hasta el ayuntamiento de Rosenberg por la Interstate 69.` },
+        { label: `Desde la oficina`, value: `Arrancando nuestra oficina en el oeste de Houston cubre un acarreo de ${miles} millas al suroeste hasta el ayuntamiento de Rosenberg por la Interstate 69.` },
       ],
     },
   };
@@ -338,7 +338,7 @@ function fulshear(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Situated in Fort Bend County, along FM 1093, as its own city.` },
         { label: `Houses`, value: `Newer two-story slabs, much of the concrete post-tension, with a small older town still in the mix.` },
         { label: `Weather`, value: `Flat clay, creeks, and the Brazos farther west. Some lots sit in the floodplain and many newer ones do not.` },
-        { label: `From the office`, value: `Opening our office in west Houston (77082) begins a ${miles}-mile west drive to FM 1093 in Fulshear.` },
+        { label: `From the office`, value: `Opening our office in west Houston begins a ${miles}-mile west drive to FM 1093 in Fulshear.` },
       ],
     },
     es: {
@@ -364,7 +364,7 @@ function fulshear(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Asentado en Fort Bend, en el eje de la FM 1093, como ciudad propia.` },
         { label: `Casas`, value: `Losas más nuevas de dos plantas, mucho del concreto postensado, con un pueblo viejo chico todavía en la mezcla.` },
         { label: `Clima`, value: `Arcilla plana, arroyos y el Brazos más al oeste. Algunos lotes están en la llanura de inundación y muchos de los más nuevos no.` },
-        { label: `Desde la oficina`, value: `Abriendo nuestra oficina en el oeste de Houston (77082) inicia rumbo poniente, ${miles} millas, hacia la FM 1093 en Fulshear.` },
+        { label: `Desde la oficina`, value: `Abriendo nuestra oficina en el oeste de Houston inicia rumbo poniente, ${miles} millas, hacia la FM 1093 en Fulshear.` },
       ],
     },
   };
@@ -396,7 +396,7 @@ function stafford(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Straddling Fort Bend County and Harris County, with its own city hall.` },
         { label: `Houses`, value: `Mixed-age slab houses: a 1970s ranch and a later two-story are both common on modest lots.` },
         { label: `Weather`, value: `Flat streets take heavy rain through ditches or bayous, and curb ponding is not the same as water that entered a house.` },
-        { label: `From the office`, value: `Using our office in west Houston (77082) puts Stafford City Hall ${miles} miles south by Highway 6 or US-90A.` },
+        { label: `From the office`, value: `Using our office in west Houston puts Stafford City Hall ${miles} miles south by Highway 6 or US-90A.` },
       ],
     },
     es: {
@@ -422,7 +422,7 @@ function stafford(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `A horcajadas de Fort Bend y de Harris, con ayuntamiento propio.` },
         { label: `Casas`, value: `Viviendas sobre losa, de edades mezcladas: un rancho de los setenta y una de dos plantas posterior son comunes en lotes modestos.` },
         { label: `Clima`, value: `Las calles planas reciben lluvia fuerte por zanjas o bayous, y un charco en la banqueta no es lo mismo que agua que entró a una casa.` },
-        { label: `Desde la oficina`, value: `Usando nuestra oficina en el oeste de Houston (77082) pone el ayuntamiento de Stafford a ${miles} millas al sur usando Highway 6, o bien la US-90A.` },
+        { label: `Desde la oficina`, value: `Usando nuestra oficina en el oeste de Houston pone el ayuntamiento de Stafford a ${miles} millas al sur usando Highway 6, o bien la US-90A.` },
       ],
     },
   };
@@ -454,7 +454,7 @@ function missouriCity(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Chiefly Fort Bend County, plus a Harris County share inside the same city.` },
         { label: `Houses`, value: `Older Quail Valley slabs from the 1960s through the 1980s, and later two-story plans, many post-tension.` },
         { label: `Weather`, value: `Flat Fort Bend clay. Some bayou lots have taken storm water, and many streets only pond in a hard rain.` },
-        { label: `From the office`, value: `Tracking our office in west Houston (77082) shows the city hall ${miles} miles southeast along Highway 6, else the Fort Bend Parkway.` },
+        { label: `From the office`, value: `Tracking our office in west Houston shows the city hall ${miles} miles southeast along Highway 6, else the Fort Bend Parkway.` },
       ],
     },
     es: {
@@ -480,7 +480,7 @@ function missouriCity(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Principalmente Fort Bend, más una parte de Harris dentro de la misma ciudad.` },
         { label: `Casas`, value: `Losas viejas de Quail Valley de los sesenta a los ochenta, y planos posteriores de dos plantas, muchas postensadas.` },
         { label: `Clima`, value: `Suelo plano y arcilloso. Algunos lotes de bayou ya tomaron agua de tormenta, y muchas calles solo hacen charco en una lluvia dura.` },
-        { label: `Desde la oficina`, value: `Rastreando nuestra oficina en el oeste de Houston (77082) muestra el ayuntamiento ${miles} millas, con rumbo sureste, siguiendo Highway 6; si no, el Fort Bend Parkway.` },
+        { label: `Desde la oficina`, value: `Rastreando nuestra oficina en el oeste de Houston muestra el ayuntamiento ${miles} millas, con rumbo sureste, siguiendo Highway 6; si no, el Fort Bend Parkway.` },
       ],
     },
   };
@@ -512,7 +512,7 @@ function sienna(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Inside Missouri City and Fort Bend County, along the parkway that names the community.` },
         { label: `Houses`, value: `Nineteen-nineties master-planned houses: earlier ones near Highway 6 can be more closed, later kitchens open, later pours often hiding tendons.` },
         { label: `Weather`, value: `Steep Bank Creek drains the south. Lakes detain rain on flat Fort Bend clay, which still moves with moisture.` },
-        { label: `From the office`, value: `Plotting our office in west Houston (77082) places Highway 6 at Sienna Parkway ${miles} miles southeast, south on Highway 6.` },
+        { label: `From the office`, value: `Plotting our office in west Houston places Highway 6 at Sienna Parkway ${miles} miles southeast, south on Highway 6.` },
       ],
     },
     es: {
@@ -538,7 +538,7 @@ function sienna(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `Dentro de Missouri City y de Fort Bend, sobre el parkway que nombra la comunidad.` },
         { label: `Casas`, value: `Casas planeadas de los noventa: las más tempranas cerca de la Highway 6 pueden ser más cerradas, las cocinas posteriores abiertas, las coladas posteriores a menudo esconden tendones.` },
         { label: `Clima`, value: `Steep Bank Creek drena el sur. Los lagos detienen la lluvia sobre barro plano de la zona, que todavía trabaja con el agua del suelo.` },
-        { label: `Desde la oficina`, value: `Trazando nuestra oficina en el oeste de Houston (77082) ubica la Highway 6 en Sienna Parkway ${miles} millas de separación al sureste, bajando por la Highway 6.` },
+        { label: `Desde la oficina`, value: `Trazando nuestra oficina en el oeste de Houston ubica la Highway 6 en Sienna Parkway ${miles} millas de separación al sureste, bajando por la Highway 6.` },
       ],
     },
   };
@@ -550,7 +550,7 @@ function cincoRanch(area: AreaProfile): KitchenCityCopy {
     en: {
       lede: `Kitchen remodeling in Cinco Ranch describes a master-planned community begun in the early 1990s, with open kitchens and two-story plans repeated across many sections. Slabs are typically post-tension. City limits are easy to mix up, so the legal address picks the city. We do not name one city hall for every lot.`,
       paragraphs: [
-        `In Cinco Ranch the legal address picks the city, which is easy to mix up, and these streets sit closer to the 77082 office than downtown Katy does, with Richmond and the Energy Corridor just as easy to confuse on a map. Whichever city the deed names is the permit counter whenever plumbing, a circuit, or the structure will be altered. We follow the deed's city before tear-out is dated. Association architectural rules cover a lot of exterior work: paint, fences, roof color, and often a patio or a deck. Interior finishes usually stay with you. Cabinet door style does not wait on a roof-color letter. Glass at the front of the kitchen can land on that architectural list.`,
+        `In Cinco Ranch the legal address picks the city, which is easy to mix up, and these streets sit closer to the office in west Houston than downtown Katy does, with Richmond and the Energy Corridor just as easy to confuse on a map. Whichever city the deed names is the permit counter whenever plumbing, a circuit, or the structure will be altered. We follow the deed's city before tear-out is dated. Association architectural rules cover a lot of exterior work: paint, fences, roof color, and often a patio or a deck. Interior finishes usually stay with you. Cabinet door style does not wait on a roof-color letter. Glass at the front of the kitchen can land on that architectural list.`,
         `Because the slabs are post-tension, tendons are marked on the slab before a sink is allowed to travel. A layout that keeps the sink skips that cut, and the island is then arranged next to the basin that remains. These kitchens were built open, so a nineteen-nineties plan is boxes, a new island, and better light, not a partition removal. We still measure, because an island that stops the fridge door is a drawing error. Door swings, a pantry, and a landing for groceries go on the same sheet.`,
         `Curbs and ponds deal with a normal downpour. That is not proof a lot stayed dry. We ask what your address went through in past storms rather than reading the ponds as that proof. Clay under most of these lots shifts after a long rain. A rubbing door is checked before boxes are built, and boxes are leveled to the slab in front of us. Tile reveals slab movement that an older vinyl floor hid. Harris and Fort Bend both sit outside Brazoria's designation, and outside Galveston and Chambers as well. A wet lot is still asked about at the address.`,
         `The garage and the drive simplify staging compared with a Heights street. We still check the drive for the counter delivery and for the boxes. The route in uses Westheimer Parkway or Fry Road. Fort Bend clay, which is most of this ground, puffs up after rain and pulls back during a drought, so we shim the base to the slab under it. Humidity is why the box spec is written before anything is purchased. The floor where the kitchen opens to the living side is set with those cabinet heights. Sections repeat roof shapes, and the kitchen behind them does not repeat storage. One house still has the builder's desk nook. Another turned that nook into a pantry years ago. We draw the one you have, including the mudroom door that swings into the island zone on some plans. Fry Road traffic does not change the tendon layout. If a cover goes up during this project, that review is booked beside the kitchen and not in place of it.`,
@@ -570,13 +570,13 @@ function cincoRanch(area: AreaProfile): KitchenCityCopy {
         { label: `County`, value: `Largely Fort Bend County, though part of the ground crosses into Harris County.` },
         { label: `Houses`, value: `Master-planned slab houses from the early 1990s on, open kitchens, two-story plans, post-tension typical.` },
         { label: `Weather`, value: `Detention ponds take ordinary rain without rendering a lot flood-proof, so each lot still has its own storm story.` },
-        { label: `From the office`, value: `Counting our office in west Houston (77082) gives a ${miles}-mile west line to Cinco Ranch Boulevard at Fry Road.` },
+        { label: `From the office`, value: `Counting our office in west Houston gives a ${miles}-mile west line to Cinco Ranch Boulevard at Fry Road.` },
       ],
     },
     es: {
       lede: `Cinco Ranch, al rehacer la cocina, describe una comunidad planeada que empezó a principios de los noventa, con cocinas abiertas y planos de dos plantas repetidos en muchas secciones. Las losas son típicamente postensadas. Los límites de ciudad se confunden con facilidad, así que la dirección legal elige la ciudad. No nombramos un solo ayuntamiento para cada lote.`,
       paragraphs: [
-        `En Cinco Ranch la dirección legal elige la ciudad, y es fácil confundirla, y estas calles quedan más cerca de la oficina del 77082 que el centro de Katy, con Richmond y el Energy Corridor igual de fáciles de confundir en un mapa. La ciudad que nombre la escritura es el mostrador del permiso siempre que se vayan a alterar la plomería, un circuito o la estructura. Seguimos la ciudad que figura en la escritura antes de fechar el desmonte. Las reglas arquitectónicas de la asociación cubren mucho trabajo exterior: pintura, bardas, color de techo y a menudo un patio o una terraza. Los acabados interiores suelen quedarse con usted. El estilo de la puerta del gabinete no espera una carta del color del techo. El vidrio al frente de la cocina puede caer en esa lista arquitectónica.`,
+        `En Cinco Ranch la dirección legal elige la ciudad, y es fácil confundirla, y estas calles quedan más cerca de la oficina en el oeste de Houston que el centro de Katy, con Richmond y el Energy Corridor igual de fáciles de confundir en un mapa. La ciudad que nombre la escritura es el mostrador del permiso siempre que se vayan a alterar la plomería, un circuito o la estructura. Seguimos la ciudad que figura en la escritura antes de fechar el desmonte. Las reglas arquitectónicas de la asociación cubren mucho trabajo exterior: pintura, bardas, color de techo y a menudo un patio o una terraza. Los acabados interiores suelen quedarse con usted. El estilo de la puerta del gabinete no espera una carta del color del techo. El vidrio al frente de la cocina puede caer en esa lista arquitectónica.`,
         `Como las losas son postensadas, los tendones se marcan en la losa antes de permitir que un fregadero viaje. Un plano que conserva el fregadero se salta ese corte, y la isla se acomoda entonces junto a la tarja que permanece. Estas cocinas se construyeron abiertas, así que un plano noventero es cajas, una isla nueva y mejor luz, no quitar un tabique. Igual medimos, porque una isla que detiene la puerta del refri es un error de dibujo. El giro de las puertas, una despensa y un apoyo para las bolsas van en la misma hoja.`,
         `Las banquetas y los estanques tratan un aguacero normal. Eso no es prueba de que un lote se quedó seco. Preguntamos qué pasó su dirección en tormentas pasadas en lugar de leer los estanques como esa prueba. La arcilla bajo la mayoría de estos lotes se desplaza después de una lluvia larga. Una hoja que talla se revisa antes de construir las cajas, y las cajas se nivelan a la losa que tenemos enfrente. La loseta revela el movimiento de la losa que un piso de vinil viejo escondía. Harris y Fort Bend quedan fuera de la designación de Brazoria, y también fuera de Galveston y de Chambers. Un lote mojado se pregunta igual en la dirección.`,
         `El garaje y la entrada simplifican el acopio comparado con una calle de Heights. Todavía revisamos la entrada para traer la piedra y las cajas. La ruta de entrada usa Westheimer Parkway o Fry Road. Ese suelo de Fort Bend, que es la mayor parte de este terreno, se infla después de la lluvia y se retrae en una sequía, así que calzamos la base a la losa de abajo. La humedad es la razón de escribir la especificación de las cajas antes de comprar nada. El piso donde la cocina se abre hacia la estancia se fija con esas alturas de gabinete. Las secciones repiten formas de techo, y la cocina detrás no repite el almacenaje. Una casa todavía tiene el nicho de escritorio del constructor. Otra convirtió ese nicho en despensa hace años. Dibujamos la que usted tiene, incluida la puerta del mudroom que gira hacia la zona de la isla en algunos planos. El tráfico de Fry Road no cambia el tendido de los tendones. Si una cubierta se levanta durante este proyecto, esa revisión se agenda junto a la cocina y no en su lugar.`,
@@ -584,7 +584,7 @@ function cincoRanch(area: AreaProfile): KitchenCityCopy {
       notes: [
         { title: `Confundir los linderos municipales`, body: `Cinco Ranch no tiene un solo mostrador de ciudad. La dirección legal elige la ciudad, y es fácil confundir los linderos. Leemos la ciudad que figura en la escritura antes de hablar de un permiso, y no vamos a adivinar por el nombre de la sección en un monumento.` },
         { title: `Patios frente a gabinetes`, body: `Las reglas arquitectónicas cubren mucho trabajo exterior, incluida pintura, bardas, color de techo y a menudo un patio o una terraza. Los acabados interiores suelen ser suyos. Si un patio va en la misma temporada que la cocina, esa pieza de afuera es la que puede esperar. Los gabinetes no.` },
-        { title: `Garajes para el acopio`, body: `Cochera y acceso facilitan una descarga de material que en una calle de Heights. Todavía medimos el acceso y el giro. Westheimer Parkway o Fry Road es el camino de entrada, y la distancia más corta a el escritorio del 77082 no cambia lo que permite la losa.` },
+        { title: `Garajes para el acopio`, body: `Cochera y acceso facilitan una descarga de material que en una calle de Heights. Todavía medimos el acceso y el giro. Westheimer Parkway o Fry Road es el camino de entrada, y la distancia más corta a la oficina en el oeste de Houston no cambia lo que permite la losa.` },
       ],
       faqs: [
         { q: `¿Qué ayuntamiento permite una cocina de Cinco Ranch?`, a: `La ciudad que nombre la dirección legal. Es fácil confundir los límites, y no asignamos un solo mostrador a toda la comunidad. Si cambian un tubo, un circuito o la estructura, el permiso de esa ciudad es el que seguimos. Los acabados interiores suelen quedarse fuera de las reglas de pintura, bardas, color de techo y a menudo un patio o una terraza.` },
@@ -596,7 +596,7 @@ function cincoRanch(area: AreaProfile): KitchenCityCopy {
         { label: `Condado`, value: `En gran medida Fort Bend, aunque parte del suelo cruza al condado de Harris.` },
         { label: `Casas`, value: `Casas de losa de comunidad planeada desde principios de los noventa, cocinas abiertas, planos de dos plantas, postensado típico.` },
         { label: `Clima`, value: `Esos vasos de retención reciben la lluvia ordinaria sin volver un lote inmune al agua, así que cada lote sigue con su propia historia de tormenta.` },
-        { label: `Desde la oficina`, value: `Contando nuestra oficina en el oeste de Houston (77082) da ${miles} millas, con rumbo oeste, hasta Cinco Ranch Boulevard en Fry Road.` },
+        { label: `Desde la oficina`, value: `Contando nuestra oficina en el oeste de Houston da ${miles} millas, con rumbo oeste, hasta Cinco Ranch Boulevard en Fry Road.` },
       ],
     },
   };

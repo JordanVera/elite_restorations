@@ -135,12 +135,12 @@ export default function ServicesPage() {
         className="scroll-mt-28 border-b border-border py-20 md:py-28"
       >
         <div className="gutter mx-auto max-w-[120rem]">
-          <p className="eyebrow text-accent-ink">77082</p>
+          <p className="eyebrow text-accent-ink">West Houston</p>
           <h2 id="services-areas-heading" className="font-display t-lg mt-4 max-w-[14ch]">
             Areas we serve
           </h2>
           <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-            Visits are scheduled from our office in west Houston (77082). Westchase,
+            Visits are scheduled from our office in west Houston. Westchase,
             Alief, and the Energy Corridor are next door. Each service page
             also covers the wider Houston area.
           </p>

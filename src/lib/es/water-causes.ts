@@ -21,7 +21,7 @@ export type EsWaterCause = {
 };
 
 const phone = '(713) 909-0034';
-const office = 'nuestra oficina en el oeste de Houston (77082)';
+const office = 'nuestra oficina en el oeste de Houston';
 const notAdjusters = 'No somos ajustadores públicos.';
 const claimWork =
   'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación.';

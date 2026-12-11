@@ -146,12 +146,12 @@ export default function SpanishServicesPage() {
         className="scroll-mt-28 border-b border-border py-20 md:py-28"
       >
         <div className="gutter mx-auto max-w-[120rem]">
-          <p className="eyebrow text-accent-ink">77082</p>
+          <p className="eyebrow text-accent-ink">Oeste de Houston</p>
           <h2 id="services-areas-heading" className="font-display t-lg mt-4 max-w-[14ch]">
             Áreas que atendemos
           </h2>
           <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-            Las visitas se agendan desde nuestra oficina en el oeste de Houston (77082).
+            Las visitas se agendan desde nuestra oficina en el oeste de Houston.
             Westchase, Alief y el Energy Corridor quedan al lado. Cada página de
             servicio también cubre el área de Houston.
           </p>

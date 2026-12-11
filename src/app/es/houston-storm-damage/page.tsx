@@ -56,7 +56,7 @@ export default function SpanishStormPage() {
           moreFigures: windDamageFiguresEs,
           paragraphs: [
             "La temporada de huracanes va del 1 de junio al 30 de noviembre. El granizo y el viento de primavera golpean techos desde Katy hasta The Woodlands. Una helada fuerte, que aquí es rara, revienta los tubos del ático y las llaves de la manguera. Eso no es lo mismo que un techo abierto, aunque las dos cosas pueden llegar la misma semana.",
-            "La lona es para el techo. Las tablas son para ventanas y puertas. El secado es para lo que ya se mojó. Son trabajos distintos. Atendemos casas, apartamentos y edificios comerciales. La aseguradora decide si paga. No somos ajustadores públicos. Nuestra [empresa de restauración en Houston](/es/restoration-company-houston) hace ese trabajo de agua y de tormenta desde nuestra oficina en el oeste de Houston (77082).",
+            "La lona es para el techo. Las tablas son para ventanas y puertas. El secado es para lo que ya se mojó. Son trabajos distintos. Atendemos casas, apartamentos y edificios comerciales. La aseguradora decide si paga. No somos ajustadores públicos. Nuestra [empresa de restauración en Houston](/es/restoration-company-houston) hace ese trabajo de agua y de tormenta desde nuestra oficina en el oeste de Houston.",
           ],
         },
       ]}
@@ -67,7 +67,7 @@ export default function SpanishStormPage() {
         { q: "¿La inundación es lo mismo que el viento?", a: "No es lo mismo. El agua que sube de la calle suele ser otra póliza. Revísela. El daño se queda con el nombre que tiene." },
         { q: "¿Atienden a administradores?", a: "Sí, lunes a sábado, de 8 a.m. a 6 p.m., si la emergencia sigue. Tenga la dirección, cómo se entra y cuáles unidades están mojadas." },
         { q: "¿Ayudan con el reclamo?", a: "Sí, con fotos, con el trabajo para que no entre más agua, con un estimado y, si usted quiere, en la visita del ajustador. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. La aseguradora decide el pago." },
-        { q: "¿Dónde están?", a: "En nuestra oficina en el oeste de Houston (77082). Somos una empresa familiar desde 1993. También puede enviar un texto al (713) 909-0034." },
+        { q: "¿Dónde están?", a: "En nuestra oficina en el oeste de Houston. Somos una empresa familiar desde 1993. También puede enviar un texto al (713) 909-0034." },
         { q: "¿La oficina abre el domingo?", a: "El domingo la oficina está cerrada. Abre de lunes a sábado, de 8:00 AM a 6:00 PM." },
         { q: "¿Qué cuesta una lona?", a: "Como rango para planear, no como cotización, muchas aberturas en un techo donde se puede caminar andan de unos cientos de dólares a unos $2,000. Ese rango no es el precio de un techo nuevo." },
         { q: "¿Qué vecindarios cubren?", a: "El área de Houston, incluyendo Katy, Sugar Land, Memorial, The Woodlands, Clear Lake, Westchase y Alief. La visita es en la propiedad." },

@@ -20,7 +20,7 @@ export default function SpanishInsurerHubPage() {
       <PageHero
         eyebrow="Seguro"
         title={["Guías de Houston", "para aseguradoras grandes."]}
-        lede="Estas páginas son para dueños de casa, administradores y dueños de edificios que ya tienen una póliza con una de estas compañías. Elite Restorations es un contratista independiente y no está afiliado a ninguna de ellas. Salimos de nuestra oficina en el oeste de Houston (77082)."
+        lede="Estas páginas son para dueños de casa, administradores y dueños de edificios que ya tienen una póliza con una de estas compañías. Elite Restorations es un contratista independiente y no está afiliado a ninguna de ellas. Salimos de nuestra oficina en el oeste de Houston."
         homeCrumb={{ name: "Inicio", path: "/es" }}
         crumbs={[
           { name: "Reclamos", path: "/es/insurance-claims" },

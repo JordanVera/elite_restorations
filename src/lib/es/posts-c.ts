@@ -1296,7 +1296,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Los carros salen de la entrada, y protegemos las plantas que usted nombre. No abrimos el techo si se está armando una tormenta, y cubrimos la madera abierta si viene lluvia. Un cielo manchado se revisa después, porque la teja nueva no seca un aislamiento mojado. Agendamos Pearland desde la oficina del oeste de Houston, 77082. Llame al (713) 909-0034 con la dirección y el vecindario.',
+            text: 'Los carros salen de la entrada, y protegemos las plantas que usted nombre. No abrimos el techo si se está armando una tormenta, y cubrimos la madera abierta si viene lluvia. Un cielo manchado se revisa después, porque la teja nueva no seca un aislamiento mojado. Agendamos Pearland desde la oficina del oeste de Houston. Llame al (713) 909-0034 con la dirección y el vecindario.',
           },
         ],
       },
@@ -1770,7 +1770,7 @@ export const esPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'No fijamos un número de días hasta ver la cocina. Un cambio en el mismo lugar con cajas firmes toma menos tiempo que uno que mueve el fregadero o repara un piso. La lechada y las uniones necesitan tiempo antes del uso diario, y le decimos cuánto según los productos de la obra. Llame al (713) 909-0034 con la dirección y una foto de la hilera de gabinetes. Programamos Copperfield desde nuestra oficina del oeste de Houston (77082), de lunes a sábado, de 8:00 AM a 6:00 PM.',
+            text: 'No fijamos un número de días hasta ver la cocina. Un cambio en el mismo lugar con cajas firmes toma menos tiempo que uno que mueve el fregadero o repara un piso. La lechada y las uniones necesitan tiempo antes del uso diario, y le decimos cuánto según los productos de la obra. Llame al (713) 909-0034 con la dirección y una foto de la hilera de gabinetes. Programamos Copperfield desde nuestra oficina del oeste de Houston, de lunes a sábado, de 8:00 AM a 6:00 PM.',
           },
           {
             type: 'links',

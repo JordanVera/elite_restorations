@@ -1299,7 +1299,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Cars leave the driveway, and we protect plants you name. We do not open the roof if a storm is building, and we cover an open deck if rain is coming. A stained ceiling is checked again afterward, because new shingles do not dry wet insulation. We schedule Pearland from our office in west Houston, 77082. Call (713) 909-0034 with the address and the subdivision.',
+            text: 'Cars leave the driveway, and we protect plants you name. We do not open the roof if a storm is building, and we cover an open deck if rain is coming. A stained ceiling is checked again afterward, because new shingles do not dry wet insulation. We schedule Pearland from our office in west Houston. Call (713) 909-0034 with the address and the subdivision.',
           },
         ],
       },
@@ -1752,7 +1752,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'We do not lock a count of days until we see the kitchen. A same-place swap with sound boxes takes less time than one that moves the sink or repairs a floor. The grout and the seams need time before daily use, and we say how much from the products on the job. Call (713) 909-0034 with the address and a photo of the cabinet run. We schedule Copperfield from our office in west Houston (77082), Monday through Saturday, 8:00 AM to 6:00 PM.',
+            text: 'We do not lock a count of days until we see the kitchen. A same-place swap with sound boxes takes less time than one that moves the sink or repairs a floor. The grout and the seams need time before daily use, and we say how much from the products on the job. Call (713) 909-0034 with the address and a photo of the cabinet run. We schedule Copperfield from our office in west Houston, Monday through Saturday, 8:00 AM to 6:00 PM.',
           },
           {
             type: 'links',

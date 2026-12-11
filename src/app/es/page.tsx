@@ -20,9 +20,9 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: "Remodelación y restauración",
+  title: "Cocinas, baños y pisos, oeste Houston",
   description:
-    "Remodelación de cocinas, baños y pisos en Houston, luego daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+    "Remodelación de cocinas, baños y pisos en el oeste de Houston, luego restauración por daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.",
   path: "/es",
   locale: "es",
   languages: languageAlternates("/", "/es"),

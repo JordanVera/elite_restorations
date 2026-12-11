@@ -62,24 +62,24 @@ export function restorationSentence(
       return variant === 0
         ? {
             before: `Las casas en ${areaName} que necesitan secado o una reparación por tormenta pueden empezar con nuestra `,
-            after: ', desde nuestra oficina en el oeste de Houston (77082).',
+            after: ', desde nuestra oficina en el oeste de Houston.',
             ...link,
           }
         : {
             before: `Si el agua o una tormenta es el motivo de la visita en ${areaName}, nuestra `,
-            after: ' agenda ese trabajo desde nuestra oficina en el oeste de Houston (77082).',
+            after: ' agenda ese trabajo desde nuestra oficina en el oeste de Houston.',
             ...link,
           };
     }
     return variant === 0
       ? {
           before: `Si una fuga abrió los muros en ${areaName}, nuestra `,
-          after: ' seca la casa desde nuestra oficina en el oeste de Houston (77082).',
+          after: ' seca la casa desde nuestra oficina en el oeste de Houston.',
           ...link,
         }
       : {
           before: `Cuando el trabajo en ${areaName} empezó por una fuga, nuestra `,
-          after: ' seca la estructura antes del acabado, desde nuestra oficina en el oeste de Houston (77082).',
+          after: ' seca la estructura antes del acabado, desde nuestra oficina en el oeste de Houston.',
           ...link,
         };
   }
@@ -87,24 +87,24 @@ export function restorationSentence(
     return variant === 0
       ? {
           before: `Houses in ${areaName} that need drying or a storm repair can start with our `,
-          after: ', working from our office in west Houston (77082).',
+          after: ', working from our office in west Houston.',
           ...link,
         }
       : {
           before: `If water or a storm is why you called about ${areaName}, our `,
-          after: ' schedules that work from our office in west Houston (77082).',
+          after: ' schedules that work from our office in west Houston.',
           ...link,
         };
   }
   return variant === 0
     ? {
         before: `If a leak opened the walls in ${areaName}, our `,
-        after: ' dries the house from our office in west Houston (77082).',
+        after: ' dries the house from our office in west Houston.',
         ...link,
       }
     : {
         before: `When work in ${areaName} started with a leak, our `,
-        after: ' dries the structure before the finish work, from our office in west Houston (77082).',
+        after: ' dries the structure before the finish work, from our office in west Houston.',
         ...link,
       };
 }

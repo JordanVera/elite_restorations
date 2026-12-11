@@ -88,7 +88,7 @@ const abcEn = {
       heading: "Claims, timing, and where we work.",
       paragraphs: [
         "We photograph the roof, the siding, or the gutters before a tarp hides an opening, when that is safe. We can meet your adjuster on the house and walk through what we saw. The estimate we write is the price of the construction: the tear-off or the repair, the materials we buy from ABC Supply, the flashing, the vents, the siding or the gutters, and any decking or fascia we can already see. It is not the amount the claim will pay. If insurance is involved, we work with your insurance company as your contractor and handle the claim scope with the adjuster.",
-        `A Texas wind or hail deductible is often a percentage on your declarations page. We do not have that number and we will not invent it. Visits are scheduled from our office in west Houston (77082). Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these roofs, walls, and gutters across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
+        `A Texas wind or hail deductible is often a percentage on your declarations page. We do not have that number and we will not invent it. Visits are scheduled from our office in west Houston. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these roofs, walls, and gutters across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
       ],
     },
   ],
@@ -119,7 +119,7 @@ const abcEn = {
     },
     {
       q: "Where do you install ABC Supply materials, and how do I reach you?",
-      a: `From our office in west Houston (77082), across Houston and nearby cities including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Call ${phone}. Family-owned since 1993.`,
+      a: `From our office in west Houston, across Houston and nearby cities including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Call ${phone}. Family-owned since 1993.`,
     },
   ],
   related: [
@@ -203,7 +203,7 @@ const fergusonEn = {
       heading: "How long the fixture work takes, and where we work.",
       paragraphs: [
         "A single faucet or a toilet reset is often part of a day once the fixture is here. A shower that needs a new valve, waterproofing, and tile is a sequence of days, and the tile cannot start until the waterproofing is ready. A kitchen sink waits on the counter. A water heater is often one visit after the old unit is out and the closet is dry, unless the vent, the pan drain, or the gas piping has to be rebuilt. We name those steps after we see the room, including what has to dry before anything new is set.",
-        `Visits are scheduled from our office in west Houston (77082). Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these fixtures across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
+        `Visits are scheduled from our office in west Houston. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Call ${phone} to schedule an estimate. We install these fixtures across Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University. Family-owned since 1993.`,
       ],
     },
   ],
@@ -234,7 +234,7 @@ const fergusonEn = {
     },
     {
       q: "Will you document the fixture work for a claim, and where do you work?",
-      a: "We photograph the damage and the repair. The estimate is the price of the construction and the fixtures. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters. We work from our office in west Houston (77082), including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
+      a: "We photograph the damage and the repair. The estimate is the price of the construction and the fixtures. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
   related: [
@@ -317,7 +317,7 @@ const abcEs = {
       heading: "Reclamos, tiempos y dónde trabajamos.",
       paragraphs: [
         "Fotografiamos el techo, el siding o las canaletas antes de que la lona tape una abertura, cuando es seguro. Podemos estar cuando llegue su ajustador y caminar lo que vimos. El estimado que escribimos es el precio de la construcción: quitar o reparar, el material que compramos en ABC Supply, el metal, la ventilación, el siding o las canaletas, y la madera o la fascia que ya se puede ver. No es la cantidad que el reclamo va a pagar. Si hay seguro de por medio, trabajamos con su aseguradora como su contratista y atendemos el alcance del reclamo con el ajustador.",
-        `Un deducible de viento o granizo en Texas suele ser un porcentaje en su página de declaraciones. No tenemos ese número y no lo inventamos. Trabajamos desde nuestra oficina en el oeste de Houston (77082). Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estos techos, muros y canaletas en Houston, incluidos Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
+        `Un deducible de viento o granizo en Texas suele ser un porcentaje en su página de declaraciones. No tenemos ese número y no lo inventamos. Trabajamos desde nuestra oficina en el oeste de Houston. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estos techos, muros y canaletas en Houston, incluidos Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
       ],
     },
   ],
@@ -348,7 +348,7 @@ const abcEs = {
     },
     {
       q: "¿Dónde instalan material de ABC Supply y cómo los contacto?",
-      a: `Desde la oficina en nuestra oficina en el oeste de Houston (77082), en Houston y ciudades cercanas, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Llame al ${phone}. Empresa familiar desde 1993.`,
+      a: `Desde nuestra oficina en el oeste de Houston, en Houston y ciudades cercanas, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Llame al ${phone}. Empresa familiar desde 1993.`,
     },
   ],
   related: [
@@ -431,7 +431,7 @@ const fergusonEs = {
       heading: "Cuánto tarda el trabajo de accesorios, y dónde trabajamos.",
       paragraphs: [
         "Una sola llave o volver a sentar un inodoro suele ser parte de un día cuando el accesorio ya está. Una regadera que necesita válvula nueva, impermeabilización y loseta es una secuencia de días, y la loseta no empieza hasta que la impermeabilización está lista. Un fregadero de cocina espera a la cubierta. Un calentador suele ser una visita cuando la unidad vieja ya salió y el clóset está seco, a menos que el venteo, el desagüe de la charola o la tubería de gas haya que rehacerlos. Esos pasos los nombramos después de ver el cuarto, incluido lo que tiene que secar antes de poner algo nuevo.",
-        `Trabajamos desde nuestra oficina en el oeste de Houston (77082). Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estos accesorios en Houston, incluidos Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
+        `Trabajamos desde nuestra oficina en el oeste de Houston. Las visitas programadas son de lunes a sábado, de 8:00 AM a 6:00 PM. Llame al ${phone} para pedir un estimado. Instalamos estos accesorios en Houston, incluidos Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.`,
       ],
     },
   ],
@@ -462,7 +462,7 @@ const fergusonEs = {
     },
     {
       q: "¿Documentan el trabajo para un reclamo y dónde trabajan?",
-      a: "Fotografiamos el daño y la reparación. El estimado es el precio de la construcción y de los accesorios. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos. Trabajamos desde nuestra oficina en el oeste de Houston (77082), incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
+      a: "Fotografiamos el daño y la reparación. El estimado es el precio de la construcción y de los accesorios. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Su aseguradora decide. No somos ajustadores públicos. Trabajamos desde nuestra oficina en el oeste de Houston, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University.",
     },
   ],
   related: [
