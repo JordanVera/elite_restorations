@@ -46,6 +46,7 @@ export default function HomePage() {
     { href: '/insurance-claims', label: 'Help with an insurance claim' },
     { href: '/houston-storm-damage', label: 'Houston storm damage help' },
     { href: '/commercial-storm-restoration', label: 'Emergencies at apartments and businesses' },
+    { href: '/permits', label: 'Houston permit handling' },
   ];
 
   const indexServices: IndexService[] = servicesInDisplayOrder()

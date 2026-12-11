@@ -32,6 +32,7 @@ const links = [
   { href: "/es/houston-storm-damage", label: "Ayuda por tormenta" },
   { href: "/commercial-storm-restoration", label: "Comercios y apartamentos" },
   { href: "/emergency-board-up", label: "Tablas en ventanas y puertas" },
+  { href: "/es/permits", label: "Permisos en Houston" },
 ];
 
 export default function SpanishRestorationPage() {
