@@ -87,6 +87,23 @@ function withCover(sections: readonly ShowcaseSection[], coverFile: string): Img
   return [cover, ...images.filter((_, imageIndex) => imageIndex !== index)];
 }
 
+/** Photos already on the Cypress project gallery. During shots are part of that gallery. */
+const cypressFloorFiles = {
+  before: ['01-before-floors-torn-out.jpg'],
+  during: ['02-during-room-prepped.jpg', '03-during-self-leveler.jpg'],
+  after: ['04-after-dining-room-flooring.jpg', '05-after-living-room-flooring.jpg'],
+} as const;
+
+function cypressFloorPhotos(files: readonly string[]) {
+  const project = getProject('blackhorse-ranch-cypress');
+  if (!project) throw new Error('Missing Cypress project');
+  return files.map((file) => {
+    const image = project.gallery.find((item) => item.src.endsWith(`/${file}`));
+    if (!image) throw new Error(`Missing Cypress floor photo: ${file}`);
+    return image;
+  });
+}
+
 const cypressKitchenSections: readonly ShowcaseSection[] = [
   {
     heading: 'Kitchen',
@@ -99,6 +116,19 @@ const cypressKitchenSections: readonly ShowcaseSection[] = [
     summary:
       'Downstairs in a Cypress home after the old flooring came out, down to the slab, then wood-look luxury vinyl plank in the dining room and the living room. Finished October 2026.',
     groups: transformationGroups('flooring'),
+  },
+];
+
+const cypressFlooringSections: readonly ShowcaseSection[] = [
+  {
+    heading: 'Downstairs floors',
+    summary:
+      'Downstairs in a Cypress home after the old flooring came out, down to the slab. The rooms were prepped and contained, with air movers set out, and self-leveling compound was poured to flatten the slab. Wood-look luxury vinyl plank went into the dining room and the living room. Finished October 2026 in BlackHorse Ranch South.',
+    groups: [
+      { phase: 'before', images: cypressFloorPhotos(cypressFloorFiles.before) },
+      { phase: 'during', images: cypressFloorPhotos(cypressFloorFiles.during) },
+      { phase: 'after', images: cypressFloorPhotos(cypressFloorFiles.after) },
+    ],
   },
 ];
 
@@ -254,9 +284,38 @@ export const caseStudies: readonly CaseStudy[] = [
       sections: cypressKitchenSections,
       related: [
         { href: '/projects/blackhorse-ranch-cypress', label: 'The Cypress project' },
+        { href: '/cypress-flooring-remodel', label: 'The downstairs floors' },
         { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
         { href: '/vinyl-flooring', label: 'Vinyl flooring' },
         { href: '/kitchen-remodeling-cypress-tx', label: 'Kitchen remodeling in Cypress' },
+      ],
+    },
+  },
+  {
+    slug: 'cypress-flooring-remodel',
+    path: '/cypress-flooring-remodel',
+    title: 'Cypress Flooring Remodel',
+    metaTitle: 'Cypress Flooring Remodel',
+    description:
+      'Before-and-after photos of downstairs wood-look luxury vinyl plank in Cypress, finished October 2026. Call (713) 909-0034.',
+    lines: ['Downstairs floors,', 'before and after.'],
+    lede: 'Finished in October 2026 in BlackHorse Ranch South, Cypress. The photographs show the downstairs floors torn out to the slab, the rooms prepped with air movers, self-leveling compound on the slab, and wood-look luxury vinyl plank in the dining room and the living room.',
+    serviceSlug: 'vinyl-flooring',
+    serviceLabel: 'Vinyl flooring',
+    reviewer: '',
+    quote: '',
+    steps: [],
+    jobPhotos: withCover(cypressFlooringSections, '04-after-dining-room-flooring.jpg'),
+    examplePhotos: [],
+    showcase: {
+      projectHref: '/projects/blackhorse-ranch-cypress',
+      projectLabel: 'Cypress downstairs floors',
+      sections: cypressFlooringSections,
+      related: [
+        { href: '/projects/blackhorse-ranch-cypress', label: 'The Cypress project' },
+        { href: '/cypress-kitchen-remodel', label: 'The Cypress kitchen' },
+        { href: '/vinyl-flooring', label: 'Vinyl flooring' },
+        { href: '/vinyl-flooring-cypress-tx', label: 'Vinyl flooring in Cypress' },
       ],
     },
   },
@@ -395,10 +454,16 @@ const livePhotoSrcs = new Set<string>([
     item.groups.flatMap((group) => group.images.map((image) => image.src)),
   ),
   ...(getProject('katy-marble-bathroom')?.gallery.map((image) => image.src) ?? []),
+  ...(getProject('blackhorse-ranch-cypress')?.gallery.map((image) => image.src) ?? []),
 ]);
 
 const showcasePhotoSets: Record<string, readonly string[]> = {
   'cypress-kitchen-remodel': transformationSrcs('kitchen', 'flooring'),
+  'cypress-flooring-remodel': cypressFloorPhotos([
+    ...cypressFloorFiles.before,
+    ...cypressFloorFiles.during,
+    ...cypressFloorFiles.after,
+  ]).map((image) => image.src),
   'katy-bathroom-remodel': getProject('katy-marble-bathroom')?.gallery.map((image) => image.src) ?? [],
   'crosby-water-damage-case': transformationSrcs('water-damage', 'bathroom'),
   'katy-stone-home-roof': transformationSrcs('roofing'),
@@ -510,6 +575,12 @@ for (const study of caseStudies) {
     const phases = new Set(showcase.sections.flatMap((section) => section.groups.map((group) => group.phase)));
     if (study.slug === 'katy-bathroom-remodel' && (phases.size !== 1 || !phases.has('finished'))) {
       throw new Error('Katy bathroom showcase can only use the finished project photos');
+    }
+    if (
+      study.slug === 'cypress-flooring-remodel' &&
+      (!phases.has('before') || !phases.has('during') || !phases.has('after'))
+    ) {
+      throw new Error('Cypress flooring showcase is missing a before, during, or after photo');
     }
     if (study.slug === 'katy-stone-home-roof' && phases.has('before')) {
       throw new Error('Katy re-roof has no before photo on the project pages');

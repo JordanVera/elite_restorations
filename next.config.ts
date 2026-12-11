@@ -115,6 +115,9 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       ...both('/portfolio', '/projects'),
+      // Short URLs with no page of their own. The Cypress flooring showcase is the page.
+      ...both('/flooring-remodel', '/cypress-flooring-remodel'),
+      ...both('/es/flooring-remodel', '/es/cypress-flooring-remodel'),
       ...both('/water-restoration', '/water-damage-restoration'),
       ...both('/countertop', '/countertops'),
       ...both('/siding-services', '/siding'),

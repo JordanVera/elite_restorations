@@ -153,6 +153,10 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/app/es/cypress-kitchen-remodel/page.tsx',
     'src/lib/es/case-studies.ts',
   ],
+  '/es/cypress-flooring-remodel': [
+    'src/app/es/cypress-flooring-remodel/page.tsx',
+    'src/lib/es/case-studies.ts',
+  ],
   '/es/katy-bathroom-remodel': [
     'src/app/es/katy-bathroom-remodel/page.tsx',
     'src/lib/es/case-studies.ts',
@@ -254,6 +258,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/water-heater-flood',
     '/es/kitchen-remodel-case-study',
     '/es/cypress-kitchen-remodel',
+    '/es/cypress-flooring-remodel',
     '/es/katy-bathroom-remodel',
     '/es/crosby-water-damage-case',
     '/es/katy-stone-home-roof',

@@ -21,6 +21,8 @@ export const legacyBlogRedirects = legacyArticleSlugs.map((slug) => `/blog/${slu
 
 const exactRedirects = new Set<string>([
   '/portfolio',
+  '/flooring-remodel',
+  '/es/flooring-remodel',
   '/water-restoration',
   '/countertop',
   '/siding-services',

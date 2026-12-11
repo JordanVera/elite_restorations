@@ -133,9 +133,39 @@ export const cypressKitchenEs = spanishStudy('cypress-kitchen-remodel', {
     ],
     related: [
       { href: '/es/projects/blackhorse-ranch-cypress', label: 'El proyecto en Cypress' },
+      { href: '/es/cypress-flooring-remodel', label: 'Los pisos de la planta baja' },
       { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
       { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
       { href: '/es/kitchen-remodeling-cypress-tx', label: 'Remodelación de cocinas en Cypress' },
+    ],
+  }),
+});
+
+export const cypressFlooringEs = spanishStudy('cypress-flooring-remodel', {
+  path: '/es/cypress-flooring-remodel',
+  title: 'Remodelación de pisos en Cypress',
+  metaTitle: 'Remodelación de pisos en Cypress',
+  description:
+    'Fotos de antes y después de duela de vinil de lujo con aspecto de madera en Cypress, octubre de 2026. Llame al (713) 909-0034.',
+  lines: ['Pisos en Cypress,', 'antes y después.'],
+  lede: 'Terminada en octubre de 2026 en BlackHorse Ranch South, Cypress. Las fotografías muestran los pisos de la planta baja quitados hasta la losa, los cuartos preparados con ventiladores de secado, compuesto autonivelante sobre la losa, y duela de vinil de lujo con aspecto de madera en el comedor y en la sala.',
+  serviceLabel: 'Pisos de vinil',
+  steps: [],
+  showcase: localizeShowcase('cypress-flooring-remodel', {
+    projectHref: '/es/projects/blackhorse-ranch-cypress',
+    projectLabel: 'Pisos de la planta baja en Cypress',
+    sections: [
+      {
+        heading: 'Pisos de la planta baja',
+        summary:
+          'La planta baja de una casa en Cypress, con el piso viejo retirado hasta la losa. Los cuartos quedaron preparados y contenidos, con ventiladores de secado, y se vació compuesto autonivelante para emparejar la losa. Duela de vinil de lujo con aspecto de madera quedó en el comedor y en la sala. Terminado en octubre de 2026 en BlackHorse Ranch South.',
+      },
+    ],
+    related: [
+      { href: '/es/projects/blackhorse-ranch-cypress', label: 'El proyecto en Cypress' },
+      { href: '/es/cypress-kitchen-remodel', label: 'La cocina en Cypress' },
+      { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+      { href: '/es/vinyl-flooring-cypress-tx', label: 'Pisos de vinil en Cypress' },
     ],
   }),
 });
@@ -219,7 +249,15 @@ export const katyRoofEs = spanishStudy('katy-stone-home-roof', {
   }),
 });
 
-const spanishStudies = [waterHeaterFloodEs, kitchenCaseStudyEs, cypressKitchenEs, katyBathroomEs, crosbyWaterEs, katyRoofEs];
+const spanishStudies = [
+  waterHeaterFloodEs,
+  kitchenCaseStudyEs,
+  cypressKitchenEs,
+  cypressFlooringEs,
+  katyBathroomEs,
+  crosbyWaterEs,
+  katyRoofEs,
+];
 
 const blockedSpanish =
   /77082|281-748-0227|free estimate|free consultation|estimado gratis|consulta gratis|\bgratis\b|\bmold\b|\bmoho\b|George to confirm|\[George|terracotta|katy-deck|la marque|lamarque/i;
