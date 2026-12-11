@@ -36,6 +36,11 @@ const services = [
     body: 'Leaks, a failed appliance, and water that came in at ground level. We find it, get it out, dry the house, and then rebuild.',
   },
   {
+    href: '/emergency-water-damage',
+    label: 'Emergency water damage',
+    body: 'A burst pipe, flooding, or storm water that is in the house now. Call (713) 909-0034. After the drying, the same crew can rebuild and remodel.',
+  },
+  {
     href: '/roofing-emergency-tarp-repair',
     label: 'Emergency roof tarping',
     body: 'When a storm opens the roof, the first job is to keep the next rain out and to photograph what happened.',
@@ -178,6 +183,11 @@ export default function RestorationPage() {
           <li>
             <Link href="/restoration-company-houston" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Houston restoration company
+            </Link>
+          </li>
+          <li>
+            <Link href="/emergency-water-damage" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Emergency water damage
             </Link>
           </li>
           <li>

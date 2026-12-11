@@ -110,6 +110,7 @@ export default function SpanishHomePage() {
           { href: "/es/vinyl-flooring", label: "Pisos de vinil" },
           { href: "/es/laminate-flooring", label: "Pisos laminados" },
           { href: "/es/water-damage-restoration", label: "Daño de agua" },
+          { href: "/es/emergency-water-damage", label: "Emergencia de agua" },
           { href: "/es/roofing", label: "Techos" },
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },
           { href: "/es/houston-storm-damage", label: "Tormenta en Houston" },

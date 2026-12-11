@@ -14,7 +14,7 @@ import { brandServiceLinks } from '@/lib/brand-nav';
 import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { isLocalLandingPath } from '@/lib/local-paths';
 import { isServicePagePath, orderedServiceNav } from '@/lib/service-nav';
-import { ctaHref, emergencyHref, nav, site } from '@/lib/site';
+import { ctaHref, emergencyHref, nav, navSubmenu, site, type NavItem } from '@/lib/site';
 import { cn } from '@/lib/utils';
 
 const esNavLabels: Record<string, string> = {
@@ -28,6 +28,9 @@ const esNavLabels: Record<string, string> = {
   '/blog': 'Blog',
   '/contact': 'Contacto',
   '/emergency': 'Emergencia',
+  '/emergency-water-damage': 'Emergencia de agua',
+  'Water emergency': 'Agua urgente',
+  'Roof and water help': 'Techo y agua',
 };
 
 export function MobileNav({
@@ -116,6 +119,7 @@ export function MobileNav({
                   '/': '/es',
                   '/contact': '/es/contact',
                   '/emergency': '/es/emergency',
+                  '/emergency-water-damage': '/es/emergency-water-damage',
                   '/services': '/es/services',
                   '/blog': '/es/blog',
                   '/projects': '/es/projects',
@@ -136,7 +140,12 @@ export function MobileNav({
                         brandServiceLinks.some(
                           (brand) => pathname === brand.href || pathname === brand.esHref,
                         )
-                      : bare.startsWith(item.href);
+                      : bare === item.href ||
+                        bare.startsWith(`${item.href}/`) ||
+                        ('children' in item &&
+                          item.children?.some(
+                            (child) => bare === child.href || bare.startsWith(`${child.href}/`),
+                          ));
                 return (
                   <li
                     key={item.href}
@@ -155,7 +164,9 @@ export function MobileNav({
                         <span
                           className={cn(
                             't-lg transition-transform duration-500 ease-out-expo group-hover:translate-x-2',
-                            (active || item.href === emergencyHref) &&
+                            (active ||
+                              item.href === emergencyHref ||
+                              item.href === '/emergency-water-damage') &&
                               'text-accent-ink',
                             active && 'italic',
                           )}
@@ -241,19 +252,24 @@ export function MobileNav({
                     )}
                     {'children' in item && item.children ? (
                       <ul className="flex flex-col gap-1 pb-5 pl-[3.25rem]">
-                        {item.children.map((child) => {
-                          const childActive = pathname.startsWith(child.href);
+                        {navSubmenu(item as NavItem).map((child) => {
+                          const childHref = es ? (esHref[child.href] ?? child.href) : child.href;
+                          const childActive =
+                            pathname === childHref || pathname.startsWith(`${childHref}/`);
+                          const childLabel = es
+                            ? (esNavLabels[child.label] ?? esNavLabels[child.href] ?? child.label)
+                            : child.label;
                           return (
                             <li key={child.href}>
                               <Link
-                                href={es ? (esHref[child.href] ?? child.href) : child.href}
+                                href={childHref}
                                 aria-current={childActive ? 'page' : undefined}
                                 className={cn(
                                   'inline-flex py-1.5 text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink',
                                   childActive && 'text-accent-ink',
                                 )}
                               >
-                                {es ? (esNavLabels[child.href] ?? child.label) : child.label}
+                                {childLabel}
                               </Link>
                             </li>
                           );

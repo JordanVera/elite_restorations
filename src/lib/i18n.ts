@@ -47,6 +47,7 @@ const staticSpanishPaths: Record<string, string> = {
   "/": "/es",
   "/restoration": "/es/restoration",
   "/emergency": "/es/emergency",
+  "/emergency-water-damage": "/es/emergency-water-damage",
   "/contact": "/es/contact",
   "/houston-storm-damage": "/es/houston-storm-damage",
   "/restoration-company-houston": "/es/restoration-company-houston",

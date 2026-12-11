@@ -12,6 +12,7 @@ export const homeRestorationEn = {
   ],
   links: [
     { href: '/water-damage-restoration', label: 'Water damage restoration' },
+    { href: '/emergency-water-damage', label: 'Emergency water damage' },
     { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
     { href: '/wood-flooring', label: 'Wood flooring' },
     { href: '/tile-flooring', label: 'Tile flooring' },
@@ -57,6 +58,7 @@ export const homeRestorationEs = {
   ],
   links: [
     { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+    { href: '/es/emergency-water-damage', label: 'Emergencia de agua' },
     { href: '/es/bathroom-remodeling', label: 'Remodelación de baños' },
     { href: '/es/wood-flooring', label: 'Pisos de madera' },
     { href: '/es/tile-flooring', label: 'Pisos de loseta' },

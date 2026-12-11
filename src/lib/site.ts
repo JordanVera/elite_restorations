@@ -142,6 +142,8 @@ export type NavLink = {
 
 export type NavItem = NavLink & {
   children?: readonly NavLink[];
+  /** Desktop bar from 1440px, where the label fits on one line. Mobile, the Emergency menu, and the footer always show it. */
+  wideOnly?: boolean;
 };
 
 export const nav: readonly NavItem[] = [
@@ -158,8 +160,23 @@ export const nav: readonly NavItem[] = [
   { href: '/about', label: 'About' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact', label: 'Contact' },
-  { href: '/emergency', label: 'Emergency' },
+  { href: '/emergency-water-damage', label: 'Water emergency', wideOnly: true },
+  {
+    href: '/emergency',
+    label: 'Emergency',
+    children: [
+      { href: '/emergency-water-damage', label: 'Water emergency' },
+      { href: '/emergency', label: 'Roof and water help' },
+    ],
+  },
 ];
+
+/** Dropdown links that are not already their own item in the bar, footer, and mobile menu. */
+export function navSubmenu(item: NavItem) {
+  return (item.children ?? []).filter(
+    (child) => !nav.some((entry) => entry !== item && entry.href === child.href),
+  );
+}
 
 export const ctaHref = '/contact';
 export const emergencyHref = '/emergency';
