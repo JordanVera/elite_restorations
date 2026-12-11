@@ -85,6 +85,10 @@ export function SiteHeader() {
   );
 }
 
+function pathIsActive(pathname: string, href: string) {
+  return pathname === href || pathname.startsWith(`${href}/`);
+}
+
 function NavEntry({
   item,
   index,
@@ -94,7 +98,9 @@ function NavEntry({
   index: number;
   pathname: string;
 }) {
-  const active = pathname.startsWith(item.href);
+  const active =
+    pathIsActive(pathname, item.href) ||
+    (item.children?.some((child) => pathIsActive(pathname, child.href)) ?? false);
 
   if (item.href === '/services') {
     return <ServicesNav index={index} pathname={pathname} />;
@@ -102,11 +108,11 @@ function NavEntry({
 
   if (!item.children?.length) {
     return (
-      <li>
+      <li className={item.wideOnly ? 'max-[1439px]:hidden' : undefined}>
         <Link
           href={item.href}
           aria-current={active ? 'page' : undefined}
-          className="group relative flex items-baseline gap-2 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em]"
+          className="group relative flex items-baseline gap-2 whitespace-nowrap py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em]"
         >
           <NavIndex index={index} />
           {item.label}
@@ -123,7 +129,7 @@ function NavEntry({
         data-nav-trigger=""
         aria-expanded="false"
         aria-haspopup="true"
-        className="relative flex items-baseline gap-2 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
+        className="relative flex items-baseline gap-2 whitespace-nowrap py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
       >
         <NavIndex index={index} />
         {item.label}
@@ -133,7 +139,7 @@ function NavEntry({
       <div className="site-nav-panel absolute top-full left-1/2 z-50 w-44 -translate-x-1/2 pt-7">
         <ul className="border border-border bg-background p-1.5 shadow-[0_24px_50px_-28px_rgba(22,19,15,0.55)]">
           {item.children.map((child) => {
-            const childActive = pathname.startsWith(child.href);
+            const childActive = pathIsActive(pathname, child.href);
             return (
               <li key={child.href}>
                 <Link
@@ -165,12 +171,16 @@ const esNavLabels: Record<string, string> = {
   '/blog': 'Blog',
   '/contact': 'Contacto',
   '/emergency': 'Emergencia',
+  '/emergency-water-damage': 'Agua urgente',
+  'Water emergency': 'Agua urgente',
+  'Roof and water help': 'Techo y agua',
 };
 
 function localizeNavItem(item: NavItem): NavItem {
   const esHref: Record<string, string> = {
     '/contact': '/es/contact',
     '/emergency': '/es/emergency',
+    '/emergency-water-damage': '/es/emergency-water-damage',
     '/blog': '/es/blog',
     '/projects': '/es/projects',
     '/about': '/es/about',
@@ -186,7 +196,7 @@ function localizeNavItem(item: NavItem): NavItem {
     children: item.children?.map((child) => ({
       ...child,
       href: esHref[child.href] ?? child.href,
-      label: esNavLabels[child.href] ?? child.label,
+      label: esNavLabels[child.label] ?? esNavLabels[child.href] ?? child.label,
     })),
   };
 }
@@ -208,7 +218,7 @@ function ServicesNav({ index, pathname }: { index: number; pathname: string }) {
         data-nav-trigger=""
         aria-expanded="false"
         aria-haspopup="true"
-        className="relative flex items-baseline gap-2 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
+        className="relative flex items-baseline gap-2 whitespace-nowrap py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
       >
         <NavIndex index={index} />
         {es ? 'Servicios' : 'Services'}

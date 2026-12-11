@@ -40,6 +40,7 @@ export default function HomePage() {
     { href: '/laminate-flooring', label: 'Laminate flooring' },
     { href: '/restoration-vs-remodel', label: 'Restoration or a remodel' },
     { href: '/water-damage-restoration', label: 'Water damage restoration' },
+    { href: '/emergency-water-damage', label: 'Emergency water damage' },
     { href: '/roofing', label: 'Roofing' },
     { href: '/restoration', label: 'Houston restoration services' },
     { href: '/restoration-company-houston', label: 'Houston restoration company' },

@@ -112,6 +112,13 @@ export default function EmergencyPage() {
                 packet you can hand to your adjuster.
               </p>
               <Link
+                href="/emergency-water-damage"
+                className="mt-4 inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              >
+                Burst pipe, flood, or storm water
+                <ArrowUpRight className="size-4" aria-hidden />
+              </Link>
+              <Link
                 href="/insurance-log#first-night"
                 className="mt-4 inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
               >
