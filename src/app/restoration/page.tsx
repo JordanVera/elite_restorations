@@ -99,6 +99,10 @@ const reads = [
     href: '/water-damage-insurance-claims-in-texas',
     label: 'Water-damage claim checklist',
   },
+  {
+    href: '/permits',
+    label: 'Houston permit handling',
+  },
 ] as const;
 
 const faqs = [

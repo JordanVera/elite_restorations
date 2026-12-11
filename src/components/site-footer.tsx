@@ -178,6 +178,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href={es ? '/es/permits' : '/permits'} className={linkClass}>
+                  {es ? 'Permisos en Houston' : 'Houston permit handling'}
+                </Link>
+              </li>
+              <li>
                 <Link href={es ? '/es/houston-storm-damage' : '/houston-storm-damage'} className={linkClass}>
                   {es ? 'Daño por tormenta' : 'Storm damage'}
                 </Link>

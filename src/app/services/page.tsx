@@ -55,6 +55,13 @@ export default function ServicesPage() {
             Restoration or a remodel
             <ArrowUpRight className="size-4" aria-hidden />
           </Link>
+          <Link
+            href="/permits"
+            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Houston permit handling
+            <ArrowUpRight className="size-4" aria-hidden />
+          </Link>
         </div>
       </PageHero>
 

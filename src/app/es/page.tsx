@@ -122,6 +122,7 @@ export default function SpanishHomePage() {
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },
           { href: "/es/houston-storm-damage", label: "Tormenta en Houston" },
           { href: "/es/commercial-storm-restoration", label: "Comercios y apartamentos" },
+          { href: "/es/permits", label: "Permisos en Houston" },
         ]}
       />
       <HomeRestorationSection

@@ -62,6 +62,13 @@ export default function SpanishServicesPage() {
             Restauración o remodelación
             <ArrowUpRight className="size-4" aria-hidden />
           </Link>
+          <Link
+            href="/es/permits"
+            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Permisos en Houston
+            <ArrowUpRight className="size-4" aria-hidden />
+          </Link>
         </div>
       </PageHero>
 

@@ -25,6 +25,7 @@ import { PageHero } from '@/components/page-hero';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
 import { areaPages, getAreaPage } from '@/lib/area-pages';
 import { articlePath, articles, getArticle } from '@/lib/articles';
+import { permitPaths, permitServiceSlugSet } from '@/lib/permit-handling';
 import { readingForService } from '@/lib/related-reading';
 import { getNeighborhood, neighborhoods } from '@/lib/neighborhoods';
 import { caseStudies, getCaseStudy } from '@/lib/case-studies';
@@ -393,11 +394,16 @@ export default async function ServicePage({
                 </p>
               </div>
             )}
-            {service.links && service.links.length > 0 && (
+            {(permitServiceSlugSet.has(service.slug) || (service.links && service.links.length > 0)) && (
               <div className="mt-10">
                 <p className="eyebrow text-muted-foreground">Related guides</p>
                 <ul className="mt-4 space-y-3">
-                  {service.links.map((link) => (
+                  {[
+                    ...(permitServiceSlugSet.has(service.slug)
+                      ? [{ href: permitPaths.en, label: 'Houston permit handling' }]
+                      : []),
+                    ...(service.links ?? []),
+                  ].map((link) => (
                     <li key={link.href}>
                       <Link
                         href={link.href}
