@@ -468,6 +468,7 @@ export const houstonPostsB: Article[] = [
       'houston-flood-damage-repair',
       'what-to-do-after-water-damage-houston',
       'attic-water-heater-leak-memorial-spring-branch',
+      'heights-pier-and-beam-freeze-burst-pipes',
     ],
     faqs: [
       {

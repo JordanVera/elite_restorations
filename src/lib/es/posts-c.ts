@@ -892,6 +892,7 @@ export const esPostsC: Article[] = [
     related: [
       'houston-leaks-pipes-heater-dishwasher-toilet',
       'first-24-hours-water-damage-houston',
+      'heights-pier-and-beam-freeze-burst-pipes',
     ],
     faqs: [
       {
@@ -1959,6 +1960,160 @@ export const esPostsC: Article[] = [
                 label: 'Tablaroca después de una fuga',
               },
               { href: '/es/insurance-claims', label: 'Ayuda con reclamos de seguro' },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'heights-pier-and-beam-freeze-burst-pipes',
+    title: 'Cómo proteger los tubos bajo una casa sobre pilotes en The Heights antes de una posible helada',
+    metaTitle: 'Tubos del hueco en The Heights',
+    crumb: 'Tubos del hueco',
+    lines: ['Tubos bajo el piso.', 'Viene una noche fría.'],
+    description:
+      'Cómo proteger las líneas del hueco bajo un bungalow de The Heights, y qué hacer si un tubo bajo el piso se abre.',
+    lede: 'El 11 de diciembre de 2026, un frente frío se acerca a Houston. Los tubos que nos preocupan en The Heights, Woodland Heights y Norhill son las líneas de suministro en el hueco abierto bajo un bungalow levantado. Una mínima en la parte alta de los 30 grados Fahrenheit no es una helada fuerte en la sala. Bajo la casa, un tubo descubierto en el viento todavía se puede partir.',
+    image: '/images/projects/crosby/02-before-bathroom-subfloor.jpg',
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: '¿Ya hay agua bajo el piso?',
+    ctaBody: `Llame al ${phone}. Cierre la llave general si puede hacerlo sin riesgo, y diga que la casa está sobre pilotes. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'woodlands-spring-first-freeze-prep',
+      'first-24-hours-water-damage-houston',
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+    ],
+    faqs: [
+      {
+        q: '¿Está confirmada la helada en The Heights el lunes por la noche?',
+        a: 'No. El pronóstico de la mañana del 11 de diciembre de 2026 pone el lunes por la noche alrededor de 37 grados Fahrenheit en esta parte de la ciudad. Una helada es posible, con mejor probabilidad al norte que junto a la Interestatal 10. No es un hecho. Un tubo expuesto bajo el piso todavía se puede congelar.',
+      },
+      {
+        q: '¿Las ventilas de la cimentación deben quedarse cerradas?',
+        a: 'Solo las noches frías, si puede cubrirlas desde afuera. Ábralas cuando las noches superen el punto de congelación. Un hueco sellado en primavera se queda húmedo y trabaja las vigas.',
+      },
+      {
+        q: '¿Dónde está la llave general en un lote viejo de The Heights?',
+        a: 'Casi siempre en la caja del medidor, en la banqueta o hacia el callejón. Encuéntrelo de día y vea que gira. Una llave de medidor ayuda si la válvula de la calle la necesita.',
+      },
+      {
+        q: '¿Qué hago si el piso de madera se ve seco?',
+        a: 'Mire debajo. En una casa sobre pilotes, una línea partida suele mojar el contrapiso y las vigas antes de que el cuarto lo muestre. Un punto blando, un zoclo oscuro o tablas ahuecadas en las orillas pueden indicar que el claro de abajo está mojado.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Lo que dice el pronóstico esta mañana',
+        blocks: [
+          {
+            type: 'p',
+            text: 'El pronóstico del Servicio Meteorológico Nacional en Houston/Galveston no tiene advertencia de helada ni vigilancias. El viernes está soleado, con máxima cerca de 68 grados Fahrenheit. El sábado hay chubascos probables, máxima cerca de 73, y por la noche chubascos y tormentas con mínima alrededor de 63. No se descartan tormentas fuertes aisladas el sábado, más al sur de la Interestatal 10 y más cerca de la costa. The Heights queda al norte. El domingo por la noche, junto al frente, también puede haber tormentas fuertes.',
+          },
+          {
+            type: 'p',
+            text: 'El domingo el frente debe cruzar el sureste de Texas y salir a la costa al anochecer. Aquí hay lluvia y tormentas, una máxima cerca de 70 que baja en la tarde, y una mínima de noche alrededor de 42 grados Fahrenheit, con viento del noroeste de unas 15 millas por hora. El lunes está soleado, con máxima cerca de 52. La noche del lunes está mayormente despejada, mínima alrededor de 37, y la del martes ronda los 39. Los conjuntos todavía dan probabilidad de congelación el lunes por la noche: un 50 a 80 por ciento en partes del valle del Brazos y del Piney Woods, y un 20 a 30 por ciento más cerca de la Interestatal 10 y de la US 59. The Heights queda de ese lado interior. Una helada es posible esa noche. No es la mínima del pronóstico por punto, ni un hecho. Revise el pronóstico de Houston/Galveston el domingo. Un tubo descubierto bajo el piso se puede congelar aunque el cuarto siga arriba del punto de congelación.',
+          },
+        ],
+      },
+      {
+        heading: 'Una casa distinta de las que están sobre losa',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Otra página prepara las casas de The Woodlands y de Spring ante una posible helada. Suelen ser de dos pisos sobre losa, y las líneas que fallan ahí están en el ático, en un muro exterior, en una llave de manguera o en el conjunto de riego. Desconecte las mangueras, cubra las llaves y drene el riego si conoce las válvulas. Esta página es el hueco bajo un bungalow de The Heights.',
+          },
+          {
+            type: 'p',
+            text: 'Las casas viejas de aquí están sobre pilotes, y Woodland Heights y Norhill son el mismo tipo de casa levantada en muchas cuadras. La línea corre por el hueco abierto y sube al piso o a un muro. Cuando se parte, el agua puede correr por una viga y mojar el contrapiso desde abajo mientras el cuarto todavía se ve seco. La inundación de la calle cerca de White Oak Bayou es agua de afuera. Una línea de suministro reventada es otra pérdida. Diga cuál fue.',
+          },
+        ],
+      },
+      {
+        heading: 'Ventilas, celosía y el tubo en la corriente',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Antes del viento del domingo por la noche, mire los pilotes de ladrillo, la celosía y cualquier hueco donde se añadió un porche. El tubo frente a una ventila, o del lado norte u oeste, es el que falla primero. Cubra las ventilas de la cimentación durante las noches frías con un recorte de espuma a la medida, o con una tapa hecha para una ventila de cimentación. Ábralas de nuevo cuando las noches queden arriba del punto de congelación. Un hueco sellado durante una primavera de Houston se queda húmedo y trabaja las vigas. No se meta bajo la casa para perseguir una sola ventila.',
+          },
+        ],
+      },
+      {
+        heading: 'Mangas en el tubo que se puede ver',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Ponga manga al tubo de suministro descubierto que pueda ver desde la puerta de acceso, antes de la noche del lunes, incluidos codos y válvulas. Una conexión se congela antes que el centro de un tramo recto ya cubierto. Una toalla se moja y deja de ayudar. Deje las mangas puestas después de este frío. Quédese en la abertura si el hueco está justo, oscuro o mojado. No descongele un tubo con llama ni ponga un calentador sobre la tierra. Si puede ver una conexión congelada, una secadora de pelo y una llave abierta son el paso suave. Si no puede ver el tubo, cierre el agua.',
+          },
+        ],
+      },
+      {
+        heading: 'Llaves en los muros exteriores',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La noche en que una helada es posible, deje un hilo de agua, caliente y fría, en las llaves cuyas líneas suben por un muro exterior. En estos bungalows suele ser el fregadero de la cocina en la pared de atrás, un baño del lado norte o el lavadero. Abra las puertas de los gabinetes bajo esos fregaderos. Deje las llaves de manguera cubiertas y secas, con las mangueras quitadas. La página de The Woodlands cubre el riego. Deje la calefacción encendida si sale. Apagarla es la forma en que una línea del hueco se congela sin nadie en casa.',
+          },
+        ],
+      },
+      {
+        heading: 'El medidor en un lote angosto',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Encuentre la llave general de día, el viernes o el sábado. En estos lotes angostos el medidor suele estar en la banqueta, y en algunas cuadras da al callejón. Quite hojas, una cerca puesta después o un carro de encima de la tapa, y vea que la válvula gira. Una llave de medidor sirve cuando la válvula de la calle la necesita. Gírela solo lo bastante para ver que se mueve, y deje el agua abierta. Una válvula cerca del calentador detiene la casa solo si está en la línea general. Enséñele a los demás hacia dónde se cierra.',
+          },
+        ],
+      },
+      {
+        heading: 'Las primeras horas si un tubo bajo el piso se abre',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cierre la llave general, abra una llave y no se pare en agua junto a los contactos o al tablero. Apague el calentador para que no caliente un tanque vacío. La primera señal bajo una casa levantada a menudo no es un charco en el pasillo. El agua corre por una viga, empapa el contrapiso y puede aparecer como un olor a humedad, una tabla blanda, un zoclo oscuro o agua en una rejilla del piso.',
+          },
+          {
+            type: 'p',
+            text: 'Fotografíe el piso mojado, el zoclo y la rotura si la ve desde el acceso, sin meterse en agua estancada. Una rotura repentina y una fuga lenta en las vigas son hechos distintos. Fotografiamos lo que se ve. No cambiamos el nombre de uno por el otro. El secado incluye el hueco. Un ventilador en el cuarto no seca el claro de una viga, y la madera puede verse normal con el contrapiso empapado. Medimos el piso y miramos debajo. Un piso nuevo no va sobre un contrapiso húmedo. Repare el tubo antes de abrir el agua.',
+          },
+          {
+            type: 'p',
+            text: 'Si el seguro entra en el trabajo, Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura y el pago. No espere esa llamada para cerrar el agua. Llame al (713) 909-0034. Si el agua ya está bajo el piso, dígalo.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Cubra las ventilas durante las noches frías, y luego ábralas.',
+              'Ponga manga a los tubos descubiertos del hueco, incluidos codos y válvulas.',
+              'Deje un hilo en las llaves de muros exteriores, y encuentre el medidor de día.',
+              'Si un tubo se abre, cierre la llave general, tome fotos y seque las vigas.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+              {
+                href: '/water-damage-restoration-the-heights-tx',
+                label: 'Daño de agua en The Heights',
+              },
+              { href: '/es/wood-flooring', label: 'Pisos de madera' },
+              { href: '/es/montrose-tx', label: 'Bungalows sobre pilotes en Montrose' },
+              { href: '/es/garden-oaks-tx', label: 'Casas levantadas en Garden Oaks' },
+              {
+                href: '/es/blog/woodlands-spring-first-freeze-prep',
+                label: 'Preparar The Woodlands y Spring ante una helada',
+              },
+              {
+                href: '/es/blog/first-24-hours-water-damage-houston',
+                label: 'Las primeras 24 horas después de un daño de agua',
+              },
+              {
+                href: '/es/blog/houston-leaks-pipes-heater-dishwasher-toilet',
+                label: 'Tubos reventados, calentadores, lavavajillas e inodoros',
+              },
               { href: '/es/contact', label: 'Contacto' },
             ],
           },

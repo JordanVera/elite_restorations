@@ -57,6 +57,7 @@ const esPostFiles: Record<string, string> = {
   'open-kitchen-remodel-bellaire-meyerland': 'src/lib/es/posts-c.ts',
   'copperfield-kitchen-cabinet-countertop-replacement': 'src/lib/es/posts-c.ts',
   'attic-water-heater-leak-memorial-spring-branch': 'src/lib/es/posts-c.ts',
+  'heights-pier-and-beam-freeze-burst-pipes': 'src/lib/es/posts-c.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;

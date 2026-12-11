@@ -890,6 +890,7 @@ export const houstonPostsC: Article[] = [
     related: [
       'houston-leaks-pipes-heater-dishwasher-toilet',
       'first-24-hours-water-damage-houston',
+      'heights-pier-and-beam-freeze-burst-pipes',
     ],
     faqs: [
       {
@@ -1937,6 +1938,161 @@ export const houstonPostsC: Article[] = [
                 label: 'Drywall repair after a leak',
               },
               { href: '/insurance-claims', label: 'Insurance claim help' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'heights-pier-and-beam-freeze-burst-pipes',
+    title: 'Protecting pipes under a pier-and-beam house in the Heights before a possible freeze',
+    metaTitle: 'Heights Crawl Space Pipe Freeze',
+    crumb: 'Crawl space pipes',
+    lines: ['Pipes under the floor.', 'A cold night ahead.'],
+    description:
+      'How to protect supply lines in the crawl space under a Heights bungalow, and what to do if a pipe under the floor bursts.',
+    lede: 'On December 11, 2026, a cold front is on the way into Houston. The pipes that worry us in the Heights, Woodland Heights, and Norhill are the supply lines in the open crawl space under a raised bungalow. A low in the upper 30s is not a hard freeze in the living room. Under the house, a bare pipe in the wind can still split.',
+    image: '/images/projects/crosby/02-before-bathroom-subfloor.jpg',
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: 'Is water already under the floor?',
+    ctaBody:
+      'Call (713) 909-0034. Shut the main if you can reach it safely, and tell us the house is pier-and-beam. Family-owned, serving Houston since 1993.',
+    related: [
+      'woodlands-spring-first-freeze-prep',
+      'first-24-hours-water-damage-houston',
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+    ],
+    faqs: [
+      {
+        q: 'Is a freeze certain for the Heights on Monday night?',
+        a: 'No. The morning forecast on December 11, 2026, has Monday night around 37 degrees for this part of the city. A freeze is possible, with a better chance north of town than along Interstate 10. It is not certain. Exposed pipe under the floor can still ice.',
+      },
+      {
+        q: 'Should the foundation vents stay closed?',
+        a: 'Only for the cold nights, and only if you can cover them from outside. Open them again when the nights are above freezing. A sealed crawl space stays damp in a Houston spring, and that moisture works on the joists from below.',
+      },
+      {
+        q: 'Where is the main shutoff on an older Heights lot?',
+        a: 'Usually in the meter box at the curb. On some blocks the box faces the alley. Find it in daylight and make sure it turns. A meter key helps when the curb stop needs one. A valve near the water heater is a second shutoff only if it is actually on the main.',
+      },
+      {
+        q: 'What if the wood floor looks dry?',
+        a: 'Look under it. On a pier-and-beam house, a split supply line often wets the subfloor and the joists before the room shows it. A soft spot, a dark baseboard, or boards cupping at the edges may mean the bay below is wet.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'What the forecast says this morning',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The National Weather Service Houston/Galveston forecast, read the morning of December 11, has no freeze warning up, and there are no watches or warnings. Friday is sunny here, with a high near 68. Showers are likely Saturday, with a high near 73, and Saturday night brings showers and thunderstorms with a low around 63. Isolated strong storms cannot be ruled out Saturday, more likely south of Interstate 10 and closer to the coast. The Heights sits north of that freeway. The same office outlook says strong storms are possible again Sunday evening along the front.',
+          },
+          {
+            type: 'p',
+            text: 'Sunday the front is forecast to cross Southeast Texas and move off the coast by evening. Sunday here has rain and thunderstorms, a high near 70 that falls through the afternoon, and a night low around 42 with a northwest wind around 15 miles an hour. Monday is sunny, with a high near 52. Monday night is mostly clear, with a low around 37, and Tuesday night is around 39. Ensembles still show a chance of freezing temperatures Monday night: about 50 to 80 percent in parts of the Brazos Valley and the Piney Woods, and about 20 to 30 percent closer to Interstate 10 and US 59. The Heights is on the inner side of that corridor. A freeze is possible Monday night. It is not the low in the point forecast, and it is not certain. Check the Houston/Galveston forecast again on Sunday. A bare pipe in moving air under the floor can ice while the room is still above freezing.',
+          },
+        ],
+      },
+      {
+        heading: 'A different house from the slab neighborhoods',
+        blocks: [
+          {
+            type: 'p',
+            text: 'A separate page gets houses in The Woodlands and Spring ready for a possible freeze. Those are often two stories on a slab, and the lines that fail there are in the attic, an exterior wall, a hose bib, or an irrigation backflow. Disconnect hoses, cover bibs, and drain irrigation if you know the valves. This page is the crawl space under a Heights bungalow.',
+          },
+          {
+            type: 'p',
+            text: 'The older houses here are pier-and-beam, and Woodland Heights and Norhill are the same kind of raised house on many blocks. The supply line runs through the open crawl space and rises into the floor or a wall. When it splits, water can travel along a joist and wet the subfloor from below while the room still looks dry. Street flooding near White Oak Bayou is water from outside. A burst supply line is a different loss. Say which one it is.',
+          },
+        ],
+      },
+      {
+        heading: 'Vents, skirting, and the pipe in the draft',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Before the wind on Sunday night, look at the brick piers, the lattice skirting, and any gap where a porch was added. The pipe in front of a vent, or on the north or west side, is the one that fails first. Cover the foundation vents for the cold nights with foam board cut to the opening, or with a cover made for a foundation vent. Open them again once the nights are above freezing. A crawl space sealed through a Houston spring stays damp and works on the joists. Cover what you can reach from the yard. Do not crawl under the house to chase one vent.',
+          },
+        ],
+      },
+      {
+        heading: 'Sleeves on the pipe you can see',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Sleeve bare supply pipe you can see from the access door before Monday night, including elbows and valves. A fitting freezes before the middle of a sleeved straight run. A towel gets wet and stops helping. Leave the sleeves up after this cold stretch. Stay at the opening if the crawl space is tight, dark, or wet. Do not thaw a pipe with a flame or set a heater on the soil. If you can see a frozen fitting, a hair dryer and an open faucet are the gentle step. If you cannot see the pipe, shut the water off.',
+          },
+        ],
+      },
+      {
+        heading: 'Faucets on the outside walls',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The night a freeze is possible, set a slow drip, hot and cold, on faucets whose lines come up an outside wall. In these bungalows that is often the kitchen sink on the back wall, a north-side bath, or a laundry tub. Open the cabinet doors under those sinks. Leave hose bibs covered and dry, with the hoses off. The Woodlands page covers bibs and irrigation. Keep the heat on if you leave. Turning it off is how a crawl-space line freezes with nobody home.',
+          },
+        ],
+      },
+      {
+        heading: 'The meter on a narrow lot',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Find the main in daylight on Friday or Saturday. On these narrow lots the meter is usually at the curb, and on some blocks it faces the alley. Clear leaves, a later fence, or a car off the lid, and make sure the valve turns. A water-meter key fits the curb stop when it needs one. Turn it only enough to see that it moves, then leave the water on. A valve near the water heater stops the house only if it is on the main. Show anyone else which way is off.',
+          },
+        ],
+      },
+      {
+        heading: 'The first hours if a pipe under the floor opens',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Shut the main, open a faucet, and stay out of standing water near outlets or the panel. Turn the water heater off so it is not heating an empty tank. The first sign under a raised house is often not a puddle in the hall. Water runs along a joist, soaks the subfloor, and can show up as a damp smell, a soft board, a dark baseboard, or water at a floor vent.',
+          },
+          {
+            type: 'p',
+            text: 'Photograph the wet floor, the baseboard, and the break if you can see it from the access without crawling into standing water. A sudden split and a slow leak that has been staining the joists are different events. We photograph what we can see. We do not rename one as the other. Drying has to include the crawl space. A box fan in the room does not dry a joist bay, and wood can look ordinary while the subfloor is soaked. Cupping often starts at the edges. We meter the floor and look under it. A new floor does not go down on a damp subfloor. Repair the open pipe before the water comes back on. Drying does not wait if the wood is already wet.',
+          },
+          {
+            type: 'p',
+            text: 'If insurance is part of the job, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment. Do not wait on that call to shut the water off. Call (713) 909-0034. We schedule the Heights from our office in west Houston. If water is already under the floor, say so.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Cover foundation vents for the cold nights, then open them again.',
+              'Sleeve bare crawl-space pipes, including elbows and valves.',
+              'Drip faucets on outside walls, and find the meter in daylight.',
+              'If a pipe opens, shut the main, take photos, and dry the joists.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              {
+                href: '/water-damage-restoration-the-heights-tx',
+                label: 'Water damage in the Heights',
+              },
+              { href: '/wood-flooring', label: 'Wood flooring' },
+              { href: '/montrose-tx', label: 'Pier-and-beam bungalows in Montrose' },
+              { href: '/garden-oaks-tx', label: 'Raised houses in Garden Oaks' },
+              {
+                href: '/woodlands-spring-first-freeze-prep',
+                label: 'Freeze prep for The Woodlands and Spring',
+              },
+              {
+                href: '/first-24-hours-water-damage-houston',
+                label: 'The first 24 hours after water damage',
+              },
+              {
+                href: '/houston-leaks-pipes-heater-dishwasher-toilet',
+                label: 'Pipes, heaters, dishwashers, and toilets',
+              },
               { href: '/contact', label: 'Contact' },
             ],
           },
