@@ -34,6 +34,12 @@ const sentences: Record<string, string> = {
     'Comedor de una casa en Cypress con piso nuevo de duela de vinil de lujo con aspecto de madera',
   'Living room in a Cypress home with new wood-look luxury vinyl plank flooring':
     'Sala de una casa en Cypress con piso nuevo de duela de vinil de lujo con aspecto de madera',
+  'Cypress kitchen sink wall before the remodel, with the cabinets removed, a worn double stainless sink, and the tile floor still in place':
+    'Muro de la tarja en una cocina de Cypress antes de la remodelación, con los gabinetes retirados, una tarja doble de acero gastada y la loseta todavía en el piso',
+  'Cypress kitchen before the remodel, with a black refrigerator beside a bare counter and the cabinets removed':
+    'Cocina en Cypress antes de la remodelación, con un refrigerador negro junto a una cubierta pelada y los gabinetes retirados',
+  'Cypress kitchen after the remodel, with shaker-style cabinets, a stainless refrigerator, quartz counters, and an undermount sink by the window':
+    'Cocina en Cypress después de la remodelación, con gabinetes estilo shaker, un refrigerador de acero, cubiertas de cuarzo y una tarja empotrada junto a la ventana',
   'Cypress kitchen with new shaker-style cabinets, quartz countertops, and a backsplash':
     'Cocina en Cypress con gabinetes nuevos estilo shaker, cubiertas de cuarzo y backsplash',
   'Cypress kitchen counter with quartz, an undermount stainless sink, and shaker-style cabinets':

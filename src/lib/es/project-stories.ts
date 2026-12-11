@@ -1,5 +1,12 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
+import { withSpanishImage } from '@/lib/es/image-text';
 import { img, type Img } from '@/lib/images';
+import {
+  assertTransformationCopy,
+  projectTransformations,
+  type ProjectTransformation,
+  type TransformationPhase,
+} from '@/lib/projects';
 import { fitDescription, titleFits } from '@/lib/seo';
 
 const phone = '(713) 909-0034';
@@ -179,6 +186,108 @@ for (const story of esProjectStories) {
       ...story.services.map((service) => service.label),
       ...(story.reading ?? []).map((link) => link.label),
       ...story.gallery.map((image) => image.alt),
+    ].join('\n'),
+  );
+}
+
+export const esTransformationPhaseLabels: Record<TransformationPhase, string> = {
+  before: 'Antes',
+  during: 'Durante',
+  after: 'Después',
+  inspection: 'Inspección',
+};
+
+const esTransformationCopy: Record<
+  ProjectTransformation['id'],
+  { trade: string; kicker?: string; when: string; summary: string; linkLabel: string }
+> = {
+  kitchen: {
+    trade: 'Cocina',
+    when: 'Octubre de 2026',
+    summary:
+      'El muro de la tarja y el muro del refrigerador en una cocina de Cypress, antes de los gabinetes shaker, las cubiertas de cuarzo, el backsplash y una tarja de acero empotrada. Terminado en octubre de 2026 en BlackHorse Ranch.',
+    linkLabel: 'Ver este proyecto en Cypress',
+  },
+  bathroom: {
+    trade: 'Baño',
+    when: 'Abril de 2025',
+    summary:
+      'Un baño en Crosby con el piso retirado hasta un contrapiso manchado, y después un tocador nuevo, una cubierta de granito, una tina y un muro con aspecto de mármol blanco. Terminado en abril de 2025.',
+    linkLabel: 'Ver este proyecto en Crosby',
+  },
+  flooring: {
+    trade: 'Pisos',
+    when: 'Octubre de 2026',
+    summary:
+      'La planta baja de una casa en Cypress, con el piso viejo retirado hasta la losa, y después duela de vinil de lujo con aspecto de madera en el comedor y en la sala. Terminado en octubre de 2026.',
+    linkLabel: 'Ver este proyecto en Cypress',
+  },
+  'water-damage': {
+    trade: 'Restauración por daño de agua',
+    when: 'Abril de 2025',
+    summary:
+      'Una cocina en Crosby abierta hasta un contrapiso manchado y dañado por el agua, con vigas dañadas arriba. Un deshumidificador y ventiladores secaron el baño y la cocina. La cocina quedó rehecha con gabinetes shaker grises, granito claro y piso con aspecto de madera. Terminado en abril de 2025.',
+    linkLabel: 'Ver este proyecto en Crosby',
+  },
+  roofing: {
+    trade: 'Techo',
+    kicker: 'Techo y exterior',
+    when: '2025',
+    summary:
+      'Un cambio de techo completo en una casa de piedra de dos pisos en Katy. La cuadrilla retiró el techo viejo hasta el entablado e instaló tejas arquitectónicas marrones. Terminado en 2025. Las últimas tres fotos muestran golpes de granizo marcados con tiza.',
+    linkLabel: 'Ver este cambio de techo en Katy',
+  },
+};
+
+export const spanishProjectTransformations: ProjectTransformation[] = projectTransformations.map(
+  (item) => {
+    const copy = esTransformationCopy[item.id];
+    return {
+      ...item,
+      trade: copy.trade,
+      kicker: copy.kicker,
+      when: copy.when,
+      summary: copy.summary,
+      linkLabel: copy.linkLabel,
+      groups: item.groups.map((group) => ({
+        ...group,
+        images: group.images.map((image) => withSpanishImage(image)),
+      })),
+    };
+  },
+);
+
+for (const item of spanishProjectTransformations) {
+  const english = projectTransformations.find((entry) => entry.id === item.id);
+  if (!english) throw new Error(`Missing English transformation: ${item.id}`);
+  if (item.groups.length !== english.groups.length) {
+    throw new Error(`Spanish transformation photo groups drifted: ${item.id}`);
+  }
+  item.groups.forEach((group, groupIndex) => {
+    const source = english.groups[groupIndex];
+    if (!source || group.phase !== source.phase || group.images.length !== source.images.length) {
+      throw new Error(`Spanish transformation photos drifted: ${item.id}`);
+    }
+    group.images.forEach((image, imageIndex) => {
+      if (image.alt === source.images[imageIndex]?.alt) {
+        throw new Error(`Missing Spanish alt for ${image.src}`);
+      }
+    });
+  });
+  assertTransformationCopy(
+    `/es/projects#${item.id}`,
+    [
+      item.trade,
+      item.kicker ?? '',
+      item.place,
+      item.when,
+      item.summary,
+      item.linkLabel,
+      esTransformationPhaseLabels[item.groups[0]?.phase ?? 'before'],
+      ...item.groups.flatMap((group) => [
+        esTransformationPhaseLabels[group.phase],
+        ...group.images.map((image) => image.alt),
+      ]),
     ].join('\n'),
   );
 }
