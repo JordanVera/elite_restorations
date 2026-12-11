@@ -108,6 +108,10 @@ export const areaOverviewSlugs = [
   'league-city-tx',
   'conroe-tx',
   'the-woodlands-tx',
+  'bellaire-tx',
+  'memorial-tx',
+  'spring-branch-tx',
+  'cinco-ranch-tx',
 ] as const;
 
 export const waterCauseSlugs = [
