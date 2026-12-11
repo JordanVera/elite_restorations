@@ -11,6 +11,7 @@ import { hashString } from '@/lib/local/speak';
 import type { LocalLanding } from '@/lib/local-landings';
 import { localLandingSlug } from '@/lib/local-paths';
 import { postalPlaceLabel } from '@/lib/place-labels';
+import { riverOaksMetaEs, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { titleFits } from '@/lib/seo';
 import { isCityIndexedService, services } from '@/lib/services';
 import { wordCount } from '@/lib/words';
@@ -880,9 +881,16 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
   };
 }
 
+function withRiverOaksMeta(page: LocalLanding): LocalLanding {
+  if (page.areaSlug !== 'river-oaks') return page;
+  const meta = riverOaksMetaEs[page.serviceSlug as keyof typeof riverOaksMetaEs];
+  if (!meta) throw new Error(`Missing Spanish River Oaks meta for ${page.serviceSlug}`);
+  return { ...page, title: meta.title, description: meta.description };
+}
+
 export const esCityLandings: readonly LocalLanding[] = spanishCityAreaSlugs.flatMap((areaSlug) =>
   trades.map((trade) => buildOne(trade, areaSlug)),
-);
+).map(withRiverOaksMeta);
 
 const bySlug = new Map(esCityLandings.map((page) => [page.slug, page]));
 
@@ -953,6 +961,18 @@ function assertSpanish(pages: readonly LocalLanding[]) {
 }
 
 assertSpanish(esCityLandings);
+
+for (const slug of riverOaksServiceSlugs) {
+  const page = esCityLandings.find((item) => item.areaSlug === 'river-oaks' && item.serviceSlug === slug);
+  const meta = riverOaksMetaEs[slug];
+  const path = `/es/${localLandingSlug(slug, 'river-oaks')}`;
+  if (!page || page.path !== path || page.title !== meta.title || page.description !== meta.description) {
+    throw new Error(`River Oaks Spanish page was not updated: ${slug}`);
+  }
+  if (JSON.stringify(page).includes('77082')) {
+    throw new Error(`${page.path} includes 77082`);
+  }
+}
 
 export function getEsCityLanding(slug: string) {
   return bySlug.get(slug);
