@@ -285,7 +285,6 @@ const vanities = baths([
   'navy-vanity-gold-pulls.webp',
   'taupe-vanity-marble-floor.jpg',
   'beamed-primary-vanity.jpg',
-  'terracotta-wall-double-vanity.jpg',
   'vanity-linen-cabinet-mosaic-floor.jpg',
   'dark-vanity-glass-block.jpg',
   'black-fixtures-hex-accent.jpg',
@@ -1024,6 +1023,244 @@ export function imagesForService(serviceSlug: string): ServiceGalleryItem[] {
 /** Photographs from a finished job, linked after the sample on a service page. */
 export function storyItemsForService(serviceSlug: string): ServiceGalleryItem[] {
   return galleryItemsForService(serviceSlug, true);
+}
+
+export type TransformationPhase = 'before' | 'during' | 'after' | 'inspection';
+
+export type TransformationGroup = {
+  phase: TransformationPhase;
+  images: Img[];
+};
+
+export type ProjectTransformation = {
+  id: 'kitchen' | 'bathroom' | 'flooring' | 'water-damage' | 'roofing';
+  /** Project story these photos belong with. */
+  slug: string;
+  trade: string;
+  /** Gallery category, when the card should name that section. */
+  kicker?: string;
+  place: string;
+  when: string;
+  summary: string;
+  linkLabel: string;
+  groups: TransformationGroup[];
+};
+
+export const transformationIntro = {
+  eyebrow: 'Before and after',
+  title: 'Transformations',
+  lede: 'Kitchen, bathroom, and flooring first, then water damage restoration, then roofing.',
+};
+
+export const transformationPhaseLabels: Record<TransformationPhase, string> = {
+  before: 'Before',
+  during: 'During',
+  after: 'After',
+  inspection: 'Inspection',
+};
+
+function projectPhoto(slug: string, filename: string): Img {
+  const project = projects.find((item) => item.slug === slug);
+  const image = project?.gallery.find((item) => item.src.endsWith(`/${filename}`));
+  if (!image) throw new Error(`Missing project photo ${slug}/${filename}`);
+  return image;
+}
+
+const cypressKitchen = 'blackhorse-ranch-cypress';
+const crosbyRepair = 'crosby-water-damage';
+const katyRoof = 'stone-home-re-roof-katy';
+
+export const projectTransformations: ProjectTransformation[] = [
+  {
+    id: 'kitchen',
+    slug: cypressKitchen,
+    trade: 'Kitchen',
+    place: 'Cypress',
+    when: 'October 2026',
+    summary:
+      'The sink wall and the refrigerator wall in a Cypress kitchen, before new shaker-style cabinets, quartz counters, a backsplash, and an undermount stainless sink. Finished October 2026 in BlackHorse Ranch.',
+    linkLabel: 'See this Cypress project',
+    groups: [
+      {
+        phase: 'before',
+        images: [
+          img(
+            '/images/projects/cypress/00-before-kitchen.jpg',
+            'Cypress kitchen sink wall before the remodel, with the cabinets removed, a worn double stainless sink, and the tile floor still in place',
+          ),
+          img(
+            '/images/projects/cypress/00-before-kitchen-2.jpg',
+            'Cypress kitchen before the remodel, with a black refrigerator beside a bare counter and the cabinets removed',
+          ),
+        ],
+      },
+      {
+        phase: 'after',
+        images: [
+          projectPhoto(cypressKitchen, '07-after-kitchen-counters.jpg'),
+          projectPhoto(cypressKitchen, '06-after-kitchen.jpg'),
+          img(
+            '/images/projects/cypress/08-after-kitchen-fridge-sink.jpg',
+            'Cypress kitchen after the remodel, with shaker-style cabinets, a stainless refrigerator, quartz counters, and an undermount sink by the window',
+          ),
+        ],
+      },
+    ],
+  },
+  {
+    id: 'bathroom',
+    slug: crosbyRepair,
+    trade: 'Bathroom',
+    place: 'Crosby',
+    when: 'April 2025',
+    summary:
+      'A Crosby bathroom with the floor torn out to a stained subfloor, then a new vanity, a granite top, a tub, and a white marble-look wall. Finished April 2025.',
+    linkLabel: 'See this Crosby project',
+    groups: [
+      {
+        phase: 'before',
+        images: [projectPhoto(crosbyRepair, '02-before-bathroom-subfloor.jpg')],
+      },
+      {
+        phase: 'after',
+        images: [projectPhoto(crosbyRepair, '09-after-bathroom.jpg')],
+      },
+    ],
+  },
+  {
+    id: 'flooring',
+    slug: cypressKitchen,
+    trade: 'Flooring',
+    place: 'Cypress',
+    when: 'October 2026',
+    summary:
+      'Downstairs in a Cypress home after the old flooring came out, down to the slab, then wood-look luxury vinyl plank in the dining room and the living room. Finished October 2026.',
+    linkLabel: 'See this Cypress project',
+    groups: [
+      {
+        phase: 'before',
+        images: [projectPhoto(cypressKitchen, '01-before-floors-torn-out.jpg')],
+      },
+      {
+        phase: 'after',
+        images: [
+          projectPhoto(cypressKitchen, '04-after-dining-room-flooring.jpg'),
+          projectPhoto(cypressKitchen, '05-after-living-room-flooring.jpg'),
+        ],
+      },
+    ],
+  },
+  {
+    id: 'water-damage',
+    slug: crosbyRepair,
+    trade: 'Water damage restoration',
+    place: 'Crosby',
+    when: 'April 2025',
+    summary:
+      'A Crosby kitchen opened to a stained, water-damaged subfloor, with damaged rafters overhead. A dehumidifier and air movers dried the bathroom and the kitchen, and the kitchen was rebuilt with gray shaker cabinets, light granite, and wood-look flooring. Finished April 2025.',
+    linkLabel: 'See this Crosby project',
+    groups: [
+      {
+        phase: 'before',
+        images: [
+          projectPhoto(crosbyRepair, '01-before-kitchen-water-damage.jpg'),
+          projectPhoto(crosbyRepair, '03-before-damaged-rafters.jpg'),
+        ],
+      },
+      {
+        phase: 'during',
+        images: [
+          projectPhoto(crosbyRepair, '04-during-bathroom-drying.jpg'),
+          projectPhoto(crosbyRepair, '05-during-kitchen-drying.jpg'),
+        ],
+      },
+      {
+        phase: 'after',
+        images: [projectPhoto(crosbyRepair, '07-after-kitchen-wide.jpg')],
+      },
+    ],
+  },
+  {
+    id: 'roofing',
+    slug: katyRoof,
+    trade: 'Roofing',
+    kicker: 'Roof & exterior',
+    place: 'Katy',
+    when: '2025',
+    summary:
+      'A full re-roof on a two-story stone home in Katy. The crew tore the old roof off down to the decking, then installed brown architectural shingles. Finished in 2025. The last three photos show hail hits marked in chalk.',
+    linkLabel: 'See this Katy re-roof',
+    groups: [
+      {
+        phase: 'during',
+        images: [projectPhoto(katyRoof, 'tear-off-decking.webp')],
+      },
+      {
+        phase: 'after',
+        images: [projectPhoto(katyRoof, 'brown-shingles-pergola.webp')],
+      },
+      {
+        phase: 'inspection',
+        images: [
+          img(
+            '/images/hail-ridge-chalk-yellow.jpg',
+            'Example of hail damage on roof ridge caps, hits circled in chalk',
+          ),
+          img(
+            '/images/hail-bruise-closeup-chalk-yellow.jpg',
+            'Hail bruise on a Houston shingle roof',
+          ),
+          img(
+            '/images/hail-test-square-chalk-yellow.jpg',
+            'Example hail test squares chalked on a shingle roof',
+          ),
+        ],
+      },
+    ],
+  },
+];
+
+const transformationOrder = ['kitchen', 'bathroom', 'flooring', 'water-damage', 'roofing'] as const;
+
+const transformationBlocked =
+  /77082|281-748-0227|2817480227|free estimate|estimado gratis|\bmold\b|\bmoho\b/i;
+
+export function assertTransformationCopy(label: string, text: string) {
+  assertCopyAllowed(label, text);
+  if (transformationBlocked.test(text)) {
+    const match = text.match(transformationBlocked);
+    throw new Error(`${label} uses a blocked phrase: ${match?.[0] ?? ''}`);
+  }
+}
+
+function transformationBlob(item: ProjectTransformation) {
+  return [
+    item.trade,
+    item.kicker ?? '',
+    item.place,
+    item.when,
+    item.summary,
+    item.linkLabel,
+    ...item.groups.flatMap((group) => group.images.map((image) => image.alt)),
+  ].join('\n');
+}
+
+if (projectTransformations.map((item) => item.id).join() !== transformationOrder.join()) {
+  throw new Error('Transformations must stay in remodel-first order');
+}
+
+for (const item of projectTransformations) {
+  assertTransformationCopy(`/projects#${item.id}`, transformationBlob(item));
+}
+
+assertTransformationCopy(
+  '/projects#transformations',
+  [transformationIntro.eyebrow, transformationIntro.title, transformationIntro.lede].join('\n'),
+);
+
+const vanity = projects.find((item) => item.slug === 'vanities-gold-and-glass');
+if (!vanity || vanity.gallery.some((image) => image.src.includes('terracotta'))) {
+  throw new Error('Terracotta vanity photo must stay out of Vanities in Gold & Glass');
 }
 
 const phone = '(713) 909-0034';

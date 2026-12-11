@@ -1,5 +1,5 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
-import { getProject } from '@/lib/projects';
+import { assertTransformationCopy, getProject } from '@/lib/projects';
 import { fitDescription, titleFits } from '@/lib/seo';
 
 const phone = '(713) 909-0034';
@@ -564,6 +564,17 @@ export const esProjectPages: readonly EsProjectPage[] = [
     },
   ),
 ];
+
+export const esTransformationSection = {
+  eyebrow: 'Antes y después',
+  title: 'Transformaciones',
+  lede: 'Primero cocina, baño y pisos, luego restauración por daño de agua, y después el techo.',
+};
+
+assertTransformationCopy(
+  '/es/projects#transformaciones',
+  [esTransformationSection.eyebrow, esTransformationSection.title, esTransformationSection.lede].join('\n'),
+);
 
 const bySlug = new Map(esProjectPages.map((page) => [page.slug, page]));
 
