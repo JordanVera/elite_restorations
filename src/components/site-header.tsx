@@ -26,7 +26,7 @@ export function SiteHeader() {
 
   return (
     <HeaderChrome home={pathname === '/'}>
-      <div className="gutter mx-auto flex h-20 max-w-[120rem] items-center justify-between gap-3 sm:gap-6">
+      <div className="gutter mx-auto flex h-20 max-w-[120rem] items-center justify-between gap-3 xl:gap-4 2xl:gap-6">
         <Link
           href={es ? '/es' : '/'}
           aria-label="Elite Restorations, home"
@@ -36,7 +36,7 @@ export function SiteHeader() {
         </Link>
 
         <nav aria-label="Primary" className="relative hidden lg:block">
-          <ul className="flex items-center gap-6 xl:gap-10">
+          <ul className="flex items-center gap-2 xl:gap-5 2xl:gap-10">
             {nav.map((item, i) => (
               <NavEntry
                 key={item.href}
@@ -48,7 +48,7 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2 sm:gap-4">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 2xl:gap-4">
           <a
             href={site.phone.href}
             className="inline-flex h-11 min-w-11 shrink-0 items-center justify-center gap-2 whitespace-nowrap text-[0.8rem] tracking-wide transition-colors hover:text-accent-ink lg:hidden 2xl:inline-flex 2xl:min-w-0 2xl:justify-start"
@@ -61,7 +61,7 @@ export function SiteHeader() {
           </a>
           <a
             href={site.phone.sms}
-            className="hidden text-[0.72rem] font-medium uppercase tracking-[0.16em] hover:text-accent-ink sm:inline"
+            className="hidden text-[0.72rem] font-medium uppercase tracking-[0.16em] hover:text-accent-ink 2xl:inline"
           >
             {es ? 'Envíanos un texto' : 'Text us'}
           </a>
@@ -106,7 +106,7 @@ function NavEntry({
         <Link
           href={item.href}
           aria-current={active ? 'page' : undefined}
-          className="group relative flex items-baseline gap-2 py-2 text-[0.72rem] font-medium uppercase tracking-[0.22em]"
+          className="group relative flex items-baseline gap-2 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em]"
         >
           <NavIndex index={index} />
           {item.label}
@@ -123,7 +123,7 @@ function NavEntry({
         data-nav-trigger=""
         aria-expanded="false"
         aria-haspopup="true"
-        className="relative flex items-baseline gap-2 py-2 text-[0.72rem] font-medium uppercase tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
+        className="relative flex items-baseline gap-2 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
       >
         <NavIndex index={index} />
         {item.label}
@@ -208,7 +208,7 @@ function ServicesNav({ index, pathname }: { index: number; pathname: string }) {
         data-nav-trigger=""
         aria-expanded="false"
         aria-haspopup="true"
-        className="relative flex items-baseline gap-2 py-2 text-[0.72rem] font-medium uppercase tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
+        className="relative flex items-baseline gap-2 py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em] after:absolute after:inset-x-0 after:top-full after:h-8 after:content-['']"
       >
         <NavIndex index={index} />
         {es ? 'Servicios' : 'Services'}
@@ -282,7 +282,7 @@ function ServiceMenuColumns({ es, pathname }: { es: boolean; pathname: string })
 
 function NavIndex({ index }: { index: number }) {
   return (
-    <span className="hidden text-[0.6rem] text-accent-ink transition-colors group-hover:text-accent-ink group-data-[open]:text-accent-ink xl:inline">
+    <span className="hidden text-[0.6rem] text-accent-ink transition-colors group-hover:text-accent-ink group-data-[open]:text-accent-ink 2xl:inline">
       {String(index + 1).padStart(2, '0')}
     </span>
   );

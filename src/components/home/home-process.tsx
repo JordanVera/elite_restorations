@@ -61,7 +61,7 @@ export function HomeProcess() {
         <span className="eyebrow text-muted-foreground transition-colors group-data-[active]:text-accent-ink">
           {step.index}
         </span>
-        <span className="font-display text-[clamp(1.15rem,1.55vw,1.85rem)] leading-none whitespace-nowrap text-muted-foreground transition-colors group-hover:text-foreground group-data-[active]:text-foreground">
+        <span className="font-display text-[clamp(1.15rem,1.55vw,1.85rem)] leading-none whitespace-normal sm:whitespace-nowrap text-muted-foreground transition-colors group-hover:text-foreground group-data-[active]:text-foreground">
           {step.title}
         </span>
       </span>

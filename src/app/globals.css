@@ -143,6 +143,15 @@
   summary {
     -webkit-tap-highlight-color: transparent;
   }
+
+  /*
+    A flex summary (question + icon) opts out of the browser's list-item
+    disclosure box, and closed answers stay in the layout, painting over the
+    next question. Hide them until the details element is open.
+  */
+  details:not([open]) > :not(summary) {
+    display: none;
+  }
 }
 
 @layer utilities {
