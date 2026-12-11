@@ -59,22 +59,45 @@ describe("trust bar facts", () => {
     assert.match(es.workTitle, /Remodelación, restauración y techos/);
   });
 
-  it("leaves license and crew photo empty for George", () => {
-    assert.equal(trustBar.registrationNumber, null);
-    assert.equal(trustBar.crewPhotoSrc, null);
+  it("shows only the three verified facts", () => {
+    assert.equal("registrationNumber" in trustBar, false);
+    assert.equal("crewPhotoSrc" in trustBar, false);
     const en = trustBarCopy("en", 2026);
     const es = trustBarCopy("es", 2026);
-    assert.equal(en.registrationDetail, "Placeholder for George");
-    assert.equal(en.crewDetail, "Placeholder for George");
-    assert.equal(es.registrationDetail, "Marcador para George");
-    assert.equal(es.crewDetail, "Marcador para George");
-    assert.doesNotMatch(en.registrationTitle, /\d/);
-    assert.doesNotMatch(es.registrationTitle, /\d/);
+    const removedCopy = [
+      "registrationKicker",
+      "registrationTitle",
+      "registrationDetail",
+      "registrationNote",
+      "crewLabel",
+      "crewDetail",
+      "crewNote",
+    ];
+    for (const copy of [en, es]) {
+      for (const key of removedCopy) {
+        assert.equal(key in copy, false, key);
+      }
+    }
+    assert.equal(en.familyTitle, "Family-owned");
+    assert.equal(en.reviewsTitle, "4.8");
+    assert.equal(en.workTitle, "Remodeling, restoration & roofing");
+    assert.equal(es.familyTitle, "Empresa familiar");
+    assert.match(es.workTitle, /Remodelación, restauración y techos/);
     const component = readFileSync("src/components/home/home-trust-bar.tsx", "utf8");
+    const data = readFileSync("src/lib/trust-bar.ts", "utf8");
     assert.equal(component.includes("/images/"), false);
     assert.equal(component.includes("terracotta"), false);
-    assert.match(component, /data-george-placeholder="crew-photo"/);
-    assert.match(component, /data-george-placeholder': 'registration'/);
+    assert.equal(component.includes("data-george-placeholder"), false);
+    assert.equal(component.includes("PhotoMark"), false);
+    assert.match(component, /sm:grid-cols-3/);
+    assert.match(component, /copy\.familyKicker/);
+    assert.match(component, /copy\.reviewsKicker/);
+    assert.match(component, /copy\.workKicker/);
+    assert.doesNotMatch(component, /registrationKicker|crewLabel|crewDetail|crewNote|PhotoMark/);
+    for (const source of [component, data]) {
+      assert.equal(source.includes("Placeholder for George"), false);
+      assert.equal(source.includes("Marcador para George"), false);
+    }
     assert.match(readFileSync("src/app/page.tsx", "utf8"), /<HomeTrustBar \/>/);
     assert.match(readFileSync("src/app/es/page.tsx", "utf8"), /<HomeTrustBar locale="es" \/>/);
   });
