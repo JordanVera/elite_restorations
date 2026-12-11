@@ -465,6 +465,7 @@ export const esPostsB: Article[] = [
       'houston-leaks-pipes-heater-dishwasher-toilet',
       'houston-flood-damage-repair',
       'attic-water-heater-leak-memorial-spring-branch',
+      'heights-pier-and-beam-freeze-burst-pipes',
     ],
     faqs: [
       {

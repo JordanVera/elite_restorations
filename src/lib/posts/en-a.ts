@@ -318,6 +318,7 @@ export const houstonPostsA: Article[] = [
       'first-24-hours-water-damage-houston',
       'houston-flood-damage-repair',
       'attic-water-heater-leak-memorial-spring-branch',
+      'heights-pier-and-beam-freeze-burst-pipes',
     ],
     faqs: [
       {
