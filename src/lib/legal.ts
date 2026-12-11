@@ -6,6 +6,7 @@ export type LegalSection = {
   heading: string;
   paragraphs: string[];
   items?: string[];
+  links?: { href: string; label: string }[];
 };
 
 const address = `${site.address.streetAddress}, ${site.address.addressLocality}, ${site.address.addressRegion} ${site.address.postalCode}`;
