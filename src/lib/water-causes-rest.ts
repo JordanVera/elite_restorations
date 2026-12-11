@@ -113,7 +113,7 @@ export const moreWaterCauses: readonly Cause[] = [
         eyebrow: "Houston",
         heading: "Heat, closets, and hard water in the tank.",
         paragraphs: [
-          "Water heaters here work hard. Incoming water is warm for much of the year, tanks sit in hot garages, and a hard freeze is the week everyone remembers because pipes and heaters fail together. Sediment and failed valves are ordinary. There is no single number for how long a tank lasts. We look at the one that leaked. Neighborhoods we see this in include Houston, Westchase, Alief, Katy, Sugar Land, Memorial, and The Woodlands, from the office in 77082.",
+          "Water heaters here work hard. Incoming water is warm for much of the year, tanks sit in hot garages, and a hard freeze is the week everyone remembers because pipes and heaters fail together. Sediment and failed valves are ordinary. There is no single number for how long a tank lasts. We look at the one that leaked. Neighborhoods we see this in include Houston, Westchase, Alief, Katy, Sugar Land, Memorial, and The Woodlands, from our office in west Houston.",
           "If the leak is active, call or text " +
             phone +
             ". Family-owned since 1993. We are independent of every insurer. For the wider water-damage process, start at the water damage hub. For a freeze that also broke a line, the burst-pipe page is the other half of that week.",

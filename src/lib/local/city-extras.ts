@@ -1052,7 +1052,7 @@ function cityServiceLinks(area: AreaProfile, service: string, locale: 'en' | 'es
 }
 
 const closerEn =
-  'Elite Restorations is family-owned and has been serving Houston since 1993. Bathroom remodeling and kitchen remodeling are scheduled from the same office in west Houston (77082).';
+  'Elite Restorations is family-owned and has been serving Houston since 1993. Bathroom remodeling and kitchen remodeling are scheduled from the same office in west Houston.';
 const closerEs =
   'Elite Restorations es una empresa familiar y atiende Houston desde 1993. La remodelación de baños y de cocinas se agenda en la misma oficina, nuestra oficina en el oeste de Houston.';
 

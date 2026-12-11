@@ -352,7 +352,7 @@ const esHubInputs: readonly EsHub[] = [
     "Patios",
     "Exterior",
     "Un patio es el piso de afuera, sobre el suelo. Si escurre hacia el ladrillo, la lluvia de Houston se queda contra la losa.",
-    "Dejamos la caída lejos de la casa y por debajo de la puerta. Concreto, adoquín y piedra envejecen distinto bajo este sol. Una cubierta es postes y un techo, no un recubrimiento. Los decks y los gazebos tienen su propia página porque son otra estructura. La arcilla alrededor de 77082 se mueve entre semanas secas y una lluvia tropical. La base es el trabajo que no se ve.",
+    "Dejamos la caída lejos de la casa y por debajo de la puerta. Concreto, adoquín y piedra envejecen distinto bajo este sol. Una cubierta es postes y un techo, no un recubrimiento. Los decks y los gazebos tienen su propia página porque son otra estructura. La arcilla alrededor de la oficina en el oeste de Houston se mueve entre semanas secas y una lluvia tropical. La base es el trabajo que no se ve.",
     [
       { q: "¿Hacen concreto y adoquín?", a: "Sí. El patio, el drenaje y cómo quiere que envejezca al sol deciden cuál. Si un deck conviene más, lo decimos." },
       { q: "¿En qué se diferencia de la página de patios y decks?", a: "Esa página presenta los dos. Esta página es solo el patio a nivel del suelo. Decks y gazebos tienen la suya." },

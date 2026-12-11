@@ -115,7 +115,7 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
       'Hail and wind hit these low roofs the same way they hit the rest of southwest Houston. A low slope hides the bruises from the street. South and west faces age faster. Oaks drop limbs onto valleys. We get on the roof when it is safe, photograph what we see, and say whether a repair will hold. If the house is open to the weather, tarping comes before a conversation about shingles.',
       'Kitchen work here often starts with a ranch plan that still walls the cook off from the living room. Opening that wall is a structure question, and moving the sink means cutting the slab. A bath is usually a small hall bath or a primary bath that was tiled once in the 1980s or 1990s. Waterproofing goes in before the new tile. We do not treat a Meyerland ranch as a blank open plan.',
       'Floors follow the water history of the house. Original hardwood, later tile, and sheet vinyl all show up. A slab that has been wet needs to be dry before a new floor goes down. Vinyl plank will show a ridge that carpet hid. Wood has to acclimate in the house. Tile needs a flat substrate. If a prior flood lifted the house or replaced the first floor, we measure what is there now.',
-      'Meyerland is in the City of Houston. Some sections have deed restrictions that care about what the street sees. A kitchen inside the house is usually a different question from a new roof. The drive from the office in 77082 is across the southwest side, Beechnut or Bellaire toward Chimney Rock. There is no Meyerland storefront. Call (713) 909-0034 and we set the visit.',
+      'Meyerland is in the City of Houston. Some sections have deed restrictions that care about what the street sees. A kitchen inside the house is usually a different question from a new roof. The drive from our office in west Houston is across the southwest side, Beechnut or Bellaire toward Chimney Rock. There is no Meyerland storefront. Call (713) 909-0034 and we set the visit.',
     ],
     [
       services.storm(
@@ -319,7 +319,7 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
     'kingwood-tx',
     'Kingwood',
     'Tree-covered houses in Kingwood, near Lake Houston. Pines, hail, lake flooding, kitchens, baths, floors, and long roofs. Call (713) 909-0034.',
-    'Kingwood is the master-planned community northeast of Houston, along Kingwood Drive and near Lake Houston. The work is scheduled from our office in 77082.',
+    'Kingwood is the master-planned community northeast of Houston, along Kingwood Drive and near Lake Houston. The work is scheduled from our office in west Houston.',
     [
       'Kingwood houses are mostly from the 1970s through the 2000s, on slabs, under pines. Early sections are often two-story plans with a more closed kitchen. Later sections open the kitchen to the family room. Lots are larger than inside the Loop, and the roofs are long because the houses are. An association is typical and usually reviews roof color, paint, and fences. A bathroom inside the house is rarely that review.',
       'The trees change the roof. Needles and leaves sit in valleys. Limbs fall in wind. Shade holds moisture on a north slope. Hail still gets through the canopy and bruises asphalt. We walk those roofs. A repair that ignores a valley full of debris is not a repair. If wind opened the roof, a tarp is the step that limits more water in the attic and the ceiling.',
@@ -370,7 +370,7 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
     'cypress-tx',
     'Cypress',
     'Older Cypress streets and newer houses along US 290. Creek water, hail, kitchens, baths, floors, and roofs. Call (713) 909-0034.',
-    'Cypress is the northwest Harris County area along US 290, with an older town fabric and large newer subdivisions toward the Grand Parkway. We schedule it from Houston 77082.',
+    'Cypress is the northwest Harris County area along US 290, with an older town fabric and large newer subdivisions toward the Grand Parkway. We schedule it from our office in west Houston.',
     [
       'Cypress is not one house. Closer to Cypress Creek and the older commercial strips, you see ranches and two-story houses from several decades, mostly on slabs. In the newer master-planned sections, the houses are larger, the kitchens are open, and a lot of the slabs are post-tension, with cables in the concrete. Cutting a post-tension slab to move a drain is not the same job as cutting an older slab. We locate the work before anyone cuts.',
       'Cypress Creek is the flood story. Sections near the creek have taken storm water. Detention ponds help a new subdivision with heavy rain, but low streets can still flood in a big storm. A house that took creek water and a house with a burst washing-machine hose need different drying, and often a different insurance conversation. We document the damage and work the repair scope with your insurer as your contractor. We are not public adjusters. Your insurer makes the final coverage decision.',
@@ -481,7 +481,7 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
     'humble-tx',
     'Humble',
     'Humble’s older town and subdivisions toward Lake Houston. River flooding, kitchens, baths, floors, and roofs. Call (713) 909-0034.',
-    'Humble is the northeast Houston city along Interstate 69, with an older town center and newer subdivisions toward FM 1960 and Lake Houston. We schedule the work from 77082.',
+    'Humble is the northeast Houston city along Interstate 69, with an older town center and newer subdivisions toward FM 1960 and Lake Houston. We schedule the work from our office in west Houston.',
     [
       'Humble is not Kingwood, even though the map puts them near each other. The older town has smaller houses, some wood-sided, some brick, from several decades, mostly on slabs. The subdivisions along FM 1960 and toward the lake are later slab houses, many of them two-story, with open kitchens and roofs under pines. We treat the address. A 1960s ranch and a 2000s two-story are different kitchens and different roofs.',
       'The San Jacinto River and Lake Houston are the flood geography. Low areas have taken storm water in past tropical storms. Streets set higher have not. If water rose into the house, say so. If a water heater in the garage let go, say that too. Mixing those stories does not help you or your insurer. We photograph what we can see and dry the materials that are actually wet.',
@@ -584,7 +584,7 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
     'tomball-tx',
     'Tomball',
     'Older Tomball houses and newer lots toward Highway 249. Hail, mixed foundations, kitchens, baths, floors, and roofs. Call (713) 909-0034.',
-    'Tomball is the northwest city along FM 2920 and Highway 249, with an older downtown and newer subdivisions toward the Grand Parkway. The crew is scheduled from Houston 77082.',
+    'Tomball is the northwest city along FM 2920 and Highway 249, with an older downtown and newer subdivisions toward the Grand Parkway. The crew is scheduled from our office in west Houston.',
     [
       'Downtown Tomball and the new sections are different construction. Near the old town you see smaller houses on larger lots, a mix of pier-and-beam and slab, with trees close to the eaves. Farther out, the houses are newer two-story plans on slabs, often post-tension, with open kitchens and big roofs. A kitchen remodel that moves a wall is a different conversation in each one. We measure the house you have.',
       'Spring hail and wind are the storm pattern on this side of Houston. Roofs take bruises that do not show from the yard, and limbs from the trees around the older lots land in valleys. We walk the roof. If the deck is open, we tarp it when it is safe. A closed roof with scattered bruises might be a repair. A roof that is bruised across every slope is a replacement conversation. We say which after the inspection, not from a driveway photo.',

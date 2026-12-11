@@ -128,7 +128,7 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     title: areaTitleEs('Alief'),
     description:
       'Alief, Houston, TX, justo al sur de nuestra oficina en el oeste de Houston. Remodelación, techos y restauración.',
-    lede: 'Alief es la comunidad del suroeste de Houston, justo al sur de la oficina en 77082. Agendamos el trabajo desde nuestra oficina en el oeste de Houston.',
+    lede: 'Alief es la comunidad del suroeste de Houston, justo al sur de la oficina en el oeste de Houston. Agendamos el trabajo desde nuestra oficina en el oeste de Houston.',
     paragraphs: [
       'Alief corre a lo largo de Bellaire Boulevard, al sur de la oficina: ranchos y casas de dos pisos, no un distrito de torres. La mayoría de las casas data de los setenta a los noventa y está sobre losa. Las cocinas y los baños a menudo se actualizaron por partes, así que un cuarto puede mezclar décadas. Vemos lo que usted quiere cambiar.',
       'Bellaire Boulevard con Dairy Ashford queda a unas 4 millas al sur de nuestra oficina en el oeste de Houston, en línea recta. Beechnut y Bellaire son los caminos de siempre. No hay una oficina en Alief. La visita es en la propiedad.',
@@ -141,7 +141,7 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     faqs: [
       {
         q: '¿Qué tan lejos queda Alief de la oficina?',
-        a: 'Las visitas se agendan desde nuestra oficina en el oeste de Houston, justo al norte de Alief. Bellaire Boulevard con Dairy Ashford queda a unas 4 millas al sur, en línea recta. El camino es Bellaire Boulevard o Beechnut. El trabajo en Alief sale de la oficina de 77082, y el tráfico cambia la hora.',
+        a: 'Las visitas se agendan desde nuestra oficina en el oeste de Houston, justo al norte de Alief. Bellaire Boulevard con Dairy Ashford queda a unas 4 millas al sur, en línea recta. El camino es Bellaire Boulevard o Beechnut. El trabajo en Alief sale de la oficina en el oeste de Houston, y el tráfico cambia la hora.',
       },
       {
         q: '¿Las casas de Alief suelen estar sobre pilotes?',
@@ -170,7 +170,7 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     title: 'Energy Corridor 77077 y 77079, Houston',
     description:
       'Energy Corridor, 77077 y 77079, Houston, sobre la Interestatal 10, cerca de nuestra oficina en el oeste de Houston. Remodelación, luego restauración.',
-    lede: 'El Energy Corridor es el distrito del oeste de Houston a lo largo de la Interestatal 10, al norte de la oficina en 77082. Agendamos el trabajo desde nuestra oficina en el oeste de Houston.',
+    lede: 'El Energy Corridor es el distrito del oeste de Houston a lo largo de la Interestatal 10, al norte de la oficina en el oeste de Houston. Agendamos el trabajo desde nuestra oficina en el oeste de Houston.',
     paragraphs: [
       'El Energy Corridor es el distrito de la Interestatal 10, de los parques de oficinas cerca de Eldridge hacia la Highway 6, con casas, townhomes y apartamentos entre las torres. Un townhome con pared compartida y una casa sola en la cuadra de al lado son trabajos distintos. El nombre del distrito no elige el trabajo.',
       'El inventario mezcla casas de los sesenta y setenta, townhomes posteriores y casas nuevas en lotes viejos. La losa es la cimentación normal. Mover una regadera o un fregadero es cortar concreto, salvo que el mueble se quede en su drenaje. Las losas nuevas a menudo son postensadas, con cables que hay que localizar antes de cortar. El corredor mezcla décadas, y tratamos cada casa por su cuenta.',
@@ -195,7 +195,7 @@ const nearOfficeEsPages: readonly AreaPage[] = [
       },
       {
         q: '¿Trabajan en townhomes del Energy Corridor?',
-        a: 'Sí. El baño de un townhome comparte un muro y un ducto. El techo de un townhome puede tener reglas sobre el color y sobre dónde puede quedar el escombro. Una casa sola cerca no tiene esos límites. Los dos se agendan desde la oficina de 77082. La página de cada oficio describe cómo cambia el trabajo. La visita confirma qué edificio es el suyo.',
+        a: 'Sí. El baño de un townhome comparte un muro y un ducto. El techo de un townhome puede tener reglas sobre el color y sobre dónde puede quedar el escombro. Una casa sola cerca no tiene esos límites. Los dos se agendan desde la oficina en el oeste de Houston. La página de cada oficio describe cómo cambia el trabajo. La visita confirma qué edificio es el suyo.',
       },
     ],
     services: servicesFor('energy-corridor'),

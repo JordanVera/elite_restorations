@@ -250,7 +250,7 @@ export const priorityBeats: Record<string, Record<string, string>> = {
       'In the Energy Corridor the roof may be a house or a townhome. Access is settled before we anchor a cover. The photos still come first.',
     westchase:
       'Westchase storm calls are close to the office. Close does not turn a tarp into a repair. We cover the opening and schedule the permanent work after.',
-    alief: 'Alief is close to 77082, which helps on a storm day. We still wait until the roof is safe to stand on, then photograph and cover.',
+    alief: 'Alief is close to our office in west Houston, which helps on a storm day. We still wait until the roof is safe to stand on, then photograph and cover.',
     'sugar-land':
       'A Sugar Land tarp is temporary protection on a two-story roof. Covering an open roof does not wait on an association color. The permanent roof can.',
     bellaire:

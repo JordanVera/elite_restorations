@@ -101,7 +101,7 @@ const esNeighborhoodPages: readonly NeighborhoodPage[] = [
       'El granizo y el viento pegan en estos techos bajos igual que en el resto del suroeste. Desde la calle no se ven los golpes. Las caras sur y oeste envejecen primero. Los encinos tiran ramas sobre los valles. Subimos cuando es seguro, tomamos fotos y decimos si una reparación aguanta. Si la casa está abierta al clima, la lona va antes de hablar de teja.',
       'La cocina suele empezar como un cuarto cerrado. Abrir ese muro es pregunta de estructura, y mover el fregadero es cortar la losa. El baño suele ser el del pasillo, o el principal con loseta nueva en los años 80 o 90. Primero se impermeabiliza. Después va la loseta. No tratamos un rancho de Meyerland como un plano abierto en blanco.',
       'El piso sigue la historia de agua de esa casa. Hay madera original, loseta posterior y vinil en rollo. Una losa que se mojó tiene que estar seca antes de un piso nuevo. El vinil enseña el lomo que la alfombra escondía. La madera tiene que acostumbrarse a la casa. La loseta necesita una base pareja. Si la casa se levantó o se cambió la planta baja, medimos lo que hay ahora.',
-      'Meyerland está en la ciudad de Houston. Algunas secciones tienen restricciones que miran lo que se ve desde la calle. Una cocina por dentro suele ser otra pregunta, distinta de un techo nuevo. Desde la oficina en 77082 se cruza el suroeste, por Beechnut o Bellaire hacia Chimney Rock. No hay un local en Meyerland. Llame al (713) 909-0034 y agendamos la visita.',
+      'Meyerland está en la ciudad de Houston. Algunas secciones tienen restricciones que miran lo que se ve desde la calle. Una cocina por dentro suele ser otra pregunta, distinta de un techo nuevo. Desde la oficina en el oeste de Houston se cruza el suroeste, por Beechnut o Bellaire hacia Chimney Rock. No hay un local en Meyerland. Llame al (713) 909-0034 y agendamos la visita.',
     ],
     [
       services.storm('Viento, granizo y agua del bayou son problemas distintos. Documentamos el que llegó a esta casa.'),
@@ -293,7 +293,7 @@ const esNeighborhoodPages: readonly NeighborhoodPage[] = [
     'kingwood-tx',
     'Kingwood',
     'Casas bajo pinos en Kingwood, cerca de Lake Houston. Granizo, inundación, cocinas, baños, pisos y techos largos. Llame al (713) 909-0034.',
-    'Kingwood es la comunidad planeada al noreste de Houston, sobre Kingwood Drive y cerca de Lake Houston. El trabajo se agenda desde nuestra oficina en 77082.',
+    'Kingwood es la comunidad planeada al noreste de Houston, sobre Kingwood Drive y cerca de Lake Houston. El trabajo se agenda desde nuestra oficina en el oeste de Houston.',
     [
       'Las casas son sobre todo de los años 70 hasta los 2000, sobre losa, bajo pinos. Las secciones tempranas suelen ser de dos pisos, con una cocina más cerrada. Las posteriores abren la cocina al family room. Los lotes son más grandes que dentro del Loop, y los techos son largos porque las casas lo son. La asociación es habitual y suele revisar color de techo, pintura y cercas. Un baño por dentro casi nunca es esa revisión.',
       'Los árboles cambian el techo. Agujas y hojas se sientan en los valles. Las ramas caen con el viento. La sombra guarda humedad en una pendiente norte. El granizo igual atraviesa la copa y golpea el asfalto. Caminamos esos techos. Una reparación que ignora un valle lleno de basura no es una reparación. Si el viento abrió el techo, la lona es el paso que limita más agua en el ático y en el cielo.',
@@ -343,7 +343,7 @@ const esNeighborhoodPages: readonly NeighborhoodPage[] = [
     'cypress-tx',
     'Cypress',
     'Calles viejas de Cypress y casas nuevas sobre la US 290. Agua de arroyo, granizo, cocinas, baños, pisos y techos. Llame al (713) 909-0034.',
-    'Cypress es la zona del noroeste del condado de Harris sobre la US 290, con un pueblo más viejo y subdivisiones grandes hacia el Grand Parkway. Lo agendamos desde Houston 77082.',
+    'Cypress es la zona del noroeste del condado de Harris sobre la US 290, con un pueblo más viejo y subdivisiones grandes hacia el Grand Parkway. Lo agendamos desde la oficina en el oeste de Houston.',
     [
       'Cypress no es una sola casa. Más cerca de Cypress Creek y de las calles comerciales viejas hay ranchos y casas de dos pisos de varias décadas, casi todas sobre losa. En las secciones planeadas nuevas, las casas son más grandes, las cocinas están abiertas y muchas losas son postensadas, con cables dentro del concreto. Cortar una losa postensada para mover un drenaje no es el mismo trabajo que cortar una losa vieja. Ubicamos el trabajo antes de que alguien corte.',
       'Cypress Creek es la historia de inundación. Las secciones cerca del arroyo han recibido agua de tormenta. Los estanques de detención ayudan con la lluvia fuerte, pero las calles bajas todavía se pueden inundar en una tormenta grande. Una casa que recibió agua del arroyo y una casa con la manguera de la lavadora reventada necesitan secados distintos. Documentamos el daño, nos vemos con su ajustador y trabajamos con su aseguradora el alcance de la reparación, como su contratista. No somos ajustadores públicos. Su aseguradora toma la decisión final de cobertura.',
@@ -447,7 +447,7 @@ const esNeighborhoodPages: readonly NeighborhoodPage[] = [
     'humble-tx',
     'Humble',
     'El pueblo viejo de Humble y las subdivisiones hacia Lake Houston. Inundación del río, cocinas, baños, pisos y techos. Llame al (713) 909-0034.',
-    'Humble es la ciudad del noreste de Houston sobre la Interestatal 69, con un centro más viejo y subdivisiones posteriores hacia FM 1960 y Lake Houston. El trabajo se agenda desde 77082.',
+    'Humble es la ciudad del noreste de Houston sobre la Interestatal 69, con un centro más viejo y subdivisiones posteriores hacia FM 1960 y Lake Houston. El trabajo se agenda desde la oficina en el oeste de Houston.',
     [
       'Humble no es Kingwood, aunque el mapa los pone cerca. El pueblo viejo tiene casas más chicas, algunas de madera, algunas de ladrillo, de varias décadas, casi todas sobre losa. Las subdivisiones de FM 1960 y hacia el lago son casas posteriores sobre losa, muchas de dos pisos, con cocinas abiertas y techos bajo pinos. Tratamos la dirección. Un rancho de los 60 y una casa de dos pisos de los 2000 son cocinas distintas y techos distintos.',
       'El río San Jacinto y Lake Houston son la geografía del agua. Las zonas bajas han recibido agua de tormenta en ciclones pasados. Las calles más altas, no. Si el agua subió a la casa, dígalo. Si se soltó un calentador en el garaje, dígalo también. Mezclar esas historias no le ayuda a usted ni a su aseguradora. Fotografiamos lo que se puede ver y secamos los materiales que de verdad están mojados.',
@@ -547,7 +547,7 @@ const esNeighborhoodPages: readonly NeighborhoodPage[] = [
     'tomball-tx',
     'Tomball',
     'Casas viejas de Tomball y lotes nuevos hacia la 249. Granizo, cimentaciones distintas, cocinas, baños, pisos y techos. Llame al (713) 909-0034.',
-    'Tomball es la ciudad del noroeste sobre FM 2920 y la carretera 249, con un centro viejo y subdivisiones nuevas hacia el Grand Parkway. La cuadrilla se agenda desde Houston 77082.',
+    'Tomball es la ciudad del noroeste sobre FM 2920 y la carretera 249, con un centro viejo y subdivisiones nuevas hacia el Grand Parkway. La cuadrilla se agenda desde la oficina en el oeste de Houston.',
     [
       'El centro de Tomball y las secciones nuevas son construcciones distintas. Cerca del pueblo viejo hay casas más chicas en lotes más grandes, una mezcla de pilotes y losa, con árboles pegados a los aleros. Más afuera, las casas son planos nuevos de dos pisos sobre losa, a menudo postensada, con cocinas abiertas y techos grandes. Una remodelación de cocina que mueve un muro es una conversación distinta en cada una. Medimos la casa que usted tiene.',
       'El granizo de primavera y el viento son el patrón de tormenta de este lado de Houston. Los techos reciben golpes que no se ven desde el jardín, y las ramas de los árboles de los lotes viejos caen en los valles. Caminamos el techo. Si la madera está abierta, la tapamos cuando es seguro. Un techo cerrado con golpes sueltos puede ser una reparación. Un techo golpeado en cada pendiente es una conversación de reemplazo. Decimos cuál después de la inspección, no desde una foto del driveway.',

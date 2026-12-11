@@ -7,7 +7,7 @@ import { titleFits } from '@/lib/seo';
 import { getServiceArea } from '@/lib/service-areas';
 import { getService, isCityIndexedService, servicePath, services } from '@/lib/services';
 
-/** Neighborhoods beside the 77082 office. Slugs match `site.serviceArea`. */
+/** Neighborhoods beside the office in west Houston. Slugs match `site.serviceArea`. */
 export const nearOfficeSlugs = ['westchase', 'alief', 'energy-corridor'] as const;
 
 export type AreaPage = {
@@ -25,7 +25,7 @@ export type AreaPage = {
   heroEyebrow?: string;
   /** Visible H1 lines. Near-office pages keep the default. */
   heroTitle?: readonly string[];
-  /** Small label above the essay. Near-office pages keep 77082. */
+  /** Small label above the essay. Near-office pages use a West Houston label. */
   aboutEyebrow?: string;
   /** Schema place name. Near-office pages keep "{name}, Houston, TX". */
   schemaName?: string;
@@ -95,7 +95,7 @@ const notes: Record<
   },
   alief: {
     lede:
-      'Alief is the southwest Houston community just south of our 77082 office. We schedule the work from our office in west Houston.',
+      'Alief is the southwest Houston community just south of our office in west Houston. We schedule the work from our office in west Houston.',
     description:
       'Alief, Houston, TX, just south of our office in west Houston. Remodeling, roofing, and restoration.',
     paragraphs: [
@@ -110,7 +110,7 @@ const notes: Record<
     faqs: [
       {
         q: 'How far is Alief from the office?',
-        a: 'Visits are scheduled from our office in west Houston, just north of Alief. Bellaire Boulevard at Dairy Ashford is about 4 miles south in a straight line. The drive is Bellaire Boulevard or Beechnut. Work in Alief is scheduled from the 77082 office, and traffic changes the drive time.',
+        a: 'Visits are scheduled from our office in west Houston, just north of Alief. Bellaire Boulevard at Dairy Ashford is about 4 miles south in a straight line. The drive is Bellaire Boulevard or Beechnut. Work in Alief is scheduled from our office in west Houston, and traffic changes the drive time.',
       },
       {
         q: 'Are Alief houses usually pier-and-beam?',
@@ -128,7 +128,7 @@ const notes: Record<
   },
   'energy-corridor': {
     lede:
-      'The Energy Corridor is the west Houston district along Interstate 10, north of the office in 77082. We schedule work here from our office in west Houston.',
+      'The Energy Corridor is the west Houston district along Interstate 10, north of our office in west Houston. We schedule work here from our office in west Houston.',
     description:
       'Energy Corridor 77077 and 77079, Houston, TX, along Interstate 10 near our office in west Houston. Remodeling, then restoration.',
     paragraphs: [
@@ -155,7 +155,7 @@ const notes: Record<
       },
       {
         q: 'Do you work on Energy Corridor townhomes?',
-        a: 'Yes. A townhome bath shares a wall and a stack. A townhome roof may have rules about color and about where debris can sit. A single-family house nearby does not have those limits. Both are scheduled from the 77082 office. The page for each trade describes how the work changes. The visit confirms which building you have.',
+        a: 'Yes. A townhome bath shares a wall and a stack. A townhome roof may have rules about color and about where debris can sit. A single-family house nearby does not have those limits. Both are scheduled from our office in west Houston. The page for each trade describes how the work changes. The visit confirms which building you have.',
       },
     ],
   },

@@ -348,7 +348,7 @@ const abcEs = {
     },
     {
       q: "¿Dónde instalan material de ABC Supply y cómo los contacto?",
-      a: `Desde la oficina en nuestra oficina en el oeste de Houston, en Houston y ciudades cercanas, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Llame al ${phone}. Empresa familiar desde 1993.`,
+      a: `Desde nuestra oficina en el oeste de Houston, en Houston y ciudades cercanas, incluidas Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Llame al ${phone}. Empresa familiar desde 1993.`,
     },
   ],
   related: [

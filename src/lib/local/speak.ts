@@ -64,7 +64,7 @@ export function driveParagraph(
     : `Call ${phone} or send the estimate form.`;
   const options = [
     `${area.landmark} is about ${miles} miles ${area.direction}, measured in a straight line from ${office}. The drive follows ${area.roads}. ${call} We book ${work} in ${area.name} from that office, and traffic is why your arrival time is just a window.`,
-    `From ${office} to ${area.landmark} is about ${miles} miles as a straight line, ${area.direction}. ${area.roads} is the road the drive actually takes. ${call} ${work} in ${area.name} is booked from the 77082 office.`,
+    `From ${office} to ${area.landmark} is about ${miles} miles as a straight line, ${area.direction}. ${area.roads} is the road the drive actually takes. ${call} ${work} in ${area.name} is booked from our office in west Houston.`,
     `${area.name} is on our list because we can get there from ${office}. ${area.landmark} lies about ${miles} miles ${area.direction}. Follow ${area.roads}. ${call} The ${work} plan is still based on the house, not on the mileage.`,
     `Schedule ${work} in ${area.name} from ${office}. A straight line to ${area.landmark} is about ${miles} miles, ${area.direction}, and ${area.roads} is the normal route. ${call}`,
     `Our office in west Houston is where ${work} for ${area.name} gets scheduled. ${area.landmark} is about ${miles} miles ${area.direction} in a straight line. ${area.roads} covers the drive. ${call} Traffic makes that drive time a window.`,

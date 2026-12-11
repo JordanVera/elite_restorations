@@ -6,7 +6,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   path: '/restoration-company-houston',
   metaTitle: 'Houston Restoration Company',
   description:
-    'A Houston restoration company for water, fire, storm, and insurance claims. Family-owned since 1993. West Houston (77082). Call (713) 909-0034.',
+    'A Houston restoration company for water, fire, storm, and insurance claims. Family-owned since 1993. West Houston. Call (713) 909-0034.',
   eyebrow: 'Houston',
   title: ['Houston', 'Restoration Company'],
   h1: 'Houston Restoration Company',

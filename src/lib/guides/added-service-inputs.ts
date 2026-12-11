@@ -170,7 +170,7 @@ export const addedServiceInputs = [
     intro: [
       "A patio is the outdoor floor on the ground. If it slopes toward the brick, Houston rain will sit against the slab no matter how good the finish looks. We set the fall away from the house and below the door.",
       "Concrete, pavers, and stone are different prices and different maintenance in this sun. A cover is posts and a roof, not a coating. Decks and gazebos are separate pages because they are different structures.",
-      "Clay soil around 77082 moves between dry weeks and tropical rain. The base under the patio is the work you do not see. We do not top a cracked, back-pitched slab and call it fixed.",
+      "Clay soil around our office in west Houston moves between dry weeks and tropical rain. The base under the patio is the work you do not see. We do not top a cracked, back-pitched slab and call it fixed.",
     ],
     includes: [
       "Concrete patios",
@@ -256,7 +256,7 @@ export const addedServiceInputs = [
       heading: "Sun for the people, wind for the roof.",
       body: [
         "From May into September a Houston yard without shade goes unused. A gazebo is that shade, with a roof that has to shed rain and stay put in a squall.",
-        "Clay from our 77082 office out through Katy and Alief moves between drought and a tropical rain. Footings are the point. HOAs in Cinco Ranch and The Woodlands often want to see the structure before it exists.",
+        "Clay from our office in west Houston out through Katy and Alief moves between drought and a tropical rain. Footings are the point. HOAs in Cinco Ranch and The Woodlands often want to see the structure before it exists.",
         "Hurricane season is June 1 through November 30. Hail can mark the little roof the same way it marks the house. We look at both and we keep the estimates separate. Family-owned since 1993. Call or text " + phone + ". If the old gazebo is leaning, stay out from under it until someone who builds them has seen the posts.",
       ],
       conditions: [

@@ -390,7 +390,7 @@ const certainteedEs: BrandPage = {
     },
     {
       q: "¿Dónde instalan techos CertainTeed?",
-      a: "Desde la oficina en nuestra oficina en el oeste de Houston, en Houston y en ciudades cercanas: Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.",
+      a: "Desde nuestra oficina en el oeste de Houston, en Houston y en ciudades cercanas: Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial y West University. Empresa familiar desde 1993.",
     },
   ],
   related: [

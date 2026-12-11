@@ -1299,7 +1299,7 @@ export const houstonPostsC: Article[] = [
           },
           {
             type: 'p',
-            text: 'Cars leave the driveway, and we protect plants you name. We do not open the roof if a storm is building, and we cover an open deck if rain is coming. A stained ceiling is checked again afterward, because new shingles do not dry wet insulation. We schedule Pearland from our office in west Houston, 77082. Call (713) 909-0034 with the address and the subdivision.',
+            text: 'Cars leave the driveway, and we protect plants you name. We do not open the roof if a storm is building, and we cover an open deck if rain is coming. A stained ceiling is checked again afterward, because new shingles do not dry wet insulation. We schedule Pearland from our office in west Houston. Call (713) 909-0034 with the address and the subdivision.',
           },
         ],
       },

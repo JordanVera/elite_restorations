@@ -170,7 +170,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         eyebrow: "Houston",
-        heading: "De la oficina en 77082 a la costa y a los suburbios.",
+        heading: "De la oficina en el oeste de Houston a la costa y a los suburbios.",
         paragraphs: [
           "Programamos desde nuestra oficina en el oeste de Houston. Las llamadas de granizo y de viento llegan de Katy, Cypress y The Woodlands. Las llamadas de viento de la costa llegan de Clear Lake y de Galveston. Las fugas de losa y las fallas de aparatos aparecen en Westchase, Alief, Bellaire y Memorial igual que en cualquier otro lado. Las pólizas de apartamento y de comercio de Allstate, cuando eso es lo que carga el dueño, reciben los mismos hábitos de documentación y una lista de unidades.",
           "Somos una empresa familiar y servimos a Houston desde 1993. Llame o envíe un texto al (713) 909-0034. Las emergencias activas de tormenta y de agua se atienden lunes a sábado, de 8 a.m. a 6 p.m. El horario de oficina es de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Allstate. Una página con su nombre en nuestro sitio es una guía para quien nos contrata, no un letrero de ellos.",
@@ -693,7 +693,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
         heading: "La visita, sin un guion de Nationwide.",
         paragraphs: [
           "Si está mirando un plafón abierto, llame al (713) 909-0034. Envíe fotos por texto si eso es más fácil. Le diremos qué no hacer antes de que lleguemos, incluido quedarse fuera del techo. Podemos empezar sin número de reclamo si usted nos contrata para detener el daño. Consiga el número para su archivo en cuanto Nationwide lo abra. Abrir el reclamo es su llamada a ellos.",
-          "El área de Houston se atiende desde la oficina 77082. Una página no es un despacho. Si Nationwide ya envió un ajustador, caminamos lo que se secó y lo explicamos. Si no lo ha enviado, el registro de hoy es la prueba. En los dos casos el nombre de Nationwide se queda fuera del estimado. Traiga la lista de unidades si el daño está en un edificio, para abrir las puertas correctas y no las secas. Trabajamos desde nuestra oficina en el oeste de Houston. El horario de una visita que puede esperar es de lunes a sábado, de 8:00 AM a 6:00 PM.",
+          "El área de Houston se atiende desde la oficina en el oeste de Houston. Una página no es un despacho. Si Nationwide ya envió un ajustador, caminamos lo que se secó y lo explicamos. Si no lo ha enviado, el registro de hoy es la prueba. En los dos casos el nombre de Nationwide se queda fuera del estimado. Traiga la lista de unidades si el daño está en un edificio, para abrir las puertas correctas y no las secas. Trabajamos desde nuestra oficina en el oeste de Houston. El horario de una visita que puede esperar es de lunes a sábado, de 8:00 AM a 6:00 PM.",
         ],
       },
     ],
@@ -778,7 +778,7 @@ export const esInsurers: readonly EsInsurerPage[] = [
       },
       {
         eyebrow: "Houston",
-        heading: "Casas y edificios, desde 77082.",
+        heading: "Casas y edificios, desde el oeste de Houston.",
         paragraphs: [
           "Somos una empresa familiar. Trabajamos desde nuestra oficina en el oeste de Houston y servimos a Houston desde 1993. Secamos y reconstruimos casas, apartamentos y edificios comerciales en Houston, Katy, Sugar Land, The Woodlands, Clear Lake y los vecindarios junto a la oficina. Una póliza de casa de Progressive no cambia la losa ni la humedad. Las casas de losa en Alief y Westchase guardan el agua en el concreto. Las casas de dos pisos en Katy y The Woodlands dejan caer una fuga de arriba a un plafón de abajo.",
           "Llame o envíe un texto al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., por una emergencia activa de agua o de tormenta. El horario de oficina es de lunes a sábado, de 8:00 AM a 6:00 PM. No somos Progressive, y esta no es una página de reparación de autos. El viento de la costa hacia Clear Lake abre tapajuntas. El granizo marca la pendiente oeste. Una helada, cuando llega, es la línea del ático. Escribimos la que ocurrió.",

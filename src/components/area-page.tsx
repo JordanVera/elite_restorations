@@ -102,7 +102,9 @@ export function AreaPageView({
         <div className="gutter mx-auto grid max-w-[120rem] gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="eyebrow text-accent-ink">{page.aboutEyebrow ?? '77082'}</p>
+              <p className="eyebrow text-accent-ink">
+                {page.aboutEyebrow ?? (es ? 'Oeste de Houston' : 'West Houston')}
+              </p>
               <h2 id="area-about-heading" className="sr-only">
                 {copy.working}
               </h2>

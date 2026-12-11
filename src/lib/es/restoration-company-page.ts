@@ -6,7 +6,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   path: '/es/restoration-company-houston',
   metaTitle: 'Empresa de restauración en Houston',
   description:
-    'Empresa de restauración en Houston por agua, tormenta y fuego, y remodelación. Familiar desde 1993. Oeste de Houston (77082). Llame al (713) 909-0034.',
+    'Empresa de restauración en Houston por agua, tormenta y fuego, y remodelación. Familiar desde 1993. Oeste de Houston. Llame al (713) 909-0034.',
   eyebrow: 'Houston',
   title: ['Empresa de restauración', 'en Houston, TX'],
   h1: 'Empresa de restauración en Houston, TX',

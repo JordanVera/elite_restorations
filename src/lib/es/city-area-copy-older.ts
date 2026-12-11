@@ -68,7 +68,7 @@ export const olderEsAreaCopy: Record<string, EsAreaCopy> = {
       'Alief es parte de Houston, no una alcaldía aparte. En unas subdivisiones hay asociación y en otras no. El permiso, cuando el trabajo lo pide, es de la ciudad de Houston. Confirmamos la calle antes de asumir una revisión.',
     route: `Desde la oficina se baja por Bellaire Boulevard o Beechnut hasta Dairy Ashford. El camino es corto. No hay un local en Alief. ${office}`,
     more:
-      'Los lotes son de suburbio y casi siempre hay entrada para dejar materiales, cosa que una calle dentro del Loop no siempre permite. La casa al sur de 77082 es el alcance. Medimos la losa, el techo y el cuarto que está, no el nombre de Alief.',
+      'Los lotes son de suburbio y casi siempre hay entrada para dejar materiales, cosa que una calle dentro del Loop no siempre permite. La casa al sur de la oficina en el oeste de Houston es el alcance. Medimos la losa, el techo y el cuarto que está, no el nombre de Alief.',
     housesNote: 'Ranchos y casas de dos pisos de los setenta a los noventa, sobre losa.',
     climateNote: 'Keegans Bayou y Brays Bayou cruzan el suroeste. Las calles bajas se inundan.',
     kind: {
