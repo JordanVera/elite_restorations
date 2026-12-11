@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
+import { HomeTrustBar } from "@/components/home/home-trust-bar";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
 import { DiscoverLinks, HomeRestorationSection } from "@/components/seo-sections";
@@ -93,6 +94,7 @@ export default function SpanishHomePage() {
           </p>
         </div>
       </section>
+      <HomeTrustBar locale="es" />
       <ServiceIndex
         services={indexServices}
         heading={["Cocinas, baños y pisos.", "Un solo equipo."]}
