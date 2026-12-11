@@ -1,3 +1,4 @@
+import { isLegacyRedirectPath } from '@/lib/legacy-redirects';
 import { houstonPostSlugs, legacyArticleSlugs } from '@/lib/locale-paths';
 
 /**
@@ -34,9 +35,17 @@ const exactRedirects = new Set<string>([
 export function isPublicRedirectSource(path: string) {
   const pathname = canonicalPathname(path).split('?')[0].split('#')[0];
   if (exactRedirects.has(pathname)) return true;
+  if (isLegacyRedirectPath(pathname)) return true;
   if (/^\/services\/.+/.test(pathname)) return true;
+  if (/^\/es\/services\/.+/.test(pathname)) return true;
   if (/^\/author(?:\/|$)/.test(pathname)) return true;
   if (/^\/search(?:\/|$)/.test(pathname)) return true;
   if (/(?:^|\/)feed(?:\/|$)/.test(pathname)) return true;
+  if (/^\/(?:es\/)?category(?:\/|$)/.test(pathname)) return true;
+  if (/^\/(?:es\/)?tag(?:\/|$)/.test(pathname)) return true;
+  if (/^\/(?:es\/)?page\/\d+$/.test(pathname)) return true;
+  if (/^\/(?:es\/)?blog\/page\/\d+$/.test(pathname)) return true;
+  if (/^\/dt_team_category(?:\/|$)/.test(pathname)) return true;
+  if (/^\/(?:es\/)?\d{4}\/\d{2}\/\d{2}(?:\/|$)/.test(pathname)) return true;
   return false;
 }

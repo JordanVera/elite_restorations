@@ -1,4 +1,5 @@
 import { areaSlug } from '@/lib/local-paths';
+import { serviceAreaSlugs } from '@/lib/locale-paths';
 import { site } from '@/lib/site';
 
 export type ServiceArea = {
@@ -265,6 +266,16 @@ export const serviceAreas: ServiceArea[] = site.serviceArea.map((name) => {
   }
   return { name, slug: areaSlug(name), ...detail };
 });
+
+const slugsFromNames = serviceAreas.map((area) => area.slug);
+if (
+  slugsFromNames.length !== serviceAreaSlugs.length ||
+  slugsFromNames.some((slug, index) => slug !== serviceAreaSlugs[index])
+) {
+  throw new Error(
+    `serviceAreaSlugs does not match site.serviceArea: ${slugsFromNames.join(', ')}`,
+  );
+}
 
 const areasBySlug = new Map(serviceAreas.map((area) => [area.slug, area]));
 

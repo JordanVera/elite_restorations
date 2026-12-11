@@ -32,7 +32,10 @@ import {
   landingSourceFiles,
   lastModified,
 } from '@/lib/sitemap-dates';
-import { servicePath, services } from '@/lib/services';
+import { assertCityIndexedRedirectSlugs } from '@/lib/legacy-redirects';
+import { cityIndexedServiceSlugs, servicePath, services } from '@/lib/services';
+
+assertCityIndexedRedirectSlugs(cityIndexedServiceSlugs);
 import { waterCauses } from '@/lib/water-causes';
 
 const MONTHS = {
@@ -136,6 +139,12 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/app/es/kitchen-remodel-case-study/page.tsx',
     'src/lib/es/case-studies.ts',
   ],
+  '/permits': ['src/app/permits/page.tsx', 'src/lib/permit-handling.ts', 'src/components/permit-handling-view.tsx'],
+  '/es/permits': [
+    'src/app/es/permits/page.tsx',
+    'src/lib/permit-handling.ts',
+    'src/components/permit-handling-view.tsx',
+  ],
 };
 
 function entry(
@@ -201,6 +210,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/restoration-company-houston',
     '/restoration-vs-remodel',
     '/insurance-claims/companies',
+    '/permits',
   ];
   const spanishRoutes = [
     '/es',
@@ -224,6 +234,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/houston-storm-damage',
     '/es/restoration-company-houston',
     '/es/restoration-vs-remodel',
+    '/es/permits',
     ...spanishServiceSlugs.map((slug) => `/es/${slug}`),
   ];
   return [
