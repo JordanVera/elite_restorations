@@ -121,6 +121,12 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/app/es/kitchen-remodel-case-study/page.tsx',
     'src/lib/es/case-studies.ts',
   ],
+  '/permits': ['src/app/permits/page.tsx', 'src/lib/permit-handling.ts', 'src/components/permit-handling-view.tsx'],
+  '/es/permits': [
+    'src/app/es/permits/page.tsx',
+    'src/lib/permit-handling.ts',
+    'src/components/permit-handling-view.tsx',
+  ],
 };
 
 function entry(
@@ -185,6 +191,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/houston-storm-damage',
     '/restoration-company-houston',
     '/insurance-claims/companies',
+    '/permits',
   ];
   const spanishRoutes = [
     '/es',
@@ -206,6 +213,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/insurance-claims/companies',
     '/es/houston-storm-damage',
     '/es/restoration-company-houston',
+    '/es/permits',
     ...spanishServiceSlugs.map((slug) => `/es/${slug}`),
   ];
   return [

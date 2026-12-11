@@ -40,13 +40,22 @@ export default function ServicesPage() {
         lede="Kitchen remodeling, bathroom remodeling, and flooring come first: wood, tile, vinyl, and laminate. Water damage restoration follows, then every other trade. Family-owned since 1993."
         crumbs={[{ name: 'Services', path: '/services' }]}
       >
-        <Link
-          href="/restoration"
-          className="mt-8 inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
-        >
-          Houston restoration services
-          <ArrowUpRight className="size-4" aria-hidden />
-        </Link>
+        <div className="mt-8 flex flex-col items-start gap-3">
+          <Link
+            href="/restoration"
+            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Houston restoration services
+            <ArrowUpRight className="size-4" aria-hidden />
+          </Link>
+          <Link
+            href="/permits"
+            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Houston permit handling
+            <ArrowUpRight className="size-4" aria-hidden />
+          </Link>
+        </div>
       </PageHero>
 
       <section
