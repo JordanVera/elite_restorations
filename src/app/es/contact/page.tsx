@@ -21,8 +21,12 @@ export const metadata: Metadata = pageMetadata({
 });
 
 type SearchParams = Promise<{
+  service?: string | string[];
   note?: string | string[];
 }>;
+
+const first = (value: string | string[] | undefined) =>
+  Array.isArray(value) ? value[0] : value;
 
 export default async function SpanishContactPage({
   searchParams,
@@ -30,8 +34,8 @@ export default async function SpanishContactPage({
   searchParams: SearchParams;
 }) {
   const params = await searchParams;
-  const raw = params.note;
-  const note = (Array.isArray(raw) ? raw[0] : raw)?.slice(0, 500);
+  const service = first(params.service);
+  const note = first(params.note)?.slice(0, 500);
 
   return (
     <>
@@ -102,7 +106,12 @@ export default async function SpanishContactPage({
               El formulario está en inglés, el mismo de la página de contacto en inglés, y su solicitud llega al mismo lugar.
             </p>
             <div id="request" className="relative mt-8 scroll-mt-28">
-              <LeadForm locale="es" key={note ?? ""} defaultMessage={note} />
+              <LeadForm
+                key={`${service ?? ""}|${note ?? ""}`}
+                locale="es"
+                defaultService={service}
+                defaultMessage={note}
+              />
             </div>
           </Reveal>
         </div>
