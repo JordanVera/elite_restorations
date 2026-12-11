@@ -8,6 +8,6 @@ import { img, type Img } from '@/lib/images';
 export const servicesIndexCardPhoto: Partial<Record<string, Img>> = {
   'hail-damage-roof-repair': img(
     '/images/projects/roofing/roofer-ladder-underlayment.webp',
-    'Roofers installing white underlayment on a Houston house, one on a ladder at the eave and another standing on the roof',
+    'Roofing in Houston, white underlayment on a brick house and a roofer on a ladder at the eave',
   ),
 };

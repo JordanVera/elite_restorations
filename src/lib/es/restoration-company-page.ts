@@ -15,7 +15,8 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   crumb: 'Empresa de restauración',
   callLabel: 'Llamar al (713) 909-0034',
   textLabel: 'Envíenos un texto',
-  imageAlt: 'Ventiladores de secado en una habitación de Houston dañada por agua',
+  imageAlt:
+    'Restauración por daño de agua en una casa de Houston, con ventiladores de secado en un cuarto después de abrir la parte baja del muro',
   sections: [
     {
       id: 'company',
@@ -214,6 +215,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   ],
   relatedHeading: 'También en este sitio',
   related: [
+    { href: '/es/restoration-vs-remodel', label: 'Restauración o remodelación' },
     { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
     { href: '/es/emergency', label: 'Emergencia' },
     { href: '/es/emergency-water-damage', label: 'Emergencia de agua' },

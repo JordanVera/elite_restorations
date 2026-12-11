@@ -191,6 +191,11 @@ export default function RestorationPage() {
             </Link>
           </li>
           <li>
+            <Link href="/restoration-vs-remodel" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+              Restoration or a remodel
+            </Link>
+          </li>
+          <li>
             <Link href="/water-damage-restoration" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Water damage restoration
             </Link>

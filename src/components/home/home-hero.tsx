@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { KitchenSlideshow } from './kitchen-slideshow';
+import { WinterPipeBanner } from './winter-pipe-banner';
 import { ctaHref, site } from '@/lib/site';
 import './kitchen-hero.css';
 
@@ -9,6 +10,7 @@ export function HomeHero() {
     <section aria-labelledby="hero-heading" className="kitchen-hero">
       <KitchenSlideshow />
       <div className="kitchen-shade" />
+      <WinterPipeBanner />
       <div className="kitchen-copy gutter">
         <p className="kitchen-eyebrow">
           <span />
@@ -36,6 +38,8 @@ export function HomeHero() {
           <Link href="/restoration-company-houston">restoration company in Houston</Link>, Texas.
           After a hurricane, hailstorm, or freeze, see{' '}
           <Link href="/houston-storm-damage">Houston storm damage help</Link>.
+          {' '}Not sure which one you need tonight? Read{' '}
+          <Link href="/restoration-vs-remodel">restoration or a remodel</Link>.
         </p>
         <div className="kitchen-actions">
           <Link className="kitchen-primary" href={ctaHref}>

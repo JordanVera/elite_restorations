@@ -23,6 +23,7 @@ import { getService } from "@/lib/services";
 import { compareServiceOrder } from "@/lib/service-nav";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { warrantyRelatedEs } from "@/lib/warranty-links";
 
 type Params = { slug: string };
 
@@ -165,6 +166,7 @@ export default async function SpanishServicePage({
         sections={hub.sections}
         faqs={hub.faqs}
         related={[
+          ...warrantyRelatedEs(slug),
           ...readingForService(slug, "es"),
           ...[...service.related]
             .sort(compareServiceOrder)

@@ -170,6 +170,14 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href={es ? '/es/restoration-vs-remodel' : '/restoration-vs-remodel'}
+                  className={linkClass}
+                >
+                  {es ? 'Restauración o remodelación' : 'Restoration or a remodel'}
+                </Link>
+              </li>
+              <li>
                 <Link href={es ? '/es/houston-storm-damage' : '/houston-storm-damage'} className={linkClass}>
                   {es ? 'Daño por tormenta' : 'Storm damage'}
                 </Link>
@@ -220,6 +228,11 @@ export function SiteFooter() {
               <li>
                 <Link href={es ? '/es/terms' : '/terms'} className={linkClass}>
                   {es ? 'Términos' : 'Terms'}
+                </Link>
+              </li>
+              <li>
+                <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                  {es ? 'Garantía' : 'Warranty'}
                 </Link>
               </li>
             </ul>
@@ -298,6 +311,9 @@ export function SiteFooter() {
               </Link>
               <Link href="/terms" className={linkClass}>
                 {es ? 'Términos' : 'Terms'}
+              </Link>
+              <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                {es ? 'Garantía' : 'Warranty'}
               </Link>
             </div>
           </div>
