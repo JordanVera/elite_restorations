@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
+import { FaqSection } from "@/components/faq-section";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
 import { DiscoverLinks, HomeRestorationSection } from "@/components/seo-sections";
@@ -10,6 +11,7 @@ import { esHubs } from "@/lib/es/hubs";
 import { withSpanishImage } from "@/lib/es/image-text";
 import { servicesInDisplayOrder } from "@/lib/services";
 import { compareHomeServiceOrder } from "@/lib/service-nav";
+import { homeFaqsEs } from "@/lib/faqs/home";
 import { discoverEs, homeRestorationEs } from "@/lib/seo-sections";
 import { site } from "@/lib/site";
 
@@ -128,6 +130,13 @@ export default function SpanishHomePage() {
         heading={discoverEs.heading}
         intro={discoverEs.intro}
         links={discoverEs.links}
+      />
+      <FaqSection
+        id="es-home-faq-heading"
+        eyebrow="Preguntas"
+        title="Conviene saber."
+        items={homeFaqsEs}
+        inLanguage="es"
       />
     </>
   );
