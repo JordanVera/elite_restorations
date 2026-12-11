@@ -45,6 +45,8 @@ const BLOCKED = [
   /\bendorsed\b/i,
   /\bofficial\b/i,
   /77082/,
+  /paid/i,
+  /pagad/i,
 ];
 
 const SOURCES = ['src/lib/area-consultation.ts', 'src/components/area-consultation-popup.tsx'];
@@ -110,7 +112,7 @@ describe('area consultation prompt', () => {
     }
   });
 
-  it('keeps paid-consultation copy clear of blocked phrases', () => {
+  it('keeps on-site consultation copy clear of blocked phrases', () => {
     const blobs: string[] = [];
     for (const name of AREAS) {
       for (const locale of ['en', 'es'] as const satisfies readonly ConsultationLocale[]) {
@@ -121,7 +123,15 @@ describe('area consultation prompt', () => {
         for (const pattern of BLOCKED) {
           assert.equal(pattern.test(blob), false, `${locale} ${name} matched ${pattern}`);
         }
-        assert.match(copy.cta, locale === 'es' ? /Agende una Consulta Pagada/ : /Schedule a Paid Consultation/);
+        if (locale === 'es') {
+          assert.equal(copy.cta, 'Agenda una consulta en casa');
+          assert.equal(copy.fee, 'Sin cargo por la consulta');
+          assert.equal(copy.note, `Consulta en ${name}.`);
+        } else {
+          assert.equal(copy.cta, 'Schedule an on-site consultation');
+          assert.equal(copy.fee, 'Consultation fee waived');
+          assert.equal(copy.note, `On-site consultation in ${name}.`);
+        }
       }
     }
     assert.ok(blobs.length > 0);

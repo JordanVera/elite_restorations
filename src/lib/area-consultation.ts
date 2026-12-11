@@ -1,5 +1,5 @@
 /**
- * Paid-consultation prompt for area hub pages.
+ * On-site consultation prompt for area hub pages.
  *
  * There is no public booking calendar on this site. `/contact` and
  * `/es/contact` are the visit form (`isVisitContactPath`). The project
@@ -11,7 +11,7 @@ export const CONSULTATION_DELAY_MS = 14_000;
 export const CONSULTATION_SCROLL_RATIO = 0.45;
 /** Returning visitors who closed the prompt stay quiet for this long. */
 export const CONSULTATION_DISMISS_MS = 30 * 24 * 60 * 60 * 1000;
-export const CONSULTATION_STORAGE_KEY = 'elite-paid-consultation-dismissed';
+export const CONSULTATION_STORAGE_KEY = 'elite-onsite-consultation-dismissed';
 
 export type ConsultationLocale = 'en' | 'es';
 
@@ -19,6 +19,7 @@ export type ConsultationCopy = {
   eyebrow: string;
   title: string;
   body: string;
+  fee: string;
   cta: string;
   dismiss: string;
   close: string;
@@ -39,25 +40,27 @@ export type DismissalStores = {
 export function consultationCopy(locale: ConsultationLocale, areaName: string): ConsultationCopy {
   if (locale === 'es') {
     return {
-      eyebrow: 'Consulta pagada',
+      eyebrow: 'Consulta en casa',
       title: `¿Planea una remodelación en ${areaName}?`,
-      body: 'Una consulta pagada es una visita programada en la casa. Recorremos la cocina, el baño o los pisos con usted y hablamos del alcance antes de ponerle precio al trabajo. La visita tiene un costo.',
-      cta: 'Agende una Consulta Pagada',
+      body: 'Una consulta en casa es una visita programada. Recorremos la cocina, el baño o los pisos con usted y hablamos del alcance antes de ponerle precio al trabajo.',
+      fee: 'Sin cargo por la consulta',
+      cta: 'Agenda una consulta en casa',
       dismiss: 'Ahora no',
       close: 'Cerrar',
       phone: 'O llame al',
-      note: `Consulta pagada en ${areaName}.`,
+      note: `Consulta en ${areaName}.`,
     };
   }
   return {
-    eyebrow: 'Paid consultation',
+    eyebrow: 'On-site consultation',
     title: `Planning a remodel in ${areaName}?`,
-    body: 'A paid consultation is a scheduled visit at the house. We walk the kitchen, the bath, or the floors with you and talk through the scope before any work is priced. The visit has a fee.',
-    cta: 'Schedule a Paid Consultation',
+    body: 'An on-site consultation is a scheduled visit at the house. We walk the kitchen, the bath, or the floors with you and talk through the scope before any work is priced.',
+    fee: 'Consultation fee waived',
+    cta: 'Schedule an on-site consultation',
     dismiss: 'Not now',
     close: 'Close',
     phone: 'Or call',
-    note: `Paid consultation in ${areaName}.`,
+    note: `On-site consultation in ${areaName}.`,
   };
 }
 

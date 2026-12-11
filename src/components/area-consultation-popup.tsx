@@ -37,6 +37,7 @@ export function AreaConsultationPopup({
   const dialogRef = useRef<HTMLDivElement>(null);
   const titleId = useId();
   const bodyId = useId();
+  const feeId = useId();
   const copy = consultationCopy(locale, areaName);
   const href = consultationHref(locale, areaName);
 
@@ -124,7 +125,7 @@ export function AreaConsultationPopup({
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
-        aria-describedby={bodyId}
+        aria-describedby={`${bodyId} ${feeId}`}
         tabIndex={-1}
         data-consultation-popup="open"
         className="relative z-[1] max-h-[min(100dvh-7rem,40rem)] w-full max-w-lg overflow-y-auto border border-border bg-background shadow-[0_24px_80px_-32px_rgba(22,19,15,0.45)] outline-none motion-safe:animate-in motion-safe:fade-in-0 motion-safe:slide-in-from-bottom-3 motion-safe:duration-300 motion-safe:ease-out-expo motion-reduce:animate-none sm:max-w-xl"
@@ -150,7 +151,10 @@ export function AreaConsultationPopup({
           <p id={bodyId} className="mt-4 max-w-[42ch] text-base leading-relaxed text-muted-foreground">
             {copy.body}
           </p>
-          <div className="mt-8 flex flex-col items-stretch gap-4">
+          <p id={feeId} className="mt-5 text-sm font-medium tracking-wide text-accent-ink">
+            {copy.fee}
+          </p>
+          <div className="mt-6 flex flex-col items-stretch gap-4">
             <Link
               href={href}
               onClick={dismiss}
