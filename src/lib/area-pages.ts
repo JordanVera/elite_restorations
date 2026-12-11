@@ -29,6 +29,11 @@ export type AreaPage = {
   aboutEyebrow?: string;
   /** Schema place name. Near-office pages keep "{name}, Houston, TX". */
   schemaName?: string;
+  /**
+   * ZIP codes this hub serves. When set, schema uses this list instead of
+   * codes mentioned in the copy. The office ZIP is never a service target.
+   */
+  postalCodes?: readonly string[];
 };
 
 /**

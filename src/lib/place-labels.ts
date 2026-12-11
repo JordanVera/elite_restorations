@@ -50,3 +50,26 @@ export function businessAreaServed(name: string, slug: string) {
   }
   return { '@type': 'Place' as const, name };
 }
+
+/**
+ * Incorporated cities with an area hub. Other hubs are districts inside
+ * Houston, or communities that are not their own city.
+ */
+const AREA_HUB_CITIES = new Set([
+  'houston',
+  'katy',
+  'sugar-land',
+  'league-city',
+  'conroe',
+  'bellaire',
+  'pearland',
+  'west-university',
+]);
+
+/** Schema.org place type for an area hub. Neighborhoods are not cities. */
+export function areaHubPlaceType(slug: string): 'City' | 'AdministrativeArea' | 'Place' {
+  const bare = slug.endsWith('-tx') ? slug.slice(0, -3) : slug;
+  if (AREA_HUB_CITIES.has(bare)) return 'City';
+  if (isHoustonNeighborhoodSlug(bare) || bare === 'memorial') return 'AdministrativeArea';
+  return 'Place';
+}
