@@ -249,4 +249,140 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
       },
     ],
   },
+  {
+    areaSlug: 'bellaire',
+    name: 'Bellaire',
+    schemaName: 'Bellaire, TX',
+    description:
+      'Remodelación en Bellaire: cocinas, baños y pisos en 77401, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Bellaire, en 77401, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Bellaire empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
+      'Bellaire es su propia ciudad en el condado de Harris, a ambos lados del West Loop, al este de nuestra oficina en el oeste de Houston. 77401 es el código de esta página. Bellaire da sus propios permisos. Confirmamos la dirección antes de tratar el trabajo como un permiso de Houston.',
+      'Los lotes son más chicos que una sección de suburbio más al oeste. Los cuartos viejos no siempre están a escuadra, y una reconstrucción posterior en la misma calle puede ser otro plano. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'El camino es el Westpark Tollway o Bellaire Boulevard, hacia el ayuntamiento de Bellaire. No hay un local en Bellaire. La visita es en la propiedad.',
+      'Brays Bayou corre junto a la zona. Partes de Bellaire han recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del bayou no todas vieron la misma agua. Una fuga de suministro y el agua que subió de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los enlaces abren primero cocinas, baños y pisos en Bellaire, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué código postal usa esta página de Bellaire?',
+        a: '77401. Bellaire es su propia ciudad en el condado de Harris, a ambos lados del West Loop. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan cocinas, baños y pisos en Bellaire?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de Bellaire, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+      },
+      {
+        q: '¿Quién da el permiso en Bellaire?',
+        a: 'Bellaire da sus propios permisos cuando el trabajo los pide. Ese mostrador no es el de la ciudad de Houston, al lado. Confirmamos la dirección. La remodelación interior igual se mide en la casa.',
+      },
+      {
+        q: '¿Cómo atienden el daño de agua en Bellaire?',
+        a: 'Empezamos por dónde entró el agua a esta casa. Brays Bayou es el drenaje junto a la ciudad. Una fuga de adentro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'memorial',
+    name: 'Memorial',
+    schemaName: 'Memorial, TX',
+    description:
+      'Remodelación en Memorial: cocinas, baños y pisos en 77079 y 77024, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Memorial, incluidos 77079 y 77024, se agenda desde nuestra oficina en el oeste de Houston. La restauración por agua sigue cuando el trabajo es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Memorial empieza por la cocina, el baño y los pisos. La restauración por daño de agua sigue cuando la estructura tiene que secarse antes de terminar un cuarto.',
+      'Memorial es la zona de lotes grandes en el condado de Harris, a lo largo de Memorial Drive, entre el Energy Corridor y el Loop, al este de nuestra oficina en el oeste de Houston. 77079 y 77024 son los códigos de esta página. El camino es Memorial Drive o la Interestatal 10, hacia Memorial City. No hay un showroom en Memorial.',
+      'Las casas aquí son en su mayor parte de dos pisos, sobre losa, con cocinas y baños principales más grandes que un rancho de un piso. Medimos el cuarto antes de planear gabinetes, cubiertas o una regadera. El piso es madera, loseta, vinil o laminado, después de ver si la losa está lo bastante pareja.',
+      'Gran parte de Memorial está en la ciudad de Houston. Bunker Hill, Piney Point y Hunters Creek son ciudades aparte, al lado, y cada una da sus propios permisos. Leemos la dirección. Unas calles añaden una revisión del exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión.',
+      'Los encinos maduros sombrean muchos de estos techos. Las ramas y las hojas en los valles entran en una conversación de techo, que es una visita aparte de la cocina. El terreno bajo junto a Buffalo Bayou ha recibido agua cuando el bayou subió. Las casas más altas de la misma calle no todas vieron la misma agua. Su aseguradora decide qué póliza aplica.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de Memorial nombra esta página?',
+        a: '77079 y 77024. Memorial queda sobre Memorial Drive, entre el Energy Corridor y el Loop. Si la dirección usa otro código, llame y confirmamos la visita desde nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Pueden remodelar cocina, baño y pisos en Memorial?',
+        a: 'Sí. Esos son los primeros enlaces: remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado, cada uno con una página de Memorial. La restauración por daño de agua y los techos van después. Las páginas del servicio en Houston están al lado.',
+      },
+      {
+        q: '¿Quién da el permiso de un trabajo en Memorial?',
+        a: 'Gran parte de Memorial está en la ciudad de Houston, así que el permiso es de Houston cuando el trabajo lo pide. Bunker Hill, Piney Point y Hunters Creek son ciudades aparte, con su propio mostrador. Leemos la dirección antes de agendar un trabajo que pida permiso.',
+      },
+      {
+        q: '¿Qué sigue a la remodelación en una visita de Memorial?',
+        a: 'La restauración por daño de agua: por dónde entró, el secado y la reparación que usted contrata. Buffalo Bayou es la pregunta de drenaje en el terreno bajo. El techo es uno de los oficios más abajo. Su aseguradora decide el reclamo. Llame al (713) 909-0034 para pedir un estimado.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'spring-branch',
+    name: 'Spring Branch',
+    schemaName: 'Spring Branch, Houston, TX',
+    description:
+      'Remodelación en Spring Branch: cocinas, baños y pisos en 77043, 77055, 77080 y 77092, luego restauración. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Spring Branch, incluidos 77043, 77055, 77080 y 77092, se agenda desde nuestra oficina en el oeste de Houston. La restauración por agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Spring Branch empieza en la cocina, el baño y los pisos. La restauración y el daño de agua se agendan cuando el agua es el motivo de la visita.',
+      'Spring Branch queda en el condado de Harris, al oeste del Loop sobre Long Point, al noreste de nuestra oficina en el oeste de Houston. 77043, 77055, 77080 y 77092 son los códigos de esta página. Está dentro de la ciudad de Houston. El permiso, cuando el trabajo lo pide, es de la ciudad de Houston. Confirmamos la dirección.',
+      'La calle mezcla ranchos y townhomes nuevos, en gran parte sobre losa. La cocina del rancho a menudo sigue siendo un cuarto cerrado. Un townhome comparte un muro y un ducto. Vemos esta casa antes de planear gabinetes, una regadera que tiene que moverse o un piso nuevo. Madera, loseta, vinil y laminado esperan a que veamos la base.',
+      'El camino es la Interestatal 10 hacia Gessner, y después Long Point. No hay una oficina en Spring Branch. La visita es en la propiedad. Unas subdivisiones tienen restricciones. No hay una sola asociación de Spring Branch. La remodelación interior suele quedar fuera de esa revisión.',
+      'La arcilla y las calles planas se encharcan con una lluvia fuerte. Vemos el piso y la pendiente en esta dirección. Una fuga de suministro y el agua que entró de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los enlaces abren primero cocinas, baños y pisos en Spring Branch, y después el daño de agua, los techos y el resto.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de Spring Branch usa esta página?',
+        a: '77043, 77055, 77080 y 77092. Spring Branch está dentro de la ciudad de Houston, al oeste del Loop, sobre Long Point. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Cocinas, baños y pisos van antes que la restauración en Spring Branch?',
+        a: 'En esta página, sí. Remodelación de cocinas, remodelación de baños y las páginas de piso son los primeros enlaces, cada uno de Spring Branch, con la página del servicio en Houston al lado. La restauración por daño de agua es el grupo siguiente, y después los techos y los otros oficios. La visita igual sigue lo que usted pidió.',
+      },
+      {
+        q: '¿Quién da el permiso en Spring Branch?',
+        a: 'La ciudad de Houston, cuando el trabajo pide permiso. Unas subdivisiones tienen restricciones. No hay una sola asociación de Spring Branch. Confirmamos la dirección y preguntamos por una restricción antes de pedir materiales de exterior.',
+      },
+      {
+        q: '¿Qué debe incluir una llamada de agua en Spring Branch?',
+        a: 'Por dónde entró el agua a esta casa. Las calles planas se encharcan con una lluvia fuerte. Una fuga de suministro bajo la losa y el agua que vino de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'cinco-ranch',
+    name: 'Cinco Ranch',
+    schemaName: 'Cinco Ranch, TX',
+    description:
+      'Remodelación en Cinco Ranch: cocinas, baños y pisos en 77450 y 77494, luego restauración. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Cinco Ranch, incluidos 77450 y 77494, se agenda desde nuestra oficina en el oeste de Houston. La restauración por agua es la llamada siguiente cuando hay una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Cinco Ranch empieza por cocinas, baños y pisos. La restauración por daño de agua va en segundo lugar, por una fuga o por agua que entró de afuera.',
+      'Cinco Ranch es la comunidad planeada del lado de Katy, en su mayor parte en el condado de Fort Bend, con una porción en Harris, al oeste de nuestra oficina en el oeste de Houston. 77450 y 77494 son los códigos de esta página. El camino es Westheimer Parkway o Fry Road. Cinco Ranch queda más cerca de la oficina que el centro de Katy. No hay un local en la comunidad.',
+      'Las casas son planos de dos pisos, con cocinas abiertas, sobre losas que a menudo son postensadas. Una regadera o un fregadero que tiene que moverse empieza por localizar los cables antes de cortar el concreto. Si el mueble se queda en su drenaje, la losa puede quedarse como está. El piso es madera, loseta, vinil o laminado, después de ver la losa en la visita.',
+      'Las reglas de la asociación cubren mucho del exterior: color del techo, pintura, cercas y a menudo un patio o un deck. Una cocina o un baño por dentro suele quedar fuera de esa revisión. El permiso sigue la dirección, en el condado de Fort Bend o en Harris. Leemos la dirección antes de agendar un trabajo que lo pida.',
+      'Los estanques de detención y los bordillos toman una lluvia ordinaria. No hacen un lote a prueba de inundación. Preguntamos qué ha visto esta casa. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide la cobertura.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces empiezan por cocinas, baños y pisos en Cinco Ranch.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de Cinco Ranch usa esta página?',
+        a: '77450 y 77494. Cinco Ranch es la comunidad planeada del lado de Katy, en su mayor parte en el condado de Fort Bend, con una porción en Harris. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan una cocina, un baño o un piso en Cinco Ranch?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado son los primeros enlaces, cada uno en su página de Cinco Ranch. Las páginas del servicio en Houston van con ellos. La restauración por daño de agua sigue.',
+      },
+      {
+        q: '¿Las reglas de la asociación cubren una cocina en Cinco Ranch?',
+        a: 'La revisión es común para el color del techo, la pintura, las cercas y a menudo un patio o un deck. Una cocina o un baño por dentro suele quedar fuera de esa revisión. Preguntamos antes de pedir materiales de exterior, y igual medimos el cuarto.',
+      },
+      {
+        q: '¿Qué pasa con el daño de agua en Cinco Ranch?',
+        a: 'Esa visita empieza por dónde entró el agua. Los estanques toman una lluvia ordinaria. No nos dicen qué ha visto esta casa. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
 ];

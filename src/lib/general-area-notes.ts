@@ -8,6 +8,10 @@ export const generalAreaSlugs = [
   'league-city',
   'conroe',
   'the-woodlands',
+  'bellaire',
+  'memorial',
+  'spring-branch',
+  'cinco-ranch',
 ] as const;
 
 export type GeneralAreaSlug = (typeof generalAreaSlugs)[number];
@@ -241,6 +245,134 @@ export const generalAreaNotes: Record<GeneralAreaSlug, GeneralAreaNote> = {
       {
         q: 'What comes after the remodel on this page?',
         a: 'Water damage restoration: where the water entered, drying, and the repair you hire. Roofing, siding, and the other trades are linked further down. Your insurer decides any claim. Call (713) 909-0034 to schedule an estimate.',
+      },
+    ],
+  },
+  bellaire: {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Bellaire, in 77401, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'Bellaire remodeling for kitchens, baths, and floors in 77401, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Bellaire remodeling starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'Bellaire is its own city in Harris County, on both sides of the West Loop, east of our office in west Houston. 77401 is the ZIP code for this page. Bellaire issues its own permits. We confirm the address before we treat the job as a Houston permit.',
+      'Lots are smaller than a suburban section farther west. Older rooms are not always square, and a later rebuild on the same street can be a different plan. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive is the Westpark Tollway or Bellaire Boulevard, toward Bellaire City Hall. There is no Bellaire storefront. The visit is at the property.',
+      'Brays Bayou runs along the area. Parts of Bellaire have taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A supply leak and water that rose outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. The links below open kitchens, baths, and floors in Bellaire first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'What ZIP code is this Bellaire page for?',
+        a: '77401. Bellaire is its own city in Harris County, on both sides of the West Loop. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in Bellaire?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have a Bellaire page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in Bellaire?',
+        a: 'Bellaire issues its own permits when the work needs one. That desk is not the City of Houston counter next door. We confirm the address. Interior remodeling is still measured at the house.',
+      },
+      {
+        q: 'How do you handle water damage in Bellaire?',
+        a: 'We start with where the water entered this house. Brays Bayou is the drainage along the city. A leak inside and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  memorial: {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Memorial, including 77079 and 77024, is scheduled from our office in west Houston. Water damage restoration is next when a leak or storm water is the job.',
+    description:
+      'Memorial remodeling for kitchens, baths, and floors in 77079 and 77024, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Memorial remodeling leads with the kitchen, the bathroom, and the floors. Water damage restoration follows when the structure has to dry before a room is finished.',
+      'Memorial is the large-lot area in Harris County along Memorial Drive, between the Energy Corridor and the Loop, east of our office in west Houston. 77079 and 77024 are the ZIP codes for this page. The drive is Memorial Drive or Interstate 10, toward Memorial City. There is no Memorial showroom.',
+      'Houses here are mostly two-story, on slabs, with kitchens and primary baths larger than on a one-story ranch. We measure the room before we plan cabinets, counters, or a shower. Flooring is wood, tile, vinyl, or laminate, after we check whether the slab is flat enough for the material you want.',
+      'Much of Memorial is in the City of Houston. Bunker Hill, Piney Point, and Hunters Creek are separate cities beside it, and each permits its own addresses. We read the address. Some streets add a review for the exterior. A kitchen or a bathroom inside the house is usually outside that review.',
+      'Mature oaks shade many of these roofs. Limbs and leaves in the valleys belong in a roof conversation, which is a separate visit from the kitchen. Low ground along Buffalo Bayou has taken water when the bayou rose. Houses set higher on the same street did not all see the same water. Your insurer decides which policy applies.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston.',
+    ],
+    faqs: [
+      {
+        q: 'Which Memorial ZIP codes does this page name?',
+        a: '77079 and 77024. Memorial sits along Memorial Drive between the Energy Corridor and the Loop. If the address uses another ZIP code, call and we will confirm the visit from our office in west Houston.',
+      },
+      {
+        q: 'Can you remodel a Memorial kitchen, bath, and floors?',
+        a: 'Yes. Those are the first links: kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate, each with a Memorial page. Water damage restoration and roofing are linked after them. The Houston service pages are listed beside the city pages.',
+      },
+      {
+        q: 'Who permits a Memorial job?',
+        a: 'Much of Memorial is in the City of Houston, so the permit is a Houston permit when the work needs one. Bunker Hill, Piney Point, and Hunters Creek are separate cities with their own counters. We read the address before we schedule work that needs a permit.',
+      },
+      {
+        q: 'What comes after the remodel on a Memorial visit?',
+        a: 'Water damage restoration: where the water entered, drying, and the repair you hire. Buffalo Bayou is the drainage question for low ground. Roofing is one of the trades linked further down. Your insurer decides any claim. Call (713) 909-0034 to schedule an estimate.',
+      },
+    ],
+  },
+  'spring-branch': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Spring Branch, including 77043, 77055, 77080, and 77092, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the call.',
+    description:
+      'Spring Branch remodeling for kitchens, baths, and floors in 77043, 77055, 77080, and 77092, then restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Spring Branch remodeling starts in the kitchen, the bathroom, and the floors. Restoration and water damage are scheduled when water is the reason for the visit.',
+      'Spring Branch sits in Harris County, west of the Loop along Long Point, northeast of our office in west Houston. 77043, 77055, 77080, and 77092 are the ZIP codes for this page. It is inside the City of Houston. A permit, when the work needs one, is a City of Houston permit. We confirm the address.',
+      'The street mixes ranch houses and newer infill townhomes, much of it on concrete slabs. A ranch kitchen is often still a closed room. A townhome shares a wall and a stack. We look at this house before we plan cabinets, a shower that has to move, or a new floor. Wood, tile, vinyl, and laminate wait until we see the substrate.',
+      'The drive is Interstate 10 toward Gessner, then Long Point. There is no Spring Branch office. The visit is at the property. A few subdivisions have deed restrictions. There is no single Spring Branch association. Interior remodeling is usually outside that review.',
+      'Clay soil and flat streets pond in a hard rain. We look at the floor and the grade at this address. A supply leak and water that came in from outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. The links below open kitchens, baths, and floors in Spring Branch first, then water damage, roofing, and the rest of the trades.',
+    ],
+    faqs: [
+      {
+        q: 'Which Spring Branch ZIP codes are on this page?',
+        a: '77043, 77055, 77080, and 77092. Spring Branch is inside the City of Houston, west of the Loop along Long Point. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do kitchens, baths, and floors come before restoration in Spring Branch?',
+        a: 'On this page, yes. Kitchen remodeling, bathroom remodeling, and the flooring pages are the first links, each for Spring Branch, with the Houston service page beside them. Water damage restoration is the next group, then roofing and the other trades. The visit still follows what you called about.',
+      },
+      {
+        q: 'Who permits work in Spring Branch?',
+        a: 'The City of Houston, when the work needs a permit. A few subdivisions have deed restrictions. There is no single Spring Branch association. We confirm the address and ask about a restriction before exterior materials are ordered.',
+      },
+      {
+        q: 'What should a water call in Spring Branch include?',
+        a: 'Where the water entered this house. Flat streets pond in a hard rain. A supply leak under a slab and water that came from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'cinco-ranch': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Cinco Ranch, including 77450 and 77494, is scheduled from our office in west Houston. Water damage restoration is the next call when a leak or storm water is the problem.',
+    description:
+      'Cinco Ranch remodeling for kitchens, baths, and floors in 77450 and 77494, then restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Cinco Ranch remodeling leads with kitchens, bathrooms, and floors. Water damage restoration is second, for a leak or for water that came in from outside.',
+      'Cinco Ranch is a master-planned community on the Katy side, mostly in Fort Bend County, with a portion in Harris County, west of our office in west Houston. 77450 and 77494 are the ZIP codes for this page. The drive is Westheimer Parkway or Fry Road. Cinco Ranch is closer to the office in west Houston than downtown Katy is. There is no storefront in the community.',
+      'The houses are two-story plans with open kitchens, on slabs that are often post-tension. A shower or a sink that has to move starts with locating the cables before concrete is cut. If the fixture stays on its drain, the slab can stay as it is. Flooring is wood, tile, vinyl, or laminate, after we check the slab on the visit.',
+      'Association rules cover a lot of the exterior: roof color, paint, fences, and often a patio or a deck. A kitchen or a bathroom inside the house is usually outside that review. The permit follows the address, in Fort Bend County or in Harris County. We read the address before we schedule work that needs one.',
+      'Detention ponds and curbs take ordinary rain. They do not make one lot flood-proof. We ask what this house has seen. A supply leak and water from outside can be different insurance policies. Your insurer decides coverage.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The service links start with kitchens, baths, and floors in Cinco Ranch.',
+    ],
+    faqs: [
+      {
+        q: 'Which Cinco Ranch ZIP codes does this page use?',
+        a: '77450 and 77494. Cinco Ranch is the master-planned community on the Katy side, mostly in Fort Bend County, with a portion in Harris County. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Will you remodel a Cinco Ranch kitchen, bath, or floor?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate are the first links, each on its own Cinco Ranch page. The Houston service pages are linked with them. Water damage restoration follows.',
+      },
+      {
+        q: 'Do association rules cover a Cinco Ranch kitchen?',
+        a: 'A review is common for roof color, paint, fences, and often a patio or a deck. A kitchen or a bathroom inside the house is usually outside that review. We ask before exterior materials are ordered, and we still measure the room.',
+      },
+      {
+        q: 'What about water damage in Cinco Ranch?',
+        a: 'That visit starts with where the water entered. Detention ponds handle ordinary rain. They do not tell us what this house has seen. A supply leak and water from outside can be different policies. Your insurer decides coverage. We dry and repair what you hire.',
       },
     ],
   },
