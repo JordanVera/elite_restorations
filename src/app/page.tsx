@@ -6,6 +6,7 @@ import { FaqSection } from '@/components/faq-section';
 import { HomeFinalCta } from '@/components/home/home-final-cta';
 import { HomeHero } from '@/components/home/home-hero';
 import { HomeManifesto } from '@/components/home/home-manifesto';
+import { HomeTrustBar } from '@/components/home/home-trust-bar';
 import { HomeTestimonials } from '@/components/home/home-testimonials';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import type { IndexService } from '@/components/home/service-index';
@@ -66,6 +67,7 @@ export default function HomePage() {
   return (
     <>
       <HomeHero />
+      <HomeTrustBar />
       <HomeManifesto />
       <ServiceIndex services={indexServices} coreLinks={coreLinks} />
       <CaseStudyIntro />

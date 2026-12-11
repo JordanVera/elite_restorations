@@ -4,6 +4,7 @@ import Link from "next/link";
 
 import { CaseStudyIntro } from "@/components/case-study-intro";
 import { FaqSection } from "@/components/faq-section";
+import { HomeTrustBar } from "@/components/home/home-trust-bar";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
 import { WinterPipeBanner } from "@/components/home/winter-pipe-banner";
@@ -100,6 +101,7 @@ export default function SpanishHomePage() {
           </p>
         </div>
       </section>
+      <HomeTrustBar locale="es" />
       <ServiceIndex
         services={indexServices}
         heading={["Cocinas, baños y pisos.", "Un solo equipo."]}
