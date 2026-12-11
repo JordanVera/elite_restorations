@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
+import { CaseStudyIntro } from "@/components/case-study-intro";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
 import { DiscoverLinks, HomeRestorationSection } from "@/components/seo-sections";
@@ -116,6 +117,7 @@ export default function SpanishHomePage() {
           { href: "/es/commercial-storm-restoration", label: "Comercios y apartamentos" },
         ]}
       />
+      <CaseStudyIntro locale="es" />
       <HomeRestorationSection
         id="es-home-restoration-heading"
         eyebrow={homeRestorationEs.eyebrow}

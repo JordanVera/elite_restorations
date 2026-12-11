@@ -23,7 +23,9 @@ import {
   type DiscoveryLink,
   type LocalLanding,
 } from '@/lib/local-landings';
+import { LinkedCopy } from '@/components/linked-copy';
 import { CityRestorationLinks, InteriorCluster, interiorClusterId } from '@/components/interior-cluster';
+import { tradeCaseStudyNote } from '@/lib/case-study-links';
 import { isRestorationService, restorationSentence } from '@/lib/restoration-anchor';
 import { postalPlaceLabel, servedPlace } from '@/lib/place-labels';
 import { absoluteUrl } from '@/lib/seo';
@@ -189,6 +191,7 @@ export function LocalLandingView({
   const restParagraphs = layout === 2 ? landing.paragraphs.slice(splitAt) : [];
   const story = landing.projectStory;
   const faqs = [...landing.faqs, ...landing.localFaqs];
+  const tradeCase = tradeCaseStudyNote(landing.serviceSlug, area.name, es ? 'es' : 'en');
 
   return (
     <>
@@ -311,6 +314,11 @@ export function LocalLandingView({
                   </p>
                 </Reveal>
               ))}
+              {tradeCase ? (
+                <p className="measure text-lg leading-relaxed text-muted-foreground">
+                  <LinkedCopy text={tradeCase} />
+                </p>
+              ) : null}
             </div>
             <p className="measure mt-7 text-lg leading-relaxed text-muted-foreground">
               {companyLine.before}

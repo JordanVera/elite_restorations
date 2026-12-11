@@ -73,6 +73,10 @@ const staticSpanishPaths: Record<string, string> = {
   "/terms": "/es/terms",
   "/water-heater-flood": "/es/water-heater-flood",
   "/kitchen-remodel-case-study": "/es/kitchen-remodel-case-study",
+  "/cypress-kitchen-remodel": "/es/cypress-kitchen-remodel",
+  "/katy-bathroom-remodel": "/es/katy-bathroom-remodel",
+  "/crosby-water-damage-case": "/es/crosby-water-damage-case",
+  "/katy-stone-home-roof": "/es/katy-stone-home-roof",
 };
 
 export function isSpanishPath(pathname: string) {

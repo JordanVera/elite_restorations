@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import dynamic from 'next/dynamic';
 
+import { CaseStudyIntro } from '@/components/case-study-intro';
 import { HomeFinalCta } from '@/components/home/home-final-cta';
 import { HomeHero } from '@/components/home/home-hero';
 import { HomeManifesto } from '@/components/home/home-manifesto';
@@ -62,6 +63,7 @@ export default function HomePage() {
       <HomeHero />
       <HomeManifesto />
       <ServiceIndex services={indexServices} coreLinks={coreLinks} />
+      <CaseStudyIntro />
       <HomeRestorationSection
         id="home-restoration-heading"
         eyebrow={homeRestorationEn.eyebrow}
