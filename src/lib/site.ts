@@ -59,7 +59,7 @@ export const site = {
     },
     {
       label: 'Instagram',
-      href: 'https://www.instagram.com/elite_restorations_/',
+      href: 'https://www.instagram.com/eliterestorationstx/',
     },
     {
       label: 'TikTok',

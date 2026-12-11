@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 import { PageHero } from '@/components/page-hero';
 import type { LegalSection } from '@/lib/legal';
 import { site } from '@/lib/site';
@@ -79,6 +81,20 @@ export function LegalDocument({
                     {section.items.map((item) => (
                       <li key={item} className="leading-relaxed text-muted-foreground">
                         {item}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {section.links && section.links.length > 0 && (
+                  <ul className="space-y-2 pt-2">
+                    {section.links.map((link) => (
+                      <li key={link.href}>
+                        <Link
+                          href={link.href}
+                          className="text-foreground underline decoration-foreground/30 underline-offset-[0.35em] hover:decoration-accent-ink"
+                        >
+                          {link.label}
+                        </Link>
                       </li>
                     ))}
                   </ul>
