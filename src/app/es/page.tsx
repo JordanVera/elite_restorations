@@ -5,6 +5,7 @@ import Link from "next/link";
 import { FaqSection } from "@/components/faq-section";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
+import { WinterPipeBanner } from "@/components/home/winter-pipe-banner";
 import { DiscoverLinks, HomeRestorationSection } from "@/components/seo-sections";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { esHubs } from "@/lib/es/hubs";
@@ -50,6 +51,7 @@ export default function SpanishHomePage() {
       <section aria-labelledby="hero-heading" className="kitchen-hero">
         <KitchenSlideshow locale="es" />
         <div className="kitchen-shade" />
+        <WinterPipeBanner locale="es" />
         <div className="kitchen-copy gutter">
           <p className="kitchen-eyebrow">
             <span />
