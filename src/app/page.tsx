@@ -36,6 +36,7 @@ export default function HomePage() {
     { href: '/tile-flooring', label: 'Tile flooring' },
     { href: '/vinyl-flooring', label: 'Vinyl flooring' },
     { href: '/laminate-flooring', label: 'Laminate flooring' },
+    { href: '/restoration-vs-remodel', label: 'Restoration or a remodel' },
     { href: '/water-damage-restoration', label: 'Water damage restoration' },
     { href: '/roofing', label: 'Roofing' },
     { href: '/restoration', label: 'Houston restoration services' },

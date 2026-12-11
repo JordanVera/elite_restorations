@@ -75,6 +75,8 @@ export default function SpanishHomePage() {
             <Link href="/es/restoration-company-houston">empresa de restauración en Houston</Link>.
             Después de un huracán, granizo o helada, vea{" "}
             <Link href="/es/houston-storm-damage">ayuda por tormenta</Link>.
+            {" "}¿No sabe qué necesita esta noche? Lea{" "}
+            <Link href="/es/restoration-vs-remodel">restauración o remodelación</Link>.
           </p>
           <div className="kitchen-actions">
             <Link className="kitchen-primary" href="/es/contact">
@@ -109,6 +111,7 @@ export default function SpanishHomePage() {
           { href: "/es/tile-flooring", label: "Pisos de loseta" },
           { href: "/es/vinyl-flooring", label: "Pisos de vinil" },
           { href: "/es/laminate-flooring", label: "Pisos laminados" },
+          { href: "/es/restoration-vs-remodel", label: "Restauración o remodelación" },
           { href: "/es/water-damage-restoration", label: "Daño de agua" },
           { href: "/es/roofing", label: "Techos" },
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },

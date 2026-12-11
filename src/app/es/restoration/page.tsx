@@ -23,6 +23,7 @@ export const metadata: Metadata = pageMetadata({
 
 const links = [
   { href: "/es/water-damage-restoration", label: "Daño de agua" },
+  { href: "/es/restoration-vs-remodel", label: "Restauración o remodelación" },
   { href: "/es/fire-damage-restoration", label: "Fuego y humo" },
   { href: "/es/hail-damage-roof-repair", label: "Techos por granizo" },
   { href: "/es/roofing-emergency-tarp-repair", label: "Lona de emergencia" },
