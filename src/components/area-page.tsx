@@ -22,14 +22,14 @@ export function AreaPageView({
 }) {
   const es = locale === 'es';
   const company = restorationCompanyLink(page.slug, locale);
-  const nearOfficeOverview = new Set(['westchase-tx', 'alief-tx', 'energy-corridor-tx']);
+  const besideOffice = new Set(['westchase-tx', 'alief-tx']);
   const source = others ?? areaPages;
   const nearby = (
-    nearOfficeOverview.has(page.slug)
-      ? source.filter((item) => nearOfficeOverview.has(item.slug))
+    besideOffice.has(page.slug)
+      ? source.filter((item) => besideOffice.has(item.slug) || item.slug === 'energy-corridor-tx')
       : source
   ).filter((item) => item.slug !== page.slug);
-  const nearbyHeading = nearOfficeOverview.has(page.slug)
+  const nearbyHeading = besideOffice.has(page.slug)
     ? es
       ? 'También junto a la oficina'
       : 'Also beside the office'

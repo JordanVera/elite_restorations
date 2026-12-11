@@ -12,6 +12,40 @@ export type GeneralAreaNoteEs = {
 
 export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
   {
+    areaSlug: 'energy-corridor',
+    name: 'Energy Corridor',
+    schemaName: 'Energy Corridor, Houston, TX',
+    description:
+      'Remodelación en Energy Corridor: cocinas, baños y pisos en 77077, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en el Energy Corridor, en 77077, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en el Energy Corridor empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
+      'El Energy Corridor es el distrito del oeste de Houston a lo largo de la Interestatal 10, en el condado de Harris, al norte de nuestra oficina en el oeste de Houston. 77077 es el código de esta página. Hay casas, townhomes y apartamentos entre los parques de oficinas, de Eldridge hacia la Highway 6. Está dentro de la ciudad de Houston. El permiso, cuando el trabajo lo pide, es de la ciudad de Houston. Confirmamos la dirección.',
+      'Las cuadras mezclan casas unifamiliares, townhomes y apartamentos. Muchas casas datan de los sesenta y setenta, con townhomes posteriores y casas nuevas en lotes viejos. La losa es la cimentación habitual. Un townhome comparte un muro. Una casa sola en la cuadra de al lado no. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'El camino desde nuestra oficina en el oeste de Houston es la Highway 6 al norte hasta la Interestatal 10. La Interestatal 10 con Eldridge Parkway es la referencia de este distrito. No hay un local en el Energy Corridor. La visita es en la propiedad. Muchas comunidades de townhomes tienen una asociación que revisa el color exterior, las cercas y a veces el techo. Una cocina o un baño por dentro suele quedar fuera de esa revisión.',
+      'Terry Hershey Park y Buffalo Bayou cruzan el distrito. El terreno bajo junto al bayou ha recibido agua de tormenta en ciclones pasados. Las casas y los apartamentos en terreno más alto no todos vieron la misma agua. Una fuga de suministro y el agua que subió de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en el Energy Corridor, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué código del Energy Corridor nombra esta página?',
+        a: '77077. El Energy Corridor es el distrito del oeste de Houston a lo largo de la Interestatal 10, al norte de nuestra oficina en el oeste de Houston. Si la dirección usa otro código, llame y confirmamos la visita desde nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan cocinas, baños y pisos en el Energy Corridor?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página del Energy Corridor, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+      },
+      {
+        q: '¿Quién da el permiso en el Energy Corridor?',
+        a: 'La ciudad de Houston, cuando el trabajo pide permiso. Muchas comunidades de townhomes también tienen una asociación que revisa el exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. Confirmamos la dirección antes de pedir materiales de exterior.',
+      },
+      {
+        q: '¿Cómo atienden el daño de agua en el Energy Corridor?',
+        a: 'Empezamos por dónde entró el agua a esta casa. Buffalo Bayou es el drenaje del distrito. Una fuga de adentro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
     areaSlug: 'houston',
     name: 'Houston',
     schemaName: 'Houston, TX',
