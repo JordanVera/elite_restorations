@@ -23,7 +23,7 @@ Set these on the Vercel project for Production. Set them on Preview too if you w
 | --- | --- |
 | `JOBBER_CLIENT_ID` | `35e3960e-113b-471a-a4e9-2d2e819153f9` |
 | `JOBBER_CLIENT_SECRET` | The client secret from the Jobber Developer Center. Do not commit it. It also verifies webhook signatures. |
-| `JOBBER_CONNECT_KEY` | Optional. A long random string (`openssl rand -hex 32`). It allows the legacy `?key=` connect link. Signed-in admins can connect from the dashboard without it. |
+| `JOBBER_CONNECT_KEY` | No longer opens `/api/jobber/connect`. Jobber connect requires a signed-in admin. The same env var can still unlock the Google Ads connect URL when `GOOGLE_ADS_CONNECT_KEY` is unset. |
 | `APP_ENCRYPTION_KEY` | Required. 32 random bytes, base64 (`openssl rand -base64 32`). Encrypts the stored tokens. |
 | `APP_ENCRYPTION_KEY_PREVIOUS` | Optional. Set it to the old key while rotating. The site still decrypts with it and re-encrypts with the new key on the next token refresh. |
 | `DATABASE_URL` | Required. See `docs/deployment-checklist.md`. |
@@ -54,13 +54,11 @@ Adding a scope means Jobber has to approve the connection again. After you chang
 
 ## Connecting
 
-From the dashboard, an admin opens **Settings → Integrations** and clicks **Connect Jobber**, then approves access while signed in to the Jobber account the business uses. OAuth always finishes on the production domain, because that's the registered redirect URI.
+From the dashboard, an admin opens **Settings → Integrations** and clicks **Connect Jobber**, then approves access while signed in to the Jobber account the business uses. OAuth always finishes on the production domain, because that's the registered redirect URI. A signed-in admin session is required. The old `?key=` link is rejected.
 
-The legacy link still works when `JOBBER_CONNECT_KEY` is set:
+If Jobber returns a different account than the one already stored, the site refuses to overwrite it unless the admin checks **Replace the connected Jobber account** before connecting.
 
-`https://eliterestorations.com/api/jobber/connect?key=YOUR_JOBBER_CONNECT_KEY`
-
-The connect flow uses PKCE and a signed, 10-minute state cookie. Access tokens last about 60 minutes. The site refreshes them and always stores the newest refresh token. If a refresh is rejected, the integrations page shows the error and a **Reconnect** button.
+The connect flow uses PKCE and a signed, 10-minute state cookie. Access tokens last about 60 minutes. Refreshes are serialized with a database lock, and a stale failure cannot mark a connection that was just refreshed. If a refresh is rejected, the integrations page shows the error and a **Reconnect** button.
 
 ## Verifying the live connection
 

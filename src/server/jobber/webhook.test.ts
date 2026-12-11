@@ -29,6 +29,7 @@ describe("Jobber webhooks", () => {
     assert.deepEqual(webhookAction(event), { type: "refresh-quote", id: "quote-1" });
     assert.deepEqual(webhookAction({ ...event, topic: "QUOTE_DESTROY" }), { type: "remove-quote", id: "quote-1" });
     assert.deepEqual(webhookAction({ ...event, topic: "CLIENT_UPDATE" }), { type: "refresh-client", id: "quote-1" });
+    assert.deepEqual(webhookAction({ ...event, topic: "CLIENT_DESTROY" }), { type: "remove-client", id: "quote-1" });
     assert.deepEqual(webhookAction({ ...event, topic: "APP_DISCONNECT" }), { type: "disconnect" });
     assert.deepEqual(webhookAction({ ...event, topic: "INVOICE_CREATE" }), { type: "ignore" });
     assert.equal(parseWebhookEvent("{"), null);

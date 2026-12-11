@@ -3,6 +3,7 @@ import "server-only";
 import { BlobNotFoundError, del, get } from "@vercel/blob";
 
 import { databaseConfigured, db } from "@/server/db/client";
+import type { Prisma } from "@/server/db/generated/client";
 import { TOKEN_PATH } from "@/server/jobber/config";
 import { decryptSecret, encryptionConfigured, encryptSecret } from "@/server/security/crypto";
 
@@ -16,18 +17,71 @@ export type TokenRecord = {
   tokens: StoredTokens;
   version: number;
   status: "CONNECTED" | "NEEDS_RECONNECT" | "DISCONNECTED";
+  updatedAt?: Date;
+  accountId?: string | null;
 };
 
-export type ConnectionMeta = { scopes?: string | null; accountId?: string | null; accountName?: string | null };
+export type ConnectionMeta = {
+  scopes?: string | null;
+  accountId?: string | null;
+  accountName?: string | null;
+  /** Admin confirmed replacing the Jobber account already stored on this site. */
+  confirmAccountChange?: boolean;
+};
+
+/** Writes that happen while the refresh lock is held, on the same transaction. */
+export type RefreshLock = {
+  update(tokens: StoredTokens, expectedVersion: number): Promise<number>;
+  markNeedsReconnect(reason: string, expectedVersion: number, readAt?: Date): Promise<boolean>;
+};
 
 export interface TokenStore {
   read(): Promise<TokenRecord | null>;
   /** Writes only when the stored version still equals expectedVersion. Returns the new version. */
   update(tokens: StoredTokens, expectedVersion: number): Promise<number>;
-  /** Unconditional write after a fresh OAuth approval. */
+  /** Unconditional write after a fresh OAuth approval. Refuses a different Jobber account unless confirmed. */
   replace(tokens: StoredTokens, meta?: ConnectionMeta): Promise<void>;
-  markNeedsReconnect(reason: string): Promise<void>;
+  /** No-ops when expectedVersion or readAt shows a newer refresh already landed. */
+  markNeedsReconnect(reason: string, expectedVersion?: number, readAt?: Date): Promise<boolean>;
+  /** Serializes refresh so two callers cannot rotate the same Jobber refresh token. */
+  withRefreshLock<T>(fn: (current: TokenRecord | null, lock: RefreshLock) => Promise<T>): Promise<T>;
   clear(): Promise<void>;
+}
+
+export class JobberAccountMismatchError extends Error {
+  readonly existingAccountId: string;
+  readonly incomingAccountId: string;
+
+  constructor(existingAccountId: string, incomingAccountId: string) {
+    super("This Jobber account is different from the one already connected. Confirm the switch before connecting.");
+    this.name = "JobberAccountMismatchError";
+    this.existingAccountId = existingAccountId;
+    this.incomingAccountId = incomingAccountId;
+  }
+}
+
+/** A stale failure must not mark a connection that was refreshed after the failure started. */
+export function reconnectAllowed(
+  row: { version: number; updatedAt?: Date | null; status: string },
+  expectedVersion?: number,
+  readAt?: Date,
+): boolean {
+  if (row.status === "DISCONNECTED") return false;
+  if (typeof expectedVersion === "number" && row.version !== expectedVersion) return false;
+  if (readAt && row.updatedAt && row.updatedAt.getTime() > readAt.getTime()) return false;
+  return true;
+}
+
+/** Refuses to mix two Jobber accounts' records unless an admin confirmed the switch. */
+export function accountChangeAllowed(
+  existing: { accountId?: string | null; status?: string | null } | null,
+  incomingAccountId: string | null | undefined,
+  confirm: boolean | undefined,
+): boolean {
+  if (!existing?.accountId || !incomingAccountId) return true;
+  if (existing.accountId === incomingAccountId) return true;
+  if (existing.status === "DISCONNECTED") return true;
+  return confirm === true;
 }
 
 export class TokenVersionConflict extends Error {
@@ -42,6 +96,34 @@ export const JOBBER_TOKEN_STORE_MISSING =
   "Jobber token store not configured (DATABASE_URL or APP_ENCRYPTION_KEY missing)";
 
 const ROW_ID = "jobber";
+const REFRESH_LOCK = "jobber-oauth-refresh";
+
+function toTokenRecord(row: {
+  accessTokenEncrypted: string;
+  refreshTokenEncrypted: string;
+  accessTokenExpiresAt: Date;
+  version: number;
+  status: "CONNECTED" | "NEEDS_RECONNECT" | "DISCONNECTED";
+  updatedAt: Date;
+  accountId: string | null;
+}): TokenRecord {
+  return {
+    tokens: {
+      accessToken: decryptSecret(row.accessTokenEncrypted),
+      refreshToken: decryptSecret(row.refreshTokenEncrypted),
+      accessTokenExpiresAt: row.accessTokenExpiresAt.getTime(),
+    },
+    version: row.version,
+    status: row.status,
+    updatedAt: row.updatedAt,
+    accountId: row.accountId,
+  };
+}
+
+async function lockRefresh(tx: Prisma.TransactionClient) {
+  await tx.$executeRaw`SELECT pg_advisory_xact_lock(hashtext(${REFRESH_LOCK}), 0)`;
+  await tx.$queryRaw`SELECT id FROM "JobberConnection" WHERE id = ${ROW_ID} FOR UPDATE`;
+}
 
 function assertConfigured() {
   if (!databaseConfigured() || !encryptionConfigured()) throw new Error(JOBBER_TOKEN_STORE_MISSING);
@@ -104,15 +186,7 @@ export const databaseTokenStore: TokenStore = {
     const row = await db().jobberConnection.findUnique({ where: { id: ROW_ID } });
     if (row) {
       if (row.status === "DISCONNECTED") return null;
-      return {
-        tokens: {
-          accessToken: decryptSecret(row.accessTokenEncrypted),
-          refreshToken: decryptSecret(row.refreshTokenEncrypted),
-          accessTokenExpiresAt: row.accessTokenExpiresAt.getTime(),
-        },
-        version: row.version,
-        status: row.status,
-      };
+      return toTokenRecord(row);
     }
 
     const legacy = await readLegacyBlobTokens();
@@ -157,6 +231,13 @@ export const databaseTokenStore: TokenStore = {
 
   async replace(tokens, meta) {
     assertConfigured();
+    const existing = await db().jobberConnection.findUnique({
+      where: { id: ROW_ID },
+      select: { accountId: true, status: true },
+    });
+    if (!accountChangeAllowed(existing, meta?.accountId, meta?.confirmAccountChange)) {
+      throw new JobberAccountMismatchError(existing?.accountId ?? "", meta?.accountId ?? "");
+    }
     const data = {
       accessTokenEncrypted: encryptSecret(tokens.accessToken),
       refreshTokenEncrypted: encryptSecret(tokens.refreshToken),
@@ -176,12 +257,59 @@ export const databaseTokenStore: TokenStore = {
     await deleteLegacyBlobTokens();
   },
 
-  async markNeedsReconnect(reason) {
+  async markNeedsReconnect(reason, expectedVersion, readAt) {
     assertConfigured();
-    await db().jobberConnection.updateMany({
-      where: { id: ROW_ID },
-      data: { status: "NEEDS_RECONNECT", lastError: reason.slice(0, 300) },
+    return db().$transaction(async (tx) => {
+      await lockRefresh(tx);
+      const row = await tx.jobberConnection.findUnique({
+        where: { id: ROW_ID },
+        select: { version: true, updatedAt: true, status: true },
+      });
+      if (!row || !reconnectAllowed(row, expectedVersion, readAt)) return false;
+      const result = await tx.jobberConnection.updateMany({
+        where: { id: ROW_ID, version: row.version },
+        data: { status: "NEEDS_RECONNECT", lastError: reason.slice(0, 300) },
+      });
+      return result.count > 0;
     });
+  },
+
+  async withRefreshLock(fn) {
+    assertConfigured();
+    return db().$transaction(
+      async (tx) => {
+        await lockRefresh(tx);
+        const row = await tx.jobberConnection.findUnique({ where: { id: ROW_ID } });
+        const current = row ? toTokenRecord(row) : null;
+        const lock: RefreshLock = {
+          async update(tokens, expectedVersion) {
+            const result = await tx.jobberConnection.updateMany({
+              where: { id: ROW_ID, version: expectedVersion },
+              data: {
+                accessTokenEncrypted: encryptSecret(tokens.accessToken),
+                refreshTokenEncrypted: encryptSecret(tokens.refreshToken),
+                accessTokenExpiresAt: new Date(tokens.accessTokenExpiresAt),
+                status: "CONNECTED",
+                lastError: null,
+                version: { increment: 1 },
+              },
+            });
+            if (result.count === 0) throw new TokenVersionConflict();
+            return expectedVersion + 1;
+          },
+          async markNeedsReconnect(reason, expectedVersion, readAt) {
+            if (!current || !reconnectAllowed(current, expectedVersion, readAt ?? current.updatedAt)) return false;
+            const result = await tx.jobberConnection.updateMany({
+              where: { id: ROW_ID, version: expectedVersion },
+              data: { status: "NEEDS_RECONNECT", lastError: reason.slice(0, 300) },
+            });
+            return result.count > 0;
+          },
+        };
+        return fn(current, lock);
+      },
+      { timeout: 20_000, maxWait: 5_000 },
+    );
   },
 
   async clear() {

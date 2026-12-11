@@ -3,10 +3,12 @@ import { CheckCircle2, CircleAlert, CircleDashed, ExternalLink } from 'lucide-re
 import { ActionButton } from '@/components/admin/action-button';
 import { Badge, Button, Card, CardHeader, Notice, PageHeader } from '@/components/admin/ui';
 import { formatDateTime, relativeTime } from '@/lib/activity-labels';
+import { parseSyncSkips } from '@/lib/jobber/sync-skips';
 import {
   checkJobberSchemaAction,
   disconnectJobberAction,
   purgeMockDataAction,
+  retryQuotesSyncAction,
   syncJobberAction,
 } from '@/server/admin/integration-actions';
 import { requireAdmin } from '@/server/auth/session';
@@ -25,6 +27,14 @@ const CALLBACK_MESSAGES: Record<string, { tone: 'success' | 'danger' | 'warning'
   expired: { tone: 'warning', text: 'The connect request expired. Start it again and approve within 10 minutes.' },
   'store-error': { tone: 'danger', text: 'Jobber approved access, but the tokens could not be saved. Check DATABASE_URL and APP_ENCRYPTION_KEY.' },
   'exchange-error': { tone: 'danger', text: 'Jobber approved access, but the token exchange failed. Try connecting again.' },
+  'account-mismatch': {
+    tone: 'danger',
+    text: 'That approval is for a different Jobber account. Check “Replace the connected Jobber account” and connect again. The account already stored here was left as it is.',
+  },
+  'account-unverified': {
+    tone: 'danger',
+    text: 'Jobber approved access, but this site could not confirm the account. The connection already stored here was left as it is.',
+  },
 };
 
 export default async function IntegrationsPage({ searchParams }: { searchParams: Promise<{ jobber?: string }> }) {
@@ -107,6 +117,10 @@ export default async function IntegrationsPage({ searchParams }: { searchParams:
               <dd>{connection ? formatDateTime(connection.connectedAt) : '—'}</dd>
               <dt className="text-muted-foreground">Callback URL</dt>
               <dd className="break-all">{jobberRedirectUri()}</dd>
+              <dt className="text-muted-foreground">Granted scopes</dt>
+              <dd className="break-all">{connection?.scopes?.trim() || 'Not recorded yet. Reconnect to store the scopes Jobber returns.'}</dd>
+              <dt className="text-muted-foreground">Required scopes</dt>
+              <dd>Read clients, read quotes, and the client and request write scopes used by the estimate form. Adding a scope means reconnecting.</dd>
               <dt className="text-muted-foreground">Webhooks</dt>
               <dd>{jobberWebhooksEnabled() ? 'Enabled at /api/jobber/webhooks' : 'Off (JOBBER_WEBHOOK_ENABLED)'}</dd>
               <dt className="text-muted-foreground">Records</dt>
@@ -116,12 +130,18 @@ export default async function IntegrationsPage({ searchParams }: { searchParams:
             </dl>
 
             {mode === 'live' ? (
-              <div className="flex flex-wrap gap-2 pt-1">
-                <form action="/api/jobber/connect" method="get">
+              <div className="flex flex-wrap items-center gap-2 pt-1">
+                <form action="/api/jobber/connect" method="get" className="flex flex-wrap items-center gap-3">
                   <Button type="submit" variant="primary" disabled={!credentials || !encryption}>
                     {connection && connection.status !== 'DISCONNECTED' ? 'Reconnect Jobber' : 'Connect Jobber'}
                     <ExternalLink />
                   </Button>
+                  {connection?.accountId ? (
+                    <label className="flex items-center gap-2 text-sm text-muted-foreground">
+                      <input type="checkbox" name="confirmAccount" value="1" className="size-4 accent-foreground" />
+                      Replace the connected Jobber account
+                    </label>
+                  ) : null}
                 </form>
                 {connection ? (
                   <ActionButton
@@ -140,10 +160,6 @@ export default async function IntegrationsPage({ searchParams }: { searchParams:
                 ) : null}
               </div>
             ) : null}
-            <p className="text-[0.8rem] text-muted-foreground">
-              Required scopes on the Jobber app: read clients, read quotes, plus the existing client and request write
-              scopes used by the estimate form. Adding a scope requires reconnecting.
-            </p>
           </div>
 
           <div className="space-y-4 rounded-[10px] bg-surface-2/60 p-4">
@@ -169,7 +185,21 @@ export default async function IntegrationsPage({ searchParams }: { searchParams:
                 <p className="mt-1 text-muted-foreground">
                   {relativeTime(lastRun.finishedAt ?? lastRun.startedAt)} · {lastRun.clientsSynced} customers ·{' '}
                   {lastRun.quotesSynced} quotes
+                  {lastRun.skipped ? ` · ${lastRun.skipped} skipped` : ''}
                 </p>
+                <p className="mt-1 text-muted-foreground">
+                  Step {lastRun.phase ?? 'clients'}
+                  {lastRun.cursor ? ` · cursor ${lastRun.cursor.slice(0, 18)}…` : ' · start of this step'}
+                </p>
+                {lastRun.skipped ? (
+                  <ul className="mt-2 grid gap-1 text-[0.8rem] text-muted-foreground">
+                    {parseSyncSkips(lastRun.skippedIds).slice(0, 8).map((skip, index) => (
+                      <li key={`${skip.id}-${index}`}>
+                        {skip.id}: {skip.reason}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
                 {lastRun.error ? <p className="mt-1 text-accent-ink">{lastRun.error}</p> : null}
               </div>
             ) : (
@@ -187,6 +217,11 @@ export default async function IntegrationsPage({ searchParams }: { searchParams:
               {mode === 'live' && connection?.status === 'CONNECTED' ? (
                 <ActionButton action={checkJobberSchemaAction} pendingLabel="Checking">
                   Check schema
+                </ActionButton>
+              ) : null}
+              {lastRun && (lastRun.status === 'FAILED' || lastRun.status === 'PARTIAL') ? (
+                <ActionButton action={retryQuotesSyncAction} pendingLabel="Retrying quotes">
+                  Retry from quotes
                 </ActionButton>
               ) : null}
             </div>

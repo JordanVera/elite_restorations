@@ -3,7 +3,16 @@ import "server-only";
 import { JOBBER_GRAPHQL_URL, jobberGraphqlVersion } from "@/server/jobber/config";
 import { expireJobberAccessToken, getJobberAccessToken } from "@/server/jobber/tokens";
 
-type GraphQLError = { message?: string; extensions?: { code?: string } };
+export type GraphQLError = { message?: string; path?: ReadonlyArray<string | number>; extensions?: { code?: string } };
+
+export type PartialGraphQL<T> = { data: T; errors: GraphQLError[] };
+
+/** Jobber hides records the token cannot see and still returns the rest of the page. */
+export function isPermissionSkip(error: GraphQLError): boolean {
+  const message = error.message ?? "";
+  const code = error.extensions?.code ?? "";
+  return /hidden due to permissions/i.test(message) || code === "FORBIDDEN" || code === "PERMISSION_DENIED";
+}
 
 /** extensions.cost, as documented in Jobber's API rate limit guide. */
 export type JobberCost = {
@@ -21,6 +30,13 @@ export type JobberRequestOptions = {
   sleep?: (ms: number) => Promise<void>;
   /** Called after every successful response with the cost block, so callers can pace themselves. */
   onCost?: (cost: JobberCost) => void;
+  /**
+   * When GraphQL returns data plus permission errors, return both instead of throwing.
+   * Other errors still throw.
+   */
+  allowPartial?: boolean;
+  /** Use this access token instead of the stored connection. Used once, right after OAuth. */
+  accessToken?: string;
 };
 
 export class JobberApiError extends Error {
@@ -73,40 +89,56 @@ async function postGraphQL<T>(query: string, variables: Record<string, unknown>,
   return { status: response.status, body };
 }
 
-function readData<T>(result: { status: number; body: GraphQLResponse<T> }): T {
+function failGraphQL<T>(result: { status: number; body: GraphQLResponse<T> }): never {
+  const message = result.body.errors?.map((error) => error.message).filter(Boolean).join("; ");
+  throw new JobberApiError(message || `Jobber request failed (${result.status}).`, result.status, false);
+}
+
+function readData<T>(result: { status: number; body: GraphQLResponse<T> }, allowPartial: true): PartialGraphQL<T>;
+function readData<T>(result: { status: number; body: GraphQLResponse<T> }, allowPartial?: false): T;
+function readData<T>(result: { status: number; body: GraphQLResponse<T> }, allowPartial?: boolean): T | PartialGraphQL<T> {
   if (result.status === 401) throw new JobberApiError("Jobber rejected the access token.", 401, false);
-  if (!result.body.data) {
-    const message = result.body.errors?.map((error) => error.message).filter(Boolean).join("; ");
-    throw new JobberApiError(message || `Jobber request failed (${result.status}).`, result.status, false);
+  const errors = result.body.errors ?? [];
+  if (!result.body.data) failGraphQL(result);
+  if (errors.length) {
+    if (allowPartial && errors.every(isPermissionSkip)) return { data: result.body.data, errors };
+    failGraphQL(result);
   }
-  if (result.body.errors?.length) {
-    throw new JobberApiError(
-      result.body.errors.map((error) => error.message || "Jobber request failed.").join("; "),
-      result.status,
-      false,
-    );
-  }
+  if (allowPartial) return { data: result.body.data, errors: [] };
   return result.body.data;
 }
 
 /**
  * One GraphQL request with token refresh on 401, throttle waits on THROTTLED,
  * and backoff on 429, 5xx, and network failures.
+ * `allowPartial` returns `{ data, errors }` when Jobber hid some records.
  */
 export async function jobberGraphql<T>(
   query: string,
   variables: Record<string, unknown>,
+  options: JobberRequestOptions & { allowPartial: true },
+): Promise<PartialGraphQL<T>>;
+export async function jobberGraphql<T>(
+  query: string,
+  variables: Record<string, unknown>,
+  options?: JobberRequestOptions,
+): Promise<T>;
+export async function jobberGraphql<T>(
+  query: string,
+  variables: Record<string, unknown>,
   options: JobberRequestOptions = {},
-): Promise<T> {
+): Promise<T | PartialGraphQL<T>> {
   const retries = options.retries ?? 2;
   const sleep = options.sleep ?? defaultSleep;
   const timeoutMs = options.timeoutMs ?? 8000;
+  const allowPartial = options.allowPartial === true;
   let refreshedAfter401 = false;
 
   for (let attempt = 0; ; attempt += 1) {
     let result: { status: number; body: GraphQLResponse<T> };
     try {
-      result = await postGraphQL<T>(query, variables, await getJobberAccessToken(), timeoutMs);
+      const accessToken = options.accessToken ?? (await getJobberAccessToken());
+      result = await postGraphQL<T>(query, variables, accessToken, timeoutMs);
     } catch (error) {
       const network = error instanceof TypeError || (error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError"));
       if (network && attempt < retries) {
@@ -116,7 +148,7 @@ export async function jobberGraphql<T>(
       throw error;
     }
 
-    if (result.status === 401 && !refreshedAfter401) {
+    if (result.status === 401 && !options.accessToken && !refreshedAfter401) {
       refreshedAfter401 = true;
       expireJobberAccessToken();
       attempt -= 1;
@@ -135,9 +167,9 @@ export async function jobberGraphql<T>(
       continue;
     }
 
-    const data = readData(result);
+    const payload = allowPartial ? readData(result, true) : readData(result, false);
     if (result.body.extensions?.cost) options.onCost?.(result.body.extensions.cost);
-    return data;
+    return payload;
   }
 }
 

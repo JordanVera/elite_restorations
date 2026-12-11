@@ -1,6 +1,7 @@
 import "server-only";
 
 import { portalAccess, type PortalAccess } from "@/lib/selections/access";
+import { parsePortalLocale, type PortalLocale } from "@/lib/selections/portal-copy";
 import type { SelectionFieldKey } from "@/lib/selections/fields";
 import { sanitizeFieldKeys } from "@/lib/selections/fields";
 import {
@@ -63,6 +64,7 @@ export type CustomerItem = {
 };
 
 export type CustomerPortalView = {
+  locale: PortalLocale;
   title: string;
   welcomeMessage: string;
   propertyAddress: string | null;
@@ -72,21 +74,31 @@ export type CustomerPortalView = {
   items: CustomerItem[];
 };
 
-export type PortalRef = { id: string; quoteId: string; clientName: string };
+export type PortalRef = { id: string; quoteId: string; clientName: string; locale: PortalLocale };
 
-export type ResolvedPortal = { access: "open"; portal: PortalRef } | { access: Exclude<PortalAccess, "open"> | "invalid" };
+export type ResolvedPortal =
+  | { access: "open"; portal: PortalRef }
+  | { access: Exclude<PortalAccess, "open"> | "invalid"; locale: PortalLocale };
 
 /** Token to portal. Lookup is by hash only; the shape check stops junk before it reaches the database. */
 export async function resolvePortal(token: string): Promise<ResolvedPortal> {
-  if (!isPortalTokenShape(token)) return { access: "invalid" };
+  if (!isPortalTokenShape(token)) return { access: "invalid", locale: "en" };
   const portal = await db().customerPortal.findUnique({
     where: { tokenHash: hashPortalToken(token) },
-    select: { id: true, quoteId: true, status: true, expiresAt: true, quote: { select: { client: { select: { name: true } } } } },
+    select: {
+      id: true,
+      quoteId: true,
+      status: true,
+      expiresAt: true,
+      locale: true,
+      quote: { select: { client: { select: { name: true } } } },
+    },
   });
-  if (!portal) return { access: "invalid" };
+  if (!portal) return { access: "invalid", locale: "en" };
+  const locale = parsePortalLocale(portal.locale);
   const access = portalAccess(portal);
-  if (access !== "open") return { access };
-  return { access, portal: { id: portal.id, quoteId: portal.quoteId, clientName: portal.quote.client.name } };
+  if (access !== "open") return { access, locale };
+  return { access, portal: { id: portal.id, quoteId: portal.quoteId, clientName: portal.quote.client.name, locale } };
 }
 
 function emptySelection(): CustomerSelection {
@@ -112,6 +124,7 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
     where: { id: portalId },
     select: {
       title: true,
+      locale: true,
       welcomeMessage: true,
       expiresAt: true,
       showAllowances: true,
@@ -119,6 +132,7 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
       resourceSlugs: true,
       quote: { select: { propertyAddress: true } },
       requirements: {
+        where: { archivedAt: null },
         orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
         select: {
           id: true,
@@ -177,6 +191,7 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
   });
 
   return {
+    locale: parsePortalLocale(portal.locale),
     title: portal.title,
     welcomeMessage: portal.welcomeMessage,
     propertyAddress: portal.quote.propertyAddress,

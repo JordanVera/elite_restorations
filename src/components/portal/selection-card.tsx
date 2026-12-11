@@ -2,15 +2,15 @@
 
 import { CalendarDays, Check, ChevronDown, ExternalLink, Loader2, Plus, X } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 
 import { ConfirmDialog } from '@/components/admin/confirm-dialog';
 import { Badge, Button, Field, Notice, TextArea, TextInput } from '@/components/admin/ui';
 import { AttachmentField, type UploadConfig } from '@/components/portal/attachment-field';
 import { ResourceChips } from '@/components/portal/resource-cards';
-import { formatMoney } from '@/lib/activity-labels';
 import { MAX_NOTES, MAX_PRODUCT_URLS, SELECTION_FIELDS, TEXT_FIELD_KEYS, type TextFieldKey } from '@/lib/selections/fields';
-import { customerCanEdit, statusLabel, statusTone, type SelectionStatus } from '@/lib/selections/status';
+import { portalCopy, type PortalLocale } from '@/lib/selections/portal-copy';
+import { customerCanEdit, statusTone, type SelectionStatus } from '@/lib/selections/status';
 import { cn } from '@/lib/utils';
 import { saveSelectionAction } from '@/server/portal/customer-actions';
 import type { CustomerAttachment, CustomerItem, CustomerSelection } from '@/server/portal/customer';
@@ -28,18 +28,22 @@ function sameForm(a: FormValues, b: FormValues): boolean {
   return TEXT_FIELD_KEYS.every((key) => a[key].trim() === b[key].trim()) && a.notes.trim() === b.notes.trim() && urls(a) === urls(b);
 }
 
-function formatDue(date: string): string {
-  return new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+function formatDue(date: string, locale: PortalLocale): string {
+  return new Date(`${date}T12:00:00Z`).toLocaleDateString(locale === 'es' ? 'es-US' : 'en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
 }
 
-function statusMessage(status: SelectionStatus): string | null {
-  if (status === 'SUBMITTED') return 'Submitted. Our team is reviewing it. Contact us if you need to change something.';
-  if (status === 'APPROVED') return 'Approved by our team. We’ll use this when ordering materials.';
-  return null;
+function formatAllowance(cents: number, locale: PortalLocale): string {
+  return new Intl.NumberFormat(locale === 'es' ? 'es-US' : 'en-US', { style: 'currency', currency: 'USD' }).format(cents / 100);
 }
 
 export function SelectionCard({
   token,
+  locale,
   item,
   index,
   uploads,
@@ -47,6 +51,7 @@ export function SelectionCard({
   onStatus,
 }: {
   token: string;
+  locale: PortalLocale;
   item: CustomerItem;
   index: number;
   uploads: UploadConfig;
@@ -63,6 +68,9 @@ export function SelectionCard({
   const [pending, setPending] = useState<'draft' | 'submit' | null>(null);
   const [notice, setNotice] = useState<{ tone: 'success' | 'danger'; text: string; conflict?: boolean } | null>(null);
   const [confirming, setConfirming] = useState(false);
+  const [autoState, setAutoState] = useState<'idle' | 'saving' | 'saved'>('idle');
+  const saveLock = useRef(false);
+  const copy = portalCopy(locale);
 
   const dirty = !sameForm(form, saved);
 
@@ -95,10 +103,14 @@ export function SelectionCard({
     setNotice(null);
   }
 
-  async function save(intent: 'draft' | 'submit') {
-    setConfirming(false);
-    setPending(intent);
-    setNotice(null);
+  async function save(intent: 'draft' | 'submit', auto = false) {
+    if (saveLock.current) return;
+    saveLock.current = true;
+    if (!auto) {
+      setConfirming(false);
+      setPending(intent);
+      setNotice(null);
+    } else setAutoState('saving');
     try {
       const values = { ...form, productUrls: form.productUrls.filter((u) => u.trim()) };
       const result = await saveSelectionAction(token, item.id, values, sel.version, intent);
@@ -106,20 +118,37 @@ export function SelectionCard({
         setSel((s) => ({ ...s, status: result.status!, version: result.version!, feedback: result.status === 'CHANGES_REQUESTED' ? s.feedback : null }));
         setSaved(form);
         onStatus(item.id, result.status);
-        setNotice({ tone: 'success', text: result.message });
-        router.refresh();
-      } else {
+        if (auto) setAutoState('saved');
+        else {
+          setNotice({ tone: 'success', text: result.message });
+          router.refresh();
+        }
+      } else if (!auto || result.conflict) {
+        setAutoState('idle');
         setNotice({ tone: 'danger', text: result.message, conflict: result.conflict });
-      }
+      } else setAutoState('idle');
     } catch {
-      setNotice({ tone: 'danger', text: 'Something went wrong. Check your connection and try again.' });
+      setAutoState('idle');
+      setNotice({ tone: 'danger', text: copy.card.saveFailed });
     } finally {
-      setPending(null);
+      saveLock.current = false;
+      if (!auto) setPending(null);
     }
   }
 
+  const formKey = JSON.stringify(form);
+  useEffect(() => {
+    if (!customerCanEdit(sel.status) || !dirty || confirming || pending) return;
+    const handle = window.setTimeout(() => {
+      void save('draft', true);
+    }, 1200);
+    return () => window.clearTimeout(handle);
+    // save reads the latest form via closure; formKey is the trigger.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [formKey, confirming, pending, sel.status]);
+
   const meta = [item.area, item.categoryName].filter(Boolean).join(' · ');
-  const message = statusMessage(sel.status);
+  const message = sel.status === 'SUBMITTED' ? copy.statusMessage.SUBMITTED : sel.status === 'APPROVED' ? copy.statusMessage.APPROVED : null;
 
   return (
     <li className="overflow-hidden rounded-[12px] border border-border bg-white shadow-[0_1px_2px_rgba(0,0,0,0.04)]">
@@ -142,14 +171,14 @@ export function SelectionCard({
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <span className="font-semibold">{item.title}</span>
-            {!item.required ? <span className="text-xs text-muted-foreground">Optional</span> : null}
+            {!item.required ? <span className="text-xs text-muted-foreground">{copy.card.optional}</span> : null}
           </span>
           {meta ? <span className="mt-0.5 block text-sm text-muted-foreground">{meta}</span> : null}
           <span className="mt-2 flex flex-wrap items-center gap-2">
-            <Badge tone={statusTone(sel.status)}>{statusLabel(sel.status)}</Badge>
+            <Badge tone={statusTone(sel.status)}>{copy.status[sel.status]}</Badge>
             {item.dueDate && editable ? (
               <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
-                <CalendarDays className="size-3.5" aria-hidden /> Choose by {formatDue(item.dueDate)}
+                <CalendarDays className="size-3.5" aria-hidden /> {copy.card.chooseBy(formatDue(item.dueDate, locale))}
               </span>
             ) : null}
           </span>
@@ -159,7 +188,7 @@ export function SelectionCard({
 
       <div id={formId} hidden={!open} className="border-t border-border px-4 pt-4 pb-5 sm:px-5">
         {sel.feedback && sel.status === 'CHANGES_REQUESTED' ? (
-          <Notice tone="warning" title="Our team asked for a change" className="mb-4">
+          <Notice tone="warning" title={copy.card.changesTitle} className="mb-4">
             <p className="whitespace-pre-line">{sel.feedback}</p>
           </Notice>
         ) : null}
@@ -171,16 +200,16 @@ export function SelectionCard({
           <dl className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm">
             {item.quantity !== null ? (
               <div className="flex gap-1.5">
-                <dt className="text-muted-foreground">Approximate quantity</dt>
+                <dt className="text-muted-foreground">{copy.card.quantity}</dt>
                 <dd className="font-medium">
-                  {item.quantity.toLocaleString('en-US')} {item.unit ?? ''}
+                  {item.quantity.toLocaleString(locale === 'es' ? 'es-US' : 'en-US')} {item.unit ?? ''}
                 </dd>
               </div>
             ) : null}
             {item.allowanceCents !== null ? (
               <div className="flex gap-1.5">
-                <dt className="text-muted-foreground">Allowance</dt>
-                <dd className="font-medium">{formatMoney(item.allowanceCents / 100)}</dd>
+                <dt className="text-muted-foreground">{copy.card.allowance}</dt>
+                <dd className="font-medium">{formatAllowance(item.allowanceCents, locale)}</dd>
               </div>
             ) : null}
           </dl>
@@ -188,7 +217,7 @@ export function SelectionCard({
 
         {item.preferredOptions.length ? (
           <div className="mt-3">
-            <p className="text-[0.8rem] font-medium">Ideas to start with</p>
+            <p className="text-[0.8rem] font-medium">{copy.card.ideas}</p>
             <ul className="mt-1.5 flex flex-wrap gap-1.5">
               {item.preferredOptions.map((option) => (
                 <li key={option} className="rounded-full bg-surface-2 px-2.5 py-1 text-xs">
@@ -219,13 +248,13 @@ export function SelectionCard({
               {textFields.map((field) => {
                 const key = field.key as TextFieldKey;
                 return (
-                  <Field key={key} label={field.label} htmlFor={`${formId}-${key}`}>
+                  <Field key={key} label={copy.fields[key].label} htmlFor={`${formId}-${key}`}>
                     {editable ? (
                       <TextInput
                         id={`${formId}-${key}`}
                         value={form[key]}
                         maxLength={field.max}
-                        placeholder={field.placeholder}
+                        placeholder={copy.fields[key].placeholder}
                         onChange={(e) => set(key, e.target.value)}
                         autoComplete="off"
                       />
@@ -242,7 +271,7 @@ export function SelectionCard({
 
           {enabled.has('productUrls') && (editable || saved.productUrls.some(Boolean)) ? (
             <div className="grid gap-2">
-              <span className="text-[0.8rem] font-medium">Product links</span>
+              <span className="text-[0.8rem] font-medium">{copy.card.productLinks}</span>
               {editable ? (
                 <>
                   {form.productUrls.map((url, i) => (
@@ -253,14 +282,14 @@ export function SelectionCard({
                         value={url}
                         maxLength={500}
                         placeholder="https://"
-                        aria-label={`Product link ${i + 1}`}
+                        aria-label={copy.card.productLink(i + 1)}
                         onChange={(e) => set('productUrls', form.productUrls.map((u, j) => (j === i ? e.target.value : u)))}
                       />
                       {form.productUrls.length > 1 ? (
                         <Button
                           variant="ghost"
                           size="icon"
-                          aria-label={`Remove link ${i + 1}`}
+                          aria-label={copy.card.removeLink(i + 1)}
                           onClick={() => set('productUrls', form.productUrls.filter((_, j) => j !== i))}
                         >
                           <X />
@@ -270,7 +299,7 @@ export function SelectionCard({
                   ))}
                   {form.productUrls.length < MAX_PRODUCT_URLS ? (
                     <Button variant="ghost" size="sm" className="justify-self-start" onClick={() => set('productUrls', [...form.productUrls, ''])}>
-                      <Plus /> Add another link
+                      <Plus /> {copy.card.addLink}
                     </Button>
                   ) : null}
                 </>
@@ -289,7 +318,7 @@ export function SelectionCard({
           ) : null}
 
           {editable || form.notes.trim() ? (
-            <Field label="Notes" htmlFor={`${formId}-notes`} hint={editable ? 'Anything else we should know, like where you saw it or a second choice.' : undefined}>
+            <Field label={copy.card.notes} htmlFor={`${formId}-notes`} hint={editable ? copy.card.notesHint : undefined}>
               {editable ? (
                 <TextArea id={`${formId}-notes`} value={form.notes} maxLength={MAX_NOTES} onChange={(e) => set('notes', e.target.value)} />
               ) : (
@@ -304,6 +333,7 @@ export function SelectionCard({
             <AttachmentField
               token={token}
               requirementId={item.id}
+              locale={locale}
               uploads={uploads}
               attachments={sel.attachments}
               editable={editable}
@@ -316,7 +346,7 @@ export function SelectionCard({
               {notice.text}
               {notice.conflict ? (
                 <button type="button" className="ml-2 font-medium underline" onClick={() => window.location.reload()}>
-                  Reload
+                  {copy.card.reload}
                 </button>
               ) : null}
             </Notice>
@@ -324,14 +354,16 @@ export function SelectionCard({
 
           {editable ? (
             <div className="flex flex-col-reverse gap-2 sm:flex-row sm:items-center sm:justify-end">
-              {dirty ? <span className="text-xs text-muted-foreground sm:mr-auto">Unsaved changes</span> : null}
-              <Button variant="secondary" size="lg" className="sm:h-10 sm:text-sm" disabled={pending !== null} onClick={() => save('draft')}>
+              {autoState === 'saving' ? <span className="text-xs text-muted-foreground sm:mr-auto">{copy.card.saving}</span> : null}
+              {autoState === 'saved' && !dirty ? <span className="text-xs text-muted-foreground sm:mr-auto">{copy.card.autosaved}</span> : null}
+              {dirty && autoState !== 'saving' ? <span className="text-xs text-muted-foreground sm:mr-auto">{copy.card.unsaved}</span> : null}
+              <Button variant="secondary" size="lg" className="portal-no-print sm:h-10 sm:text-sm" disabled={pending !== null} onClick={() => save('draft')}>
                 {pending === 'draft' ? <Loader2 className="animate-spin" /> : null}
-                Save draft
+                {copy.card.saveDraft}
               </Button>
-              <Button type="submit" size="lg" className="sm:h-10 sm:text-sm" disabled={pending !== null}>
+              <Button type="submit" size="lg" className="portal-no-print sm:h-10 sm:text-sm" disabled={pending !== null}>
                 {pending === 'submit' ? <Loader2 className="animate-spin" /> : null}
-                Submit for review
+                {pending === 'submit' ? copy.card.submitting : copy.card.submit}
               </Button>
             </div>
           ) : null}
@@ -341,9 +373,9 @@ export function SelectionCard({
       <ConfirmDialog
         open={confirming}
         onOpenChange={setConfirming}
-        title={`Submit ${item.title}?`}
-        description="Our team will review your choice. After you submit, you can't edit it unless we send it back with questions."
-        confirmLabel="Submit"
+        title={copy.card.confirmTitle(item.title)}
+        description={copy.card.confirmBody}
+        confirmLabel={copy.card.confirm}
         onConfirm={() => save('submit')}
       />
     </li>

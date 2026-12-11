@@ -4,7 +4,9 @@ import { FileText, ImageIcon, Loader2, Paperclip, X } from 'lucide-react';
 import { useId, useRef, useState } from 'react';
 
 import { cn } from '@/lib/utils';
+import { portalCopy, type PortalLocale } from '@/lib/selections/portal-copy';
 import {
+  browserPreviewsHeic,
   describeUploadError,
   formatBytes,
   isPreviewableImage,
@@ -49,6 +51,7 @@ async function uploadOne(token: string, requirementId: string, file: File, uploa
 export function AttachmentField({
   token,
   requirementId,
+  locale,
   uploads,
   attachments,
   editable,
@@ -56,6 +59,7 @@ export function AttachmentField({
 }: {
   token: string;
   requirementId: string;
+  locale: PortalLocale;
   uploads: UploadConfig;
   attachments: CustomerAttachment[];
   editable: boolean;
@@ -67,13 +71,15 @@ export function AttachmentField({
   const [removing, setRemoving] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const remaining = MAX_ATTACHMENTS_PER_SELECTION - attachments.length - pending.length;
+  const copy = portalCopy(locale).attachments;
+  const heicPreview = typeof navigator !== 'undefined' && browserPreviewsHeic(navigator.userAgent);
 
   async function handleFiles(list: FileList | null) {
     if (!list?.length) return;
     setError(null);
     const files = Array.from(list);
     if (files.length > remaining) {
-      setError(`You can add ${remaining} more file${remaining === 1 ? '' : 's'} to this selection.`);
+      setError(copy.tooMany(remaining));
       return;
     }
     const problem = files.map(describeUploadError).find(Boolean);
@@ -90,7 +96,7 @@ export function AttachmentField({
         current = [...current, added];
         onChange(current);
       } catch (err) {
-        setError(err instanceof Error ? err.message : 'The upload failed. Try again.');
+        setError(err instanceof Error ? err.message : copy.failed);
       } finally {
         setPending((p) => p.filter((entry) => entry.key !== key));
       }
@@ -106,7 +112,7 @@ export function AttachmentField({
       if (result.ok) onChange(attachments.filter((a) => a.id !== file.id));
       else setError(result.message);
     } catch {
-      setError('The file could not be removed. Try again.');
+      setError(copy.removeFailed);
     } finally {
       setRemoving(null);
     }
@@ -116,19 +122,21 @@ export function AttachmentField({
     <div className="grid gap-2">
       <div className="flex items-center justify-between gap-3">
         <span className="text-[0.8rem] font-medium" id={`${inputId}-label`}>
-          Photos or spec sheets
+          {copy.label}
         </span>
-        <span className="text-xs text-muted-foreground">JPG, PNG, WebP, HEIC, or PDF up to 10 MB</span>
+        <span className="text-xs text-muted-foreground">{copy.hint}</span>
       </div>
 
       {attachments.length ? (
         <ul className="grid gap-2 sm:grid-cols-2" aria-labelledby={`${inputId}-label`}>
           {attachments.map((file) => {
             const href = `/api/portal/${token}/files/${file.id}`;
+            const heic = file.contentType === 'image/heic' || file.contentType === 'image/heif';
+            const showImage = isPreviewableImage(file.contentType) || (heic && heicPreview);
             return (
               <li key={file.id} className="flex items-center gap-3 rounded-[10px] border border-border bg-white p-2">
                 <a href={href} target="_blank" rel="noopener noreferrer" className="flex min-w-0 flex-1 items-center gap-3">
-                  {isPreviewableImage(file.contentType) ? (
+                  {showImage ? (
                     // eslint-disable-next-line @next/next/no-img-element -- private, token-gated file
                     <img src={href} alt="" className="size-12 shrink-0 rounded-[6px] bg-surface-2 object-cover" loading="lazy" />
                   ) : (
@@ -139,6 +147,7 @@ export function AttachmentField({
                   <span className="min-w-0">
                     <span className="block truncate text-sm font-medium">{file.name}</span>
                     <span className="block text-xs text-muted-foreground">{formatBytes(file.size)}</span>
+                    {heic && !heicPreview ? <span className="block text-xs text-muted-foreground">{copy.heic}</span> : null}
                   </span>
                 </a>
                 {editable && !file.locked ? (
@@ -147,7 +156,7 @@ export function AttachmentField({
                     onClick={() => remove(file)}
                     disabled={removing === file.id}
                     className="flex size-9 shrink-0 items-center justify-center rounded-[8px] text-muted-foreground hover:bg-surface-2 hover:text-foreground disabled:opacity-50"
-                    aria-label={`Remove ${file.name}`}
+                    aria-label={copy.remove(file.name)}
                   >
                     {removing === file.id ? <Loader2 className="size-4 animate-spin" /> : <X className="size-4" />}
                   </button>
@@ -162,7 +171,7 @@ export function AttachmentField({
         <ul className="grid gap-1 text-sm text-muted-foreground" aria-live="polite">
           {pending.map((entry) => (
             <li key={entry.key} className="flex items-center gap-2">
-              <Loader2 className="size-4 animate-spin" aria-hidden /> Uploading {entry.name}…
+              <Loader2 className="size-4 animate-spin" aria-hidden /> {copy.uploading(entry.name)}
             </li>
           ))}
         </ul>
@@ -170,7 +179,7 @@ export function AttachmentField({
 
       {editable ? (
         uploads.mode === 'none' ? (
-          <p className="text-sm text-muted-foreground">File uploads aren&apos;t available right now. Email photos to us instead.</p>
+          <p className="text-sm text-muted-foreground">{copy.unavailable}</p>
         ) : remaining > 0 ? (
           <label
             htmlFor={inputId}
@@ -180,7 +189,7 @@ export function AttachmentField({
             )}
           >
             <Paperclip className="size-4" aria-hidden />
-            Add photos or files
+            {copy.add}
             <input
               ref={input}
               id={inputId}
@@ -192,7 +201,7 @@ export function AttachmentField({
             />
           </label>
         ) : (
-          <p className="text-sm text-muted-foreground">This selection has the maximum of {MAX_ATTACHMENTS_PER_SELECTION} files.</p>
+          <p className="text-sm text-muted-foreground">{copy.max(MAX_ATTACHMENTS_PER_SELECTION)}</p>
         )
       ) : null}
 

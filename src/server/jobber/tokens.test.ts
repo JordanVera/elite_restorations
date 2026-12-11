@@ -1,7 +1,16 @@
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, describe, it } from "node:test";
 
-import { parseLegacyTokens, TokenVersionConflict, type StoredTokens, type TokenRecord, type TokenStore } from "./token-store";
+import {
+  accountChangeAllowed,
+  parseLegacyTokens,
+  reconnectAllowed,
+  TokenVersionConflict,
+  type RefreshLock,
+  type StoredTokens,
+  type TokenRecord,
+  type TokenStore,
+} from "./token-store";
 import {
   disconnectJobber,
   expireJobberAccessToken,
@@ -31,8 +40,29 @@ class MemoryStore implements TokenStore {
     this.writes += 1;
     this.record = { tokens, version: (this.record?.version ?? -1) + 1, status: "CONNECTED" };
   }
-  async markNeedsReconnect() {
-    if (this.record) this.record.status = "NEEDS_RECONNECT";
+  async markNeedsReconnect(reason?: string, expectedVersion?: number, readAt?: Date) {
+    if (!this.record) return false;
+    if (!reconnectAllowed(this.record, expectedVersion, readAt)) return false;
+    if (typeof reason === "string" && reason.length > 10_000) return false;
+    this.record.status = "NEEDS_RECONNECT";
+    return true;
+  }
+  private queue: Promise<void> = Promise.resolve();
+  async withRefreshLock<T>(fn: (current: TokenRecord | null, lock: RefreshLock) => Promise<T>) {
+    const previous = this.queue;
+    let release!: () => void;
+    this.queue = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    await previous;
+    try {
+      return await fn(this.record ? structuredClone(this.record) : null, {
+        update: (tokens, version) => this.update(tokens, version),
+        markNeedsReconnect: (reason, version) => this.markNeedsReconnect(reason, version),
+      });
+    } finally {
+      release();
+    }
   }
   async clear() {
     this.record = null;
@@ -165,6 +195,22 @@ describe("Jobber token management", () => {
     store.record = expired();
     await disconnectJobber();
     await assert.rejects(getJobberAccessToken(), /not connected/);
+  });
+});
+
+describe("account switch and reconnect guards", () => {
+  it("refuses a different Jobber account unless an admin confirmed it", () => {
+    assert.equal(accountChangeAllowed({ accountId: "acct-1", status: "CONNECTED" }, "acct-2", false), false);
+    assert.equal(accountChangeAllowed({ accountId: "acct-1", status: "CONNECTED" }, "acct-2", true), true);
+    assert.equal(accountChangeAllowed({ accountId: "acct-1", status: "CONNECTED" }, "acct-1", false), true);
+    assert.equal(accountChangeAllowed(null, "acct-2", false), true);
+  });
+
+  it("does not let a stale failure overwrite a newer refresh", () => {
+    const refreshed = { version: 4, updatedAt: new Date("2026-12-11T12:00:00Z"), status: "CONNECTED" };
+    assert.equal(reconnectAllowed(refreshed, 3, new Date("2026-12-11T11:00:00Z")), false);
+    assert.equal(reconnectAllowed(refreshed, 4, new Date("2026-12-11T12:00:00Z")), true);
+    assert.equal(reconnectAllowed({ ...refreshed, status: "DISCONNECTED" }, 4), false);
   });
 });
 

@@ -53,12 +53,22 @@ export function can(role: Role, permission: Permission): boolean {
   return STAFF_PERMISSIONS.has(permission);
 }
 
+/** One bucket per network and mailbox, so a flood of guesses cannot lock the mailbox for everyone else. */
 export function loginKeys(ip: string, email: string): string[] {
-  return [`ip:${ip}`, `email:${email.trim().toLowerCase()}`];
+  return [`ip+email:${ip}:${email.trim().toLowerCase()}`];
+}
+
+const LOGIN_BACKOFF_MS = [60_000, 5 * 60_000, 15 * 60_000, 30 * 60_000, 60 * 60_000] as const;
+
+/** Wait after this many recent failures. Zero means the next attempt is allowed. */
+export function loginBackoffMs(recentFailures: number, max = LOGIN_MAX_FAILURES): number {
+  if (recentFailures < max) return 0;
+  const index = Math.min(recentFailures - max, LOGIN_BACKOFF_MS.length - 1);
+  return LOGIN_BACKOFF_MS[index];
 }
 
 export function loginBlocked(recentFailures: number, max = LOGIN_MAX_FAILURES): boolean {
-  return recentFailures >= max;
+  return loginBackoffMs(recentFailures, max) > 0;
 }
 
 /** Only same-site relative paths under /admin are allowed after login. */

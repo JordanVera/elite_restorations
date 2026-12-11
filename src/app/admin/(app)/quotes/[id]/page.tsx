@@ -35,6 +35,7 @@ export default async function QuotePage({ params }: { params: Promise<{ id: stri
           <span className="flex flex-wrap items-center gap-2">
             Quote #{quote.quoteNumber}
             <Badge>{quoteStatusLabel(quote.status)}</Badge>
+            {quote.deletedInJobberAt ? <Badge tone="danger">Removed in Jobber</Badge> : null}
             <SourceBadge source={quote.source} />
           </span>
         }

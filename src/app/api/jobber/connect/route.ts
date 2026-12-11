@@ -1,23 +1,16 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-import { can } from "@/server/auth/policy";
-import { getAdmin } from "@/server/auth/session";
 import { databaseConfigured } from "@/server/db/client";
-import {
-  JOBBER_AUTHORIZE_URL,
-  jobberClientId,
-  jobberClientSecret,
-  jobberConnectKey,
-  jobberRedirectUri,
-} from "@/server/jobber/config";
-import { codeChallenge, createOAuthHandoff, keysMatch, signOAuthHandoff, OAUTH_COOKIE } from "@/server/jobber/oauth-state";
+import { JOBBER_AUTHORIZE_URL, jobberClientId, jobberClientSecret, jobberRedirectUri } from "@/server/jobber/config";
+import { codeChallenge, createOAuthHandoff, OAUTH_COOKIE, signOAuthHandoff } from "@/server/jobber/oauth-state";
+import { getAdmin } from "@/server/auth/session";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 /**
- * Starts Jobber OAuth. Allowed for a signed-in admin with integration
- * rights, or with the legacy ?key=JOBBER_CONNECT_KEY link.
+ * Starts Jobber OAuth. Only a signed-in admin can start it. The old
+ * `?key=` link is not accepted.
  */
 export async function GET(request: NextRequest) {
   const clientId = jobberClientId();
@@ -27,12 +20,8 @@ export async function GET(request: NextRequest) {
   }
 
   const admin = databaseConfigured() ? await getAdmin().catch(() => null) : null;
-  const adminAllowed = Boolean(admin && can(admin.role, "manage_integrations"));
-  const expected = jobberConnectKey();
-  const provided = request.nextUrl.searchParams.get("key") ?? "";
-  const keyAllowed = Boolean(expected && provided && keysMatch(provided, expected));
-  if (!adminAllowed && !keyAllowed) {
-    return NextResponse.json({ error: "This connect link is not valid." }, { status: 401 });
+  if (!admin || admin.role !== "ADMIN") {
+    return NextResponse.json({ error: "Sign in as an admin to connect Jobber." }, { status: 401 });
   }
 
   const redirectUri = jobberRedirectUri();
@@ -44,7 +33,8 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  const handoff = createOAuthHandoff();
+  const confirmAccountChange = request.nextUrl.searchParams.get("confirmAccount") === "1";
+  const handoff = createOAuthHandoff(Date.now(), confirmAccountChange);
   const url = new URL(JOBBER_AUTHORIZE_URL);
   url.searchParams.set("response_type", "code");
   url.searchParams.set("client_id", clientId);

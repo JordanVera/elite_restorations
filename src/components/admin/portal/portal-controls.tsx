@@ -101,7 +101,16 @@ export function PortalLinkCard({ portalId, status, neverPublished }: { portalId:
 
         <div className="mt-2 grid gap-2 border-t border-border pt-4">
           {status === 'PUBLISHED' ? (
-            <ActionButton action={unpublishPortalAction.bind(null, portalId)} variant="ghost" size="sm">
+            <ActionButton
+              action={unpublishPortalAction.bind(null, portalId)}
+              variant="ghost"
+              size="sm"
+              confirm={{
+                title: 'Move back to draft?',
+                description: 'The customer link pauses until you publish again. Answers already saved stay on this portal.',
+                confirmLabel: 'Pause link',
+              }}
+            >
               Move back to draft (pause link)
             </ActionButton>
           ) : null}
@@ -164,11 +173,13 @@ export function PortalSettingsCard({
   initial,
   editable,
   canSeeMoney,
+  linkExpired = false,
 }: {
   portalId: string;
-  initial: { title: string; welcomeMessage: string; showAllowances: boolean; expiresAt: string };
+  initial: { title: string; welcomeMessage: string; showAllowances: boolean; expiresAt: string; locale: 'en' | 'es' };
   editable: boolean;
   canSeeMoney: boolean;
+  linkExpired?: boolean;
 }) {
   const id = useId();
   const router = useRouter();
@@ -179,7 +190,11 @@ export function PortalSettingsCard({
 
   const save = () =>
     start(async () => {
-      const next = await updatePortalSettingsAction(portalId, { ...values, expiresAt: values.expiresAt || null });
+      const next = await updatePortalSettingsAction(portalId, {
+        ...values,
+        expiresAt: values.expiresAt || null,
+        locale: values.locale,
+      });
       setResult(next);
       if (next.ok) router.refresh();
     });
@@ -190,6 +205,17 @@ export function PortalSettingsCard({
       <fieldset disabled={!editable} className="grid gap-4 p-5">
         <Field label="Title" htmlFor={`${id}-title`}>
           <TextInput id={`${id}-title`} value={values.title} maxLength={120} onChange={(e) => setValues({ ...values, title: e.target.value })} />
+        </Field>
+        <Field label="Language" htmlFor={`${id}-locale`} hint="The customer can switch language on the page. Emails use this choice.">
+          <select
+            id={`${id}-locale`}
+            value={values.locale}
+            onChange={(e) => setValues({ ...values, locale: e.target.value === 'es' ? 'es' : 'en' })}
+            className="h-10 w-full rounded-[8px] border border-input bg-white px-3 text-sm"
+          >
+            <option value="en">English</option>
+            <option value="es">Español</option>
+          </select>
         </Field>
         <Field label="Welcome message" htmlFor={`${id}-welcome`}>
           <TextArea
@@ -204,8 +230,10 @@ export function PortalSettingsCard({
           label="Link expires"
           htmlFor={`${id}-exp`}
           hint={
-            formatPortalExpiryInput(values.expiresAt) ??
-            'Optional. If you set a date, the link works through 11:59 PM Central that day.'
+            linkExpired
+              ? 'This link is expired. Choose a future date and save. Regenerating the link does not change the date.'
+              : (formatPortalExpiryInput(values.expiresAt) ??
+                'Optional. If you set a date, the link works through 11:59 PM Central that day.')
           }
         >
           <TextInput id={`${id}-exp`} type="date" value={values.expiresAt} onChange={(e) => setValues({ ...values, expiresAt: e.target.value })} />

@@ -135,6 +135,7 @@ export async function listQuotes(params: { q: string; status: string; portal: Po
         total: true,
         propertyAddress: true,
         source: true,
+        deletedInJobberAt: true,
         client: { select: { id: true, name: true } },
         portals: portalSummarySelect,
       },

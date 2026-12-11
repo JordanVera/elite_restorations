@@ -81,6 +81,35 @@ export async function readFileStream(pathname: string): Promise<ReadableStream<U
   return null;
 }
 
+/** First bytes of a stored upload, used to confirm the file type before it is kept. */
+export async function readFilePrefix(pathname: string, length = 32): Promise<Uint8Array | null> {
+  const stream = await readFileStream(pathname);
+  if (!stream) return null;
+  const reader = stream.getReader();
+  const chunks: Uint8Array[] = [];
+  let got = 0;
+  try {
+    while (got < length) {
+      const next = await reader.read();
+      if (next.done || !next.value) break;
+      chunks.push(next.value);
+      got += next.value.byteLength;
+    }
+  } finally {
+    await reader.cancel().catch(() => undefined);
+  }
+  if (!got) return null;
+  const merged = new Uint8Array(Math.min(got, length));
+  let offset = 0;
+  for (const chunk of chunks) {
+    const take = Math.min(chunk.byteLength, merged.byteLength - offset);
+    merged.set(chunk.subarray(0, take), offset);
+    offset += take;
+    if (offset >= merged.byteLength) break;
+  }
+  return merged;
+}
+
 /** Best effort. A failed delete leaves an orphaned object, never a broken record. */
 export async function deleteFiles(pathnames: string[]): Promise<void> {
   if (!pathnames.length) return;

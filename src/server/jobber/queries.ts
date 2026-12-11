@@ -34,14 +34,25 @@ const CLIENT_FIELDS = `
   }
 `;
 
-export const CLIENTS_PAGE_QUERY = `
-  query AdminClientsPage($first: Int!, $after: String) {
-    clients(first: $first, after: $after, sort: { key: UPDATED_AT, direction: DESCENDING }) {
+/**
+ * Full syncs sort by CREATED_AT ascending so a resumed cursor cannot drift when
+ * a record is edited mid-sync. Incremental syncs keep that sort and add an
+ * updatedAt lower bound from the last successful run.
+ */
+export function clientsPageQuery(incremental: boolean): string {
+  const filter = incremental ? ", filter: { updatedAt: { after: $updatedAfter } }" : "";
+  const vars = incremental ? "$first: Int!, $after: String, $updatedAfter: ISO8601DateTime!" : "$first: Int!, $after: String";
+  return `
+  query AdminClientsPage(${vars}) {
+    clients(first: $first, after: $after${filter}, sort: { key: CREATED_AT, direction: ASCENDING }) {
       nodes { ${CLIENT_FIELDS} }
       pageInfo { hasNextPage endCursor }
     }
   }
 `;
+}
+
+export const CLIENTS_PAGE_QUERY = clientsPageQuery(false);
 
 export const CLIENT_QUERY = `
   query AdminClient($id: EncodedId!) {
@@ -66,14 +77,20 @@ const QUOTE_FIELDS = `
   }
 `;
 
-export const QUOTES_PAGE_QUERY = `
-  query AdminQuotesPage($first: Int!, $after: String) {
-    quotes(first: $first, after: $after, sort: [{ key: CREATED_AT, direction: DESCENDING }]) {
+export function quotesPageQuery(incremental: boolean): string {
+  const filter = incremental ? ", filter: { updatedAt: { after: $updatedAfter } }" : "";
+  const vars = incremental ? "$first: Int!, $after: String, $updatedAfter: ISO8601DateTime!" : "$first: Int!, $after: String";
+  return `
+  query AdminQuotesPage(${vars}) {
+    quotes(first: $first, after: $after${filter}, sort: [{ key: CREATED_AT, direction: ASCENDING }]) {
       nodes { ${QUOTE_FIELDS} }
       pageInfo { hasNextPage endCursor }
     }
   }
 `;
+}
+
+export const QUOTES_PAGE_QUERY = quotesPageQuery(false);
 
 export const QUOTE_QUERY = `
   query AdminQuote($id: EncodedId!) {

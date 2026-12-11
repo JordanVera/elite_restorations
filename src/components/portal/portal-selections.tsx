@@ -6,10 +6,21 @@ import { useState } from 'react';
 import { Notice } from '@/components/admin/ui';
 import type { UploadConfig } from '@/components/portal/attachment-field';
 import { SelectionCard } from '@/components/portal/selection-card';
+import { portalCopy, type PortalLocale } from '@/lib/selections/portal-copy';
 import { customerCanEdit, progress, type SelectionStatus } from '@/lib/selections/status';
 import type { CustomerItem } from '@/server/portal/customer';
 
-export function PortalSelections({ token, items, uploads }: { token: string; items: CustomerItem[]; uploads: UploadConfig }) {
+export function PortalSelections({
+  token,
+  locale,
+  items,
+  uploads,
+}: {
+  token: string;
+  locale: PortalLocale;
+  items: CustomerItem[];
+  uploads: UploadConfig;
+}) {
   const [overrides, setOverrides] = useState<Record<string, SelectionStatus>>({});
   const [prevItems, setPrevItems] = useState(items);
   if (items !== prevItems) {
@@ -17,14 +28,19 @@ export function PortalSelections({ token, items, uploads }: { token: string; ite
     setOverrides({});
   }
 
+  const copy = portalCopy(locale);
   const statuses = items.map((item) => overrides[item.id] ?? item.selection.status);
-  const { done, total, percent } = progress(statuses);
+  const { done, total, percent } = progress(
+    statuses,
+    items.map((item) => item.required),
+  );
+  const allDone = items.length > 0 && (total === 0 || done === total);
   const [firstOpen] = useState(() => items.find((item) => customerCanEdit(item.selection.status))?.id);
 
-  if (!total) {
+  if (!items.length) {
     return (
-      <Notice className="mt-8" title="Nothing to choose yet">
-        We&apos;re still setting up your selections. Check back soon or contact us.
+      <Notice className="mt-8" title={copy.selections.emptyTitle}>
+        {copy.selections.emptyBody}
       </Notice>
     );
   }
@@ -34,10 +50,10 @@ export function PortalSelections({ token, items, uploads }: { token: string; ite
       <div className="sticky top-0 z-10 -mx-4 border-b border-border bg-white/95 px-4 py-3 backdrop-blur sm:mx-0 sm:rounded-[12px] sm:border sm:px-5">
         <div className="flex items-baseline justify-between gap-3">
           <h2 id="selections-heading" className="font-semibold">
-            Your selections
+            {copy.selections.heading}
           </h2>
           <p className="text-sm tabular-nums text-muted-foreground" aria-live="polite">
-            {done} of {total} completed
+            {total === 0 ? copy.selections.optionalOnly : copy.selections.completed(done, total)}
           </p>
         </div>
         <div
@@ -46,16 +62,16 @@ export function PortalSelections({ token, items, uploads }: { token: string; ite
           aria-valuemin={0}
           aria-valuemax={total}
           aria-valuenow={done}
-          aria-label={`${done} of ${total} selections completed`}
+          aria-label={total === 0 ? copy.selections.optionalOnly : copy.selections.progress(done, total)}
         >
           <div className="h-full rounded-full bg-emerald-600 transition-[width] duration-500" style={{ width: `${percent}%` }} />
         </div>
       </div>
 
-      {done === total ? (
-        <Notice tone="success" className="mt-4" title="All done. Thank you!">
+      {allDone ? (
+        <Notice tone="success" className="mt-4" title={copy.selections.allDoneTitle}>
           <span className="inline-flex items-center gap-1.5">
-            <PartyPopper className="size-4" aria-hidden /> We&apos;ll review everything and reach out if anything needs a second look.
+            <PartyPopper className="size-4" aria-hidden /> {copy.selections.allDoneBody}
           </span>
         </Notice>
       ) : null}
@@ -65,6 +81,7 @@ export function PortalSelections({ token, items, uploads }: { token: string; ite
           <SelectionCard
             key={item.id}
             token={token}
+            locale={locale}
             item={item}
             index={index}
             uploads={uploads}

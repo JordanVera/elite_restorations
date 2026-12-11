@@ -12,7 +12,7 @@ export type UploadCheck = { ok: true } | { ok: false; message: string };
 
 async function checkTarget(client: Tx | ReturnType<typeof db>, portalId: string, requirementId: string): Promise<UploadCheck> {
   const req = await client.selectionRequirement.findFirst({
-    where: { id: requirementId, portalId },
+    where: { id: requirementId, portalId, archivedAt: null },
     select: { enabledFields: true, selection: { select: { status: true, _count: { select: { attachments: true } } } } },
   });
   if (!req) return { ok: false, message: "That selection is no longer part of this portal." };

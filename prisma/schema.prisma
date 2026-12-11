@@ -109,6 +109,13 @@ model JobberSyncRun {
   phase         String?
   clientsSynced Int        @default(0)
   quotesSynced  Int        @default(0)
+  /// Quotes hidden by permissions or rejected while saving. The rest of the page still commits.
+  skipped       Int        @default(0)
+  skippedIds    Json?
+  /// Set while a worker owns this run so a second Sync click cannot start another.
+  claimedAt     DateTime?
+  /// Lower bound for an incremental sync. Null means a full read.
+  updatedSince  DateTime?
   error         String?
   startedAt     DateTime   @default(now())
   finishedAt    DateTime?
@@ -126,10 +133,12 @@ model JobberClient {
   email        String?
   phone        String?
   address      String?
-  jobberWebUri String?
-  source       RecordSource @default(JOBBER)
-  syncedAt     DateTime     @default(now())
-  createdAt    DateTime     @default(now())
+  jobberWebUri     String?
+  source           RecordSource @default(JOBBER)
+  /// Set when Jobber sends CLIENT_DESTROY. Quotes and portals are kept.
+  deletedInJobberAt DateTime?
+  syncedAt         DateTime     @default(now())
+  createdAt        DateTime     @default(now())
 
   quotes JobberQuote[]
 
@@ -147,10 +156,12 @@ model JobberQuote {
   quoteDate       DateTime?
   total           Decimal?     @db.Decimal(12, 2)
   propertyAddress String?
-  jobberWebUri    String?
-  source          RecordSource @default(JOBBER)
-  syncedAt        DateTime     @default(now())
-  createdAt       DateTime     @default(now())
+  jobberWebUri      String?
+  source            RecordSource @default(JOBBER)
+  /// Set when Jobber sends QUOTE_DESTROY. The row stays so portals and selections are kept.
+  deletedInJobberAt DateTime?
+  syncedAt          DateTime     @default(now())
+  createdAt         DateTime     @default(now())
 
   lineItems JobberQuoteLineItem[]
   portals   CustomerPortal[]
@@ -231,6 +242,8 @@ model CustomerPortal {
   /// AES-256-GCM copy of the token so an admin can copy the link again.
   tokenEncrypted String
   status         PortalStatus @default(DRAFT)
+  /// Customer-facing language for this portal. Staff choose it; the customer can switch on the page.
+  locale         String       @default("en")
   title          String
   welcomeMessage String
   showAllowances        Boolean      @default(false)
@@ -275,6 +288,8 @@ model SelectionRequirement {
   enabledFields    String[]
   dueDate          DateTime?
   sortOrder        Int                  @default(0)
+  /// Hidden from the customer. Answers, revisions, and files stay on the row.
+  archivedAt       DateTime?
   createdAt        DateTime             @default(now())
   updatedAt        DateTime             @updatedAt
 
@@ -374,6 +389,20 @@ model SelectionReview {
   createdAt        DateTime           @default(now())
 
   @@index([selectionId, createdAt])
+}
+
+/// Verified Jobber webhooks, stored before the handler replies so a crash can be retried.
+model JobberWebhookEvent {
+  id          String    @id @default(cuid())
+  topic       String
+  payload     Json
+  receivedAt  DateTime  @default(now())
+  processedAt DateTime?
+  lastError   String?
+  attempts    Int       @default(0)
+
+  @@index([receivedAt])
+  @@index([processedAt])
 }
 
 // ---------------------------------------------------------------------------

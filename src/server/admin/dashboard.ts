@@ -1,7 +1,7 @@
 import "server-only";
 
 import { portalExpiryStoredLowerBound } from "@/lib/selections/expiry";
-import { isComplete, type SelectionStatus } from "@/lib/selections/status";
+import { isComplete, progress, type SelectionStatus } from "@/lib/selections/status";
 import { db } from "@/server/db/client";
 
 export type DashboardStats = {
@@ -41,6 +41,7 @@ export async function dashboardStats(now = new Date()): Promise<DashboardStats> 
           ...activePortalWhere(now),
           requirements: {
             some: {
+              archivedAt: null,
               required: true,
               OR: [
                 { selection: null },
@@ -50,8 +51,12 @@ export async function dashboardStats(now = new Date()): Promise<DashboardStats> 
           },
         },
       }),
-      prisma.materialSelection.count({ where: { status: "SUBMITTED", requirement: { portal: { status: { not: "REVOKED" } } } } }),
-      prisma.materialSelection.count({ where: { status: "APPROVED", requirement: { portal: { status: { not: "REVOKED" } } } } }),
+      prisma.materialSelection.count({
+        where: { status: "SUBMITTED", requirement: { archivedAt: null, portal: { status: { not: "REVOKED" } } } },
+      }),
+      prisma.materialSelection.count({
+        where: { status: "APPROVED", requirement: { archivedAt: null, portal: { status: { not: "REVOKED" } } } },
+      }),
     ]);
   return { customers, quotes, linkedQuotes, activePortals, portalsAwaitingCustomer, selectionsAwaitingReview, selectionsApproved };
 }
@@ -68,6 +73,7 @@ export async function attentionItems(now = new Date(), limit = 8): Promise<Atten
       title: true,
       quote: { select: { quoteNumber: true, client: { select: { name: true } } } },
       requirements: {
+        where: { archivedAt: null },
         select: { required: true, dueDate: true, selection: { select: { status: true, updatedAt: true } } },
       },
     },
@@ -76,13 +82,13 @@ export async function attentionItems(now = new Date(), limit = 8): Promise<Atten
   const items: (AttentionItem & { rank: number })[] = [];
   for (const portal of portals) {
     const statuses = portal.requirements.map((r) => (r.selection?.status ?? "NOT_STARTED") as SelectionStatus);
-    const done = statuses.filter(isComplete).length;
+    const counted = progress(statuses, portal.requirements.map((r) => r.required));
     const base = {
       portalId: portal.id,
       title: portal.title,
       customer: portal.quote.client.name,
       quoteNumber: portal.quote.quoteNumber,
-      progress: { done, total: statuses.length },
+      progress: { done: counted.done, total: counted.total },
     };
     const toReview = statuses.filter((s) => s === "SUBMITTED").length;
     const overdue = portal.requirements.filter(
@@ -114,6 +120,17 @@ export async function attentionItems(now = new Date(), limit = 8): Promise<Atten
       tone: item.tone,
       progress: item.progress,
     }));
+}
+
+export async function latestSyncProblem(now = new Date()) {
+  return db().jobberSyncRun.findFirst({
+    where: {
+      startedAt: { gt: new Date(now.getTime() - 14 * 24 * 60 * 60 * 1000) },
+      OR: [{ status: "FAILED" }, { status: "PARTIAL", finishedAt: { not: null }, skipped: { gt: 0 } }],
+    },
+    orderBy: { startedAt: "desc" },
+    select: { id: true, status: true, error: true, skipped: true, phase: true, cursor: true },
+  });
 }
 
 export async function recentActivity(limit = 12) {

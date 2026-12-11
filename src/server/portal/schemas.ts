@@ -95,6 +95,7 @@ export const portalSettingsInput = z.object({
   welcomeMessage: z.string().trim().max(2000),
   showAllowances: z.boolean(),
   expiresAt: dueDate,
+  locale: z.enum(['en', 'es']).default('en'),
 });
 
 export type PortalSettingsInput = z.input<typeof portalSettingsInput>;

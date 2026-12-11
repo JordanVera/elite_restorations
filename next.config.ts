@@ -171,6 +171,35 @@ const nextConfig: NextConfig = {
     qualities: [60, 70, 75, 78, 80, 85],
   },
   poweredByHeader: false,
+  async headers() {
+    const csp = [
+      "default-src 'self'",
+      "base-uri 'self'",
+      "object-src 'none'",
+      "frame-ancestors 'none'",
+      "form-action 'self'",
+      "img-src 'self' data: blob: https:",
+      "font-src 'self' data:",
+      "style-src 'self' 'unsafe-inline'",
+      "script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://vercel.live",
+      "connect-src 'self' https://va.vercel-scripts.com https://vitals.vercel-insights.com https://*.blob.vercel-storage.com https://*.vercel-storage.com https://vercel.com https://vercel.live",
+      "worker-src 'self' blob:",
+      "frame-src 'self' https://vercel.live",
+    ].join('; ');
+    const security = [
+      { key: 'Content-Security-Policy', value: csp },
+      { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+      { key: 'X-Content-Type-Options', value: 'nosniff' },
+      { key: 'Referrer-Policy', value: 'no-referrer' },
+      { key: 'X-Frame-Options', value: 'DENY' },
+    ];
+    return [
+      { source: '/admin', headers: security },
+      { source: '/admin/:path*', headers: security },
+      { source: '/portal', headers: security },
+      { source: '/portal/:path*', headers: security },
+    ];
+  },
 };
 
 export default nextConfig;

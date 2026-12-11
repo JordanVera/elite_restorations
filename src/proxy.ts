@@ -31,7 +31,7 @@ function privateResponse(response: NextResponse) {
   return response;
 }
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
   // Cookie presence only. Every admin page, action, and route still checks the
@@ -49,6 +49,23 @@ export function proxy(request: NextRequest) {
   }
 
   if (isUnder(pathname, '/portal') || isUnder(pathname, '/api/portal') || isUnder(pathname, '/api/admin')) {
+    const token = pathname.startsWith('/portal/') ? pathname.slice('/portal/'.length).split('/')[0] : '';
+    if (/^[A-Za-z0-9_-]{43}$/.test(token)) {
+      try {
+        const { lookupPortalAccess } = await import('@/server/portal/http-access');
+        const lookedUp = await lookupPortalAccess(token);
+        if (lookedUp && lookedUp.access !== 'open') {
+          const closed = request.nextUrl.clone();
+          closed.pathname = '/portal/closed';
+          closed.search = '';
+          closed.searchParams.set('reason', lookedUp.access);
+          closed.searchParams.set('lang', lookedUp.locale);
+          return privateResponse(NextResponse.rewrite(closed));
+        }
+      } catch (error) {
+        console.error('[portal] access check skipped', error instanceof Error ? error.name : 'error');
+      }
+    }
     return privateResponse(NextResponse.next());
   }
 

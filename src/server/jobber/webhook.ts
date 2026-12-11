@@ -36,6 +36,7 @@ export type WebhookAction =
   | { type: "refresh-quote"; id: string }
   | { type: "remove-quote"; id: string }
   | { type: "refresh-client"; id: string }
+  | { type: "remove-client"; id: string }
   | { type: "disconnect" }
   | { type: "ignore" };
 
@@ -51,6 +52,8 @@ export function webhookAction(event: WebhookEvent): WebhookAction {
     case "CLIENT_CREATE":
     case "CLIENT_UPDATE":
       return { type: "refresh-client", id: event.itemId };
+    case "CLIENT_DESTROY":
+      return { type: "remove-client", id: event.itemId };
     case "APP_DISCONNECT":
       return { type: "disconnect" };
     default:
