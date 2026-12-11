@@ -7,7 +7,7 @@ import { img } from '@/lib/images';
 
 const tile = img(
   '/images/projects/bathrooms/freestanding-tub-window.jpg',
-  'Freestanding tub, marble walls, and a glass shower in a Houston bathroom remodel',
+  'Bathroom remodeling in Houston with a freestanding tub by a window, marble walls, and a glass shower',
 );
 
 const principles = [

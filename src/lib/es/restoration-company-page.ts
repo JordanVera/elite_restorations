@@ -15,7 +15,8 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   crumb: 'Empresa de restauración',
   callLabel: 'Llamar al (713) 909-0034',
   textLabel: 'Envíenos un texto',
-  imageAlt: 'Ventiladores de secado en una habitación de Houston dañada por agua',
+  imageAlt:
+    'Restauración por daño de agua en una casa de Houston, con ventiladores de secado en un cuarto después de abrir la parte baja del muro',
   sections: [
     {
       id: 'company',
