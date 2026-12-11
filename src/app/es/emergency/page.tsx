@@ -67,8 +67,13 @@ export default function SpanishEmergencyPage() {
               </li>
             ))}
             <li className="border-t border-border py-6 text-sm">
-              <Link href="/houston-storm-damage" className="underline underline-offset-4">
-                Ayuda por tormenta en Houston (inglés)
+              <Link href="/es/emergency-water-damage" className="underline underline-offset-4">
+                Tubo reventado, inundación o agua de tormenta
+              </Link>
+            </li>
+            <li className="border-t border-border py-6 text-sm">
+              <Link href="/es/houston-storm-damage" className="underline underline-offset-4">
+                Ayuda por tormenta en Houston
               </Link>
             </li>
           </ol>

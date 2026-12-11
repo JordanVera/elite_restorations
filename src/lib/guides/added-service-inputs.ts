@@ -40,7 +40,7 @@ export const addedServiceInputs = [
       { href: "/insurance-claims", label: "Insurance claims help" },
       { href: "/how-to-build-an-insurance-photo-log", label: "How to build an insurance photo log" },
     ],
-    image: img("/images/projects/siding/siding-upgrade-in-progress.jpg", "Exterior work in progress on a Houston home"),
+    image: img("/images/projects/siding/siding-upgrade-in-progress.jpg", "Siding on a Houston home, board-and-batten underway with ladders still on the wall"),
     local: {
       heading: "An open wall in a city that rains hard.",
       body: [
@@ -89,7 +89,7 @@ export const addedServiceInputs = [
       { href: "/houston-storm-damage", label: "Houston storm damage help" },
       { href: "/insurance-claims", label: "Insurance claims help" },
     ],
-    image: img("/images/projects/siding/finished-exterior-corner.jpg", "Finished exterior corner of a Houston home"),
+    image: img("/images/projects/siding/finished-exterior-corner.jpg", "Siding on a Houston home, a finished board-and-batten corner with black trim over brick"),
     local: {
       heading: "Clay at the posts, wind on the pickets.",
       body: [
@@ -143,7 +143,7 @@ export const addedServiceInputs = [
       { href: "/insurance-claims", label: "Insurance claims help" },
       { href: "/abc-supply-roofing-siding-houston", label: "ABC Supply roofing and siding in Houston" },
     ],
-    image: img("/images/projects/roofing/shingles-white-siding.jpg", "Shingle roof meeting white siding on a Houston home"),
+    image: img("/images/projects/roofing/shingles-white-siding.jpg", "Roofing in Houston, architectural shingles meeting white siding and black shutters"),
     local: {
       heading: "Hard rain on flat lots and tree-filled yards.",
       body: [
@@ -199,7 +199,7 @@ export const addedServiceInputs = [
       { href: "/gutters", label: "Gutters" },
       { href: "/insurance-claims", label: "Insurance claims help" },
     ],
-    image: img("/images/projects/roofing/roof-over-backyard-pool.webp", "Shingle roof above a backyard pool at a Houston home"),
+    image: img("/images/projects/roofing/roof-over-backyard-pool.webp", "Roofing in Houston, dark shingles and a gutter above a backyard pool"),
     local: {
       heading: "Flat lots, clay, and a door that has to stay dry.",
       body: [
@@ -251,7 +251,7 @@ export const addedServiceInputs = [
       { href: "/houston-storm-damage", label: "Houston storm damage help" },
       { href: "/insurance-claims", label: "Insurance claims help" },
     ],
-    image: img("/images/projects/siding/farmhouse-board-and-batten.jpg", "Houston home exterior with board-and-batten siding"),
+    image: img("/images/projects/siding/farmhouse-board-and-batten.jpg", "Siding on a Houston home, white board-and-batten over a brick base during exterior work"),
     local: {
       heading: "Sun for the people, wind for the roof.",
       body: [
@@ -309,7 +309,7 @@ export const addedServiceInputs = [
       { href: "/insurance-claims", label: "Insurance claims help" },
       { href: "/houston-storm-damage", label: "Houston storm damage help" },
     ],
-    image: img("/images/projects/siding/rear-deck-glass-doors.jpg", "Rear deck and glass doors on a Houston home"),
+    image: img("/images/projects/siding/rear-deck-glass-doors.jpg", "Siding on a Houston home, a wood porch and glass doors in a white board-and-batten wall"),
     local: {
       heading: "Humidity under the boards, wind on the rail.",
       body: [
@@ -363,7 +363,7 @@ export const addedServiceInputs = [
       { href: "/insurance-claims", label: "Insurance claims help" },
       { href: "/how-to-build-an-insurance-photo-log", label: "How to build an insurance photo log" },
     ],
-    image: img("/images/projects/roofing/tarp-aerial-complex-roof.jpg", "Aerial view of a tarp on a complex Houston roof"),
+    image: img("/images/projects/roofing/tarp-aerial-complex-roof.jpg", "Emergency roofing in Houston, an aerial view of blue and silver tarps on a complex roof"),
     local: {
       heading: "One building, many ceilings.",
       body: [

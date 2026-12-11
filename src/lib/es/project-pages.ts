@@ -1,5 +1,5 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
-import { getProject } from '@/lib/projects';
+import { assertTransformationCopy, getProject } from '@/lib/projects';
 import { fitDescription, titleFits } from '@/lib/seo';
 
 const phone = '(713) 909-0034';
@@ -386,7 +386,7 @@ export const esProjectPages: readonly EsProjectPage[] = [
       reading: [
         { href: '/es/vinyl-flooring-cypress-tx', label: 'Pisos de vinil en Cypress' },
         { href: '/es/kitchen-remodeling-cypress-tx', label: 'Cocinas en Cypress' },
-      ],
+            ],
     },
   ),
   page(
@@ -451,9 +451,9 @@ export const esProjectPages: readonly EsProjectPage[] = [
         { href: '/es/carpentry', label: 'Carpintería' },
       ],
       alts: [
-        'Clóset a medida en Katy con muebles espresso, barras de colgado y cómoda de cajones, hecho por Elite Restorations.',
-        'Cómoda empotrada de doce cajones y entrepaños abiertos en un clóset de Katy, Texas, terminado por Elite Restorations.',
-        'Zapatera de piso a techo y nicho de colgado en un clóset a medida de Katy, hecho por Elite Restorations.',
+        "Carpintería en Katy, TX, un clóset a medida con dos barras de colgado y un elevador de ropa en acabado espresso",
+        "Carpintería en Katy, TX, una cómoda empotrada espresso de doce cajones y entrepaños abiertos en un clóset",
+        "Carpintería en Katy, TX, zapatera espresso de piso a techo junto a una cómoda empotrada en un clóset",
       ],
     },
   ),
@@ -483,9 +483,9 @@ export const esProjectPages: readonly EsProjectPage[] = [
         { href: '/es/roofing-katy-tx', label: 'Techos en Katy' },
       ],
       alts: [
-        'Remolque de escombro de Elite Restorations frente a una casa de piedra de dos pisos en Katy, TX, con la cuadrilla sobre un techo de tejas marrones.',
-        'Cuadrilla de Elite Restorations retirando el techo viejo hasta el entablado de una casa de piedra de dos pisos en Katy, TX, con una pickup Ford F-250 y el remolque en la entrada.',
-        'Cuadrilla de Elite Restorations instalando tejas arquitectónicas marrones en una casa de piedra en Katy, TX, sobre una pérgola blanca.',
+        "Reemplazo de techo en Katy, TX, un remolque de escombro frente a una casa de piedra de dos pisos, con la cuadrilla sobre el techo de tejas marrones",
+        "Reemplazo de techo en Katy, TX, la cuadrilla retirando un techo viejo hasta el entablado, con una pickup Ford F-250 y el remolque en la entrada",
+        "Reemplazo de techo en Katy, TX, la cuadrilla instalando tejas arquitectónicas marrones en una casa de piedra, sobre una pérgola blanca",
       ],
       videoAlt:
         'Video vertical de la cuadrilla de Elite Restorations cambiando el techo de una casa de piedra de dos pisos en Katy, TX, desde el remolque y el retiro hasta el entablado hasta las tejas arquitectónicas marrones nuevas.',
@@ -513,15 +513,15 @@ export const esProjectPages: readonly EsProjectPage[] = [
     {
       ctaTitle: '¿Planea una renovación comercial?',
       alts: [
-        "Loseta de baño y urinarios de pared en Little Woodrow's en la Katy Freeway",
-        "Loseta de baño y lavabos en Little Woodrow's en la Katy Freeway",
-        "Loseta de baño y urinarios de pared en Little Woodrow's en la Katy Freeway",
-        "Loseta de baño y lavabos en Little Woodrow's en la Katy Freeway",
-        "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
-        "Piso nuevo y paneles de muro en el área del bar de Little Woodrow's en la Katy Freeway",
-        "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
-        "Piso nuevo en el área del bar de Little Woodrow's en la Katy Freeway",
-        "Piso nuevo y paneles de muro en el área del bar de Little Woodrow's en la Katy Freeway",
+        "Piso y loseta comercial en Little Woodrow's en la Katy Freeway, loseta de muro con aspecto de madera y urinarios de pared",
+        "Loseta de baño comercial en Little Woodrow's en la Katy Freeway, loseta de muro con aspecto de madera y dos cubiertas de mármol con lavabos",
+        "Loseta de baño comercial en Little Woodrow's en la Katy Freeway, loseta de muro con aspecto de madera y urinarios en los dos muros laterales",
+        "Loseta de baño comercial en Little Woodrow's en la Katy Freeway, una cubierta larga de mármol con lavabos contra loseta de muro con aspecto de madera",
+        "Piso comercial en Little Woodrow's en la Katy Freeway, duela gris con aspecto de madera en el piso abierto del bar",
+        "Piso comercial en Little Woodrow's en la Katy Freeway, duela oscura con aspecto de madera y paneles de muro de madera bajo las pantallas",
+        "Piso comercial en Little Woodrow's en la Katy Freeway, duela con aspecto de madera junto a un muro de ladrillo y una puerta",
+        "Piso comercial en Little Woodrow's en la Katy Freeway, duela clara con aspecto de madera bajo los ductos a la vista en el bar",
+        "Piso comercial en Little Woodrow's en la Katy Freeway, duela con aspecto de madera, ladrillo y paneles de madera en el salón principal",
       ],
       videoAlt:
         "Video de pisos, paneles de muro y loseta de baños en Little Woodrow's en la Katy Freeway",
@@ -551,19 +551,30 @@ export const esProjectPages: readonly EsProjectPage[] = [
     {
       ctaTitle: '¿Planea pisos nuevos?',
       alts: [
-        'Piso de tablón con aspecto de madera que encuentra la alfombra en una puerta, en una casa de Katy, Texas, con otra puerta hacia un cuarto de loseta',
-        'Piso con aspecto de madera en la sala de una casa de Katy, Texas, frente a una chimenea de piedra con repisa de madera',
-        'Piso con aspecto de madera en la sala de una casa de Katy, Texas, junto a la isla de la cocina, con ventanas y loseta más allá',
-        'Piso con aspecto de madera en el descanso de arriba de una casa de Katy, Texas, junto a una escalera con alfombra',
-        'Piso con aspecto de madera en un cuarto abierto con columnas, en una casa de Katy, Texas',
-        'Piso con aspecto de madera en una recámara, visto desde la puerta, en una casa de Katy, Texas',
-        'Piso con aspecto de madera en la sala de una casa de Katy, Texas, junto a una escalera con alfombra y una chimenea de piedra',
+        "Pisos en una casa de Katy, Texas, duela con aspecto de madera que encuentra la alfombra en una puerta, y loseta en la puerta de al lado",
+        "Pisos en la sala de una casa de Katy, Texas, duela con aspecto de madera frente a una chimenea de piedra con repisa de madera",
+        "Pisos en una casa de Katy, Texas, duela con aspecto de madera en la sala, junto a la isla de la cocina",
+        "Pisos en una casa de Katy, Texas, duela con aspecto de madera en el descanso de arriba, junto a una escalera con alfombra",
+        "Pisos en una casa de Katy, Texas, duela con aspecto de madera en un cuarto abierto con columnas",
+        "Pisos en una casa de Katy, Texas, duela con aspecto de madera en una recámara, vista desde la puerta",
+        "Pisos en la sala de una casa de Katy, Texas, duela con aspecto de madera junto a una escalera con alfombra y una chimenea de piedra",
       ],
       videoAlt:
         'Video vertical de un piso con aspecto de madera en la sala de una casa de Katy, Texas, terminado en 2026',
     },
   ),
 ];
+
+export const esTransformationSection = {
+  eyebrow: 'Antes y después',
+  title: 'Transformaciones',
+  lede: 'Primero cocina, baño y pisos, luego restauración por daño de agua, y después el techo.',
+};
+
+assertTransformationCopy(
+  '/es/projects#transformaciones',
+  [esTransformationSection.eyebrow, esTransformationSection.title, esTransformationSection.lede].join('\n'),
+);
 
 const bySlug = new Map(esProjectPages.map((page) => [page.slug, page]));
 

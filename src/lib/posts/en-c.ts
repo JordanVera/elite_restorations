@@ -1665,9 +1665,9 @@ export const houstonPostsC: Article[] = [
     ctaBody:
       'Call (713) 909-0034 to schedule an estimate. We look at the boxes, the floor, and the wall behind the range before anything is ordered. Family-owned, serving Houston since 1993.',
     related: [
+      'copperfield-primary-bathroom-shower-vanity-floor',
       'houston-kitchen-remodel-ideas',
       'quartz-vs-granite-countertops-houston',
-      'remodeling-a-houston-ranch-house',
     ],
     faqs: [
       {
@@ -1765,6 +1765,10 @@ export const houstonPostsC: Article[] = [
               { href: '/backsplash', label: 'Backsplash' },
               { href: '/copperfield-tx', label: 'Copperfield' },
               { href: '/bathroom-remodeling-copperfield-tx', label: 'Bathroom remodeling in Copperfield' },
+              {
+                href: '/copperfield-primary-bathroom-shower-vanity-floor',
+                label: 'Primary bath in a Copperfield house',
+              },
               { href: '/expo-stone-countertops-houston', label: 'Expo Stone countertops' },
               { href: '/houston-kitchen-remodel-ideas', label: 'Kitchen remodel ideas for Houston houses' },
               {
@@ -1773,6 +1777,148 @@ export const houstonPostsC: Article[] = [
               },
               { href: '/kitchen-backsplash-cinco-ranch-katy', label: 'Backsplash after the counters' },
               { href: '/kitchen-remodel-cost-houston', label: 'What changes a kitchen remodel cost' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'copperfield-primary-bathroom-shower-vanity-floor',
+    title: 'A walk-in shower, vanity, and tile floor in a Copperfield bath',
+    metaTitle: 'Copperfield Primary Bath Remodel',
+    crumb: 'Primary bath',
+    lines: ['A walk-in shower,', 'then the vanity and tile.'],
+    description:
+      'A Copperfield primary bath: walk-in shower, vanity, and tile floor, and what the old pan and the conventional slab decide first.',
+    lede: 'Copperfield is brick houses from the late 1970s and the 1980s, on conventional concrete slabs, between Highway 6, Clay Road, FM 529, and Barker Cypress Road. The primary bath and the smaller hall bath were often updated one piece at a time, the same way the kitchens were. A walk-in shower, a new vanity, and a tile floor are a common next step after the cabinets and counters. The order still matters more than the catalog.',
+    image: '/images/projects/bathrooms/patterned-floor-marble-shower.jpg',
+    service: 'bathroom-remodeling',
+    ctaTitle: 'Want the primary bath measured?',
+    ctaBody:
+      'Call (713) 909-0034 to schedule an estimate. We look at the shower, the vanity wall, and the floor before anything is ordered. Family-owned, serving Houston since 1993.',
+    related: [
+      'copperfield-kitchen-cabinet-countertop-replacement',
+      'houston-bathroom-remodel-guide',
+      'sugar-land-tub-to-shower-conversion',
+    ],
+    faqs: [
+      {
+        q: 'Can the new shower keep the old drain?',
+        a: 'Often, yes. The slab in Copperfield is conventional concrete, not post-tension, so there is no cable to locate. Building on the drain the tub used avoids a cut. Moving the drain means cutting that concrete. We choose before the bath comes apart.',
+      },
+      {
+        q: 'Will a double vanity fit in this bath?',
+        a: 'Sometimes. We measure the wall, the door swing, and the space beside the toilet before a second sink is ordered. A crowded second basin is a worse morning than one vanity that leaves a clear path. When the wall is long enough, the cabinet is set level and the top is templated from the room.',
+      },
+      {
+        q: 'Does the tile floor go in before the vanity?',
+        a: 'Decide first whether the floor runs under the vanity or stops at it. That choice sets the cabinet height. The tile itself goes in after demolition and after the shower is waterproofed, so the floor meets the curb in a clean line. The vanity follows that height.',
+      },
+      {
+        q: 'Can I stay in the house during the work?',
+        a: 'Yes, if a hall bath stays in use, or if we name the days the water is off when this is the only bath. We close the primary bath off from the rest of the house and keep a path through. A same-place finish usually stays on the finish side. Moving the drain is different. Copperfield is in the City of Houston, so any permit comes from Houston. We check the address and the scope before work starts.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Why these baths get replaced in pieces',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Copperfield kept a primary bath and a smaller hall bath in these one-story and two-story brick plans. Over the years a lot of the primary baths were refreshed the way the kitchens were: new tile in one decade, a vanity in another, a tub that stayed from the first owner. That is a normal way to live in a house. It also means the old and new parts have to meet. A new vanity set on a floor that will be replaced next year, or a shower tiled before anyone decides whether the drain stays, makes the second step harder.',
+          },
+          {
+            type: 'p',
+            text: 'So the first question is not which tile you liked in a photo. It is which parts are going out now, and which parts are staying. We write that down, and we only touch the items you list. We do not force one package onto a bath that was never remade all at once. When the house has a hall bath, that room can stay in daily use while the primary bath is the job site. The cabinet and countertop note is the matching page for the kitchen in the same house. This page stays with the primary bath.',
+          },
+        ],
+      },
+      {
+        heading: 'The shower, then the vanity and the floor',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The shower is the wet wall, so it is settled before the vanity and the floor. Tile is the finish. The pan and the waterproofing under it keep water out of the wall. A glass door does not make a shower waterproof. We waterproof the pan, the walls, the corners, the curb, and any niche, then we set the tile. The valve goes in while the wall is open, at the depth the trim needs. We buy shower valves and the fixtures around them from Ferguson and install them. A trim piece bought after the wall is closed cannot straighten a valve that was set crooked.',
+          },
+          {
+            type: 'p',
+            text: 'The slab in Copperfield is conventional concrete, not post-tension, so there is no cable to locate before a drain is considered. Moving the drain means cutting that concrete. Building the new shower on the drain the tub already uses avoids the cut, and we choose between the two before anyone takes the bath apart. A curb is the usual way to keep the existing drain and leave the floor outside the shower at its current height. A floor with no curb has to slope to the drain, which usually means a lower drain and a cut. If the tub is still the one someone uses, it can stay.',
+          },
+        ],
+      },
+      {
+        heading: 'What the old surround and the slab show',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Pulling the old surround shows what the room has been doing. At the valve, along the tub, and at the bottom of the studs we look for soft wood, a stained floor, and a base that has stayed damp. A wall that looks fine from the room can hide an old slow leak. Rotten material comes out and wet material dries before a new pan goes down. A new shower is not set over a wet wall. On a two-story plan, a stain on the ceiling below is part of the same look. These houses have no crawlspace, so the water is in the wall and on the slab.',
+          },
+          {
+            type: 'p',
+            text: 'If water from a leak reaches the bath and insurance is involved, Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage and payment. The walk-in shower, the vanity, and the tile you want after the drying are a remodel you choose.',
+          },
+        ],
+      },
+      {
+        heading: 'Vanity height and the tile floor',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Measure the vanity wall before anyone orders a double sink. The primary bath is the larger of the two baths in the house. A second basin can crowd the door, the toilet, and the shower curb. One sound vanity, with a real light, can be the better fit. When the wall is long enough for two sinks, we set the boxes level and template the top from the room as it stands, the same way a kitchen counter waits on the cabinets. Ordering stone before the vanity exists means cutting to a guess. When the top is stone, clients pick the slab at the Expo Stone yard at 1055 W Sam Houston Pkwy N in Houston, and Elite installs it.',
+          },
+          {
+            type: 'p',
+            text: 'Decide before the vanity is ordered whether the new floor runs under it or stops at it. That choice changes the height of the cabinet and the toe kick. The slab is old enough to be uneven, and carpet has hidden ridges for decades. Large tile needs a flatter floor than the carpet did. We check flatness on the visit and level the area the tile will cover. Vinyl plank will also show a ridge the carpet hid, once the concrete is flat and dry. Laminate does not belong in this bath. The floor goes in after the dusty demolition and after the waterproofing, so the tile meets the curb in a clean line. Outlets and the light are decided before they disappear behind the finish.',
+          },
+        ],
+      },
+      {
+        heading: 'Permits, the association, and living through it',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Copperfield is in the City of Houston, so a permit the work requires comes from Houston. Moving the drain or changing plumbing is different from a same-place finish. Many streets also have an association that reviews the outside of the house. The bath inside is usually beyond that review, but not every street has the same group, so we ask about yours. A fence or a front color is their subject more often than a shower.',
+          },
+          {
+            type: 'p',
+            text: 'We do not lock a count of days until we see the bath. The order is steady: protect the house, open the shower, repair what the opening shows, waterproof, set the floor and the wall tile, set the vanity, then measure the glass from the finished opening. Houston humidity does not dry a shower by itself, so the fan has to send steam outside the house, not into the attic. The grout needs time before daily use, and we say how much from the products on the job. Call (713) 909-0034 with the address and a photo of the tub and the vanity wall. We schedule Copperfield from our office in west Houston, Monday through Saturday, 8:00 AM to 6:00 PM.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+              {
+                href: '/bathroom-remodeling-copperfield-tx',
+                label: 'Bathroom remodeling in Copperfield',
+              },
+              {
+                href: '/bathroom-remodeling-houston-tx',
+                label: 'Bathroom remodeling in Houston',
+              },
+              { href: '/tile-flooring', label: 'Tile flooring' },
+              { href: '/copperfield-tx', label: 'Copperfield' },
+              {
+                href: '/copperfield-kitchen-cabinet-countertop-replacement',
+                label: 'Cabinets and counters in a Copperfield kitchen',
+              },
+              { href: '/kitchen-remodeling-copperfield-tx', label: 'Kitchen remodeling in Copperfield' },
+              { href: '/houston-bathroom-remodel-guide', label: 'Houston bathroom remodel guide' },
+              {
+                href: '/sugar-land-tub-to-shower-conversion',
+                label: 'A tub-to-shower conversion in Sugar Land',
+              },
+              { href: '/houston-flooring-for-humidity', label: 'Floors and Houston humidity' },
+              {
+                href: '/floor-and-decor-flooring-installation-houston',
+                label: 'Tile from Floor & Decor',
+              },
+              { href: '/expo-stone-countertops-houston', label: 'Expo Stone countertops' },
+              {
+                href: '/bathroom-remodel-cost-houston',
+                label: 'What changes a bathroom remodel cost',
+              },
               { href: '/contact', label: 'Contact' },
             ],
           },

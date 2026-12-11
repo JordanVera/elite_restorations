@@ -2,8 +2,14 @@ import type { Metadata } from 'next';
 
 import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
+import { ProjectTransformations } from '@/components/project-transformations';
 import { ProjectsBrowser, type BrowserPhoto } from '@/components/projects-browser';
 import { withSpanishImage } from '@/lib/es/image-text';
+import { esTransformationSection } from '@/lib/es/project-pages';
+import {
+  esTransformationPhaseLabels,
+  spanishProjectTransformations,
+} from '@/lib/es/project-stories';
 import { projectCategories, projects } from '@/lib/projects';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
@@ -44,6 +50,15 @@ export default function SpanishProjectsPage() {
         lede="Fotos de cocinas, baños y pisos, luego restauración por daño de agua, y después los demás oficios, en el área de Houston. Somos una empresa familiar y servimos a Houston desde 1993. Salimos de nuestra oficina en el oeste de Houston."
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Proyectos', path: '/es/projects' }]}
+      />
+      <ProjectTransformations
+        eyebrow={esTransformationSection.eyebrow}
+        title={esTransformationSection.title}
+        lede={esTransformationSection.lede}
+        items={spanishProjectTransformations}
+        phaseLabels={esTransformationPhaseLabels}
+        locale="es"
+        zoomPrefix="Ver la foto más grande"
       />
       <section aria-label="Fotos de proyectos" className="py-14 md:py-20">
         <div className="gutter mx-auto max-w-[120rem]">

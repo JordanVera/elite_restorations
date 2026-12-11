@@ -2,15 +2,18 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
+import { FaqSection } from "@/components/faq-section";
 import { HomeTrustBar } from "@/components/home/home-trust-bar";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
+import { WinterPipeBanner } from "@/components/home/winter-pipe-banner";
 import { DiscoverLinks, HomeRestorationSection } from "@/components/seo-sections";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { esHubs } from "@/lib/es/hubs";
 import { withSpanishImage } from "@/lib/es/image-text";
 import { servicesInDisplayOrder } from "@/lib/services";
 import { compareHomeServiceOrder } from "@/lib/service-nav";
+import { homeFaqsEs } from "@/lib/faqs/home";
 import { discoverEs, homeRestorationEs } from "@/lib/seo-sections";
 import { site } from "@/lib/site";
 
@@ -49,6 +52,7 @@ export default function SpanishHomePage() {
       <section aria-labelledby="hero-heading" className="kitchen-hero">
         <KitchenSlideshow locale="es" />
         <div className="kitchen-shade" />
+        <WinterPipeBanner locale="es" />
         <div className="kitchen-copy gutter">
           <p className="kitchen-eyebrow">
             <span />
@@ -76,6 +80,8 @@ export default function SpanishHomePage() {
             <Link href="/es/restoration-company-houston">empresa de restauración en Houston</Link>.
             Después de un huracán, granizo o helada, vea{" "}
             <Link href="/es/houston-storm-damage">ayuda por tormenta</Link>.
+            {" "}¿No sabe qué necesita esta noche? Lea{" "}
+            <Link href="/es/restoration-vs-remodel">restauración o remodelación</Link>.
           </p>
           <div className="kitchen-actions">
             <Link className="kitchen-primary" href="/es/contact">
@@ -111,11 +117,14 @@ export default function SpanishHomePage() {
           { href: "/es/tile-flooring", label: "Pisos de loseta" },
           { href: "/es/vinyl-flooring", label: "Pisos de vinil" },
           { href: "/es/laminate-flooring", label: "Pisos laminados" },
+          { href: "/es/restoration-vs-remodel", label: "Restauración o remodelación" },
           { href: "/es/water-damage-restoration", label: "Daño de agua" },
+          { href: "/es/emergency-water-damage", label: "Emergencia de agua" },
           { href: "/es/roofing", label: "Techos" },
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },
           { href: "/es/houston-storm-damage", label: "Tormenta en Houston" },
           { href: "/es/commercial-storm-restoration", label: "Comercios y apartamentos" },
+          { href: "/es/permits", label: "Permisos en Houston" },
         ]}
       />
       <HomeRestorationSection
@@ -130,6 +139,13 @@ export default function SpanishHomePage() {
         heading={discoverEs.heading}
         intro={discoverEs.intro}
         links={discoverEs.links}
+      />
+      <FaqSection
+        id="es-home-faq-heading"
+        eyebrow="Preguntas"
+        title="Conviene saber."
+        items={homeFaqsEs}
+        inLanguage="es"
       />
     </>
   );

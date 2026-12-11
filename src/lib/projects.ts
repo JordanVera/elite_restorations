@@ -1,5 +1,6 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
-import { humanize, img, type Img } from '@/lib/images';
+import { img, type Img } from '@/lib/images';
+import { photoAltSpanish, projectPhotoAlts } from '@/lib/project-photo-alts';
 import { fitDescription, titleFits } from '@/lib/seo';
 
 export type ProjectCategory =
@@ -62,125 +63,6 @@ export const projectCategories: ProjectCategory[] = [
   'Commercial',
 ];
 
-const altOverrides: Record<string, string> = {
-  'kitchens/coffered-ceiling-island.jpg':
-    'Houston kitchen remodel with a coffered ceiling, twin marble islands and pendant lighting',
-  'bathrooms/white-vanity-oval-mirrors.webp':
-    'Houston bathroom remodel with a white double vanity, marble wall and oval mirrors',
-  'flooring/dark-floors-french-doors.jpg':
-    'Dark wood-look plank floor in a Houston home, running toward black-framed French doors',
-  'roofing/brick-house-missing-shingles.webp':
-    'Roofer repairing shingles on a brick Houston home',
-  'roofing/roofer-ladder-underlayment.webp':
-    'Roofer on a ladder installing the layer under the shingles on a Houston roof',
-  'roofing/tarp-aerial-full-roof.jpg':
-    'Aerial view of an emergency tarp covering a Houston roof',
-  'restoration/air-movers-drying.jpg':
-    'Air movers drying a water-damaged room in a Houston home',
-  'cypress/01-before-floors-torn-out.jpg':
-    'Downstairs in a Cypress home with the old flooring torn out and the slab exposed',
-  'cypress/02-during-room-prepped.jpg':
-    'Downstairs room in a Cypress home, prepped and contained, with air movers set out',
-  'cypress/03-during-self-leveler.jpg':
-    'Self-leveling compound poured on a Cypress slab to flatten it',
-  'cypress/04-after-dining-room-flooring.jpg':
-    'Dining room in a Cypress home with new wood-look luxury vinyl plank flooring',
-  'cypress/05-after-living-room-flooring.jpg':
-    'Living room in a Cypress home with new wood-look luxury vinyl plank flooring',
-  'cypress/06-after-kitchen.jpg':
-    'Cypress kitchen with new shaker-style cabinets, quartz countertops, and a backsplash',
-  'cypress/07-after-kitchen-counters.jpg':
-    'Cypress kitchen counter with quartz, an undermount stainless sink, and shaker-style cabinets',
-  'cypress/08-after-stairs.jpg':
-    'Stair treads in a Cypress home, finished in the same wood-look as the new flooring',
-  'crosby/01-before-kitchen-water-damage.jpg':
-    'Kitchen in a Crosby home with the flooring torn out down to a stained, water-damaged subfloor',
-  'crosby/02-before-bathroom-subfloor.jpg':
-    'Bathroom in a Crosby home with the floor torn out to a stained, water-damaged subfloor, and a stained hallway floor',
-  'crosby/03-before-damaged-rafters.jpg':
-    'Badly water-stained, damaged wood rafters overhead in a Crosby home',
-  'crosby/04-during-bathroom-drying.jpg':
-    'A dehumidifier and an air mover drying the bathroom in a Crosby home',
-  'crosby/05-during-kitchen-drying.jpg':
-    'A dehumidifier drying the kitchen in a Crosby home',
-  'crosby/06-after-kitchen.jpg':
-    'Crosby kitchen with new gray shaker-style cabinets, a built-in microwave cabinet, light granite countertops, and a white subway tile backsplash',
-  'crosby/07-after-kitchen-wide.jpg':
-    'Crosby kitchen with gray shaker-style cabinets, light granite countertops, a white subway tile backsplash, and wood-look flooring',
-  'crosby/08-after-shower.jpg':
-    'New tub in a Crosby bathroom with a white marble-look wall surround and matte black shower fixtures',
-  'crosby/09-after-bathroom.jpg':
-    'Crosby bathroom with a new vanity, a granite top, wood-look flooring, a new tub, and a white marble-look wall surround',
-  'katy-deck/katy-composite-deck-01.jpg':
-    'Open hot tub on a gray composite deck built by Elite Restorations in Katy, TX, with trees beyond a black fence.',
-  'katy-deck/katy-composite-deck-02.jpg':
-    'Finished composite deck and closed hot tub platform with dark fascia and red rock, built by Elite Restorations in Katy, TX.',
-  'katy-deck/katy-composite-deck-03.jpg':
-    'Angled view of an open hot tub on composite deck boards built by Elite Restorations in Katy, TX.',
-  'katy-deck/katy-composite-deck-04.jpg':
-    'Composite deck with built-in steps and an open hot tub, seen from the yard, built by Elite Restorations in Katy, TX.',
-  'katy-deck/katy-composite-deck-05.jpg':
-    'Close-up of the composite deck corner, dark fascia, and built-in steps built by Elite Restorations in Katy, TX.',
-  'katy-deck/katy-composite-deck-06.jpg':
-    'Full-length view of a composite deck and closed hot tub along the back of a house in Katy, TX, built by Elite Restorations.',
-  'katy-closet/katy-custom-walk-in-closet-hanging-rods.webp':
-    'Custom walk-in closet in Katy, TX with double hanging rods and a pull-down wardrobe lift in an espresso finish',
-  'katy-closet/katy-custom-walk-in-closet-dresser.webp':
-    'Built-in espresso dresser with twelve drawers and brushed nickel bar pulls, plus open shelves above, in a Katy, TX walk-in closet',
-  'katy-closet/katy-custom-walk-in-closet-shoe-shelving.webp':
-    'Floor-to-ceiling espresso shoe shelving beside a built-in dresser in a custom walk-in closet in Katy, TX',
-  'katy-bathroom/katy-marble-bathroom-01.jpg':
-    'Square rain shower head over large white and gray marble-look tile, with a recessed niche lined in hex mosaic, in a Katy bathroom finished by Elite Restorations.',
-  'katy-bathroom/katy-marble-bathroom-02.jpg':
-    'Frameless glass walk-in shower in Katy, TX, with marble-look walls, a rain shower head, a handheld, two mosaic niches, a pebble floor, a built-in bench, and a glass-block window, finished by Elite Restorations.',
-  'katy-bathroom/katy-marble-bathroom-03.jpg':
-    'Walk-in shower in Katy with a rain shower head, a handheld, a built-in bench, and a glass-block window, lined in large marble-look tile, finished by Elite Restorations.',
-  'katy-bathroom/katy-marble-bathroom-04.jpg':
-    'Frameless glass shower in Katy, TX, with marble-look walls, two recessed mosaic niches, a built-in bench, a pebble mosaic floor, and a square drain, finished by Elite Restorations.',
-  'katy-bathroom/katy-marble-bathroom-05.jpg':
-    'Corner jetted tub with a marble-look deck and tiled apron beside a glass-block window, next to a pebble mosaic shower floor, in a Katy bathroom by Elite Restorations.',
-  'katy-bathroom/katy-marble-bathroom-06.jpg':
-    'White corner jetted tub on a marble-look deck with a tiled apron, a glass-block window, and large floor tile, in a Katy, TX bathroom finished by Elite Restorations.',
-  'stone-home-re-roof-katy/trailer-stone-home.webp':
-    'Elite Restorations dumpster trailer parked in front of a two-story stone home in Katy, TX, with the crew on the brown shingle roof',
-  'stone-home-re-roof-katy/tear-off-decking.webp':
-    'Elite Restorations crew tearing the old roof off down to the decking on a two-story stone home in Katy, TX, with a Ford F-250 and dumpster trailer in the driveway',
-  'stone-home-re-roof-katy/brown-shingles-pergola.webp':
-    'Elite Restorations crew installing brown architectural shingles on a stone home in Katy, TX, above a white pergola',
-  'little-woodrows-katy-freeway/little-woodrows-01.jpg':
-    "Restroom tile and wall-mounted urinals at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-02.jpg':
-    "Restroom tile and sinks at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-04.jpg':
-    "Restroom tile and wall-mounted urinals at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-05.jpg':
-    "Restroom tile and sinks at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-10.jpg':
-    "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-14.jpg':
-    "New flooring and wall paneling in the bar area at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-15.jpg':
-    "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-17.jpg':
-    "New flooring in the bar area at Little Woodrow's on the Katy Freeway",
-  'little-woodrows-katy-freeway/little-woodrows-18.jpg':
-    "New flooring and wall paneling in the bar area at Little Woodrow's on the Katy Freeway",
-  'wood-look-flooring-katy/katy-wood-look-flooring-1.jpg':
-    'Wood-look plank flooring meeting carpet at a doorway in a Katy, Texas home, with another doorway opening to a tiled room',
-  'wood-look-flooring-katy/katy-wood-look-flooring-2.jpg':
-    'Wood-look flooring in a living room in Katy, Texas, in front of a stone fireplace with a wood mantel',
-  'wood-look-flooring-katy/katy-wood-look-flooring-3.jpg':
-    'Wood-look flooring in a living room in Katy, Texas, beside a kitchen island, with windows and a tiled floor beyond',
-  'wood-look-flooring-katy/katy-wood-look-flooring-4.jpg':
-    'Wood-look flooring on an upstairs landing in a Katy, Texas home, next to carpeted stairs',
-  'wood-look-flooring-katy/katy-wood-look-flooring-5.jpg':
-    'Wood-look flooring through an open room with columns in a Katy, Texas home',
-  'wood-look-flooring-katy/katy-wood-look-flooring-6.jpg':
-    'Wood-look flooring in a bedroom, seen through a doorway, in a Katy, Texas home',
-  'wood-look-flooring-katy/katy-wood-look-flooring-7.jpg':
-    'Wood-look flooring in a living room in Katy, Texas, beside carpeted stairs and a stone fireplace',
-};
-
 const projectSeoNames: Record<string, string> = {
   'coffered-ceilings-marble-islands': 'Coffered Kitchen Remodel',
   'timber-and-lantern-light': 'Timber Kitchen Remodel',
@@ -210,20 +92,17 @@ export function projectSeoName(slug: string) {
   return projectSeoNames[slug];
 }
 
-function gallery(folder: string, label: string, files: string[]): Img[] {
+function gallery(folder: string, files: string[]): Img[] {
   return files.map((file) => {
     const key = `${folder}/${file}`;
-    return img(
-      `/images/projects/${key}`,
-      altOverrides[key] ?? `${label} in Houston: ${humanize(file).toLowerCase()}`,
-    );
+    const alt = projectPhotoAlts[key];
+    if (!alt) throw new Error(`Missing alt text for project photo: ${key}`);
+    return img(`/images/projects/${key}`, alt);
   });
 }
 
-const kitchens = (files: string[]) =>
-  gallery('kitchens', 'Kitchen remodel', files);
-const baths = (files: string[]) =>
-  gallery('bathrooms', 'Bathroom remodel', files);
+const kitchens = (files: string[]) => gallery('kitchens', files);
+const baths = (files: string[]) => gallery('bathrooms', files);
 
 const coffered = kitchens([
   'coffered-ceiling-island.jpg',
@@ -285,7 +164,6 @@ const vanities = baths([
   'navy-vanity-gold-pulls.webp',
   'taupe-vanity-marble-floor.jpg',
   'beamed-primary-vanity.jpg',
-  'terracotta-wall-double-vanity.jpg',
   'vanity-linen-cabinet-mosaic-floor.jpg',
   'dark-vanity-glass-block.jpg',
   'black-fixtures-hex-accent.jpg',
@@ -300,7 +178,7 @@ const quietBaths = baths([
   'wallpaper-bath-glass-shower.jpg',
 ]);
 
-const floors = gallery('flooring', 'Flooring', [
+const floors = gallery('flooring', [
   'dark-floors-french-doors.jpg',
   'encaustic-style-tile.jpg',
   'light-plank-empty-room.jpg',
@@ -316,7 +194,7 @@ const floors = gallery('flooring', 'Flooring', [
   'patterned-tile-into-shower.jpg',
 ]);
 
-const hearths = gallery('fireplaces', 'Tile fireplace', [
+const hearths = gallery('fireplaces', [
   'double-height-marble.jpg',
   'linear-marble-wall.jpg',
   'herringbone-surround-mantel.jpg',
@@ -325,7 +203,7 @@ const hearths = gallery('fireplaces', 'Tile fireplace', [
   'tile-surround-lit-shelving.jpg',
 ]);
 
-const tile = gallery('backsplash', 'Backsplash', [
+const tile = gallery('backsplash', [
   'ornate-ceramic-marble-counter.webp',
   'chevron-behind-range.webp',
   'herringbone-behind-range.webp',
@@ -333,13 +211,13 @@ const tile = gallery('backsplash', 'Backsplash', [
   'gold-faucet-detail.webp',
 ]);
 
-const millwork = gallery('carpentry', 'Carpentry', [
+const millwork = gallery('carpentry', [
   'stair-geometric-wall-millwork.jpg',
   'stair-dark-treads-paneling.jpg',
   'exposed-beams-open-plan.jpg',
 ]);
 
-const roofs = gallery('roofing', 'Roofing', [
+const roofs = gallery('roofing', [
   'brick-house-missing-shingles.webp',
   'roofer-ladder-underlayment.webp',
   'brick-home-multi-gable.webp',
@@ -352,17 +230,17 @@ const roofs = gallery('roofing', 'Roofing', [
 ]);
 
 const response = [
-  ...gallery('roofing', 'Emergency roofing', [
+  ...gallery('roofing', [
     'tarp-aerial-full-roof.jpg',
     'tarp-aerial-complex-roof.jpg',
     'tarp-partial-roof.jpg',
   ]),
-  ...gallery('restoration', 'Water damage restoration', [
+  ...gallery('restoration', [
     'air-movers-drying.jpg',
   ]),
 ];
 
-const cypressJob = gallery('cypress', 'Cypress project', [
+const cypressJob = gallery('cypress', [
   '01-before-floors-torn-out.jpg',
   '02-during-room-prepped.jpg',
   '03-during-self-leveler.jpg',
@@ -373,13 +251,13 @@ const cypressJob = gallery('cypress', 'Cypress project', [
   '08-after-stairs.jpg',
 ]);
 
-const stoneHomeReRoof = gallery('stone-home-re-roof-katy', 'Katy re-roof', [
+const stoneHomeReRoof = gallery('stone-home-re-roof-katy', [
   'trailer-stone-home.webp',
   'tear-off-decking.webp',
   'brown-shingles-pergola.webp',
 ]);
 
-const katyWoodLook = gallery('wood-look-flooring-katy', 'Katy wood-look flooring', [
+const katyWoodLook = gallery('wood-look-flooring-katy', [
   'katy-wood-look-flooring-1.jpg',
   'katy-wood-look-flooring-2.jpg',
   'katy-wood-look-flooring-3.jpg',
@@ -389,7 +267,7 @@ const katyWoodLook = gallery('wood-look-flooring-katy', 'Katy wood-look flooring
   'katy-wood-look-flooring-7.jpg',
 ]);
 
-const littleWoodrows = gallery('little-woodrows-katy-freeway', "Little Woodrow's", [
+const littleWoodrows = gallery('little-woodrows-katy-freeway', [
   'little-woodrows-01.jpg',
   'little-woodrows-02.jpg',
   'little-woodrows-04.jpg',
@@ -401,13 +279,13 @@ const littleWoodrows = gallery('little-woodrows-katy-freeway', "Little Woodrow's
   'little-woodrows-18.jpg',
 ]);
 
-const katyCloset = gallery('katy-closet', 'Katy closet', [
+const katyCloset = gallery('katy-closet', [
   'katy-custom-walk-in-closet-hanging-rods.webp',
   'katy-custom-walk-in-closet-dresser.webp',
   'katy-custom-walk-in-closet-shoe-shelving.webp',
 ]);
 
-const katyBath = gallery('katy-bathroom', 'Katy bathroom', [
+const katyBath = gallery('katy-bathroom', [
   'katy-marble-bathroom-01.jpg',
   'katy-marble-bathroom-02.jpg',
   'katy-marble-bathroom-03.jpg',
@@ -416,7 +294,7 @@ const katyBath = gallery('katy-bathroom', 'Katy bathroom', [
   'katy-marble-bathroom-06.jpg',
 ]);
 
-const katyDeck = gallery('katy-deck', 'Katy deck', [
+const katyDeck = gallery('katy-deck', [
   'katy-composite-deck-01.jpg',
   'katy-composite-deck-02.jpg',
   'katy-composite-deck-03.jpg',
@@ -425,7 +303,7 @@ const katyDeck = gallery('katy-deck', 'Katy deck', [
   'katy-composite-deck-06.jpg',
 ]);
 
-const crosbyJob = gallery('crosby', 'Crosby project', [
+const crosbyJob = gallery('crosby', [
   '01-before-kitchen-water-damage.jpg',
   '02-before-bathroom-subfloor.jpg',
   '03-before-damaged-rafters.jpg',
@@ -437,7 +315,7 @@ const crosbyJob = gallery('crosby', 'Crosby project', [
   '09-after-bathroom.jpg',
 ]);
 
-const exteriors = gallery('siding', 'Siding', [
+const exteriors = gallery('siding', [
   'farmhouse-board-and-batten.jpg',
   'finished-exterior-corner.jpg',
   'soffit-and-sconce-detail.jpg',
@@ -1026,6 +904,244 @@ export function storyItemsForService(serviceSlug: string): ServiceGalleryItem[] 
   return galleryItemsForService(serviceSlug, true);
 }
 
+export type TransformationPhase = 'before' | 'during' | 'after' | 'inspection';
+
+export type TransformationGroup = {
+  phase: TransformationPhase;
+  images: Img[];
+};
+
+export type ProjectTransformation = {
+  id: 'kitchen' | 'bathroom' | 'flooring' | 'water-damage' | 'roofing';
+  /** Project story these photos belong with. */
+  slug: string;
+  trade: string;
+  /** Gallery category, when the card should name that section. */
+  kicker?: string;
+  place: string;
+  when: string;
+  summary: string;
+  linkLabel: string;
+  groups: TransformationGroup[];
+};
+
+export const transformationIntro = {
+  eyebrow: 'Before and after',
+  title: 'Transformations',
+  lede: 'Kitchen, bathroom, and flooring first, then water damage restoration, then roofing.',
+};
+
+export const transformationPhaseLabels: Record<TransformationPhase, string> = {
+  before: 'Before',
+  during: 'During',
+  after: 'After',
+  inspection: 'Inspection',
+};
+
+function projectPhoto(slug: string, filename: string): Img {
+  const project = projects.find((item) => item.slug === slug);
+  const image = project?.gallery.find((item) => item.src.endsWith(`/${filename}`));
+  if (!image) throw new Error(`Missing project photo ${slug}/${filename}`);
+  return image;
+}
+
+const cypressKitchen = 'blackhorse-ranch-cypress';
+const crosbyRepair = 'crosby-water-damage';
+const katyRoof = 'stone-home-re-roof-katy';
+
+export const projectTransformations: ProjectTransformation[] = [
+  {
+    id: 'kitchen',
+    slug: cypressKitchen,
+    trade: 'Kitchen',
+    place: 'Cypress',
+    when: 'October 2026',
+    summary:
+      'The sink wall and the refrigerator wall in a Cypress kitchen, before new shaker-style cabinets, quartz counters, a backsplash, and an undermount stainless sink. Finished October 2026 in BlackHorse Ranch.',
+    linkLabel: 'See this Cypress project',
+    groups: [
+      {
+        phase: 'before',
+        images: [
+          img(
+            '/images/projects/cypress/00-before-kitchen.jpg',
+            'Cypress kitchen sink wall before the remodel, with the cabinets removed, a worn double stainless sink, and the tile floor still in place',
+          ),
+          img(
+            '/images/projects/cypress/00-before-kitchen-2.jpg',
+            'Cypress kitchen before the remodel, with a black refrigerator beside a bare counter and the cabinets removed',
+          ),
+        ],
+      },
+      {
+        phase: 'after',
+        images: [
+          projectPhoto(cypressKitchen, '07-after-kitchen-counters.jpg'),
+          projectPhoto(cypressKitchen, '06-after-kitchen.jpg'),
+          img(
+            '/images/projects/cypress/08-after-kitchen-fridge-sink.jpg',
+            'Cypress kitchen after the remodel, with shaker-style cabinets, a stainless refrigerator, quartz counters, and an undermount sink by the window',
+          ),
+        ],
+      },
+    ],
+  },
+  {
+    id: 'bathroom',
+    slug: crosbyRepair,
+    trade: 'Bathroom',
+    place: 'Crosby',
+    when: 'April 2025',
+    summary:
+      'A Crosby bathroom with the floor torn out to a stained subfloor, then a new vanity, a granite top, a tub, and a white marble-look wall. Finished April 2025.',
+    linkLabel: 'See this Crosby project',
+    groups: [
+      {
+        phase: 'before',
+        images: [projectPhoto(crosbyRepair, '02-before-bathroom-subfloor.jpg')],
+      },
+      {
+        phase: 'after',
+        images: [projectPhoto(crosbyRepair, '09-after-bathroom.jpg')],
+      },
+    ],
+  },
+  {
+    id: 'flooring',
+    slug: cypressKitchen,
+    trade: 'Flooring',
+    place: 'Cypress',
+    when: 'October 2026',
+    summary:
+      'Downstairs in a Cypress home after the old flooring came out, down to the slab, then wood-look luxury vinyl plank in the dining room and the living room. Finished October 2026.',
+    linkLabel: 'See this Cypress project',
+    groups: [
+      {
+        phase: 'before',
+        images: [projectPhoto(cypressKitchen, '01-before-floors-torn-out.jpg')],
+      },
+      {
+        phase: 'after',
+        images: [
+          projectPhoto(cypressKitchen, '04-after-dining-room-flooring.jpg'),
+          projectPhoto(cypressKitchen, '05-after-living-room-flooring.jpg'),
+        ],
+      },
+    ],
+  },
+  {
+    id: 'water-damage',
+    slug: crosbyRepair,
+    trade: 'Water damage restoration',
+    place: 'Crosby',
+    when: 'April 2025',
+    summary:
+      'A Crosby kitchen opened to a stained, water-damaged subfloor, with damaged rafters overhead. A dehumidifier and air movers dried the bathroom and the kitchen, and the kitchen was rebuilt with gray shaker cabinets, light granite, and wood-look flooring. Finished April 2025.',
+    linkLabel: 'See this Crosby project',
+    groups: [
+      {
+        phase: 'before',
+        images: [
+          projectPhoto(crosbyRepair, '01-before-kitchen-water-damage.jpg'),
+          projectPhoto(crosbyRepair, '03-before-damaged-rafters.jpg'),
+        ],
+      },
+      {
+        phase: 'during',
+        images: [
+          projectPhoto(crosbyRepair, '04-during-bathroom-drying.jpg'),
+          projectPhoto(crosbyRepair, '05-during-kitchen-drying.jpg'),
+        ],
+      },
+      {
+        phase: 'after',
+        images: [projectPhoto(crosbyRepair, '07-after-kitchen-wide.jpg')],
+      },
+    ],
+  },
+  {
+    id: 'roofing',
+    slug: katyRoof,
+    trade: 'Roofing',
+    kicker: 'Roof & exterior',
+    place: 'Katy',
+    when: '2025',
+    summary:
+      'A full re-roof on a two-story stone home in Katy. The crew tore the old roof off down to the decking, then installed brown architectural shingles. Finished in 2025. The last three photos show hail hits marked in chalk.',
+    linkLabel: 'See this Katy re-roof',
+    groups: [
+      {
+        phase: 'during',
+        images: [projectPhoto(katyRoof, 'tear-off-decking.webp')],
+      },
+      {
+        phase: 'after',
+        images: [projectPhoto(katyRoof, 'brown-shingles-pergola.webp')],
+      },
+      {
+        phase: 'inspection',
+        images: [
+          img(
+            '/images/hail-ridge-chalk-yellow.jpg',
+            'Example of hail damage on roof ridge caps, hits circled in chalk',
+          ),
+          img(
+            '/images/hail-bruise-closeup-chalk-yellow.jpg',
+            'Hail bruise on a Houston shingle roof',
+          ),
+          img(
+            '/images/hail-test-square-chalk-yellow.jpg',
+            'Example hail test squares chalked on a shingle roof',
+          ),
+        ],
+      },
+    ],
+  },
+];
+
+const transformationOrder = ['kitchen', 'bathroom', 'flooring', 'water-damage', 'roofing'] as const;
+
+const transformationBlocked =
+  /77082|281-748-0227|2817480227|free estimate|estimado gratis|\bmold\b|\bmoho\b/i;
+
+export function assertTransformationCopy(label: string, text: string) {
+  assertCopyAllowed(label, text);
+  if (transformationBlocked.test(text)) {
+    const match = text.match(transformationBlocked);
+    throw new Error(`${label} uses a blocked phrase: ${match?.[0] ?? ''}`);
+  }
+}
+
+function transformationBlob(item: ProjectTransformation) {
+  return [
+    item.trade,
+    item.kicker ?? '',
+    item.place,
+    item.when,
+    item.summary,
+    item.linkLabel,
+    ...item.groups.flatMap((group) => group.images.map((image) => image.alt)),
+  ].join('\n');
+}
+
+if (projectTransformations.map((item) => item.id).join() !== transformationOrder.join()) {
+  throw new Error('Transformations must stay in remodel-first order');
+}
+
+for (const item of projectTransformations) {
+  assertTransformationCopy(`/projects#${item.id}`, transformationBlob(item));
+}
+
+assertTransformationCopy(
+  '/projects#transformations',
+  [transformationIntro.eyebrow, transformationIntro.title, transformationIntro.lede].join('\n'),
+);
+
+const vanity = projects.find((item) => item.slug === 'vanities-gold-and-glass');
+if (!vanity || vanity.gallery.some((image) => image.src.includes('terracotta'))) {
+  throw new Error('Terracotta vanity photo must stay out of Vanities in Gold & Glass');
+}
+
 const phone = '(713) 909-0034';
 
 for (const project of projects) {
@@ -1061,4 +1177,9 @@ for (const project of projects) {
       project.video?.alt ?? '',
     ].join('\n'),
   );
+  for (const image of project.gallery) {
+    if (!photoAltSpanish[image.alt]) {
+      throw new Error(`Spanish alt text missing for ${image.src}`);
+    }
+  }
 }

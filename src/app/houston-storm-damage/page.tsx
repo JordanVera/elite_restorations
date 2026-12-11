@@ -39,6 +39,7 @@ export default function HoustonStormDamagePage() {
       faqs={stormPage.faqs}
       related={[
         { href: "/emergency", label: "Emergency help" },
+        { href: "/emergency-water-damage", label: "Emergency water damage" },
         { href: "/roofing-emergency-tarp-repair", label: "Emergency roof tarping" },
         { href: "/emergency-board-up", label: "Boarding up broken windows and doors" },
         { href: "/water-damage-restoration", label: "Water damage restoration" },

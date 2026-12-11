@@ -70,14 +70,14 @@ export const caseStudies: readonly CaseStudy[] = [
         todo: 'TODO-GEORGE',
         image: img(
           '/images/projects/restoration/air-movers-drying.jpg',
-          'Air movers drying a water-damaged room in a Houston home',
+          'Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened',
         ),
       },
       {
         todo: 'TODO-GEORGE',
         image: img(
           '/images/services/water-damage-restoration.jpg',
-          'Air movers drying a Houston home during water damage restoration',
+          'Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened',
         ),
       },
     ],
@@ -116,14 +116,14 @@ export const caseStudies: readonly CaseStudy[] = [
         todo: 'TODO-GEORGE',
         image: img(
           '/images/services/kitchen-remodeling.jpg',
-          'Houston kitchen remodel with a coffered ceiling, marble island and pendant lighting',
+          'Kitchen remodeling in Houston with a coffered ceiling, white cabinets, marble counters, and two islands with upholstered stools',
         ),
       },
       {
         todo: 'TODO-GEORGE',
         image: img(
           '/images/projects/kitchens/coffered-ceiling-island.jpg',
-          'Houston kitchen remodel with a coffered ceiling, twin marble islands and pendant lighting',
+          'Kitchen remodeling in Houston with a coffered ceiling, white cabinets, marble counters, and two islands with upholstered stools',
         ),
       },
     ],

@@ -17,87 +17,111 @@ function shot(src: string, alt: string, href?: string, caption?: string): Edited
 
 const kitchenNavy = shot(
   '/images/edited/kitchen-navy.webp',
-  'Finished kitchen with a navy island, white cabinets, and a farmhouse sink',
+  'Kitchen remodeling in Houston with a navy island, white cabinets, and a farmhouse sink',
   '/projects/hoods-ranges-and-cooking-walls',
+  'Finished kitchen with a navy island, white cabinets, and a farmhouse sink',
 );
 const kitchenQuartz = shot(
   '/images/edited/kitchen-quartz.webp',
-  'White kitchen with a quartz island and a tile backsplash',
+  'Kitchen remodeling in Houston with a white quartz island and a tile backsplash',
   '/projects/hoods-ranges-and-cooking-walls',
+  'White kitchen with a quartz island and a tile backsplash',
 );
 const backsplash = shot(
   '/images/edited/backsplash-arabesque.webp',
+  'Kitchen remodeling in Houston with an arabesque tile backsplash above a light stone counter',
+  undefined,
   'Arabesque tile backsplash above a light stone counter',
 );
 const bathMarble = shot(
   '/images/edited/bath-marble.webp',
+  'Bathroom remodeling in Houston with a marble shower and a frameless glass door',
+  undefined,
   'Marble shower with a frameless glass door',
 );
 const bathKaty = shot(
   '/images/edited/bath-katy.webp',
-  'Marble shower wall with a rain head and a tiled niche',
+  'Bathroom remodeling in Katy, TX, a marble shower wall with a rain head and a tiled niche',
   '/projects/katy-marble-bathroom',
+  'Marble shower wall with a rain head and a tiled niche',
 );
 const powder = shot(
   '/images/projects/bathrooms/navy-vanity-gold-pulls.webp',
-  'Painted navy vanity with gold pulls and a vessel sink',
+  'Bathroom remodeling in Houston with a navy vanity, gold pulls, and white vessel sinks',
   '/projects/vanities-gold-and-glass',
+  'Painted navy vanity with gold pulls and a vessel sink',
 );
 const woodLight = shot(
   '/images/edited/wood-light.webp',
+  'Wood flooring in a Houston home, light planks in an empty finished room',
+  undefined,
   'Light wood plank flooring in an empty finished room',
 );
 const tilePattern = shot(
   '/images/edited/tile-pattern.webp',
+  'Tile flooring in a Houston home, patterned tile seen through a doorway',
+  undefined,
   'Patterned tile floor seen through a doorway',
 );
 const vinylRoom = shot(
   '/images/edited/vinyl-room.webp',
+  'Flooring in a Houston home, wood-look planks in a bright finished room',
+  undefined,
   'Wood-look plank flooring in a bright finished room',
 );
 const plankGray = shot(
   '/images/projects/flooring/stair-landing-hardwood.jpg',
-  'Wood plank flooring across a stair landing',
+  'Wood flooring in a Houston home, planks across a stair landing with a dark rail',
   '/projects/floors-that-hold-the-room',
+  'Wood plank flooring across a stair landing',
 );
 const stair = shot(
   '/images/edited/stair-millwork.webp',
-  'Stair rail and geometric wall paneling',
+  'Carpentry in a Houston home, a stair rail and geometric wall panels',
   '/projects/stairs-beams-and-millwork',
+  'Stair rail and geometric wall paneling',
 );
 const fireplace = shot(
   '/images/edited/fireplace-marble.webp',
+  'Tile fireplace in a Houston living room, a marble wall in the finished room',
+  undefined,
   'Marble fireplace wall in a finished living room',
 );
 const roofStone = shot(
   '/images/edited/roof-stone.webp',
-  'Finished architectural shingles on a stone-veneer gable',
+  'Roofing in Houston, finished architectural shingles on a stone-veneer gable',
   '/projects/roofs-read-from-above',
+  'Finished architectural shingles on a stone-veneer gable',
 );
 const roofBrick = shot(
   '/images/edited/roof-brick.webp',
-  'Finished multi-gable shingle roof on a brick house',
+  'Roofing in Houston, a finished multi-gable shingle roof on a brick house',
   '/projects/roofs-read-from-above',
+  'Finished multi-gable shingle roof on a brick house',
 );
 const tarp = shot(
   '/images/edited/tarp-aerial.webp',
-  'Emergency tarp secured across a residential roof',
+  'Emergency roofing in Houston, a tarp secured across a residential roof',
   '/projects/storm-and-water-response',
+  'Emergency tarp secured across a residential roof',
 );
 const siding = shot(
   '/images/edited/siding-corner.webp',
-  'Finished board-and-batten siding and brick at a house corner',
+  'Siding on a Houston home, finished board-and-batten and brick at the corner',
   '/projects/exteriors-renewed',
+  'Finished board-and-batten siding and brick at a house corner',
 );
 const deck = shot(
   '/images/edited/deck-surface.webp',
-  'Composite deck boards',
+  'Deck remodeling in Katy, TX, a close view of the composite deck boards',
   '/projects/katy-composite-deck',
+  'Composite deck boards',
 );
 const waterKitchen = shot(
   '/images/projects/kitchens/shaker-diagonal-tile-floor.jpg',
-  'Finished kitchen with white cabinets, a lantern-tile backsplash, and a marble floor',
+  'Kitchen remodeling in Houston with white shaker cabinets, a lantern-pattern tile backsplash, and a marble floor laid on the diagonal',
   '/projects/coffered-ceilings-marble-islands',
+  'Finished kitchen with white cabinets, a lantern-tile backsplash, and a marble floor',
 );
 
 const sets: Record<string, { hero: EditedShot; gallery: readonly EditedShot[] }> = {

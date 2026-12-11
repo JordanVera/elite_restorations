@@ -94,6 +94,8 @@ type LeadFormProps = {
   initialPhotos?: LeadPhotoSeed[];
   /** Emergency pages use the water-emergency line instead of the office-hours note. */
   timing?: 'office' | 'emergency';
+  /** Replaces the hours line under the form. */
+  callbackNote?: string;
 };
 
 const errorCopyEs: Record<ErrorReason, { title: string; body: string }> = {
@@ -242,6 +244,7 @@ export function LeadForm({
   defaultContact,
   initialPhotos,
   timing = 'office',
+  callbackNote,
 }: LeadFormProps) {
   const photosEnabled = showPhotos ?? intent === 'estimate';
   const partner = intent === 'partner';
@@ -252,13 +255,14 @@ export function LeadForm({
   const claimOptions = es ? claimAnswersEs : claimAnswers;
   const contactOptions = es ? contactMethodsEs : contactMethods;
   const hoursNote =
-    timing === 'emergency'
+    callbackNote ??
+    (timing === 'emergency'
       ? es
         ? emergencyCallbackEs
         : emergencyCallback
       : es
         ? callbackPromiseEs
-        : callbackPromise;
+        : callbackPromise);
   const ui = es
     ? {
         gotIt: 'Recibimos su solicitud.',
@@ -327,7 +331,7 @@ export function LeadForm({
         urgentAfter: 'You can finish this form after you hang up.',
         claim: 'Is this an insurance claim?',
         carrier: 'Insurance company',
-        contact: 'Preferred contact',
+        contact: 'How should we reach you?',
         message: 'Message',
         photosAttached: (n: number) => `Photos attached (${n})`,
         hidePhotos: 'Hide photos',
@@ -537,7 +541,7 @@ export function LeadForm({
   const mailto = React.useMemo(() => {
     const scheduleVisit = !partner && isVisitContactPath(pathname);
     const lines = partner
-      ? [`Company: ${values.company}`, `Preferred contact: ${optionLabel(contactMethods, values.contactMethod)}`]
+      ? [`Company: ${values.company}`, `How to reach you: ${optionLabel(contactMethods, values.contactMethod)}`]
       : [
           `Service: ${optionLabel(leadServices, values.service)}`,
           `Insurance claim: ${optionLabel(claimAnswers, values.claim)}`,
@@ -545,7 +549,7 @@ export function LeadForm({
           scheduleVisit ? `Street: ${values.serviceStreet}` : `Address or ZIP: ${values.address}`,
           scheduleVisit ? `City: ${values.serviceCity}` : '',
           scheduleVisit ? `ZIP: ${values.serviceZip}` : '',
-          `Preferred contact: ${optionLabel(contactMethods, values.contactMethod)}`,
+          `How to reach you: ${optionLabel(contactMethods, values.contactMethod)}`,
         ];
     const body = [
       values.message,

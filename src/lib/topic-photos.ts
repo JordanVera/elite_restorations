@@ -5,106 +5,106 @@ import { img, type Img } from "@/lib/images";
 
 export const dryOut = img(
   "/images/services/water-damage-restoration.jpg",
-  "Air movers drying a water-damaged room in a Houston home",
+  "Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened",
 );
 
 export const roofs = {
   finishedBrick: img(
     "/images/projects/roofing/brick-home-shingles.jpg",
-    "Finished shingle roof on a brick Houston home",
+    "Roofing in Houston, brown architectural shingles on a brick home with dormers",
   ),
   multiGable: img(
     "/images/projects/roofing/brick-home-multi-gable.webp",
-    "Brick Houston home with a multi-gable shingle roof",
+    "Roofing in Houston, a finished multi-gable architectural shingle roof on a brick home",
   ),
   atticVent: img(
     "/images/projects/roofing/brick-gable-attic-vent.jpg",
-    "Gabled shingle roof and attic vent on a brick Houston home",
+    "Roofing in Houston, a shingle gable and round attic vent on a brick home",
   ),
   missingShingles: img(
     "/images/projects/roofing/brick-house-missing-shingles.webp",
-    "Brick Houston house with missing roof shingles",
+    "Roofing in Houston, a brick home with the old shingles off and underlayment going on",
   ),
   underlayment: img(
     "/images/projects/roofing/roofer-ladder-underlayment.webp",
-    "Roofer on a ladder installing underlayment on a Houston roof",
+    "Roofing in Houston, white underlayment on a brick house and a roofer on a ladder at the eave",
   ),
   stoneGable: img(
     "/images/projects/roofing/gable-stone-veneer.jpg",
-    "Stone-veneer Houston home with a gabled shingle roof",
+    "Roofing in Houston, architectural shingles on a gable above stone veneer",
   ),
   twoStoryStone: img(
     "/images/projects/roofing/two-story-stone-home.jpg",
-    "Two-story stone Houston home with a shingle roof",
+    "Roofing in Houston, a multi-gable shingle roof on a two-story stone home",
   ),
   whiteSiding: img(
     "/images/projects/roofing/shingles-white-siding.jpg",
-    "Shingle roof meeting white siding on a Houston home",
+    "Roofing in Houston, architectural shingles meeting white siding and black shutters",
   ),
   overPool: img(
     "/images/projects/roofing/roof-over-backyard-pool.webp",
-    "Shingle roof above a backyard pool at a Houston home",
+    "Roofing in Houston, dark shingles and a gutter above a backyard pool",
   ),
   serviceReplacement: img(
     "/images/services/roof-replacement.webp",
-    "Finished shingle roof on a brick Houston home",
+    "Roofing in Houston, a finished multi-gable architectural shingle roof on a brick home",
   ),
 };
 
 export const tarps = {
   full: img(
     "/images/services/roofing-emergency-tarp-repair.jpg",
-    "Aerial view of an emergency tarp covering a Houston roof",
+    "Emergency roofing in Houston, an aerial view of a blue tarp covering a whole residential roof",
   ),
   complex: img(
     "/images/projects/roofing/tarp-aerial-complex-roof.jpg",
-    "Aerial view of a tarp on a complex Houston roof",
+    "Emergency roofing in Houston, an aerial view of blue and silver tarps on a complex roof",
   ),
   partial: img(
     "/images/projects/roofing/tarp-partial-roof.jpg",
-    "Tarp covering part of a Houston roof",
+    "Emergency roofing in Houston, a blue tarp on part of a shingle roof with bare patches nearby",
   ),
 };
 
 export const exteriors = {
   boardAndBatten: img(
     "/images/projects/siding/farmhouse-board-and-batten.jpg",
-    "Board-and-batten siding on a Houston home",
+    "Siding on a Houston home, white board-and-batten over a brick base during exterior work",
   ),
   corner: img(
     "/images/projects/siding/finished-exterior-corner.jpg",
-    "Finished exterior corner and trim on a Houston home",
+    "Siding on a Houston home, a finished board-and-batten corner with black trim over brick",
   ),
   inProgress: img(
     "/images/projects/siding/siding-upgrade-in-progress.jpg",
-    "Exterior siding work in progress on a Houston home",
+    "Siding on a Houston home, board-and-batten underway with ladders still on the wall",
   ),
   soffit: img(
     "/images/projects/siding/soffit-and-sconce-detail.jpg",
-    "Soffit and exterior light at the eave of a Houston home",
+    "Siding on a Houston home, white board-and-batten, a black metal roof, and lantern sconces at the entry",
   ),
   deck: img(
     "/images/projects/siding/rear-deck-glass-doors.jpg",
-    "Rear deck and glass doors on a Houston home",
+    "Siding on a Houston home, a wood porch and glass doors in a white board-and-batten wall",
   ),
   serviceSiding: img(
     "/images/services/siding.jpg",
-    "Board-and-batten siding on a Houston home",
+    "Siding on a Houston home, white board-and-batten over a brick base during exterior work",
   ),
 };
 
 export const rooms = {
   farmhouseSink: img(
     "/images/projects/kitchens/navy-island-farmhouse-sink.jpg",
-    "Kitchen island and farmhouse sink in a Houston kitchen remodel",
+    "Kitchen remodeling in Houston with a navy island, a white farmhouse sink, and marble counters",
   ),
   bathVanity: img(
     "/images/projects/bathrooms/taupe-vanity-marble-floor.jpg",
-    "Bathroom vanity and marble floor in a Houston bathroom remodel",
+    "Bathroom remodeling in Houston with a taupe double vanity, gold-framed mirrors, and a marble floor",
   ),
   paintedPowder: img(
     "/images/projects/bathrooms/powder-room-charcoal-walls.jpg",
-    "Painted charcoal walls in a Houston powder room",
+    "Bathroom remodeling in Houston, a powder room with charcoal walls, a dark wood vanity, and a marble floor",
   ),
 };
 
@@ -163,7 +163,7 @@ export function pickFromPool(pool: readonly Img[], shift: number, fallback?: Img
  */
 const hailRidgeStock = img(
   "/images/hail-ridge-chalk-yellow.jpg",
-  "Example of hail damage on roof ridge caps, hits circled in chalk",
+  "Example of hail damage on roof ridge caps, with the hits circled in chalk",
 );
 
 const hailRidgeStockEs: Img = {
@@ -184,12 +184,12 @@ const hailRidgeStockFigureEs: GuideFigure = {
 /** George's close-up of a hail bruise on a Houston shingle roof, with the hit circled in chalk. */
 export const hailRidgeExample = img(
   "/images/hail-bruise-closeup-chalk-yellow.jpg",
-  "Hail bruise on a Houston shingle roof",
+  "Hail damage on a Houston shingle roof, with the bruise circled in chalk",
 );
 
 export const hailRidgeExampleEs: Img = {
   ...hailRidgeExample,
-  alt: "Golpe de granizo en un techo de tejas de Houston",
+  alt: "Daño por granizo en un techo de tejas de Houston, con el golpe marcado con tiza",
 };
 
 export const hailRidgeFigure: GuideFigure = {
@@ -210,12 +210,12 @@ export const hailRidgeFigureEs: GuideFigure = {
  */
 const hailTestSquare = img(
   "/images/hail-test-square-chalk-yellow.jpg",
-  "Example hail test squares chalked on a shingle roof",
+  "Example of hail damage test squares chalked on a shingle roof",
 );
 
 const hailTestSquareEs: Img = {
   ...hailTestSquare,
-  alt: "Ejemplo de cuadros de prueba de granizo marcados con tiza en un techo de tejas",
+  alt: "Ejemplo de cuadros de prueba de daño por granizo marcados con tiza en un techo de tejas",
 };
 
 export const hailTestSquareFigure: GuideFigure = {
@@ -234,19 +234,19 @@ export const hailTestSquareFigureEs: GuideFigure = {
  */
 const windCloseup = img(
   "/images/wind-damage/wind-damage-torn-shingle-tabs-closeup.webp",
-  "Wind-damaged shingle roof with torn-off tabs in the Houston area",
+  "Roofing after wind damage in the Houston area, with shingle tabs torn off in close view",
 );
 const windRidge = img(
   "/images/wind-damage/wind-damage-roof-ridge-wide.webp",
-  "Wide view of a wind-damaged shingle roof with torn-off tabs along the ridge in the Houston area",
+  "Roofing after wind damage in the Houston area, a wide view of torn shingle tabs along the ridge",
 );
 const windSlope = img(
   "/images/wind-damage/wind-damage-roof-slope-pipe-boot.webp",
-  "Angled view down a wind-damaged roof slope with torn shingle tabs and a pipe boot in the Houston area",
+  "Roofing after wind damage in the Houston area, torn shingle tabs down a slope beside a pipe boot",
 );
 const ceilingStain = img(
   "/images/wind-damage/wind-damage-ceiling-water-stain.webp",
-  "Water-stained ceiling around a light fixture after a wind-damaged roof leaked, Houston area",
+  "Water damage restoration in the Houston area, a stained ceiling around a light after a wind-damaged roof leaked",
 );
 
 /** Lead roof photo, the two supporting roof photos, then the interior ceiling stain. */
@@ -259,21 +259,21 @@ export const windDamageFigures: readonly GuideFigure[] = [
 
 export const windDamageFiguresEs: readonly GuideFigure[] = [
   {
-    image: { ...windCloseup, alt: "Techo de tejas dañado por el viento, con lengüetas arrancadas, en el área de Houston" },
+    image: { ...windCloseup, alt: "Techo después de daño por viento en el área de Houston, con lengüetas de teja arrancadas en detalle" },
     caption: "Daño por viento en un techo del área de Houston",
   },
   {
-    image: { ...windRidge, alt: "Vista amplia de un techo de tejas dañado por el viento, con lengüetas arrancadas a lo largo de la cumbrera, en el área de Houston" },
+    image: { ...windRidge, alt: "Techo después de daño por viento en el área de Houston, una vista amplia de lengüetas arrancadas a lo largo de la cumbrera" },
     caption: "Daño por viento a lo largo de la cumbrera",
   },
   {
-    image: { ...windSlope, alt: "Vista en ángulo de una pendiente de techo dañada por el viento, con lengüetas de teja arrancadas y una base de tubo de ventilación, en el área de Houston" },
+    image: { ...windSlope, alt: "Techo después de daño por viento en el área de Houston, lengüetas de teja arrancadas en la pendiente junto a una base de ventilación" },
     caption: "Lengüetas de teja arrancadas en la pendiente del techo",
   },
   {
     image: {
       ...ceilingStain,
-      alt: "Techo interior manchado por agua alrededor de una lámpara tras una filtración por daño de viento en el techo, área de Houston",
+      alt: "Restauración por daño de agua en el área de Houston, un techo interior manchado alrededor de una lámpara tras una filtración por viento",
     },
     caption: "Mancha de agua en el techo por una filtración tras daño de viento",
   },
