@@ -7,6 +7,8 @@ import { logActivity } from "@/server/activity";
 import { can } from "@/server/auth/policy";
 import { assertAdmin, type AdminIdentity } from "@/server/auth/session";
 import { db, type Db, type Prisma } from "@/server/db/client";
+import { selectionMustBeArchived } from "@/lib/selections/archive";
+import { portalCopyProblem } from "@/lib/copy-guards";
 import { portalLinkExpired } from "@/lib/selections/expiry";
 import { sanitizeResourceSlugs } from "@/lib/selections/resources";
 import { listPortalResources } from "@/server/portal/resources";
@@ -93,6 +95,8 @@ export async function createPortalAction(input: {
   const admin = await assertAdmin("manage_portals");
   const settings = portalSettingsInput.safeParse(input.settings);
   if (!settings.success) return { ok: false, message: firstIssue(settings.error) };
+  const welcomeProblem = portalCopyProblem("Welcome message", settings.data.welcomeMessage);
+  if (welcomeProblem) return { ok: false, message: welcomeProblem };
   if (input.requirements.length > MAX_REQUIREMENTS) return { ok: false, message: `A portal can have up to ${MAX_REQUIREMENTS} selections.` };
   const parsed: RequirementData[] = [];
   for (const raw of input.requirements) {
@@ -119,6 +123,7 @@ export async function createPortalAction(input: {
           tokenEncrypted,
           title: settings.data.title,
           welcomeMessage: settings.data.welcomeMessage,
+          locale: settings.data.locale,
           showAllowances: can(admin.role, "view_financials") && settings.data.showAllowances,
           expiresAt: settings.data.expiresAt,
           createdById: admin.id,
@@ -153,8 +158,17 @@ export async function updatePortalSettingsAction(portalId: string, input: Portal
   const admin = await assertAdmin("manage_portals");
   const settings = portalSettingsInput.safeParse(input);
   if (!settings.success) return { ok: false, message: firstIssue(settings.error) };
+  const welcomeProblem = portalCopyProblem("Welcome message", settings.data.welcomeMessage);
+  if (welcomeProblem) return { ok: false, message: welcomeProblem };
   const found = await editablePortal(db(), portalId);
   if (found.error !== null) return { ok: false, message: found.error };
+  const current = await db().customerPortal.findUnique({ where: { id: portalId }, select: { status: true } });
+  if (current?.status === "PUBLISHED" && portalLinkExpired(settings.data.expiresAt)) {
+    return {
+      ok: false,
+      message: "The expiration date is in the past. Choose a future date and save. Regenerating the link does not extend it.",
+    };
+  }
   const data = can(admin.role, "view_financials") ? settings.data : { ...settings.data, showAllowances: undefined };
   await db().$transaction(async (tx) => {
     await tx.customerPortal.update({ where: { id: portalId }, data });
@@ -238,9 +252,46 @@ export async function removeRequirementAction(portalId: string, requirementId: s
     if (found.error !== null) return { ok: false, message: found.error, files: [] as string[] };
     const requirement = await tx.selectionRequirement.findFirst({
       where: { id: requirementId, portalId },
-      select: { id: true, title: true, selection: { select: { attachments: { select: { blobPathname: true } } } } },
+      select: {
+        id: true,
+        title: true,
+        archivedAt: true,
+        selection: {
+          select: {
+            status: true,
+            _count: { select: { revisions: true } },
+            attachments: { select: { blobPathname: true } },
+          },
+        },
+      },
     });
     if (!requirement) return { ok: false, message: "That selection no longer exists.", files: [] as string[] };
+    const archive = selectionMustBeArchived(
+      requirement.selection
+        ? { status: requirement.selection.status, revisions: requirement.selection._count.revisions }
+        : null,
+    );
+    if (archive) {
+      if (!requirement.archivedAt) {
+        await tx.selectionRequirement.update({ where: { id: requirement.id }, data: { archivedAt: new Date() } });
+      }
+      await logActivity(
+        {
+          ...actor(admin),
+          action: "requirement.archived",
+          entityType: "SelectionRequirement",
+          entityId: requirement.id,
+          portalId,
+          metadata: { title: requirement.title },
+        },
+        tx,
+      );
+      return {
+        ok: true,
+        message: "Selection archived. The customer's answers, files, and review history were kept.",
+        files: [] as string[],
+      };
+    }
     await tx.selectionRequirement.delete({ where: { id: requirement.id } });
     await logActivity(
       {
@@ -289,7 +340,8 @@ export async function publishPortalAction(portalId: string): Promise<PortalActio
     });
     if (!portal) return { ok: false, message: "Portal not found." };
     if (portal.status !== "DRAFT") return { ok: false, message: "Only draft portals can be published." };
-    if (portal._count.requirements === 0) return { ok: false, message: "Add at least one selection before publishing." };
+    const activeRequirements = await tx.selectionRequirement.count({ where: { portalId, archivedAt: null } });
+    if (activeRequirements === 0) return { ok: false, message: "Add at least one selection before publishing." };
     if (portalLinkExpired(portal.expiresAt)) return { ok: false, message: "The expiration date is in the past. Change it first." };
     await tx.customerPortal.update({ where: { id: portalId }, data: { status: "PUBLISHED", publishedAt: new Date() } });
     await logActivity({ ...actor(admin), action: "portal.published", entityType: "CustomerPortal", entityId: portalId, portalId }, tx);

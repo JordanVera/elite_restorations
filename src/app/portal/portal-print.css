@@ -1,0 +1,21 @@
+@media print {
+  .portal-no-print,
+  .portal-root button,
+  .portal-root input,
+  .portal-root textarea,
+  .portal-root label[for] {
+    display: none !important;
+  }
+
+  .portal-root [hidden] {
+    display: block !important;
+  }
+
+  .portal-root {
+    background: white !important;
+  }
+
+  .portal-root a[href]::after {
+    content: none;
+  }
+}

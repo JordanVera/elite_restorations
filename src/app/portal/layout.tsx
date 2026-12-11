@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 
+import './portal-print.css';
+
 export const metadata: Metadata = {
   title: {
     default: 'Material selections',

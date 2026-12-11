@@ -100,6 +100,11 @@ export function isPreviewableImage(contentType: string): boolean {
   return contentType === "image/jpeg" || contentType === "image/png" || contentType === "image/webp";
 }
 
+/** Safari can paint HEIC. Other browsers get a saved-file note instead of a broken image. */
+export function browserPreviewsHeic(userAgent: string): boolean {
+  return /Safari/i.test(userAgent) && !/Chrome|Chromium|CriOS|FxiOS|Edg|EdgiOS|Android|OPR|SamsungBrowser/i.test(userAgent);
+}
+
 export function formatBytes(size: number): string {
   if (size < 1024) return `${size} B`;
   if (size < 1024 * 1024) return `${Math.round(size / 1024)} KB`;

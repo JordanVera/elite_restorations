@@ -20,7 +20,10 @@ type TokenResponse = {
   access_token?: unknown;
   refresh_token?: unknown;
   expires_in?: unknown;
+  scope?: unknown;
 };
+
+type IssuedTokens = StoredTokens & { scope: string | null };
 
 let store: TokenStore = databaseTokenStore;
 let memory: { tokens: StoredTokens; version: number } | null = null;
@@ -104,7 +107,7 @@ class TokenRequestError extends Error {
   }
 }
 
-async function requestTokens(body: URLSearchParams, previousRefreshToken?: string): Promise<StoredTokens> {
+async function requestTokens(body: URLSearchParams, previousRefreshToken?: string): Promise<IssuedTokens> {
   const response = await fetch(JOBBER_TOKEN_URL, {
     method: "POST",
     headers: { "content-type": "application/x-www-form-urlencoded" },
@@ -126,10 +129,12 @@ async function requestTokens(body: URLSearchParams, previousRefreshToken?: strin
   const refreshToken =
     typeof parsed.refresh_token === "string" && parsed.refresh_token ? parsed.refresh_token : previousRefreshToken;
   if (!refreshToken) throw new Error("Jobber token response did not include a refresh token.");
+  const scope = typeof parsed.scope === "string" && parsed.scope.trim() ? parsed.scope.trim().slice(0, 500) : null;
   return {
     accessToken: parsed.access_token,
     refreshToken,
     accessTokenExpiresAt: Date.now() + expiresIn * 1000,
+    scope,
   };
 }
 
@@ -142,45 +147,63 @@ function credentials(): { clientId: string; clientSecret: string } {
 
 async function refreshTokens(current: StoredTokens, version: number): Promise<string> {
   const { clientId, clientSecret } = credentials();
-  let next: StoredTokens;
-  try {
-    next = await requestTokens(
-      new URLSearchParams({
-        client_id: clientId,
-        client_secret: clientSecret,
-        grant_type: "refresh_token",
-        refresh_token: current.refreshToken,
-      }),
-      current.refreshToken,
-    );
-  } catch (error) {
-    // Another instance may have rotated the refresh token a moment ago.
-    const latest = await store.read().catch(() => null);
-    if (latest && latest.version !== version && isUsable(latest.tokens)) {
-      memory = { tokens: latest.tokens, version: latest.version };
-      return latest.tokens.accessToken;
+  return store.withRefreshLock(async (locked, lock) => {
+    if (locked?.status === "NEEDS_RECONNECT") throw new JobberReconnectRequired("refresh token rejected");
+    if (
+      locked &&
+      locked.status === "CONNECTED" &&
+      isUsable(locked.tokens) &&
+      locked.tokens.accessToken !== rejectedAccessToken &&
+      (locked.version !== version ||
+        locked.tokens.refreshToken !== current.refreshToken ||
+        locked.tokens.accessToken !== current.accessToken)
+    ) {
+      memory = { tokens: locked.tokens, version: locked.version };
+      return locked.tokens.accessToken;
     }
-    if (error instanceof TokenRequestError && error.permanent) {
-      await store.markNeedsReconnect(error.message).catch(() => undefined);
-      throw new JobberReconnectRequired(error.oauthError || String(error.status));
-    }
-    throw error;
-  }
 
-  try {
-    const newVersion = await store.update(next, version);
-    memory = { tokens: next, version: newVersion };
-    return next.accessToken;
-  } catch (error) {
-    if (!(error instanceof TokenVersionConflict)) throw error;
-    // Someone else wrote first. Theirs is at least as new as ours.
-    const latest = await store.read();
-    if (latest && isUsable(latest.tokens)) {
-      memory = { tokens: latest.tokens, version: latest.version };
-      return latest.tokens.accessToken;
+    const basis = locked ?? { tokens: current, version, status: "CONNECTED" as const };
+    let next: StoredTokens;
+    try {
+      next = await requestTokens(
+        new URLSearchParams({
+          client_id: clientId,
+          client_secret: clientSecret,
+          grant_type: "refresh_token",
+          refresh_token: basis.tokens.refreshToken,
+        }),
+        basis.tokens.refreshToken,
+      );
+    } catch (error) {
+      // Another instance may have rotated the refresh token a moment ago.
+      const latest = await store.read().catch(() => null);
+      if (latest && latest.version !== basis.version && isUsable(latest.tokens) && latest.tokens.accessToken !== rejectedAccessToken) {
+        memory = { tokens: latest.tokens, version: latest.version };
+        return latest.tokens.accessToken;
+      }
+      if (error instanceof TokenRequestError && error.permanent) {
+        await lock.markNeedsReconnect(error.message, basis.version, basis.updatedAt).catch(() => false);
+        throw new JobberReconnectRequired(error.oauthError || String(error.status));
+      }
+      throw error;
     }
-    return next.accessToken;
-  }
+
+    try {
+      const newVersion = await lock.update(next, basis.version);
+      memory = { tokens: next, version: newVersion };
+      rejectedAccessToken = null;
+      return next.accessToken;
+    } catch (error) {
+      if (!(error instanceof TokenVersionConflict)) throw error;
+      // Someone else wrote first. Theirs is at least as new as ours.
+      const latest = await store.read();
+      if (latest && isUsable(latest.tokens)) {
+        memory = { tokens: latest.tokens, version: latest.version };
+        return latest.tokens.accessToken;
+      }
+      return next.accessToken;
+    }
+  });
 }
 
 export async function saveJobberTokens(
@@ -196,7 +219,8 @@ export async function saveJobberTokens(
   memory = null;
 }
 
-export async function exchangeJobberCode(code: string, verifier: string): Promise<void> {
+/** Exchanges the code and returns the tokens. The caller saves them after the account check. */
+export async function exchangeJobberCode(code: string, verifier: string): Promise<{ tokens: StoredTokens; scope: string | null }> {
   const { clientId, clientSecret } = credentials();
   const next = await requestTokens(
     new URLSearchParams({
@@ -208,11 +232,14 @@ export async function exchangeJobberCode(code: string, verifier: string): Promis
       code_verifier: verifier,
     }),
   );
-  await saveJobberTokens({
-    accessToken: next.accessToken,
-    refreshToken: next.refreshToken,
-    expiresIn: Math.max(1, Math.round((next.accessTokenExpiresAt - Date.now()) / 1000)),
-  });
+  return {
+    tokens: {
+      accessToken: next.accessToken,
+      refreshToken: next.refreshToken,
+      accessTokenExpiresAt: next.accessTokenExpiresAt,
+    },
+    scope: next.scope,
+  };
 }
 
 /** Jobber returned 401 for this access token, so the stored copy must not be reused either. */

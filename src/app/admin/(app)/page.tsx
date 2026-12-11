@@ -11,7 +11,8 @@ import Link from 'next/link';
 
 import { Badge, ButtonLink, Card, CardHeader, EmptyState, Notice, PageHeader, Stat } from '@/components/admin/ui';
 import { activityLabel, actorLabel, relativeTime } from '@/lib/activity-labels';
-import { attentionItems, dashboardStats, recentActivity } from '@/server/admin/dashboard';
+import { attentionItems, dashboardStats, latestSyncProblem, recentActivity } from '@/server/admin/dashboard';
+import { can } from '@/server/auth/policy';
 import { requireAdmin } from '@/server/auth/session';
 
 export const metadata = { title: 'Dashboard' };
@@ -19,7 +20,12 @@ export const metadata = { title: 'Dashboard' };
 export default async function AdminDashboardPage({ searchParams }: { searchParams: Promise<{ denied?: string }> }) {
   const admin = await requireAdmin('view_dashboard');
   const { denied } = await searchParams;
-  const [stats, attention, activity] = await Promise.all([dashboardStats(), attentionItems(), recentActivity()]);
+  const [stats, attention, activity, syncProblem] = await Promise.all([
+    dashboardStats(),
+    attentionItems(),
+    recentActivity(),
+    latestSyncProblem(),
+  ]);
   const firstName = admin.name.split(' ')[0];
 
   return (
@@ -33,6 +39,16 @@ export default async function AdminDashboardPage({ searchParams }: { searchParam
           </ButtonLink>
         }
       />
+      {syncProblem ? (
+        <Notice tone="warning" className="mb-6" title="Jobber sync needs attention">
+          The last sync is {syncProblem.status.toLowerCase()}
+          {syncProblem.skipped ? ` and skipped ${syncProblem.skipped} quote${syncProblem.skipped === 1 ? '' : 's'}` : ''}.{' '}
+          {can(admin.role, 'manage_integrations')
+            ? 'Open Settings > Integrations to continue or retry from quotes.'
+            : 'An admin can retry it from Integrations.'}{' '}
+          {syncProblem.error ?? ''}
+        </Notice>
+      ) : null}
       {denied ? (
         <Notice tone="warning" className="mb-6">
           Your account does not have access to that page.

@@ -26,6 +26,7 @@ import {
 } from '@/components/admin/portal/requirement-dialog';
 import { Badge, Button, Card, CardHeader, EmptyState, Notice } from '@/components/admin/ui';
 import { formatDate, formatMoney } from '@/lib/activity-labels';
+import { selectionMustBeArchived } from '@/lib/selections/archive';
 import { statusLabel, statusTone, type SelectionStatus } from '@/lib/selections/status';
 import { cn } from '@/lib/utils';
 import { removeRequirementAction, reorderRequirementsAction } from '@/server/portal/admin-actions';
@@ -47,6 +48,7 @@ export type RequirementItem = {
   preferredOptions: string[];
   enabledFields: string[];
   dueDate: string | null;
+  archivedAt: string | null;
   selection: { id: string; status: SelectionStatus; revisions: number; attachments: number } | null;
 };
 
@@ -195,13 +197,21 @@ export function RequirementList({
       <ConfirmDialog
         open={Boolean(removing)}
         onOpenChange={(open) => !open && setRemoving(null)}
-        title={`Remove “${removing?.title}”?`}
+        title={
+          removing && selectionMustBeArchived(removing.selection ? { status: removing.selection.status, revisions: removing.selection.revisions } : null)
+            ? `Archive “${removing.title}”?`
+            : `Remove “${removing?.title}”?`
+        }
         description={
-          removing?.selection && removing.selection.status !== 'NOT_STARTED'
-            ? `The customer already started this selection. Removing it deletes their answers${removing.selection.attachments ? ` and ${removing.selection.attachments} uploaded file(s)` : ''}. This can't be undone.`
+          removing && selectionMustBeArchived(removing.selection ? { status: removing.selection.status, revisions: removing.selection.revisions } : null)
+            ? 'The customer already started this selection. Archiving hides it from their list and keeps their answers, files, and review history.'
             : 'The customer will no longer see this selection.'
         }
-        confirmLabel="Remove"
+        confirmLabel={
+          removing && selectionMustBeArchived(removing.selection ? { status: removing.selection.status, revisions: removing.selection.revisions } : null)
+            ? 'Archive'
+            : 'Remove'
+        }
         danger
         onConfirm={() => removing && remove(removing)}
       />
@@ -232,7 +242,11 @@ function SortableRow({
     <li
       ref={setNodeRef}
       style={{ transform: CSS.Transform.toString(transform), transition }}
-      className={cn('flex items-start gap-2 bg-white px-3 py-3 sm:px-4', isDragging && 'relative z-10 shadow-lg ring-1 ring-border')}
+      className={cn(
+        'flex items-start gap-2 bg-white px-3 py-3 sm:px-4',
+        item.archivedAt && 'opacity-60',
+        isDragging && 'relative z-10 shadow-lg ring-1 ring-border',
+      )}
     >
       {editable ? (
         <button
@@ -250,6 +264,7 @@ function SortableRow({
         <div className="flex flex-wrap items-center gap-2">
           <span className="font-medium">{item.title}</span>
           <Badge tone={statusTone(status)}>{statusLabel(status)}</Badge>
+          {item.archivedAt ? <Badge tone="dark">Archived</Badge> : null}
           {!item.required ? <Badge>Optional</Badge> : null}
         </div>
         <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-[0.8rem] text-muted-foreground">
@@ -288,9 +303,11 @@ function SortableRow({
             <Button variant="ghost" size="icon" className="size-8" onClick={onEdit} aria-label={`Edit ${item.title}`}>
               <Pencil />
             </Button>
-            <Button variant="ghost" size="icon" className="size-8 text-accent-ink" onClick={onRemove} aria-label={`Remove ${item.title}`}>
-              <Trash2 />
-            </Button>
+            {item.archivedAt ? null : (
+              <Button variant="ghost" size="icon" className="size-8 text-accent-ink" onClick={onRemove} aria-label={`Remove ${item.title}`}>
+                <Trash2 />
+              </Button>
+            )}
           </>
         ) : null}
       </div>

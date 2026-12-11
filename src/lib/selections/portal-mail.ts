@@ -1,4 +1,5 @@
 import { site } from "@/lib/site";
+import { portalCopy, type PortalLocale } from "@/lib/selections/portal-copy";
 
 /** Display name on portal notification mail. Never "Inc." */
 export const PORTAL_MAIL_BRAND = "Elite Restorations";
@@ -81,29 +82,33 @@ export function staffSubmissionEmail(input: {
   };
 }
 
-export function customerChangesEmail(input: {
-  customerName: string;
-  selectionTitle: string;
-  job: string;
-  feedback: string;
-  portalUrl: string;
-}): PortalMessage {
+export function customerChangesEmail(
+  input: {
+    customerName: string;
+    selectionTitle: string;
+    job: string;
+    feedback: string;
+    portalUrl: string;
+  },
+  locale: PortalLocale = "en",
+): PortalMessage {
+  const copy = portalCopy(locale).email;
   const customer = oneLine(input.customerName);
-  const selection = oneLine(input.selectionTitle) || "a material selection";
-  const job = oneLine(input.job) || "your project";
+  const selection = oneLine(input.selectionTitle) || (locale === "es" ? "una selección de materiales" : "a material selection");
+  const job = oneLine(input.job) || (locale === "es" ? "su proyecto" : "your project");
   const feedback = input.feedback.trim();
   return {
-    subject: subjectLine(`Please update a material selection — ${job}`),
+    subject: subjectLine(copy.subject(job)),
     text: [
       PORTAL_MAIL_BRAND,
       "",
-      customer ? `Hi ${customer},` : "Hi,",
+      customer ? copy.greeting(customer) : copy.greetingPlain,
       "",
-      `Please update "${selection}" for ${job}.`,
+      copy.update(selection, job),
       "",
       feedback,
       "",
-      "Open your portal link and submit the selection again:",
+      copy.open,
       input.portalUrl.trim(),
     ].join("\n"),
   };

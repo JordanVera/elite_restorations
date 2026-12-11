@@ -5,6 +5,7 @@ import { hashPassword, passwordProblem, verifyPassword } from "@/server/auth/pas
 import {
   can,
   LOGIN_MAX_FAILURES,
+  loginBackoffMs,
   loginBlocked,
   loginKeys,
   newSessionTimes,
@@ -89,10 +90,15 @@ test("staff cannot see financials or manage integrations and users", () => {
   assert.equal(can("STAFF", "manage_portals"), true);
 });
 
-test("login is limited per IP and per email", () => {
-  assert.deepEqual(loginKeys("1.2.3.4", " Admin@Example.com "), ["ip:1.2.3.4", "email:admin@example.com"]);
+test("login lockout is keyed on IP and email together, with progressive backoff", () => {
+  assert.deepEqual(loginKeys("1.2.3.4", " Admin@Example.com "), ["ip+email:1.2.3.4:admin@example.com"]);
+  assert.notEqual(loginKeys("1.2.3.4", "admin@example.com")[0], loginKeys("9.9.9.9", "admin@example.com")[0]);
   assert.equal(loginBlocked(LOGIN_MAX_FAILURES - 1), false);
   assert.equal(loginBlocked(LOGIN_MAX_FAILURES), true);
+  assert.equal(loginBackoffMs(LOGIN_MAX_FAILURES - 1), 0);
+  assert.equal(loginBackoffMs(LOGIN_MAX_FAILURES), 60_000);
+  assert.equal(loginBackoffMs(LOGIN_MAX_FAILURES + 1), 5 * 60_000);
+  assert.equal(loginBackoffMs(LOGIN_MAX_FAILURES + 20), 60 * 60_000);
 });
 
 test("post-login redirects stay inside /admin", () => {

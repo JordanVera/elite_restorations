@@ -7,6 +7,8 @@ export type OAuthHandoff = {
   state: string;
   verifier: string;
   exp: number;
+  /** Admin checked the box to replace the Jobber account already stored here. */
+  confirmAccountChange?: boolean;
 };
 
 export function keysMatch(provided: string, expected: string): boolean {
@@ -15,11 +17,12 @@ export function keysMatch(provided: string, expected: string): boolean {
   return timingSafeEqual(a, b);
 }
 
-export function createOAuthHandoff(now = Date.now()): OAuthHandoff {
+export function createOAuthHandoff(now = Date.now(), confirmAccountChange = false): OAuthHandoff {
   return {
     state: randomBytes(24).toString("base64url"),
     verifier: randomBytes(32).toString("base64url"),
     exp: now + COOKIE_TTL_MS,
+    ...(confirmAccountChange ? { confirmAccountChange: true } : {}),
   };
 }
 
@@ -48,7 +51,12 @@ export function readOAuthHandoff(value: string, secret: string, now = Date.now()
     const parsed = JSON.parse(Buffer.from(body, "base64url").toString("utf8")) as Partial<OAuthHandoff>;
     if (!parsed.state || !parsed.verifier || typeof parsed.exp !== "number") return null;
     if (parsed.exp < now) return null;
-    return { state: parsed.state, verifier: parsed.verifier, exp: parsed.exp };
+    return {
+      state: parsed.state,
+      verifier: parsed.verifier,
+      exp: parsed.exp,
+      ...(parsed.confirmAccountChange === true ? { confirmAccountChange: true } : {}),
+    };
   } catch {
     return null;
   }

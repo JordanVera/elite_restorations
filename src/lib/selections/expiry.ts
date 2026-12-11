@@ -15,6 +15,15 @@
 const CHICAGO = "America/Chicago";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"] as const;
+const MONTHS_ES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"] as const;
+
+/** Suggested expiry when a portal is created: 90 days from today in Chicago. */
+export const DEFAULT_PORTAL_EXPIRY_DAYS = 90;
+
+export function suggestedPortalExpiryDate(now = new Date()): string {
+  const { year, month, day } = chicagoCalendarDate(now);
+  return new Date(Date.UTC(year, month - 1, day + DEFAULT_PORTAL_EXPIRY_DAYS)).toISOString().slice(0, 10);
+}
 
 export type CalendarDate = { year: number; month: number; day: number };
 
@@ -98,7 +107,11 @@ export function portalExpiryStoredLowerBound(now = new Date()): Date {
 }
 
 /** "Link valid through Dec 20, 2026 (11:59 PM CT)". The date is the stored UTC calendar day. */
-export function formatPortalExpiry(stored: Date): string {
+export function formatPortalExpiry(stored: Date, locale: "en" | "es" = "en"): string {
+  if (locale === "es") {
+    const label = `${stored.getUTCDate()} ${MONTHS_ES[stored.getUTCMonth()]} ${stored.getUTCFullYear()}`;
+    return `El enlace funciona hasta el ${label} (11:59 p.m. CT)`;
+  }
   const label = `${MONTHS[stored.getUTCMonth()]} ${stored.getUTCDate()}, ${stored.getUTCFullYear()}`;
   return `Link valid through ${label} (11:59 PM CT)`;
 }

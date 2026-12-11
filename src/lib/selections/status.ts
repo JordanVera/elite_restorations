@@ -67,8 +67,17 @@ export function statusTone(status: SelectionStatus): "neutral" | "info" | "warni
   } as const)[status];
 }
 
-export function progress(statuses: SelectionStatus[]): { done: number; total: number; percent: number } {
-  const total = statuses.length;
-  const done = statuses.filter(isComplete).length;
-  return { done, total, percent: total === 0 ? 0 : Math.round((done / total) * 100) };
+/**
+ * Optional selections do not block "all done". Pass `required` aligned with
+ * `statuses`; omitted, every status counts (the admin and older callers).
+ */
+export function progress(
+  statuses: SelectionStatus[],
+  required?: readonly boolean[],
+): { done: number; total: number; percent: number } {
+  const counted = required ? statuses.filter((_, index) => required[index] !== false) : statuses;
+  const total = counted.length;
+  const done = counted.filter(isComplete).length;
+  const percent = total === 0 ? (required && statuses.length > 0 ? 100 : 0) : Math.round((done / total) * 100);
+  return { done, total, percent };
 }

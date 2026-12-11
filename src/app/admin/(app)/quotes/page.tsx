@@ -3,9 +3,10 @@ import Link from 'next/link';
 
 import { ListToolbar } from '@/components/admin/list-toolbar';
 import { Pagination, PortalStatusBadge, SourceBadge } from '@/components/admin/records';
-import { Badge, Card, EmptyState, PageHeader, Table, Td, Th } from '@/components/admin/ui';
+import { Badge, Card, EmptyState, Notice, PageHeader, Table, Td, Th } from '@/components/admin/ui';
 import { formatDate, formatMoney } from '@/lib/activity-labels';
 import { listHref, quoteListParams } from '@/lib/admin/list-params';
+import { latestSyncProblem } from '@/server/admin/dashboard';
 import { listQuotes, quoteStatuses } from '@/server/admin/records';
 import { can } from '@/server/auth/policy';
 import { requireAdmin } from '@/server/auth/session';
@@ -18,7 +19,7 @@ export default async function QuotesPage({ searchParams }: { searchParams: Promi
   const showTotals = can(admin.role, 'view_financials');
   const statuses = await quoteStatuses();
   const params = quoteListParams(await searchParams, statuses, showTotals);
-  const { total, rows } = await listQuotes(params);
+  const [{ total, rows }, syncProblem] = await Promise.all([listQuotes(params), latestSyncProblem()]);
   const filtered = Boolean(params.q || params.status || params.portal !== 'any');
   const current = {
     q: params.q,
@@ -33,6 +34,15 @@ export default async function QuotesPage({ searchParams }: { searchParams: Promi
         title="Quotes"
         description="Quotes synced from Jobber. Material portals are built from a quote; they never change the quote in Jobber."
       />
+      {syncProblem ? (
+        <Notice tone="warning" className="mb-6" title="Jobber sync needs attention">
+          The last sync is {syncProblem.status.toLowerCase()}
+          {syncProblem.skipped ? ` and skipped ${syncProblem.skipped} quote${syncProblem.skipped === 1 ? '' : 's'}` : ''}.{' '}
+          {can(admin.role, 'manage_integrations')
+            ? 'Open Settings > Integrations to continue or retry from quotes.'
+            : 'An admin can retry it from Integrations.'}
+        </Notice>
+      ) : null}
       <Card>
         <ListToolbar
           placeholder="Search quote number, title, customer, or address"
@@ -71,7 +81,13 @@ export default async function QuotesPage({ searchParams }: { searchParams: Promi
           <EmptyState
             icon={<FileText />}
             title={filtered ? 'No quotes match' : 'No quotes yet'}
-            description={filtered ? 'Clear a filter or try another search.' : 'Run a sync from Settings > Integrations to import quotes from Jobber.'}
+            description={
+              filtered
+                ? 'Clear a filter or try another search.'
+                : can(admin.role, 'manage_integrations')
+                  ? 'Run a sync from Settings > Integrations to import quotes from Jobber.'
+                  : 'Quotes show up here after an admin syncs them from Jobber.'
+            }
           />
         ) : (
           <>
@@ -94,6 +110,7 @@ export default async function QuotesPage({ searchParams }: { searchParams: Promi
                         #{row.quoteNumber}
                       </Link>{' '}
                       <SourceBadge source={row.source} />
+                      {row.deletedInJobberAt ? <Badge tone="danger">Removed in Jobber</Badge> : null}
                       <div className="max-w-64 truncate text-[0.8rem] text-muted-foreground">{row.title ?? row.propertyAddress}</div>
                       <div className="text-[0.8rem] text-muted-foreground md:hidden">{row.client.name}</div>
                     </Td>

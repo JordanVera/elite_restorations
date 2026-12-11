@@ -13,6 +13,8 @@ import {
   staffSubmissionEmail,
   type PortalMessage,
 } from "@/lib/selections/portal-mail";
+import { portalLinkExpired } from "@/lib/selections/expiry";
+import { parsePortalLocale } from "@/lib/selections/portal-copy";
 import { db } from "@/server/db/client";
 import { sendEmail } from "@/server/email";
 import { emailTransportPlan } from "@/server/mail-plan";
@@ -114,6 +116,23 @@ export function scheduleStaffSubmissionNotice(portalId: string, requirementId: s
   schedulePortalNotify(() => notifyStaffOfSubmission(portalId, requirementId));
 }
 
+/** Why a changes email must not go out. Null when the portal can still be emailed. */
+export async function customerChangesNoticeBlocker(selectionId: string): Promise<string | null> {
+  const sel = await db().materialSelection.findUnique({
+    where: { id: selectionId },
+    select: { requirement: { select: { portal: { select: { status: true, expiresAt: true } } } } },
+  });
+  const portal = sel?.requirement.portal;
+  if (!portal) return "The customer was not emailed because this selection could not be found.";
+  if (portal.status !== "PUBLISHED") {
+    return "The portal is not published, so the customer was not emailed. Publish the link before they can open it.";
+  }
+  if (portalLinkExpired(portal.expiresAt)) {
+    return "The customer link is expired, so no email was sent. Set a future expiration date, then send the request again.";
+  }
+  return null;
+}
+
 /** After staff send a selection back. */
 export function scheduleCustomerChangesNotice(selectionId: string): void {
   schedulePortalNotify(() => notifyCustomerOfChanges(selectionId));
@@ -164,6 +183,9 @@ async function notifyCustomerOfChanges(selectionId: string): Promise<void> {
             portal: {
               select: {
                 title: true,
+                status: true,
+                expiresAt: true,
+                locale: true,
                 tokenEncrypted: true,
                 quote: { select: { quoteNumber: true, title: true, client: { select: { name: true, email: true } } } },
               },
@@ -184,6 +206,10 @@ async function notifyCustomerOfChanges(selectionId: string): Promise<void> {
       console.error("[portal-mail] changes request has nothing to send");
       return;
     }
+    if (portal.status !== "PUBLISHED" || portalLinkExpired(portal.expiresAt)) {
+      console.error("[portal-mail] changes request skipped because the portal is not open");
+      return;
+    }
     const to = customerNotifyAddress(portal.quote.client.email);
     if (!to) {
       console.error("[portal-mail] customer has no email; changes request not emailed");
@@ -195,13 +221,16 @@ async function notifyCustomerOfChanges(selectionId: string): Promise<void> {
       return;
     }
     const base = await portalBaseUrl();
-    const message = customerChangesEmail({
-      customerName: portal.quote.client.name,
-      selectionTitle: sel.requirement.title,
-      job: portalJobLabel(portal.quote.title, portal.title, portal.quote.quoteNumber),
-      feedback,
-      portalUrl: `${base}/portal/${token}`,
-    });
+    const message = customerChangesEmail(
+      {
+        customerName: portal.quote.client.name,
+        selectionTitle: sel.requirement.title,
+        job: portalJobLabel(portal.quote.title, portal.title, portal.quote.quoteNumber),
+        feedback,
+        portalUrl: `${base}/portal/${token}`,
+      },
+      parsePortalLocale(portal.locale),
+    );
     await deliverPortalEmail({ to, ...message, kind: "changes" });
   });
 }

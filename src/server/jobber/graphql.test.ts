@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { afterEach, beforeEach, describe, it } from "node:test";
 
-import { backoffMs, jobberGraphql, JobberApiError, paginate, throttleWaitMs } from "./graphql";
-import type { StoredTokens, TokenRecord, TokenStore } from "./token-store";
+import { backoffMs, isPermissionSkip, jobberGraphql, JobberApiError, paginate, throttleWaitMs } from "./graphql";
+import type { RefreshLock, StoredTokens, TokenRecord, TokenStore } from "./token-store";
 import { resetJobberTokenMemory, setJobberTokenStore } from "./tokens";
 
 class MemoryStore implements TokenStore {
@@ -11,6 +11,7 @@ class MemoryStore implements TokenStore {
     version: 1,
     status: "CONNECTED",
   };
+  private queue: Promise<void> = Promise.resolve();
   async read() {
     return this.record ? structuredClone(this.record) : null;
   }
@@ -21,7 +22,29 @@ class MemoryStore implements TokenStore {
   async replace(tokens: StoredTokens) {
     this.record = { tokens, version: 1, status: "CONNECTED" };
   }
-  async markNeedsReconnect() {}
+  async markNeedsReconnect(reason?: string, expectedVersion?: number) {
+    if (!this.record) return false;
+    if (typeof expectedVersion === "number" && this.record.version !== expectedVersion) return false;
+    if (typeof reason === "string" && reason.length > 10_000) return false;
+    this.record.status = "NEEDS_RECONNECT";
+    return true;
+  }
+  async withRefreshLock<T>(fn: (current: TokenRecord | null, lock: RefreshLock) => Promise<T>) {
+    const previous = this.queue;
+    let release!: () => void;
+    this.queue = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    await previous;
+    try {
+      return await fn(this.record ? structuredClone(this.record) : null, {
+        update: (tokens, version) => this.update(tokens, version),
+        markNeedsReconnect: (reason, version) => this.markNeedsReconnect(reason, version),
+      });
+    } finally {
+      release();
+    }
+  }
   async clear() {
     this.record = null;
   }
@@ -112,6 +135,32 @@ describe("jobberGraphql", () => {
     ]);
     await jobberGraphql("query", {}, { sleep });
     assert.equal(calls[1].headers.get("authorization"), "Bearer access-2");
+  });
+
+  it("returns partial data when Jobber hides records for permissions", async () => {
+    stubFetch([
+      {
+        status: 200,
+        body: {
+          data: { quotes: { nodes: [{ id: "q1" }, null], pageInfo: { hasNextPage: false, endCursor: null } } },
+          errors: [{ message: "An object of type Quote was hidden due to permissions" }],
+        },
+      },
+    ]);
+    const result = await jobberGraphql<{ quotes: { nodes: Array<{ id: string } | null> } }>(
+      "query",
+      {},
+      { sleep, allowPartial: true },
+    );
+    assert.equal(result.data.quotes.nodes[0]?.id, "q1");
+    assert.equal(result.errors.length, 1);
+    assert.equal(isPermissionSkip(result.errors[0]), true);
+    assert.equal(calls.length, 1);
+  });
+
+  it("still throws when partial mode sees a non-permission error", async () => {
+    stubFetch([{ status: 200, body: { data: { ok: true }, errors: [{ message: "Field 'nope' doesn't exist" }] } }]);
+    await assert.rejects(jobberGraphql("query", {}, { sleep, allowPartial: true }), /doesn't exist/);
   });
 
   it("does not retry GraphQL validation errors", async () => {

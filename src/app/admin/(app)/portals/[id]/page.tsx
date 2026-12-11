@@ -26,7 +26,8 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
   const canManage = can(admin.role, 'manage_portals');
   const canSeeMoney = can(admin.role, 'view_financials');
   const editable = canManage && portal.status !== 'REVOKED';
-  const statuses = portal.requirements.map((r) => (r.selection?.status ?? 'NOT_STARTED') as SelectionStatus);
+  const activeRequirements = portal.requirements.filter((r) => !r.archivedAt);
+  const statuses = activeRequirements.map((r) => (r.selection?.status ?? 'NOT_STARTED') as SelectionStatus);
   const done = statuses.filter(isComplete).length;
   const expired = portalLinkExpired(portal.expiresAt);
 
@@ -55,6 +56,7 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
             {portal.status === 'PUBLISHED' && expired ? <Badge tone="danger">Link expired</Badge> : null}
             {portal.status === 'DRAFT' ? <Badge>Draft</Badge> : null}
             {portal.status === 'REVOKED' ? <Badge tone="dark">Revoked</Badge> : null}
+            {portal.quote.deletedInJobberAt ? <Badge tone="danger">Removed in Jobber</Badge> : null}
             <SourceBadge source={portal.quote.source} />
           </span>
         }
@@ -101,6 +103,7 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
               preferredOptions: r.preferredOptions,
               enabledFields: r.enabledFields,
               dueDate: r.dueDate?.toISOString() ?? null,
+              archivedAt: r.archivedAt?.toISOString() ?? null,
               selection: r.selection
                 ? {
                     id: r.selection.id,
@@ -155,11 +158,13 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
             portalId={portal.id}
             editable={editable}
             canSeeMoney={canSeeMoney}
+            linkExpired={expired}
             initial={{
               title: portal.title,
               welcomeMessage: portal.welcomeMessage,
               showAllowances: portal.showAllowances,
               expiresAt: dateInputValue(portal.expiresAt),
+              locale: portal.locale === 'es' ? 'es' : 'en',
             }}
           />
           <p className="px-1 text-[0.8rem] text-muted-foreground">

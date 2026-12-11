@@ -73,9 +73,11 @@ test("admin state machine: approve, request changes, reopen", () => {
   assert.equal(transition("NOT_STARTED", { type: "REQUEST_CHANGES", actor: "ADMIN" }).ok, false);
 });
 
-test("progress counts submitted and approved", () => {
+test("progress counts submitted and approved, and optional items do not block completion", () => {
   assert.deepEqual(progress(["NOT_STARTED", "DRAFT", "SUBMITTED", "APPROVED"]), { done: 2, total: 4, percent: 50 });
   assert.deepEqual(progress([]), { done: 0, total: 0, percent: 0 });
+  assert.deepEqual(progress(["DRAFT", "SUBMITTED"], [false, true]), { done: 1, total: 1, percent: 100 });
+  assert.deepEqual(progress(["DRAFT", "NOT_STARTED"], [false, false]), { done: 0, total: 0, percent: 100 });
 });
 
 test("portalAccess opens only published portals that are still inside their Chicago expiry day", () => {

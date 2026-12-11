@@ -5,7 +5,7 @@ import { unstable_rethrow } from 'next/navigation';
 import { useId, useState, useTransition } from 'react';
 
 import { Badge, Button, Card, CardHeader, Field, Notice, SelectInput, TextArea, TextInput } from '@/components/admin/ui';
-import { formatPortalExpiryInput } from '@/lib/selections/expiry';
+import { formatPortalExpiryInput, suggestedPortalExpiryDate } from '@/lib/selections/expiry';
 import { formatMoney } from '@/lib/activity-labels';
 import type { Suggestion } from '@/lib/selections/suggest';
 import { cn } from '@/lib/utils';
@@ -58,7 +58,8 @@ export function NewPortalForm({
   const [title, setTitle] = useState(defaultTitle);
   const [welcome, setWelcome] = useState(defaultWelcome);
   const [showAllowances, setShowAllowances] = useState(false);
-  const [expiresAt, setExpiresAt] = useState('');
+  const [expiresAt, setExpiresAt] = useState(() => suggestedPortalExpiryDate());
+  const [locale, setLocale] = useState<'en' | 'es'>('en');
   const [rows, setRows] = useState<Row[]>(() =>
     suggestions.map((s) => ({
       key: s.lineItemId,
@@ -120,7 +121,7 @@ export function NewPortalForm({
       try {
         const result = await createPortalAction({
           quoteId: quote.id,
-          settings: { title, welcomeMessage: welcome, showAllowances, expiresAt: expiresAt || null },
+          settings: { title, welcomeMessage: welcome, showAllowances, expiresAt: expiresAt || null, locale },
           requirements,
         });
         if (result && !result.ok) setError(result.message);
@@ -252,6 +253,12 @@ export function NewPortalForm({
             <Field label="Title the customer sees" htmlFor={`${formId}-title`}>
               <TextInput id={`${formId}-title`} value={title} maxLength={120} onChange={(event) => setTitle(event.target.value)} />
             </Field>
+            <Field label="Language" htmlFor={`${formId}-locale`} hint="The customer can switch language on the page. Emails use this choice.">
+              <SelectInput id={`${formId}-locale`} value={locale} onChange={(event) => setLocale(event.target.value === 'es' ? 'es' : 'en')}>
+                <option value="en">English</option>
+                <option value="es">Español</option>
+              </SelectInput>
+            </Field>
             <Field label="Welcome message" htmlFor={`${formId}-welcome`}>
               <TextArea
                 id={`${formId}-welcome`}
@@ -266,7 +273,7 @@ export function NewPortalForm({
               htmlFor={`${formId}-expires`}
               hint={
                 formatPortalExpiryInput(expiresAt) ??
-                'Optional. Leave blank to keep the link working until revoked. A date stays open through 11:59 PM Central that day.'
+                'Suggested for 90 days. A date stays open through 11:59 PM Central that day. Clear it only if the link should not expire.'
               }
             >
               <TextInput id={`${formId}-expires`} type="date" value={expiresAt} onChange={(event) => setExpiresAt(event.target.value)} />

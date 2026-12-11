@@ -45,7 +45,7 @@ export async function saveSelection(
   try {
     return await db().$transaction(async (tx): Promise<SelectionWriteResult> => {
       const req = await tx.selectionRequirement.findFirst({
-        where: { id: String(requirementId), portalId: portal.id },
+        where: { id: String(requirementId), portalId: portal.id, archivedAt: null },
         select: {
           id: true,
           title: true,

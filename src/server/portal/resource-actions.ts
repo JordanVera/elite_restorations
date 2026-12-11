@@ -7,6 +7,7 @@ import { put } from "@vercel/blob";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 
+import { portalCopyProblem } from "@/lib/copy-guards";
 import { detectLogoKind, MAX_LOGO_BYTES, type LogoKind } from "@/lib/selections/resource-logo";
 import { slugifyResourceName } from "@/lib/selections/resources";
 import { logActivity } from "@/server/activity";
@@ -94,6 +95,14 @@ export async function saveResourceAction(formData: FormData): Promise<{ ok: bool
   });
   if (!parsed.success) return { ok: false, message: firstIssue(parsed.error) };
   const data = parsed.data;
+  for (const [label, text] of [
+    ["Supplier name", data.name],
+    ["Recommended for", data.recommendedFor],
+    ["Location", data.location],
+  ] as const) {
+    const problem = portalCopyProblem(label, text);
+    if (problem) return { ok: false, message: problem };
+  }
 
   const known = await db().selectionCategory.findMany({ select: { slug: true } });
   const allowed = new Set(known.map((row) => row.slug));

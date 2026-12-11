@@ -77,3 +77,22 @@ export function assertCopyAllowed(label: string, text: string) {
     if (lower) throw new Error(`${label} starts a sentence in lowercase: ${lower}`);
   }
 }
+
+const portalBanned =
+  /\b(?:certified|authorized|preferred|partner|dealer|guarantee|guaranteed|endorsed|official|gratis)\b|\bfree estimate\b|\bfree consultation\b|\bmold\b|281[-.\s]?748[-.\s]?0227|\b77082\b/i;
+
+/** Staff-entered portal copy. Returns a message the form can show, or null when the text is allowed. */
+export function portalCopyProblem(label: string, text: string): string | null {
+  const value = text.trim();
+  if (!value) return null;
+  try {
+    assertCopyAllowed(label, value);
+  } catch (error) {
+    return error instanceof Error ? error.message : `${label} isn't allowed.`;
+  }
+  if (portalBanned.test(value)) {
+    const match = value.match(portalBanned);
+    return `${label} uses a banned phrase: ${match?.[0] ?? ""}`;
+  }
+  return null;
+}

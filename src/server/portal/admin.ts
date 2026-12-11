@@ -117,6 +117,7 @@ export async function getPortalForAdmin(id: string) {
           quoteNumber: true,
           title: true,
           source: true,
+          deletedInJobberAt: true,
           propertyAddress: true,
           client: { select: { id: true, name: true, email: true } },
           lineItems: { orderBy: { sortOrder: "asc" }, select: { id: true, name: true, description: true } },
