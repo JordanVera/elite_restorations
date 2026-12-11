@@ -47,6 +47,7 @@ export const houstonPostSlugs = [
   'friendswood-storm-prep-hail-wind',
   'open-kitchen-remodel-bellaire-meyerland',
   'copperfield-kitchen-cabinet-countertop-replacement',
+  'copperfield-primary-bathroom-shower-vanity-floor',
   'attic-water-heater-leak-memorial-spring-branch',
   'heights-pier-and-beam-freeze-burst-pipes',
 ] as const;

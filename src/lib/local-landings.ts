@@ -10,6 +10,7 @@ import { buildLocalCopy, costGuideForService } from '@/lib/local/copy';
 import { cityPageExtra } from '@/lib/local/city-extras';
 import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
+import { riverOaksMetaEn, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
 import { documentTitle, fitDescription, servicePageTitle, titleFits } from '@/lib/seo';
 import { getService, isCityIndexedService, services, servicesInDisplayOrder, type Service } from '@/lib/services';
@@ -623,7 +624,11 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
     cityServiceLinks: extra.cityServiceLinks,
     projectStory: extra.story,
   };
-  const override = metaOverrides[slug];
+  const riverOaks = area.slug === 'river-oaks' ? riverOaksMetaEn[service.slug as keyof typeof riverOaksMetaEn] : undefined;
+  if (area.slug === 'river-oaks' && !riverOaks) {
+    throw new Error(`Missing River Oaks meta for ${service.slug}`);
+  }
+  const override = metaOverrides[slug] ?? riverOaks;
   return override
     ? { ...built, title: override.title, description: override.description }
     : built;
@@ -771,6 +776,18 @@ export const localLandings: readonly LocalLanding[] = services
   .flatMap((service) => serviceAreas.map((area) => buildLanding(service, area)));
 
 assertLandings(localLandings);
+
+for (const slug of riverOaksServiceSlugs) {
+  const page = localLandings.find((item) => item.areaSlug === 'river-oaks' && item.serviceSlug === slug);
+  const meta = riverOaksMetaEn[slug];
+  const path = `/${localLandingSlug(slug, 'river-oaks')}`;
+  if (!page || page.path !== path || page.title !== meta.title || page.description !== meta.description) {
+    throw new Error(`River Oaks English page was not updated: ${slug}`);
+  }
+  if (JSON.stringify(page).includes('77082')) {
+    throw new Error(`${page.path} includes 77082`);
+  }
+}
 
 const bySlug = new Map(localLandings.map((page) => [page.slug, page]));
 
