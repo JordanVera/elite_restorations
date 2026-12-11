@@ -47,9 +47,11 @@ const staticSpanishPaths: Record<string, string> = {
   "/": "/es",
   "/restoration": "/es/restoration",
   "/emergency": "/es/emergency",
+  "/emergency-water-damage": "/es/emergency-water-damage",
   "/contact": "/es/contact",
   "/houston-storm-damage": "/es/houston-storm-damage",
   "/restoration-company-houston": "/es/restoration-company-houston",
+  "/restoration-vs-remodel": "/es/restoration-vs-remodel",
   "/certainteed-roofing-houston": "/es/certainteed-roofing-houston",
   "/james-hardie-siding-houston": "/es/james-hardie-siding-houston",
   "/sherwin-williams-painting-houston": "/es/sherwin-williams-painting-houston",
@@ -71,12 +73,14 @@ const staticSpanishPaths: Record<string, string> = {
   "/insurance-log": "/es/insurance-log",
   "/privacy": "/es/privacy",
   "/terms": "/es/terms",
+  "/warranty": "/es/warranty",
   "/water-heater-flood": "/es/water-heater-flood",
   "/kitchen-remodel-case-study": "/es/kitchen-remodel-case-study",
   "/cypress-kitchen-remodel": "/es/cypress-kitchen-remodel",
   "/katy-bathroom-remodel": "/es/katy-bathroom-remodel",
   "/crosby-water-damage-case": "/es/crosby-water-damage-case",
   "/katy-stone-home-roof": "/es/katy-stone-home-roof",
+  "/permits": "/es/permits",
 };
 
 export function isSpanishPath(pathname: string) {

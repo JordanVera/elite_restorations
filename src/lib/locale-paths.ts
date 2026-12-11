@@ -47,6 +47,7 @@ export const houstonPostSlugs = [
   'friendswood-storm-prep-hail-wind',
   'open-kitchen-remodel-bellaire-meyerland',
   'copperfield-kitchen-cabinet-countertop-replacement',
+  'copperfield-primary-bathroom-shower-vanity-floor',
   'attic-water-heater-leak-memorial-spring-branch',
   'heights-pier-and-beam-freeze-burst-pipes',
 ] as const;
@@ -97,6 +98,62 @@ export const costGuideSlugs = [
   'roof-replacement-cost-houston',
 ] as const;
 
+/**
+ * Slugs for `site.serviceArea`, in the same order.
+ * `service-areas.ts` checks this list against the names on the site object.
+ */
+export const serviceAreaSlugs = [
+  'houston',
+  'westchase',
+  'alief',
+  'energy-corridor',
+  'katy',
+  'sugar-land',
+  'bellaire',
+  'memorial',
+  'spring-branch',
+  'the-heights',
+  'river-oaks',
+  'west-university',
+  'galleria-area',
+  'upper-kirby',
+  'rice-village',
+  'medical-center',
+  'bunker-hill',
+  'piney-point',
+  'hunters-creek',
+  'bear-creek',
+  'cinco-ranch',
+  'stafford',
+  'richmond',
+  'pearland',
+  'clear-lake',
+  'baytown',
+  'galveston',
+  'texas-city',
+  'the-woodlands',
+  'magnolia',
+  'copperfield',
+  'rosenberg',
+  'jersey-village',
+  'towne-lake',
+  'bridgeland',
+  'sienna',
+  'cypress',
+  'spring',
+  'missouri-city',
+  'fulshear',
+  'tomball',
+  'kingwood',
+  'humble',
+  'atascocita',
+  'friendswood',
+  'league-city',
+  'conroe',
+  'meyerland',
+  'montrose',
+] as const;
+
 export const areaOverviewSlugs = [
   'westchase-tx',
   'alief-tx',
@@ -117,6 +174,9 @@ export const areaOverviewSlugs = [
   'river-oaks-tx',
   'pearland-tx',
   'rice-village-tx',
+  'richmond-tx',
+  'upper-kirby-tx',
+  'fort-bend-county-tx',
 ] as const;
 
 export const waterCauseSlugs = [

@@ -72,11 +72,13 @@ export function ProjectPhotoButton({
   alt,
   className,
   children,
+  zoomPrefix = 'View larger photo',
 }: {
   index: number;
   alt: string;
   className?: string;
   children: React.ReactNode;
+  zoomPrefix?: string;
 }) {
   const gallery = React.useContext(ProjectGalleryContext);
 
@@ -93,7 +95,7 @@ export function ProjectPhotoButton({
         className,
       )}
       aria-haspopup="dialog"
-      aria-label={`View larger photo: ${alt}`}
+      aria-label={`${zoomPrefix}: ${alt}`}
       onPointerDown={preloadProjectLightbox}
       onFocus={preloadProjectLightbox}
       onClick={() => gallery.openAt(index)}

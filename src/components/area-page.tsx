@@ -1,16 +1,17 @@
 import Link from 'next/link';
 import { IconArrowUpRight } from '@/components/icons';
 
+import { AreaConsultationPopup } from '@/components/area-consultation-popup';
 import { CtaBand } from '@/components/cta-band';
 import { Faq } from '@/components/faq';
 import { LinkedCopy } from '@/components/linked-copy';
 import { JsonLd } from '@/components/json-ld';
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
+import { areaPageJsonLd } from '@/lib/area-schema';
 import { areaPages, type AreaPage } from '@/lib/area-pages';
 import { areaCaseStudyNote } from '@/lib/case-study-links';
 import { restorationCompanyLink } from '@/lib/restoration-anchor';
-import { absoluteUrl } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 export function AreaPageView({
@@ -24,21 +25,20 @@ export function AreaPageView({
 }) {
   const es = locale === 'es';
   const company = restorationCompanyLink(page.slug, locale);
-  const nearOfficeOverview = new Set(['westchase-tx', 'alief-tx', 'energy-corridor-tx']);
+  const besideOffice = new Set(['westchase-tx', 'alief-tx']);
   const source = others ?? areaPages;
   const nearby = (
-    nearOfficeOverview.has(page.slug)
-      ? source.filter((item) => nearOfficeOverview.has(item.slug))
+    besideOffice.has(page.slug)
+      ? source.filter((item) => besideOffice.has(item.slug) || item.slug === 'energy-corridor-tx')
       : source
   ).filter((item) => item.slug !== page.slug);
-  const nearbyHeading = nearOfficeOverview.has(page.slug)
+  const nearbyHeading = besideOffice.has(page.slug)
     ? es
       ? 'También junto a la oficina'
       : 'Also beside the office'
     : es
       ? 'Otras zonas'
       : 'Other areas';
-  const placeName = page.schemaName ?? `${page.name}, Houston, TX`;
   const copy = es
     ? {
         eyebrow: 'Cerca de la oficina',
@@ -160,7 +160,7 @@ export function AreaPageView({
               {copy.servicesTitle}
             </h2>
             <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-              {copy.servicesBody}
+              {page.servicesIntro ?? copy.servicesBody}
             </p>
           </Reveal>
           <ul className="mt-12 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
@@ -175,7 +175,7 @@ export function AreaPageView({
                       {service.label}
                     </span>
                     <span className="mt-2 block text-sm text-muted-foreground">
-                      {copy.inName}
+                      {page.serviceCaption ?? copy.inName}
                     </span>
                   </span>
                   <IconArrowUpRight className="mt-1 size-4 shrink-0 text-accent-ink" aria-hidden />
@@ -255,20 +255,8 @@ export function AreaPageView({
         sectionLabel={es ? 'Pedir un estimado' : undefined}
       />
 
-      <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          name: placeName,
-          description: page.description,
-          url: absoluteUrl(page.path),
-          about: {
-            '@type': 'AdministrativeArea',
-            name: placeName,
-          },
-          mainEntity: { '@id': `${site.url}/#business` },
-        }}
-      />
+      <JsonLd data={areaPageJsonLd(page, locale)} />
+      <AreaConsultationPopup areaName={page.name} locale={locale} />
     </>
   );
 }

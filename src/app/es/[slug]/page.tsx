@@ -18,11 +18,13 @@ import { editedPhotoSet } from "@/lib/edited-photos";
 import { esNeighborhoods, getEsNeighborhood } from "@/lib/es/neighborhoods";
 import { katyBathStoryEs, katyDeckStoryEs } from "@/lib/es/project-stories";
 import { esHubs, getEsHub } from "@/lib/es/hubs";
+import { permitPaths, permitServiceSlugSet } from "@/lib/permit-handling";
 import { readingForService } from "@/lib/related-reading";
 import { getService } from "@/lib/services";
 import { compareServiceOrder } from "@/lib/service-nav";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { warrantyRelatedEs } from "@/lib/warranty-links";
 
 type Params = { slug: string };
 
@@ -165,6 +167,10 @@ export default async function SpanishServicePage({
         sections={hub.sections}
         faqs={hub.faqs}
         related={[
+          ...(permitServiceSlugSet.has(slug)
+            ? [{ href: permitPaths.es, label: "Permisos en Houston" }]
+            : []),
+          ...warrantyRelatedEs(slug),
           ...readingForService(slug, "es"),
           ...[...service.related]
             .sort(compareServiceOrder)

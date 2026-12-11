@@ -22,7 +22,9 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const links = [
+  { href: "/es/emergency-water-damage", label: "Emergencia de agua" },
   { href: "/es/water-damage-restoration", label: "Daño de agua" },
+  { href: "/es/restoration-vs-remodel", label: "Restauración o remodelación" },
   { href: "/es/fire-damage-restoration", label: "Fuego y humo" },
   { href: "/es/hail-damage-roof-repair", label: "Techos por granizo" },
   { href: "/es/roofing-emergency-tarp-repair", label: "Lona de emergencia" },
@@ -31,6 +33,7 @@ const links = [
   { href: "/es/houston-storm-damage", label: "Ayuda por tormenta" },
   { href: "/commercial-storm-restoration", label: "Comercios y apartamentos" },
   { href: "/emergency-board-up", label: "Tablas en ventanas y puertas" },
+  { href: "/es/permits", label: "Permisos en Houston" },
 ];
 
 export default function SpanishRestorationPage() {

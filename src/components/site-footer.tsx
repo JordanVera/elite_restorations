@@ -9,7 +9,7 @@ import { brandServiceLinks } from '@/lib/brand-nav';
 import { googleReviews } from '@/lib/google-listing';
 import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { waterCauseLinks } from '@/lib/water-cause-links';
-import { nav, site } from '@/lib/site';
+import { nav, navSubmenu, site } from '@/lib/site';
 import { orderedServiceNav } from '@/lib/service-nav';
 import { SiteLogo } from './site-logo';
 
@@ -48,6 +48,12 @@ const esNav: Record<string, { href: string; label: string }> = {
   '/blog': { href: '/es/blog', label: 'Blog' },
   '/contact': { href: '/es/contact', label: 'Contacto' },
   '/emergency': { href: '/es/emergency', label: 'Emergencia' },
+  '/emergency-water-damage': { href: '/es/emergency-water-damage', label: 'Emergencia de agua' },
+};
+
+const esChildLabel: Record<string, string> = {
+  'Water emergency': 'Agua urgente',
+  'Roof and water help': 'Techo y agua',
 };
 
 export function SiteFooter() {
@@ -126,17 +132,23 @@ export function SiteFooter() {
               {nav.map((item) => (
                 <li key={item.href}>
                   <Link href={es ? (esNav[item.href]?.href ?? item.href) : item.href} className={linkClass}>
-                    {es ? (esNav[item.href]?.label ?? item.label) : item.label}
+                    {es
+                      ? (esNav[item.href]?.label ?? item.label)
+                      : item.href === '/emergency-water-damage'
+                        ? 'Emergency water damage'
+                        : item.label}
                   </Link>
-                  {item.children ? (
+                  {navSubmenu(item).length > 0 ? (
                     <ul className="mt-2 space-y-2 border-l border-border pl-3">
-                      {item.children.map((child) => (
+                      {navSubmenu(item).map((child) => (
                         <li key={child.href}>
                           <Link
                             href={es ? (esNav[child.href]?.href ?? child.href) : child.href}
                             className="text-muted-foreground transition-colors hover:text-accent-ink"
                           >
-                            {es ? (esNav[child.href]?.label ?? child.label) : child.label}
+                            {es
+                              ? (esChildLabel[child.label] ?? esNav[child.href]?.label ?? child.label)
+                              : child.label}
                           </Link>
                         </li>
                       ))}
@@ -155,6 +167,19 @@ export function SiteFooter() {
                   className={linkClass}
                 >
                   {es ? 'Empresa de restauración en Houston' : 'Restoration company in Houston'}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  href={es ? '/es/restoration-vs-remodel' : '/restoration-vs-remodel'}
+                  className={linkClass}
+                >
+                  {es ? 'Restauración o remodelación' : 'Restoration or a remodel'}
+                </Link>
+              </li>
+              <li>
+                <Link href={es ? '/es/permits' : '/permits'} className={linkClass}>
+                  {es ? 'Permisos en Houston' : 'Houston permit handling'}
                 </Link>
               </li>
               <li>
@@ -208,6 +233,11 @@ export function SiteFooter() {
               <li>
                 <Link href={es ? '/es/terms' : '/terms'} className={linkClass}>
                   {es ? 'Términos' : 'Terms'}
+                </Link>
+              </li>
+              <li>
+                <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                  {es ? 'Garantía' : 'Warranty'}
                 </Link>
               </li>
             </ul>
@@ -286,6 +316,9 @@ export function SiteFooter() {
               </Link>
               <Link href="/terms" className={linkClass}>
                 {es ? 'Términos' : 'Terms'}
+              </Link>
+              <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                {es ? 'Garantía' : 'Warranty'}
               </Link>
             </div>
           </div>

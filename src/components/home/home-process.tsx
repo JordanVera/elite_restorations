@@ -9,27 +9,27 @@ import { processSteps, type ProcessStep } from '@/lib/process';
 const visuals = [
   img(
     '/images/projects/kitchens/gray-cabinets-marble-backsplash.jpg',
-    'Gray kitchen cabinets with gold pulls, a white marble backsplash, and a marble floor',
+    'Kitchen remodeling in Houston with gray cabinets, a marble backsplash, gold hardware, and a marble floor',
   ),
   img(
     '/images/projects/fireplaces/linear-marble-wall.jpg',
-    'Close detail of dark espresso wood plank flooring',
+    'Tile fireplace in a Houston living room, a white marble wall with a linear gas fire',
   ),
   img(
     '/images/projects/siding/rear-deck-glass-doors.jpg',
-    'Home exterior mid-project with ladders and new siding going up',
+    'Siding on a Houston home, a wood porch and glass doors in a white board-and-batten wall',
   ),
   img(
     '/images/projects/bathrooms/charcoal-bath-patterned-shower.jpg',
-    'Roofer on a ladder laying the felt on the wood under the shingles',
+    'Bathroom remodeling in Houston with charcoal walls, a geometric tile shower, and a dark wood vanity',
   ),
   img(
     '/images/projects/backsplash/gold-faucet-detail.webp',
-    'Detail of a gold faucet against tile in a finished kitchen',
+    'Kitchen remodeling in Houston with a gold faucet on a stone island and a matching backsplash',
   ),
   img(
     '/images/projects/bathrooms/freestanding-tub-window.jpg',
-    'Finished bathroom with a freestanding tub beside a window',
+    'Bathroom remodeling in Houston with a freestanding tub by a window, marble walls, and a glass shower',
   ),
 ];
 

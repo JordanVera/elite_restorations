@@ -239,6 +239,12 @@ export function siteSchemaGraph() {
   };
 }
 
+export function businessSchemaNode() {
+  const node = siteSchemaGraph()["@graph"][0];
+  if (!node) throw new Error("Missing business schema");
+  return node;
+}
+
 export function breadcrumbSchema(items: { name: string; path: string }[]) {
   return {
     "@context": "https://schema.org",

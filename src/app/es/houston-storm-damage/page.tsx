@@ -75,6 +75,7 @@ export default function SpanishStormPage() {
       ]}
       related={[
         { href: "/es/emergency", label: "Emergencia" },
+        { href: "/es/emergency-water-damage", label: "Emergencia de agua" },
         { href: "/es/roofing-emergency-tarp-repair", label: "Lona de techo" },
         { href: "/es/water-damage-restoration", label: "Daño de agua" },
         { href: "/es/roofing", label: "Techos" },
