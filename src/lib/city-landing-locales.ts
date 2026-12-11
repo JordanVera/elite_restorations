@@ -1,4 +1,5 @@
 import { parseLocalLandingSlug } from '@/lib/local-paths';
+import { serviceAreaSlugs } from '@/lib/locale-paths';
 
 /** City service pages that have a Spanish twin. */
 export const spanishCityAreaSlugs = [
@@ -73,6 +74,13 @@ export const newCityAreaSlugs = [
 ] as const;
 
 const spanishCityAreaSet = new Set<string>(spanishCityAreaSlugs);
+
+if (
+  spanishCityAreaSet.size !== serviceAreaSlugs.length ||
+  serviceAreaSlugs.some((slug) => !spanishCityAreaSet.has(slug))
+) {
+  throw new Error('Spanish city areas do not match serviceAreaSlugs.');
+}
 
 export function isSpanishCityArea(slug: string) {
   return spanishCityAreaSet.has(slug);

@@ -31,7 +31,10 @@ import {
   landingSourceFiles,
   lastModified,
 } from '@/lib/sitemap-dates';
-import { servicePath, services } from '@/lib/services';
+import { assertCityIndexedRedirectSlugs } from '@/lib/legacy-redirects';
+import { cityIndexedServiceSlugs, servicePath, services } from '@/lib/services';
+
+assertCityIndexedRedirectSlugs(cityIndexedServiceSlugs);
 import { waterCauses } from '@/lib/water-causes';
 
 const MONTHS = {
