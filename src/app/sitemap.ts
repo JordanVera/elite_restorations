@@ -149,6 +149,22 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/app/es/kitchen-remodel-case-study/page.tsx',
     'src/lib/es/case-studies.ts',
   ],
+  '/es/cypress-kitchen-remodel': [
+    'src/app/es/cypress-kitchen-remodel/page.tsx',
+    'src/lib/es/case-studies.ts',
+  ],
+  '/es/katy-bathroom-remodel': [
+    'src/app/es/katy-bathroom-remodel/page.tsx',
+    'src/lib/es/case-studies.ts',
+  ],
+  '/es/crosby-water-damage-case': [
+    'src/app/es/crosby-water-damage-case/page.tsx',
+    'src/lib/es/case-studies.ts',
+  ],
+  '/es/katy-stone-home-roof': [
+    'src/app/es/katy-stone-home-roof/page.tsx',
+    'src/lib/es/case-studies.ts',
+  ],
   '/permits': ['src/app/permits/page.tsx', 'src/lib/permit-handling.ts', 'src/components/permit-handling-view.tsx'],
   '/es/permits': [
     'src/app/es/permits/page.tsx',
@@ -237,6 +253,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/warranty',
     '/es/water-heater-flood',
     '/es/kitchen-remodel-case-study',
+    '/es/cypress-kitchen-remodel',
+    '/es/katy-bathroom-remodel',
+    '/es/crosby-water-damage-case',
+    '/es/katy-stone-home-roof',
     '/es/restoration',
     '/es/emergency',
     '/es/emergency-water-damage',

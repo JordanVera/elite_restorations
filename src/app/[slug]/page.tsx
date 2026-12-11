@@ -163,7 +163,7 @@ export async function generateMetadata({
       title: study.metaTitle,
       description: study.description,
       path: study.path,
-      image: study.examplePhotos[0]?.image.src,
+      image: study.jobPhotos[0]?.src ?? study.examplePhotos[0]?.image.src,
       languages: esPath ? languageAlternates(study.path, esPath) : undefined,
     });
   }

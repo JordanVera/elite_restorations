@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 
+import { CaseStudyIntro } from '@/components/case-study-intro';
 import { CtaBand } from '@/components/cta-band';
 import { FaqSection } from '@/components/faq-section';
 import { ImageReveal, Reveal } from '@/components/motion';
@@ -144,9 +145,11 @@ export default function SpanishServicesPage() {
                     </li>
                   );
                 })}
-              </ul>
-            </div>
-          </section>
+          </ul>
+        </div>
+      </section>
+
+      <CaseStudyIntro locale="es" />
 
       <HomeRestorationSection
         id="home-restoration-heading"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 
+import { CaseStudyIntro } from "@/components/case-study-intro";
 import { FaqSection } from "@/components/faq-section";
 import type { IndexService } from "@/components/home/service-index";
 import { KitchenSlideshow } from "@/components/home/kitchen-slideshow";
@@ -125,6 +126,7 @@ export default function SpanishHomePage() {
           { href: "/es/permits", label: "Permisos en Houston" },
         ]}
       />
+      <CaseStudyIntro locale="es" />
       <HomeRestorationSection
         id="es-home-restoration-heading"
         eyebrow={homeRestorationEs.eyebrow}

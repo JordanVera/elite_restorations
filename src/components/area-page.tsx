@@ -4,11 +4,13 @@ import { IconArrowUpRight } from '@/components/icons';
 import { AreaConsultationPopup } from '@/components/area-consultation-popup';
 import { CtaBand } from '@/components/cta-band';
 import { Faq } from '@/components/faq';
+import { LinkedCopy } from '@/components/linked-copy';
 import { JsonLd } from '@/components/json-ld';
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { areaPageJsonLd } from '@/lib/area-schema';
 import { areaPages, type AreaPage } from '@/lib/area-pages';
+import { areaCaseStudyNote } from '@/lib/case-study-links';
 import { restorationCompanyLink } from '@/lib/restoration-anchor';
 import { site } from '@/lib/site';
 
@@ -122,6 +124,9 @@ export function AreaPageView({
                   {paragraph}
                 </p>
               ))}
+              <p className="measure text-lg leading-relaxed text-muted-foreground">
+                <LinkedCopy text={areaCaseStudyNote(page.name, es ? 'es' : 'en')} />
+              </p>
             </div>
           </div>
           <Reveal className="lg:col-span-5" delay={0.1}>
