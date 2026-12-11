@@ -116,6 +116,7 @@ export const areaOverviewSlugs = [
   'west-university-tx',
   'river-oaks-tx',
   'pearland-tx',
+  'rice-village-tx',
 ] as const;
 
 export const waterCauseSlugs = [
