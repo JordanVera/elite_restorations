@@ -1,5 +1,6 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { generalAreaNotesEs } from '@/lib/es/general-area-notes';
+import { generalAreaSlugs } from '@/lib/general-area-notes';
 import { esServiceNames, spanishServiceSlugs } from '@/lib/i18n';
 import { generalAreaServiceOrder, type AreaPage } from '@/lib/area-pages';
 import { localLandingSlug } from '@/lib/local-paths';
@@ -38,6 +39,7 @@ const esServiceRank = new Map<string, number>(
 );
 
 function servicesForOrdered(areaSlug: string): AreaPage['services'] {
+  const county = areaSlug === 'fort-bend-county';
   return spanishServiceSlugs
     .filter((slug) => isCityIndexedService(slug))
     .slice()
@@ -45,7 +47,7 @@ function servicesForOrdered(areaSlug: string): AreaPage['services'] {
     .map((slug) => ({
       href: `/es/${slug}`,
       label: esServiceNames[slug],
-      cityHref: `/es/${localLandingSlug(slug, areaSlug)}`,
+      cityHref: county ? `/es/${slug}` : `/es/${localLandingSlug(slug, areaSlug)}`,
     }));
 }
 
@@ -59,23 +61,43 @@ const coreAlsoEs = [
   { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
 ] as const;
 
+const fortBendCityLinksEs = [
+  { href: '/es/sugar-land-tx', label: 'Sugar Land' },
+  { href: '/es/richmond-tx', label: 'Richmond' },
+  { href: '/es/fulshear-tx', label: 'Fulshear' },
+  { href: '/es/cinco-ranch-tx', label: 'Cinco Ranch' },
+  { href: '/es/missouri-city-tx', label: 'Missouri City' },
+  { href: '/es/rosenberg-tx', label: 'Rosenberg' },
+  { href: '/es/sienna-tx', label: 'Sienna' },
+] as const;
+
 function generalEsPages(): readonly AreaPage[] {
-  return generalAreaNotesEs.map((note) => ({
-    slug: `${note.areaSlug}-tx`,
-    path: `/es/${note.areaSlug}-tx`,
-    name: note.name,
-    title: remodelingTitleEs(note.name),
-    description: note.description,
-    lede: note.lede,
-    paragraphs: note.paragraphs,
-    faqs: note.faqs,
-    services: servicesForOrdered(note.areaSlug),
-    also: coreAlsoEs,
-    heroEyebrow: 'Zona de servicio',
-    heroTitle: [`Remodelación en ${note.name}`, 'Cocinas, baños y pisos'],
-    aboutEyebrow: 'Remodelación',
-    schemaName: note.schemaName,
-  }));
+  return generalAreaNotesEs.map((note) => {
+    const county = note.areaSlug === 'fort-bend-county';
+    return {
+      slug: `${note.areaSlug}-tx`,
+      path: `/es/${note.areaSlug}-tx`,
+      name: note.name,
+      title: remodelingTitleEs(note.name),
+      description: note.description,
+      lede: note.lede,
+      paragraphs: note.paragraphs,
+      faqs: note.faqs,
+      services: servicesForOrdered(note.areaSlug),
+      also: county ? [...coreAlsoEs, ...fortBendCityLinksEs] : coreAlsoEs,
+      heroEyebrow: 'Zona de servicio',
+      heroTitle: [`Remodelación en ${note.name}`, 'Cocinas, baños y pisos'],
+      aboutEyebrow: 'Remodelación',
+      schemaName: note.schemaName,
+      ...(county
+        ? {
+            servicesIntro:
+              'Estos enlaces abren las páginas de servicio en Houston. Cocinas, baños y pisos van primero, y después el daño de agua y los techos. Las ciudades de Fort Bend están debajo. La visita sigue siendo una dirección.',
+            serviceCaption: 'Página en Houston',
+          }
+        : {}),
+    };
+  });
 }
 
 const nearOfficeEsPages: readonly AreaPage[] = [
@@ -173,12 +195,37 @@ export function getEsAreaPage(slug: string) {
   return bySlug.get(slug);
 }
 
+const esAreaSlugs = new Set(generalAreaNotesEs.map((note) => note.areaSlug));
+for (const slug of generalAreaSlugs) {
+  if (!esAreaSlugs.has(slug)) throw new Error(`Missing Spanish area note: ${slug}`);
+}
+
 for (const page of esAreaPages) {
   if (!titleFits(page.title)) throw new Error(`Spanish area title does not fit: ${page.title}`);
   if (page.description.length > 155) {
     throw new Error(`${page.slug} description is ${page.description.length}`);
   }
-  const blob = [page.lede, page.description, ...page.paragraphs, ...page.faqs.flatMap((faq) => [faq.q, faq.a])].join('\n');
+  const blob = [
+    page.lede,
+    page.description,
+    page.servicesIntro ?? '',
+    page.serviceCaption ?? '',
+    ...page.paragraphs,
+    ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
+  ].join('\n');
   if (!blob.includes(office)) throw new Error(`${page.slug} missing office line`);
+  if (page.slug === 'fort-bend-county-tx') {
+    const invented = [...page.services.map((link) => link.cityHref), ...page.also.map((link) => link.href)].filter(
+      (href) => href.includes('fort-bend-county'),
+    );
+    if (invented.length > 0) {
+      throw new Error(`${page.path} invented a county trade URL: ${invented.join(', ')}`);
+    }
+    for (const city of fortBendCityLinksEs) {
+      if (!page.also.some((link) => link.href === city.href)) {
+        throw new Error(`${page.path} missing ${city.href}`);
+      }
+    }
+  }
   assertCopyAllowed(page.path, blob);
 }

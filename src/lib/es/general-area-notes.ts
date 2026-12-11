@@ -589,4 +589,106 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
       },
     ],
   },
+  {
+    areaSlug: 'richmond',
+    name: 'Richmond',
+    schemaName: 'Richmond, TX',
+    description:
+      'Remodelación en Richmond: cocinas, baños y pisos en 77469, 77407 y 77406, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Richmond, incluidos 77469, 77407 y 77406, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Richmond empieza por la cocina, el baño y los pisos. La restauración y el daño de agua se agendan cuando el agua es la razón de la visita.',
+      'Richmond es la sede del condado de Fort Bend, al suroeste de nuestra oficina en el oeste de Houston. El centro histórico queda junto al palacio de justicia. Las subdivisiones más nuevas corren hacia el Grand Parkway. 77469, 77407 y 77406 son los códigos de esta página. La ciudad da el permiso dentro de sus límites. Un código postal no es lo mismo que esos límites. Confirmamos la dirección.',
+      'Una cocina cerca del palacio de justicia todavía puede ser un cuarto cerrado, y los muros no siempre están a escuadra. Una sección nueva a menudo ya está abierta, sobre una losa que puede ser postensada. Un baño en una sección nueva puede ser una suite principal grande. Un baño cerca del centro es más chico, y la plomería está donde la dejó el último trabajo. El piso es madera, loseta, vinil o laminado, después de ver el piso que está ahora. Medimos antes de pedir gabinetes, cubiertas o loseta.',
+      'El camino desde nuestra oficina en el oeste de Houston es la US-90A o el Grand Parkway. No hay un local en Richmond. La visita es en la propiedad. Las secciones planeadas revisan el exterior. El centro histórico no es una calle de asociación. Una cocina o un baño por dentro suele quedar fuera de esa revisión.',
+      'El río Brazos es la geografía del oeste. Las preguntas de llanura de inundación son reales en algunos tramos y no en otros. El barro de Fort Bend se mueve con la humedad. Una fuga de suministro y el agua que vino de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en Richmond, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué códigos de Richmond usa esta página?',
+        a: '77469, 77407 y 77406. Richmond es la sede del condado de Fort Bend. Un código postal no es el límite de la ciudad. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Cocinas, baños y pisos van antes que la restauración en Richmond?',
+        a: 'En esta página, sí. Remodelación de cocinas, remodelación de baños y las páginas de piso son los primeros enlaces, cada uno de Richmond, con la página del servicio en Houston al lado. La restauración por daño de agua es el grupo siguiente, y después los techos y los otros oficios. La visita igual sigue lo que usted pidió.',
+      },
+      {
+        q: '¿Quién da el permiso en Richmond?',
+        a: 'La ciudad de Richmond, cuando el trabajo pide permiso y la dirección está dentro de la ciudad. Ese mostrador no es el de Houston. Una dirección fuera de los límites usa la jurisdicción de la escritura. La remodelación interior igual se mide en la casa.',
+      },
+      {
+        q: '¿Qué debe incluir una llamada de agua en Richmond?',
+        a: 'Por dónde entró el agua a esta casa. El Brazos queda al oeste, y la llanura de inundación es real solo en algunos tramos. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'upper-kirby',
+    name: 'Upper Kirby',
+    schemaName: 'Upper Kirby, Houston, TX',
+    description:
+      'Remodelación en Upper Kirby: cocinas, baños y pisos en 77098, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en Upper Kirby, en 77098, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en Upper Kirby empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
+      'Upper Kirby corre a lo largo de Kirby Drive, dentro del Loop, en el condado de Harris, al este de nuestra oficina en el oeste de Houston. Greenway queda al norte de esta misma zona, y 77098 es el código de esta página. Las casas y los townhomes de aquí están en Houston. West University Place es la ciudad más al sur y da sus propios permisos. Confirmamos la dirección antes de tratar el trabajo como un permiso de Houston.',
+      'Las casas viejas pueden estar sobre pilotes. Los townhomes y las reconstrucciones suelen ser losa, y muchos son altos y angostos. Los cuartos de las casas viejas son modestos, y los muros no siempre están a escuadra. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'El camino es Westheimer desde nuestra oficina en el oeste de Houston. Las calles están justas, y los árboles dan sombra a la banqueta. No hay un local en Upper Kirby. La visita es en la propiedad. La descarga se planea para la banqueta que sí existe, no para una entrada larga. Algunas calles tienen restricciones de la escritura. Las asociaciones de townhomes, donde existen, suelen mirar el lado de la calle. Una cocina o un baño por dentro suele quedar fuera de esa revisión.',
+      'El granizo de primavera y la lluvia fuerte son el clima de estas cuadras. Eso no es una sola historia para cada casa. Una fuga bajo una casa sobre pilotes y el agua que entró de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en Upper Kirby, y después el daño de agua, los techos y los otros oficios.',
+    ],
+    faqs: [
+      {
+        q: '¿Qué código postal usa esta página de Upper Kirby?',
+        a: '77098. Upper Kirby es el distrito de Kirby Drive dentro del Loop, con Greenway al norte de esta página. Las casas están en Houston. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Remodelan cocinas, baños y pisos en Upper Kirby?',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de Upper Kirby, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+      },
+      {
+        q: '¿Quién da el permiso en Upper Kirby?',
+        a: 'La ciudad de Houston, cuando el trabajo pide permiso. West University Place, más al sur, da sus propios permisos, y ese mostrador no es esta dirección. Algunas calles tienen restricciones de la escritura. Una asociación de townhomes, donde existe, suele mirar el lado de la calle. Una cocina por dentro suele quedar fuera de esa revisión.',
+      },
+      {
+        q: '¿Cómo atienden el daño de agua en Upper Kirby?',
+        a: 'Empezamos por dónde entró el agua a esta casa. Una fuga bajo una casa sobre pilotes y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
+  {
+    areaSlug: 'fort-bend-county',
+    name: 'Fort Bend County',
+    schemaName: 'Fort Bend County, TX',
+    description:
+      'Remodelación en el condado de Fort Bend: cocinas, baños y pisos, luego daño de agua. Llame al (713) 909-0034.',
+    lede: 'La remodelación de cocinas, baños y pisos en el condado de Fort Bend se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
+    paragraphs: [
+      'La remodelación en el condado de Fort Bend empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando una casa tiene que secarse antes de reconstruir un cuarto. Esta página es el condado. La visita es una dirección, en una ciudad.',
+      'El condado de Fort Bend queda al suroeste de nuestra oficina en el oeste de Houston. Sugar Land, Richmond, Fulshear, Cinco Ranch, Missouri City, Rosenberg y Sienna tienen cada uno su página. Esas páginas son las ciudades. Esta página no repite sus listas de oficios. El permiso sigue a la ciudad de la dirección, o al condado cuando el lote no está incorporado. Leemos la dirección antes de tratar el trabajo como un permiso de Houston.',
+      'Una cocina son gabinetes, cubiertas y el piso, planeados como un cuarto. Un baño se impermeabiliza antes del acabado. El piso es madera, loseta, vinil o laminado, después de ver la losa o el piso viejo que está ahora. Las secciones nuevas a menudo son plantas abiertas sobre losa. Una casa vieja en Richmond o Rosenberg todavía puede ser un cuarto cerrado. Medimos esta casa.',
+      'El camino depende de la ciudad. La Highway 6 y el Fort Bend Tollway van hacia Sugar Land. La US-90A o el Grand Parkway van hacia Richmond y Rosenberg. Westheimer Parkway va hacia Cinco Ranch. No hay un local del condado. La visita es en la propiedad.',
+      'El río Brazos y los arroyos son el drenaje. El terreno bajo ha recibido agua de tormenta en algunos tramos. Las casas más altas de la misma ciudad no todas vieron la misma agua. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
+      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces de servicio abren las páginas de Houston, con cocinas, baños y pisos primero, y después el daño de agua y los techos. Los enlaces de ciudad abren Sugar Land, Richmond, Fulshear, Cinco Ranch, Missouri City, Rosenberg y Sienna.',
+    ],
+    faqs: [
+      {
+        q: '¿Esta página es una ciudad de Fort Bend?',
+        a: 'No. Esta página es el condado. Sugar Land, Richmond, Fulshear, Cinco Ranch, Missouri City, Rosenberg y Sienna tienen cada uno su página, enlazada abajo. No hay una URL de oficio aparte para el condado. Las visitas salen de nuestra oficina en el oeste de Houston.',
+      },
+      {
+        q: '¿Cocinas, baños y pisos van antes que la restauración en el condado de Fort Bend?',
+        a: 'En esta página, sí. Los primeros enlaces son las páginas de Houston para remodelación de cocinas, remodelación de baños y pisos. La restauración por daño de agua y los techos van después. Cada página de ciudad de Fort Bend tiene sus propios enlaces de oficio. La visita igual sigue lo que usted pidió.',
+      },
+      {
+        q: '¿Quién da el permiso en el condado de Fort Bend?',
+        a: 'La ciudad de la dirección, cuando la casa está dentro de una ciudad. Un lote no incorporado usa el condado. Leemos la dirección antes de agendar un trabajo que pide permiso. La remodelación interior igual se mide en la casa.',
+      },
+      {
+        q: '¿Qué debe incluir una llamada de agua en el condado de Fort Bend?',
+        a: 'Por dónde entró el agua a esta casa. El Brazos y los arroyos son el drenaje, y el terreno bajo no es cada lote. Una fuga de suministro y el agua de afuera pueden ser pólizas distintas. Su aseguradora decide. Secamos y reparamos lo que usted contrata.',
+      },
+    ],
+  },
 ];

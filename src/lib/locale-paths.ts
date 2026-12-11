@@ -174,6 +174,9 @@ export const areaOverviewSlugs = [
   'river-oaks-tx',
   'pearland-tx',
   'rice-village-tx',
+  'richmond-tx',
+  'upper-kirby-tx',
+  'fort-bend-county-tx',
 ] as const;
 
 export const waterCauseSlugs = [

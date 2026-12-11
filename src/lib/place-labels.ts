@@ -63,6 +63,7 @@ const AREA_HUB_CITIES = new Set([
   'conroe',
   'bellaire',
   'pearland',
+  'richmond',
   'west-university',
 ]);
 

@@ -154,7 +154,7 @@ export function AreaPageView({
               {copy.servicesTitle}
             </h2>
             <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
-              {copy.servicesBody}
+              {page.servicesIntro ?? copy.servicesBody}
             </p>
           </Reveal>
           <ul className="mt-12 grid gap-px bg-border sm:grid-cols-2 lg:grid-cols-3">
@@ -169,7 +169,7 @@ export function AreaPageView({
                       {service.label}
                     </span>
                     <span className="mt-2 block text-sm text-muted-foreground">
-                      {copy.inName}
+                      {page.serviceCaption ?? copy.inName}
                     </span>
                   </span>
                   <IconArrowUpRight className="mt-1 size-4 shrink-0 text-accent-ink" aria-hidden />

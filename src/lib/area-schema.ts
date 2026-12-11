@@ -92,7 +92,10 @@ export function areaPostalCodes(page: AreaPage) {
 
 function serviceSlugFromHref(href: string) {
   const slug = href.replace(/^\/es\//, '').replace(/^\//, '');
-  return parseLocalLandingSlug(slug)?.serviceSlug;
+  const landing = parseLocalLandingSlug(slug)?.serviceSlug;
+  if (landing) return landing;
+  // County hubs link the Houston service page instead of a city trade URL.
+  return getService(slug) ? slug : undefined;
 }
 
 function serviceSlugs(page: AreaPage) {

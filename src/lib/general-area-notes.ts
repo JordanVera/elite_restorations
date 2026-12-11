@@ -18,6 +18,9 @@ export const generalAreaSlugs = [
   'river-oaks',
   'pearland',
   'rice-village',
+  'richmond',
+  'upper-kirby',
+  'fort-bend-county',
 ] as const;
 
 export type GeneralAreaSlug = (typeof generalAreaSlugs)[number];
@@ -571,6 +574,102 @@ export const generalAreaNotes: Record<GeneralAreaSlug, GeneralAreaNote> = {
       {
         q: 'How do you handle water damage in Rice Village?',
         a: 'We start with where the water entered this house. A leak under a pier cottage and water from Brays Bayou can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  richmond: {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Richmond, including 77469, 77407, and 77406, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the call.',
+    description:
+      'Richmond remodeling for kitchens, baths, and floors in 77469, 77407, and 77406, then restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Richmond remodeling starts in the kitchen, the bathroom, and the floors. Restoration and water damage are scheduled when water is the reason for the visit.',
+      'Richmond is the Fort Bend County seat, southwest of our office in west Houston. The historic center sits by the courthouse. Newer subdivisions run toward the Grand Parkway. 77469, 77407, and 77406 are the ZIP codes for this page. The city permits work inside its limits. A mailing ZIP is not the same thing as those limits. We confirm the address.',
+      'A kitchen near the courthouse can still be a closed room, and the walls are not always square. A newer section is often already open, on a slab that may be post-tension. A bathroom in a new section can be a large primary suite. A bath near downtown is smaller, and the plumbing is wherever the last remodel left it. Flooring is wood, tile, vinyl, or laminate, after we see the floor that is there now. We measure before we order cabinets, counters, or tile.',
+      'The drive from our office in west Houston is US-90A or the Grand Parkway. There is no Richmond storefront. The visit is at the property. Master-planned sections review the exterior. The historic center is not an association street. A kitchen or a bathroom inside the house is usually outside that review.',
+      'The Brazos River is the western geography. Floodplain questions are real on some tracts and not on others. Fort Bend clay moves with moisture. A supply leak and water that came in from outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The links below open kitchens, baths, and floors in Richmond first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'Which Richmond ZIP codes are on this page?',
+        a: '77469, 77407, and 77406. Richmond is the Fort Bend County seat. A mailing ZIP is not the city limit. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do kitchens, baths, and floors come before restoration in Richmond?',
+        a: 'On this page, yes. Kitchen remodeling, bathroom remodeling, and the flooring pages are the first links, each for Richmond, with the Houston service page beside them. Water damage restoration is the next group, then roofing and the other trades. The visit still follows what you called about.',
+      },
+      {
+        q: 'Who permits work in Richmond?',
+        a: 'The City of Richmond, when the work needs a permit and the address is inside the city. That desk is not the City of Houston counter. An address outside the limits uses the jurisdiction on the deed. Interior remodeling is still measured at the house.',
+      },
+      {
+        q: 'What should a water call in Richmond include?',
+        a: 'Where the water entered this house. The Brazos is west of town, and floodplain questions are real on some tracts only. A supply leak and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'upper-kirby': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in Upper Kirby, in 77098, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'Upper Kirby remodeling for kitchens, baths, and floors in 77098, then water damage restoration. Call (713) 909-0034.',
+    paragraphs: [
+      'Upper Kirby remodeling starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when the house has to dry before a room is rebuilt.',
+      'Upper Kirby runs along Kirby Drive inside the Loop, in Harris County, east of our office in west Houston. Greenway sits on the north side of this same area, and 77098 is the ZIP code for this page. The houses and townhomes here are in Houston. West University Place is the city farther south and issues its own permits. We confirm the address before we treat the job as a Houston permit.',
+      'Older houses may stand on piers. Townhomes and rebuilds are usually slab, and many of them are tall and narrow. Rooms in the older houses are modest, and the walls are not always square. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Wood, tile, vinyl, and laminate each wait until we see the floor that is there now.',
+      'The drive is Westheimer from our office in west Houston. Streets are tight, and trees shade the curb. There is no Upper Kirby storefront. The visit is at the property. A material drop is planned for the curb that is there, not for a long driveway. Some streets have deed restrictions. Townhome associations, where they exist, usually watch the street side. A kitchen or a bathroom inside the house is usually outside that review.',
+      'Spring hail and hard rain are the weather on these blocks. That is not one story for every house. A leak under a pier house and water that came in from outside are different visits. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The links below open kitchens, baths, and floors in Upper Kirby first, then water damage, roofing, and the other trades.',
+    ],
+    faqs: [
+      {
+        q: 'What ZIP code is this Upper Kirby page for?',
+        a: '77098. Upper Kirby is the Kirby Drive district inside the Loop, with Greenway on the north side of this page. The houses are in Houston. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do you remodel kitchens, baths, and floors in Upper Kirby?',
+        a: 'Yes. Kitchen remodeling, bathroom remodeling, and wood, tile, vinyl, and laminate each have an Upper Kirby page, linked first below. The Houston service page sits beside them. Water damage restoration and roofing follow those links.',
+      },
+      {
+        q: 'Who permits work in Upper Kirby?',
+        a: 'The City of Houston, when the work needs a permit. West University Place farther south issues its own permits, and that desk is not this address. Some streets have deed restrictions. A townhome association, where one exists, usually watches the street side. A kitchen inside the house is usually outside that review.',
+      },
+      {
+        q: 'How do you handle water damage in Upper Kirby?',
+        a: 'We start with where the water entered this house. A leak under a pier house and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
+      },
+    ],
+  },
+  'fort-bend-county': {
+    lede:
+      'Kitchen, bathroom, and flooring remodeling across Fort Bend County is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
+    description:
+      'Fort Bend County remodeling for kitchens, baths, and floors, then water damage and roofing. Call (713) 909-0034.',
+    paragraphs: [
+      'Fort Bend County remodeling starts with the kitchen, the bathroom, and the floors. Restoration and water damage come next, when a house has to dry before a room is rebuilt. This page is the county. The visit is one address, in one city.',
+      'Fort Bend County sits southwest of our office in west Houston. Sugar Land, Richmond, Fulshear, Cinco Ranch, Missouri City, Rosenberg, and Sienna each have a page. Those pages are the cities. This page does not repeat their trade lists. A permit follows the city on the address, or the county when the lot is unincorporated. We read the address before we treat the job as a Houston permit.',
+      'A kitchen is cabinets, counters, and the floor, planned as one room. A bathroom is waterproofed before the finish. Flooring is wood, tile, vinyl, or laminate, after we see the slab or the older floor that is there now. Newer sections are often open plans on slabs. An older house in Richmond or Rosenberg can still be a closed room. We measure this house.',
+      'The drive depends on the city. Highway 6 and the Fort Bend Tollway lead toward Sugar Land. US-90A or the Grand Parkway leads toward Richmond and Rosenberg. Westheimer Parkway leads toward Cinco Ranch. There is no county storefront. The visit is at the property.',
+      'The Brazos River and the creeks are the drainage. Low ground has taken storm water on some tracts. Houses set higher in the same city did not all see the same water. A supply leak and water from outside can be different insurance policies. Your insurer decides coverage. We dry and repair what you hire.',
+      'Call (713) 909-0034 to schedule an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston. The service links open the Houston pages, with kitchens, baths, and floors first, then water damage and roofing. The city links open Sugar Land, Richmond, Fulshear, Cinco Ranch, Missouri City, Rosenberg, and Sienna.',
+    ],
+    faqs: [
+      {
+        q: 'Is this page a Fort Bend city?',
+        a: 'No. This page is the county. Sugar Land, Richmond, Fulshear, Cinco Ranch, Missouri City, Rosenberg, and Sienna each have their own page, linked below. There is no separate trade URL for the county. Visits are scheduled from our office in west Houston.',
+      },
+      {
+        q: 'Do kitchens, baths, and floors come before restoration in Fort Bend County?',
+        a: 'On this page, yes. The first links are the Houston pages for kitchen remodeling, bathroom remodeling, and flooring. Water damage restoration and roofing follow those. Each Fort Bend city page has its own trade links. The visit still follows what you called about.',
+      },
+      {
+        q: 'Who permits work in Fort Bend County?',
+        a: 'The city on the address, when the house is inside a city. An unincorporated lot uses the county. We read the address before we schedule work that needs a permit. Interior remodeling is still measured at the house.',
+      },
+      {
+        q: 'What should a water call in Fort Bend County include?',
+        a: 'Where the water entered this house. The Brazos and the creeks are the drainage, and low ground is not every lot. A supply leak and water from outside can be different policies. Your insurer decides. We dry and repair what you hire.',
       },
     ],
   },
