@@ -33,6 +33,11 @@ export type AreaPage = {
   servicesIntro?: string;
   /** Replaces "In {name}" under each service card. */
   serviceCaption?: string;
+  /**
+   * ZIP codes this hub serves. When set, schema uses this list instead of
+   * codes mentioned in the copy. The office ZIP is never a service target.
+   */
+  postalCodes?: readonly string[];
 };
 
 /**

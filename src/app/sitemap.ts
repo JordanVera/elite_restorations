@@ -10,6 +10,7 @@ import { contentUpdated } from '@/lib/content-dates';
 import { caseStudies } from '@/lib/case-studies';
 import { costGuides } from '@/lib/cost-guides';
 import { legalEffectiveDate } from '@/lib/legal';
+import { warrantyPublishedDate } from '@/lib/warranty';
 import { esCityLandings } from '@/lib/es/city-landings';
 import { localLandings } from '@/lib/local-landings';
 import { esCostGuides } from '@/lib/es/cost-guides';
@@ -66,6 +67,8 @@ function publishedDate(value: string) {
 const datedPaths = new Map<string, Date>([
   ['/privacy', publishedDate(legalEffectiveDate)],
   ['/terms', publishedDate(legalEffectiveDate)],
+  ['/warranty', publishedDate(warrantyPublishedDate)],
+  ['/es/warranty', publishedDate(warrantyPublishedDate)],
 ]);
 
 const staticFiles: Record<string, readonly string[]> = {
@@ -90,6 +93,11 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/lib/restoration-company-page.ts',
     'src/components/restoration-company-view.tsx',
   ],
+  '/restoration-vs-remodel': [
+    'src/app/restoration-vs-remodel/page.tsx',
+    'src/lib/restoration-vs-remodel.ts',
+    'src/components/restoration-vs-remodel-view.tsx',
+  ],
   '/insurance-claims/companies': ['src/app/insurance-claims/companies/page.tsx', 'src/lib/insurers.ts'],
   '/es': ['src/app/es/page.tsx'],
   '/es/restoration': ['src/app/es/restoration/page.tsx'],
@@ -106,8 +114,14 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/lib/es/restoration-company-page.ts',
     'src/components/restoration-company-view.tsx',
   ],
+  '/es/restoration-vs-remodel': [
+    'src/app/es/restoration-vs-remodel/page.tsx',
+    'src/lib/restoration-vs-remodel.ts',
+    'src/components/restoration-vs-remodel-view.tsx',
+  ],
   '/privacy': ['src/app/privacy/page.tsx', 'src/lib/legal.ts'],
   '/terms': ['src/app/terms/page.tsx', 'src/lib/legal.ts'],
+  '/warranty': ['src/app/warranty/page.tsx', 'src/lib/warranty.ts'],
   '/es/about': ['src/app/es/about/page.tsx'],
   '/es/testimonials': ['src/app/es/testimonials/page.tsx', 'src/lib/testimonials.ts'],
   '/es/resources': ['src/app/es/resources/page.tsx'],
@@ -116,6 +130,7 @@ const staticFiles: Record<string, readonly string[]> = {
   '/es/insurance-log': ['src/app/es/insurance-log/page.tsx'],
   '/es/privacy': ['src/app/es/privacy/page.tsx', 'src/lib/es/legal.ts'],
   '/es/terms': ['src/app/es/terms/page.tsx', 'src/lib/es/legal.ts'],
+  '/es/warranty': ['src/app/es/warranty/page.tsx', 'src/lib/es/warranty.ts', 'src/lib/warranty.ts'],
   '/es/water-heater-flood': ['src/app/es/water-heater-flood/page.tsx', 'src/lib/es/case-studies.ts'],
   '/es/kitchen-remodel-case-study': [
     'src/app/es/kitchen-remodel-case-study/page.tsx',
@@ -184,6 +199,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/blog',
     '/houston-storm-damage',
     '/restoration-company-houston',
+    '/restoration-vs-remodel',
     '/insurance-claims/companies',
   ];
   const spanishRoutes = [
@@ -197,6 +213,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/insurance-log',
     '/es/privacy',
     '/es/terms',
+    '/es/warranty',
     '/es/water-heater-flood',
     '/es/kitchen-remodel-case-study',
     '/es/restoration',
@@ -206,6 +223,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/es/insurance-claims/companies',
     '/es/houston-storm-damage',
     '/es/restoration-company-houston',
+    '/es/restoration-vs-remodel',
     ...spanishServiceSlugs.map((slug) => `/es/${slug}`),
   ];
   return [
@@ -260,6 +278,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
     entry('/privacy', 0.3, staticFiles['/privacy'] ?? []),
     entry('/terms', 0.3, staticFiles['/terms'] ?? []),
+    entry('/warranty', 0.3, staticFiles['/warranty'] ?? []),
     ...localLandings.map((page) => entry(page.path, 0.5, landingSourceFiles(page.serviceSlug))),
     ...esCityLandings.map((page) => entry(page.path, 0.5, esLandingSourceFiles(page.areaSlug))),
     ...areaPages.map((page) =>

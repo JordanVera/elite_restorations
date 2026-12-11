@@ -128,7 +128,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: '/images/projects/kitchens/coffered-ceiling-island.jpg',
-        alt: 'Houston kitchen remodel by Elite Restorations',
+        alt: 'Kitchen remodeling in Houston with a coffered ceiling, white cabinets, marble counters, and two islands with upholstered stools',
       },
     ],
   },

@@ -26,6 +26,11 @@ import {
 import { CityRestorationLinks, InteriorCluster, interiorClusterId } from '@/components/interior-cluster';
 import { isRestorationService, restorationSentence } from '@/lib/restoration-anchor';
 import { postalPlaceLabel, servedPlace } from '@/lib/place-labels';
+import {
+  riverOaksHeading,
+  riverOaksHub,
+  riverOaksHubNote,
+} from '@/lib/local/river-oaks-seo';
 import { absoluteUrl } from '@/lib/seo';
 import { getService, servicePath } from '@/lib/services';
 import { emergencyHref, site } from '@/lib/site';
@@ -85,6 +90,8 @@ export function LocalLandingView({
   const es = locale === 'es';
   const path = landing.path;
   const placeLabel = postalPlaceLabel(area.name, area.slug);
+  const hub = landing.areaSlug === 'river-oaks' ? riverOaksHub[es ? 'es' : 'en'] : null;
+  const hubNote = es ? riverOaksHubNote.es : riverOaksHubNote.en;
   const serviceHref = es ? `/es/${service.slug}` : servicePath(service.slug);
   const serviceName =
     es && service.slug in esServiceNames
@@ -194,13 +201,30 @@ export function LocalLandingView({
     <>
       <PageHero
         eyebrow={groupName}
-        title={es ? [serviceName, `en ${placeLabel}`] : [service.name, `in ${placeLabel}`]}
+        title={
+          hub
+            ? riverOaksHeading(landing.title, es ? 'es' : 'en')
+            : es
+              ? [serviceName, `en ${placeLabel}`]
+              : [service.name, `in ${placeLabel}`]
+        }
         lede={landing.lede}
-        crumbs={[
-          { name: es ? 'Servicios' : 'Services', path: es ? '/es/services' : '/services' },
-          { name: serviceName, path: serviceHref },
-          { name: area.name, path },
-        ]}
+        crumbs={
+          hub
+            ? [
+                { name: es ? 'Servicios' : 'Services', path: es ? '/es/services' : '/services' },
+                { name: hub.label, path: hub.href },
+                {
+                  name: es ? `${serviceName} en River Oaks` : `${service.name} in River Oaks`,
+                  path,
+                },
+              ]
+            : [
+                { name: es ? 'Servicios' : 'Services', path: es ? '/es/services' : '/services' },
+                { name: serviceName, path: serviceHref },
+                { name: area.name, path },
+              ]
+        }
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
           <Link
@@ -212,10 +236,10 @@ export function LocalLandingView({
           </Link>
           {placeHref ? (
             <Link
-              href={placeHref}
+              href={hub?.href ?? placeHref}
               className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
-              {area.name}
+              {hub?.label ?? area.name}
               <IconArrowUpRight className="size-4" />
             </Link>
           ) : null}
@@ -322,6 +346,18 @@ export function LocalLandingView({
               </Link>
               {companyLine.after}
             </p>
+            {hub ? (
+              <p className="measure mt-7 text-lg leading-relaxed text-muted-foreground">
+                {hubNote.before}
+                <Link
+                  href={hub.href}
+                  className="underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                >
+                  {hub.label}
+                </Link>
+                {hubNote.after}
+              </p>
+            ) : null}
             {landing.serviceSlug === 'water-damage-restoration' ? (
               <CityRestorationLinks areaName={area.name} locale={es ? 'es' : 'en'} />
             ) : null}
@@ -669,7 +705,7 @@ export function LocalLandingView({
               ? `Llame al ${site.phone.display} si sigue entrando agua. Este trabajo en ${area.name} se agenda desde nuestra oficina en el oeste de Houston.`
               : `Llame al ${site.phone.display} para hablar de ${serviceName.toLowerCase()} en ${area.name}. El alcance sale de la visita. Atendemos de lunes a sábado, de 8 AM a 6 PM.`
             : service.emergency
-              ? `Call ${site.phone.display} if water is coming in. We schedule this work in ${area.name} from our Houston office.`
+              ? `Call ${site.phone.display} if water is coming in. We schedule this work in ${area.name} from ${hub ? 'our office in west Houston' : 'our Houston office'}.`
               : `Call ${site.phone.display} to talk through ${service.name.toLowerCase()} in ${area.name}. The scope comes from a visit, not from the city name.`
         }
         service={es ? undefined : service.slug}
@@ -685,7 +721,11 @@ export function LocalLandingView({
         data={{
           '@context': 'https://schema.org',
           '@type': 'Service',
-          name: es ? `${serviceName} en ${placeLabel}` : `${service.name} in ${placeLabel}`,
+          name: hub
+            ? landing.title
+            : es
+              ? `${serviceName} en ${placeLabel}`
+              : `${service.name} in ${placeLabel}`,
           serviceType: service.name,
           description: landing.description,
           url: absoluteUrl(path),

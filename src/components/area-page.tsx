@@ -6,9 +6,9 @@ import { Faq } from '@/components/faq';
 import { JsonLd } from '@/components/json-ld';
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
+import { areaPageJsonLd } from '@/lib/area-schema';
 import { areaPages, type AreaPage } from '@/lib/area-pages';
 import { restorationCompanyLink } from '@/lib/restoration-anchor';
-import { absoluteUrl } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 export function AreaPageView({
@@ -36,7 +36,6 @@ export function AreaPageView({
     : es
       ? 'Otras zonas'
       : 'Other areas';
-  const placeName = page.schemaName ?? `${page.name}, Houston, TX`;
   const copy = es
     ? {
         eyebrow: 'Cerca de la oficina',
@@ -250,20 +249,7 @@ export function AreaPageView({
         sectionLabel={es ? 'Pedir un estimado' : undefined}
       />
 
-      <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'WebPage',
-          name: placeName,
-          description: page.description,
-          url: absoluteUrl(page.path),
-          about: {
-            '@type': 'AdministrativeArea',
-            name: placeName,
-          },
-          mainEntity: { '@id': `${site.url}/#business` },
-        }}
-      />
+      <JsonLd data={areaPageJsonLd(page, locale)} />
     </>
   );
 }

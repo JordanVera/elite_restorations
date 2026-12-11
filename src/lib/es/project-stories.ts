@@ -5,12 +5,12 @@ import { fitDescription, titleFits } from '@/lib/seo';
 const phone = '(713) 909-0034';
 
 const alts = [
-  'Tina de hidromasaje abierta sobre un deck de composite gris construido por Elite Restorations en Katy, TX, con árboles más allá de una cerca negra.',
-  'Deck de composite terminado y plataforma con la tina de hidromasaje cerrada, con cenefa oscura y piedra roja, construido por Elite Restorations en Katy, TX.',
-  'Vista en ángulo de una tina de hidromasaje abierta sobre tablas de deck de composite construidas por Elite Restorations en Katy, TX.',
-  'Deck de composite con escalones integrados y una tina de hidromasaje abierta, visto desde el patio, construido por Elite Restorations en Katy, TX.',
-  'Detalle de la esquina del deck de composite, la cenefa oscura y los escalones integrados construidos por Elite Restorations en Katy, TX.',
-  'Vista a lo largo de un deck de composite y una tina de hidromasaje cerrada en la parte de atrás de una casa en Katy, TX, construido por Elite Restorations.',
+  "Remodelación de deck en Katy, TX, una tina de hidromasaje abierta sobre un deck de composite gris, con árboles más allá de una cerca negra",
+  "Remodelación de deck en Katy, TX, un deck de composite terminado y la plataforma de la tina cerrada, con cenefa oscura y piedra roja",
+  "Remodelación de deck en Katy, TX, una vista en ángulo de una tina de hidromasaje abierta sobre tablas de composite",
+  "Remodelación de deck en Katy, TX, un deck de composite con escalones integrados y una tina de hidromasaje abierta, visto desde el patio",
+  "Remodelación de deck en Katy, TX, un detalle de la esquina de composite, la cenefa oscura y los escalones integrados",
+  "Remodelación de deck en Katy, TX, un deck de composite a lo largo y una tina de hidromasaje cerrada en la parte de atrás de la casa",
 ];
 
 const files = [
@@ -27,12 +27,12 @@ const gallery: Img[] = files.map((file, index) =>
 );
 
 const bathAlts = [
-  'Regadera cuadrada de lluvia sobre loseta grande blanca y gris con aspecto de mármol, con un nicho empotrado de mosaico hexagonal, en un baño de Katy terminado por Elite Restorations.',
-  'Ducha de vidrio sin marco en Katy, TX, con paredes de aspecto mármol, regadera de lluvia, regadera de mano, dos nichos de mosaico, piso de piedritas, banca integrada y una ventana de bloques de vidrio, terminada por Elite Restorations.',
-  'Ducha en Katy con regadera de lluvia, regadera de mano, banca integrada y una ventana de bloques de vidrio, revestida de loseta grande con aspecto de mármol, terminada por Elite Restorations.',
-  'Ducha de vidrio sin marco en Katy, TX, con paredes de aspecto mármol, dos nichos de mosaico, banca integrada, piso de piedritas y coladera cuadrada, terminada por Elite Restorations.',
-  'Tina de hidromasaje de esquina con cubierta de aspecto mármol y frente de loseta, junto a una ventana de bloques de vidrio y el piso de piedritas de la ducha, en un baño de Katy hecho por Elite Restorations.',
-  'Tina de hidromasaje blanca de esquina sobre una cubierta de aspecto mármol, con frente de loseta, una ventana de bloques de vidrio y loseta grande en el piso, en un baño de Katy, TX, terminado por Elite Restorations.',
+  "Remodelación de baño en Katy, TX, una regadera cuadrada de lluvia sobre loseta grande con aspecto de mármol y un nicho de mosaico hexagonal",
+  "Remodelación de baño en Katy, TX, una ducha de vidrio sin marco con muros de aspecto mármol, regadera de lluvia, regadera de mano, nichos de mosaico, piso de piedritas y banca integrada",
+  "Remodelación de baño en Katy, TX, una ducha con regadera de lluvia, regadera de mano, banca integrada y una ventana de bloques de vidrio",
+  "Remodelación de baño en Katy, TX, una ducha de vidrio sin marco con nichos de mosaico, banca integrada y piso de piedritas",
+  "Remodelación de baño en Katy, TX, una tina de hidromasaje de esquina con cubierta de aspecto mármol junto al piso de piedritas de la ducha",
+  "Remodelación de baño en Katy, TX, una tina de hidromasaje blanca de esquina sobre cubierta de aspecto mármol y loseta grande en el piso",
 ];
 
 const bathFiles = [
