@@ -1,4 +1,6 @@
 import { getArticle } from '@/lib/articles';
+import { assertCopyAllowed } from '@/lib/copy-guards';
+import { generalAreaNotes, generalAreaSlugs, type GeneralAreaSlug } from '@/lib/general-area-notes';
 import { localLandingSlug, parseLocalLandingSlug } from '@/lib/local-paths';
 import { postalPlaceLabel } from '@/lib/place-labels';
 import { titleFits } from '@/lib/seo';
@@ -19,7 +21,35 @@ export type AreaPage = {
   faqs: readonly { q: string; a: string }[];
   services: readonly { href: string; label: string; cityHref: string }[];
   also: readonly { href: string; label: string }[];
+  /** Visible hero eyebrow. Near-office pages keep the default. */
+  heroEyebrow?: string;
+  /** Visible H1 lines. Near-office pages keep the default. */
+  heroTitle?: readonly string[];
+  /** Small label above the essay. Near-office pages keep 77082. */
+  aboutEyebrow?: string;
+  /** Schema place name. Near-office pages keep "{name}, Houston, TX". */
+  schemaName?: string;
 };
+
+/**
+ * City-indexed services with kitchens, baths, and floors first, then
+ * water damage, then the remaining trades in catalog order.
+ */
+export const generalAreaServiceOrder = [
+  'kitchen-remodeling',
+  'bathroom-remodeling',
+  'wood-flooring',
+  'tile-flooring',
+  'vinyl-flooring',
+  'laminate-flooring',
+  'backsplash',
+  'countertops',
+  'carpentry',
+  'tile-fireplaces',
+  'water-damage-restoration',
+  'painting-drywall-repair',
+  'insurance-claims',
+] as const;
 
 const notes: Record<
   (typeof nearOfficeSlugs)[number],
@@ -171,13 +201,80 @@ function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
   };
 }
 
-export const areaPages: readonly AreaPage[] = nearOfficeSlugs.map(buildAreaPage);
+const serviceLeadRank = new Map<string, number>(
+  generalAreaServiceOrder.map((slug, index) => [slug, index]),
+);
+
+const coreServiceLinks = [
+  { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+  { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+  { href: '/wood-flooring', label: 'Wood flooring' },
+  { href: '/tile-flooring', label: 'Tile flooring' },
+  { href: '/vinyl-flooring', label: 'Vinyl flooring' },
+  { href: '/laminate-flooring', label: 'Laminate flooring' },
+  { href: '/water-damage-restoration', label: 'Water damage restoration' },
+] as const;
+
+function remodelingTitle(name: string) {
+  const candidates = [
+    `${name} Remodeling: Kitchens, Baths, Floors`,
+    `${name} Remodeling: Kitchens, Baths`,
+    `${name}: Kitchens, Baths, Floors`,
+    `${name} Remodeling`,
+    name,
+  ];
+  const title = candidates.find((candidate) => titleFits(candidate));
+  if (!title) throw new Error(`No remodeling title fits: ${name}`);
+  return title;
+}
+
+function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
+  const area = getServiceArea(areaSlug);
+  const note = generalAreaNotes[areaSlug];
+  if (!area) throw new Error(`Missing service area for ${areaSlug}`);
+  const title = remodelingTitle(area.name);
+  return {
+    slug: `${area.slug}-tx`,
+    path: `/${area.slug}-tx`,
+    name: area.name,
+    title,
+    description: note.description,
+    lede: note.lede,
+    paragraphs: note.paragraphs,
+    faqs: note.faqs,
+    heroEyebrow: 'Service area',
+    heroTitle: [`${area.name} remodeling`, 'Kitchens, baths, and floors'],
+    aboutEyebrow: 'Remodeling',
+    schemaName: postalPlaceLabel(area.name, area.slug),
+    services: services
+      .filter((service) => isCityIndexedService(service.slug))
+      .slice()
+      .sort(
+        (a, b) =>
+          (serviceLeadRank.get(a.slug) ?? 100) - (serviceLeadRank.get(b.slug) ?? 100),
+      )
+      .map((service) => ({
+        href: servicePath(service.slug),
+        label: service.name,
+        cityHref: `/${localLandingSlug(service.slug, area.slug)}`,
+      })),
+    also: coreServiceLinks,
+  };
+}
+
+export const areaPages: readonly AreaPage[] = [
+  ...nearOfficeSlugs.map(buildAreaPage),
+  ...generalAreaSlugs.map(buildGeneralAreaPage),
+];
 
 const bySlug = new Map(areaPages.map((page) => [page.slug, page]));
 
 export function getAreaPage(slug: string) {
   return bySlug.get(slug);
 }
+
+const generalPageSlugs = new Set(generalAreaSlugs.map((slug) => `${slug}-tx`));
+const blockedAreaCopy = /77082|281-748-0227|free estimate|\bInc\.|\bmold\b/i;
 
 for (const page of areaPages) {
   if (getService(page.slug) || getArticle(page.slug) || parseLocalLandingSlug(page.slug)) {
@@ -189,4 +286,25 @@ for (const page of areaPages) {
   if (page.faqs.length < 3) {
     throw new Error(`${page.path} needs at least 3 FAQs`);
   }
+  if (!generalPageSlugs.has(page.slug)) continue;
+  const blob = [
+    page.title,
+    page.description,
+    page.lede,
+    ...page.paragraphs,
+    ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
+    ...page.also.map((link) => link.label),
+  ].join('\n');
+  if (blockedAreaCopy.test(blob)) {
+    throw new Error(`${page.path} includes a blocked phrase`);
+  }
+  if (!blob.includes('our office in west Houston')) {
+    throw new Error(`${page.path} missing office line`);
+  }
+  for (const href of ['/kitchen-remodeling', '/bathroom-remodeling', '/wood-flooring', '/tile-flooring', '/vinyl-flooring', '/laminate-flooring']) {
+    if (!page.also.some((link) => link.href === href)) {
+      throw new Error(`${page.path} missing ${href}`);
+    }
+  }
+  assertCopyAllowed(page.path, blob);
 }

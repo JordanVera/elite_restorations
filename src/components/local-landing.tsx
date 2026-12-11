@@ -13,7 +13,7 @@ import { editedPhotoSet, usesEditedCityPhotos, type EditedShot } from '@/lib/edi
 import { withSpanishImage } from '@/lib/es/image-text';
 import { esGroupNames, esServiceNames } from '@/lib/i18n';
 import { katyKitchenPhotos } from '@/lib/katy-kitchen-photos';
-import { neighborhoodSlugs } from '@/lib/locale-paths';
+import { areaOverviewSlugs, neighborhoodSlugs } from '@/lib/locale-paths';
 import { imagesForService, type ServiceGalleryItem } from '@/lib/projects';
 import { cityHeroPools, pickFromPool } from '@/lib/topic-photos';
 import {
@@ -30,14 +30,14 @@ import { absoluteUrl } from '@/lib/seo';
 import { getService, servicePath } from '@/lib/services';
 import { emergencyHref, site } from '@/lib/site';
 
-const nearOfficeOverviews = new Set(['westchase-tx', 'alief-tx', 'energy-corridor-tx']);
+const areaOverview = new Set<string>(areaOverviewSlugs);
 
 function overviewHref(areaSlug: string, locale: 'en' | 'es') {
   const slug = `${areaSlug}-tx`;
-  const neighborhood = (neighborhoodSlugs as readonly string[]).includes(slug);
-  if (locale === 'es') return neighborhood ? `/es/${slug}` : null;
-  if (neighborhood || nearOfficeOverviews.has(slug)) return `/${slug}`;
-  return null;
+  const known =
+    (neighborhoodSlugs as readonly string[]).includes(slug) || areaOverview.has(slug);
+  if (!known) return null;
+  return locale === 'es' ? `/es/${slug}` : `/${slug}`;
 }
 
 type ShownPhoto = { key: string; image: ServiceGalleryItem['image']; href?: string };

@@ -248,7 +248,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ),
     ...esCostGuides.map((guide) => entry(guide.path, 0.6, ['src/lib/es/cost-guides.ts'])),
     ...esWaterCauses.map((page) => entry(page.path, 0.7, ['src/lib/es/water-causes.ts'])),
-    ...esAreaPages.map((page) => entry(page.path, 0.6, ['src/lib/es/area-pages.ts', 'src/components/area-page.tsx'])),
+    ...esAreaPages.map((page) =>
+      entry(page.path, 0.6, [
+        'src/lib/es/area-pages.ts',
+        'src/lib/es/general-area-notes.ts',
+        'src/components/area-page.tsx',
+      ]),
+    ),
     ...articles.map((article) =>
       entry(articlePath(article.slug), 0.5, ['src/lib/articles.ts'], contentUpdated(articleText(article))),
     ),
@@ -256,7 +262,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry('/terms', 0.3, staticFiles['/terms'] ?? []),
     ...localLandings.map((page) => entry(page.path, 0.5, landingSourceFiles(page.serviceSlug))),
     ...esCityLandings.map((page) => entry(page.path, 0.5, esLandingSourceFiles(page.areaSlug))),
-    ...areaPages.map((page) => entry(page.path, 0.6, ['src/lib/area-pages.ts', 'src/components/area-page.tsx'])),
+    ...areaPages.map((page) =>
+      entry(page.path, 0.6, [
+        'src/lib/area-pages.ts',
+        'src/lib/general-area-notes.ts',
+        'src/components/area-page.tsx',
+      ]),
+    ),
     ...neighborhoods.map((page) =>
       entry(page.path, 0.6, ['src/lib/neighborhoods.ts', 'src/components/neighborhood-page.tsx']),
     ),

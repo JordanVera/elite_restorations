@@ -448,27 +448,27 @@ const westHoustonEs: Partial<Record<EsHub["slug"], { metaTitle: string; descript
   "kitchen-remodeling": {
     metaTitle: "Remodelación de cocinas, oeste Houston",
     description:
-      "Remodelación de cocinas en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Remodelación de cocinas en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
   "bathroom-remodeling": {
     metaTitle: "Remodelación de baños, oeste Houston",
     description:
-      "Remodelación de baños en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Remodelación de baños en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
   "wood-flooring": {
     metaTitle: "Pisos de madera, oeste de Houston",
     description:
-      "Pisos de madera en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Pisos de madera en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
   "tile-flooring": {
     metaTitle: "Pisos de loseta, oeste de Houston",
     description:
-      "Pisos de loseta en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Pisos de loseta en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
   "vinyl-flooring": {
     metaTitle: "Pisos de vinil, oeste de Houston",
     description:
-      "Pisos de vinil en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Pisos de vinil en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
   "laminate-flooring": {
     metaTitle: "Pisos laminados, oeste de Houston",
@@ -478,12 +478,12 @@ const westHoustonEs: Partial<Record<EsHub["slug"], { metaTitle: string; descript
   "water-damage-restoration": {
     metaTitle: "Restauración de agua, oeste Houston",
     description:
-      "Restauración por daño de agua en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Restauración por daño de agua en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
   roofing: {
     metaTitle: "Techos en el oeste de Houston",
     description:
-      "Techos en el oeste de Houston: inspección, reparación y cambio. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+      "Techos en el oeste de Houston: inspección, reparación y cambio. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
   },
 };
 

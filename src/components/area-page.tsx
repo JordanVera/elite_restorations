@@ -22,7 +22,21 @@ export function AreaPageView({
 }) {
   const es = locale === 'es';
   const company = restorationCompanyLink(page.slug, locale);
-  const nearby = (others ?? areaPages).filter((item) => item.slug !== page.slug);
+  const nearOfficeOverview = new Set(['westchase-tx', 'alief-tx', 'energy-corridor-tx']);
+  const source = others ?? areaPages;
+  const nearby = (
+    nearOfficeOverview.has(page.slug)
+      ? source.filter((item) => nearOfficeOverview.has(item.slug))
+      : source
+  ).filter((item) => item.slug !== page.slug);
+  const nearbyHeading = nearOfficeOverview.has(page.slug)
+    ? es
+      ? 'También junto a la oficina'
+      : 'Also beside the office'
+    : es
+      ? 'Otras zonas'
+      : 'Other areas';
+  const placeName = page.schemaName ?? `${page.name}, Houston, TX`;
   const copy = es
     ? {
         eyebrow: 'Cerca de la oficina',
@@ -36,7 +50,7 @@ export function AreaPageView({
         inName: `En ${page.name}`,
         questions: 'Preguntas',
         about: `Sobre ${page.name}.`,
-        also: 'También junto a la oficina',
+        also: nearbyHeading,
         companyBody: 'lista cada servicio y las páginas de ciudad fuera de este distrito.',
         ctaTitle: `¿Planea un trabajo en ${page.name}?`,
         ctaBody: `Llame al ${site.phone.display} para pedir un estimado. Trabajamos desde nuestra oficina en el oeste de Houston.`,
@@ -56,7 +70,7 @@ export function AreaPageView({
         inName: `In ${page.name}`,
         questions: 'Questions',
         about: `About ${page.name}.`,
-        also: 'Also beside the office',
+        also: nearbyHeading,
         companyBody: 'lists every service and the city pages outside this district.',
         ctaTitle: `Planning work in ${page.name}?`,
         ctaBody: `Call ${site.phone.display} to schedule an estimate. We work from our office in west Houston.`,
@@ -68,11 +82,12 @@ export function AreaPageView({
   return (
     <>
       <PageHero
-        eyebrow={copy.eyebrow}
+        eyebrow={page.heroEyebrow ?? copy.eyebrow}
         title={
-          es
+          page.heroTitle ??
+          (es
             ? ['Remodelación y restauración', `en ${page.name}, Houston`]
-            : [`${page.name},`, 'Houston, TX']
+            : [`${page.name},`, 'Houston, TX'])
         }
         lede={page.lede}
         homeCrumb={copy.home}
@@ -87,7 +102,7 @@ export function AreaPageView({
         <div className="gutter mx-auto grid max-w-[120rem] gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <Reveal>
-              <p className="eyebrow text-accent-ink">77082</p>
+              <p className="eyebrow text-accent-ink">{page.aboutEyebrow ?? '77082'}</p>
               <h2 id="area-about-heading" className="sr-only">
                 {copy.working}
               </h2>
@@ -237,12 +252,12 @@ export function AreaPageView({
         data={{
           '@context': 'https://schema.org',
           '@type': 'WebPage',
-          name: `${page.name}, Houston, TX`,
+          name: placeName,
           description: page.description,
           url: absoluteUrl(page.path),
           about: {
             '@type': 'AdministrativeArea',
-            name: `${page.name}, Houston, TX`,
+            name: placeName,
           },
           mainEntity: { '@id': `${site.url}/#business` },
         }}

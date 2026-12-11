@@ -1,6 +1,7 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
+import { generalAreaNotesEs } from '@/lib/es/general-area-notes';
 import { esServiceNames, spanishServiceSlugs } from '@/lib/i18n';
-import type { AreaPage } from '@/lib/area-pages';
+import { generalAreaServiceOrder, type AreaPage } from '@/lib/area-pages';
 import { localLandingSlug } from '@/lib/local-paths';
 import { titleFits } from '@/lib/seo';
 import { isCityIndexedService } from '@/lib/services';
@@ -25,7 +26,59 @@ function servicesFor(areaSlug: string): AreaPage['services'] {
   }));
 }
 
-export const esAreaPages: readonly AreaPage[] = [
+function remodelingTitleEs(name: string) {
+  const candidates = [`${name}: cocinas, baños y pisos`, `${name}: remodelación`, name];
+  const title = candidates.find((candidate) => titleFits(candidate));
+  if (!title) throw new Error(`No Spanish remodeling title fits: ${name}`);
+  return title;
+}
+
+const esServiceRank = new Map<string, number>(
+  generalAreaServiceOrder.map((slug, index) => [slug, index]),
+);
+
+function servicesForOrdered(areaSlug: string): AreaPage['services'] {
+  return spanishServiceSlugs
+    .filter((slug) => isCityIndexedService(slug))
+    .slice()
+    .sort((a, b) => (esServiceRank.get(a) ?? 100) - (esServiceRank.get(b) ?? 100))
+    .map((slug) => ({
+      href: `/es/${slug}`,
+      label: esServiceNames[slug],
+      cityHref: `/es/${localLandingSlug(slug, areaSlug)}`,
+    }));
+}
+
+const coreAlsoEs = [
+  { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
+  { href: '/es/bathroom-remodeling', label: 'Remodelación de baños' },
+  { href: '/es/wood-flooring', label: 'Pisos de madera' },
+  { href: '/es/tile-flooring', label: 'Pisos de loseta' },
+  { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+  { href: '/es/laminate-flooring', label: 'Pisos laminados' },
+  { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+] as const;
+
+function generalEsPages(): readonly AreaPage[] {
+  return generalAreaNotesEs.map((note) => ({
+    slug: `${note.areaSlug}-tx`,
+    path: `/es/${note.areaSlug}-tx`,
+    name: note.name,
+    title: remodelingTitleEs(note.name),
+    description: note.description,
+    lede: note.lede,
+    paragraphs: note.paragraphs,
+    faqs: note.faqs,
+    services: servicesForOrdered(note.areaSlug),
+    also: coreAlsoEs,
+    heroEyebrow: 'Zona de servicio',
+    heroTitle: [`Remodelación en ${note.name}`, 'Cocinas, baños y pisos'],
+    aboutEyebrow: 'Remodelación',
+    schemaName: note.schemaName,
+  }));
+}
+
+const nearOfficeEsPages: readonly AreaPage[] = [
   {
     slug: 'westchase-tx',
     path: '/es/westchase-tx',
@@ -153,6 +206,8 @@ export const esAreaPages: readonly AreaPage[] = [
     ],
   },
 ];
+
+export const esAreaPages: readonly AreaPage[] = [...nearOfficeEsPages, ...generalEsPages()];
 
 const bySlug = new Map(esAreaPages.map((page) => [page.slug, page]));
 

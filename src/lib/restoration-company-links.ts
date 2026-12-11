@@ -15,7 +15,7 @@ export function cityPageLinks(locale: 'en' | 'es'): PlaceLink[] {
 
 /**
  * One key page per community in `serviceAreas`.
- * Westchase, Alief, and the Energy Corridor have area pages.
+ * Communities with an area page link there.
  * Every other community links to its water-damage page.
  */
 export function serviceAreaPageLinks(locale: 'en' | 'es'): PlaceLink[] {

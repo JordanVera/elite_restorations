@@ -1528,7 +1528,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     summary:
       'Assessment, extraction, drying, cleaning and structural repair after a leak, flood or storm.',
     metaDescription:
-      'Water damage restoration in west Houston for leaks, floods, and storms. Family-owned since 1993. Call (713) 909-0034.',
+      'Water damage restoration in west Houston for leaks, floods, storms, and insurance claims help. Family-owned since 1993. Call (713) 909-0034.',
     emergency: true,
     intro: [
       'Water damage in Houston gets worse by the hour. Humidity slows drying, and standing water in a slab home swells anything it touches.',
