@@ -29,6 +29,10 @@ export type AreaPage = {
   aboutEyebrow?: string;
   /** Schema place name. Near-office pages keep "{name}, Houston, TX". */
   schemaName?: string;
+  /** Replaces the default services paragraph. */
+  servicesIntro?: string;
+  /** Replaces "In {name}" under each service card. */
+  serviceCaption?: string;
 };
 
 /**
@@ -215,6 +219,31 @@ const coreServiceLinks = [
   { href: '/water-damage-restoration', label: 'Water damage restoration' },
 ] as const;
 
+/** City hubs inside Fort Bend. The county page links here instead of inventing county trade URLs. */
+const fortBendCityLinks = [
+  { href: '/sugar-land-tx', label: 'Sugar Land' },
+  { href: '/richmond-tx', label: 'Richmond' },
+  { href: '/fulshear-tx', label: 'Fulshear' },
+  { href: '/cinco-ranch-tx', label: 'Cinco Ranch' },
+  { href: '/missouri-city-tx', label: 'Missouri City' },
+  { href: '/rosenberg-tx', label: 'Rosenberg' },
+  { href: '/sienna-tx', label: 'Sienna' },
+] as const;
+
+function orderedServiceLinks(cityHrefFor: (serviceSlug: string) => string): AreaPage['services'] {
+  return services
+    .filter((service) => isCityIndexedService(service.slug))
+    .slice()
+    .sort(
+      (a, b) => (serviceLeadRank.get(a.slug) ?? 100) - (serviceLeadRank.get(b.slug) ?? 100),
+    )
+    .map((service) => ({
+      href: servicePath(service.slug),
+      label: service.name,
+      cityHref: cityHrefFor(service.slug),
+    }));
+}
+
 function remodelingTitle(name: string) {
   const candidates = [
     `${name} Remodeling: Kitchens, Baths, Floors`,
@@ -229,8 +258,30 @@ function remodelingTitle(name: string) {
 }
 
 function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
-  const area = getServiceArea(areaSlug);
   const note = generalAreaNotes[areaSlug];
+  if (areaSlug === 'fort-bend-county') {
+    const name = 'Fort Bend County';
+    return {
+      slug: 'fort-bend-county-tx',
+      path: '/fort-bend-county-tx',
+      name,
+      title: remodelingTitle(name),
+      description: note.description,
+      lede: note.lede,
+      paragraphs: note.paragraphs,
+      faqs: note.faqs,
+      heroEyebrow: 'Service area',
+      heroTitle: ['Fort Bend County remodeling', 'Kitchens, baths, and floors'],
+      aboutEyebrow: 'Remodeling',
+      schemaName: 'Fort Bend County, TX',
+      servicesIntro:
+        'These links open the Houston service pages. Kitchens, baths, and floors come first, then water damage and roofing. Fort Bend city pages are listed under them. The visit is still one address.',
+      serviceCaption: 'Houston service page',
+      services: orderedServiceLinks((serviceSlug) => servicePath(serviceSlug)),
+      also: [...coreServiceLinks, ...fortBendCityLinks],
+    };
+  }
+  const area = getServiceArea(areaSlug);
   if (!area) throw new Error(`Missing service area for ${areaSlug}`);
   const title = remodelingTitle(area.name);
   return {
@@ -246,18 +297,7 @@ function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
     heroTitle: [`${area.name} remodeling`, 'Kitchens, baths, and floors'],
     aboutEyebrow: 'Remodeling',
     schemaName: postalPlaceLabel(area.name, area.slug),
-    services: services
-      .filter((service) => isCityIndexedService(service.slug))
-      .slice()
-      .sort(
-        (a, b) =>
-          (serviceLeadRank.get(a.slug) ?? 100) - (serviceLeadRank.get(b.slug) ?? 100),
-      )
-      .map((service) => ({
-        href: servicePath(service.slug),
-        label: service.name,
-        cityHref: `/${localLandingSlug(service.slug, area.slug)}`,
-      })),
+    services: orderedServiceLinks((serviceSlug) => `/${localLandingSlug(serviceSlug, area.slug)}`),
     also: coreServiceLinks,
   };
 }
@@ -291,6 +331,8 @@ for (const page of areaPages) {
     page.title,
     page.description,
     page.lede,
+    page.servicesIntro ?? '',
+    page.serviceCaption ?? '',
     ...page.paragraphs,
     ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
     ...page.also.map((link) => link.label),
@@ -304,6 +346,19 @@ for (const page of areaPages) {
   for (const href of ['/kitchen-remodeling', '/bathroom-remodeling', '/wood-flooring', '/tile-flooring', '/vinyl-flooring', '/laminate-flooring']) {
     if (!page.also.some((link) => link.href === href)) {
       throw new Error(`${page.path} missing ${href}`);
+    }
+  }
+  if (page.slug === 'fort-bend-county-tx') {
+    const invented = [...page.services.map((link) => link.cityHref), ...page.also.map((link) => link.href)].filter(
+      (href) => href.includes('fort-bend-county'),
+    );
+    if (invented.length > 0) {
+      throw new Error(`${page.path} invented a county trade URL: ${invented.join(', ')}`);
+    }
+    for (const city of fortBendCityLinks) {
+      if (!page.also.some((link) => link.href === city.href)) {
+        throw new Error(`${page.path} missing ${city.href}`);
+      }
     }
   }
   assertCopyAllowed(page.path, blob);
