@@ -77,6 +77,34 @@ type PortalStrings = {
     update: (selection: string, job: string) => string;
     open: string;
   };
+  lookup: {
+    title: string;
+    intro: string;
+    emailLabel: string;
+    quoteLabel: string;
+    quoteHint: string;
+    submit: string;
+    sending: string;
+    sent: string;
+    codeLabel: string;
+    codeHint: string;
+    codeSubmit: string;
+    checking: string;
+    codeInvalid: string;
+    emailInvalid: string;
+    linkInvalid: string;
+    unavailable: string;
+    differentEmail: string;
+    help: string;
+    wait: (minutes: number) => string;
+  };
+  lookupEmail: {
+    subject: (quote: string) => string;
+    intro: (quote: string) => string;
+    codeLine: (code: string) => string;
+    linkIntro: string;
+    ignore: string;
+  };
 };
 
 const en: PortalStrings = {
@@ -189,6 +217,36 @@ const en: PortalStrings = {
     greetingPlain: "Hi,",
     update: (selection, job) => `Please update "${selection}" for ${job}.`,
     open: "Open your portal link and submit the selection again:",
+  },
+  lookup: {
+    title: "Material selections",
+    intro: "Enter the email on your quote. If you have more than one project with us, add the quote number too.",
+    emailLabel: "Email",
+    quoteLabel: "Quote number",
+    quoteHint: "Optional. Add this when you have more than one project with us.",
+    submit: "Email me a code",
+    sending: "Sending",
+    sent: "If that matches an active portal, check your email for your verification code.",
+    codeLabel: "Verification code",
+    codeHint: "Enter the 6-digit code from the email. It works once, then it expires.",
+    codeSubmit: "Open my selections",
+    checking: "Checking",
+    codeInvalid: "That code is not valid. Check the email and try again.",
+    emailInvalid: "Enter the email address we have on file.",
+    linkInvalid: "That link isn't available. Request a new code below.",
+    unavailable: "The selections page is not available right now. Call us and we'll help.",
+    differentEmail: "Use a different email",
+    help: "Need help with a selection? Call us.",
+    wait: (minutes) =>
+      `Too many attempts from this network. Wait ${minutes} ${minutes === 1 ? "minute" : "minutes"} and try again.`,
+  },
+  lookupEmail: {
+    subject: (quote) => `Your material selections code — quote ${quote}`,
+    intro: (quote) =>
+      `Use this code to open the material selections for quote ${quote}. It works once and expires in 12 minutes.`,
+    codeLine: (code) => `Code: ${code}`,
+    linkIntro: "Or open this one-time link:",
+    ignore: "If you did not ask for this email, you can ignore it.",
   },
 };
 
@@ -305,6 +363,36 @@ const es: PortalStrings = {
     greetingPlain: "Hola,",
     update: (selection, job) => `Actualice «${selection}» para ${job}.`,
     open: "Abra su enlace y envíe la selección de nuevo:",
+  },
+  lookup: {
+    title: "Selecciones de materiales",
+    intro: "Escriba el correo de su cotización. Si tiene más de un proyecto con nosotros, agregue también el número de cotización.",
+    emailLabel: "Correo",
+    quoteLabel: "Número de cotización",
+    quoteHint: "Opcional. Agréguelo cuando tenga más de un proyecto con nosotros.",
+    submit: "Enviarme un código",
+    sending: "Enviando",
+    sent: "Si coincide con un portal activo, revise su correo para ver el código de verificación.",
+    codeLabel: "Código de verificación",
+    codeHint: "Escriba el código de 6 dígitos del correo. Funciona una vez y después vence.",
+    codeSubmit: "Abrir mis selecciones",
+    checking: "Revisando",
+    codeInvalid: "Ese código no es válido. Revise el correo e inténtelo de nuevo.",
+    emailInvalid: "Escriba el correo electrónico que tenemos registrado.",
+    linkInvalid: "Ese enlace no está disponible. Pida un código nuevo abajo.",
+    unavailable: "La página de selecciones no está disponible ahora. Llámenos y le ayudamos.",
+    differentEmail: "Usar otro correo",
+    help: "¿Necesita ayuda con una selección? Llámenos.",
+    wait: (minutes) =>
+      `Demasiados intentos desde esta red. Espere ${minutes} ${minutes === 1 ? "minuto" : "minutos"} e inténtelo de nuevo.`,
+  },
+  lookupEmail: {
+    subject: (quote) => `Su código de selecciones de materiales — cotización ${quote}`,
+    intro: (quote) =>
+      `Use este código para abrir las selecciones de materiales de la cotización ${quote}. Funciona una vez y vence en 12 minutos.`,
+    codeLine: (code) => `Código: ${code}`,
+    linkIntro: "O abra este enlace de un solo uso:",
+    ignore: "Si usted no pidió este correo, puede ignorarlo.",
   },
 };
 

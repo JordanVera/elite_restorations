@@ -240,6 +240,11 @@ export function SiteFooter() {
                   {es ? 'Garantía' : 'Warranty'}
                 </Link>
               </li>
+              <li>
+                <Link href={es ? '/portal?lang=es' : '/portal'} className={linkClass}>
+                  {es ? 'Portal de selección de materiales' : 'Material selections portal'}
+                </Link>
+              </li>
             </ul>
           </nav>
         </div>
