@@ -112,7 +112,16 @@ export default async function CustomerPage({ params }: { params: Promise<{ id: s
                       <Td className="hidden text-right tabular-nums sm:table-cell">{formatMoney(quote.total)}</Td>
                     ) : null}
                     <Td>
-                      <PortalStatusBadge portal={quote.portal} />
+                      {quote.portal ? (
+                        <div className="space-y-1.5">
+                          <PortalStatusBadge portal={quote.portal} />
+                          <Link href={`/admin/portals/${quote.portal.id}#documents`} className="text-[0.8rem] font-medium hover:underline">
+                            Documents
+                          </Link>
+                        </div>
+                      ) : (
+                        <PortalStatusBadge portal={quote.portal} />
+                      )}
                     </Td>
                   </tr>
                 ))}

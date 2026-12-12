@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
+import { PortalDocumentsPanel } from '@/components/admin/portal/document-panel';
 import { PortalLinkCard, PortalSettingsCard } from '@/components/admin/portal/portal-controls';
 import { AgreementCard } from '@/components/admin/portal/agreement-card';
 import { ResourcePicker } from '@/components/admin/portal/resource-picker';
@@ -15,15 +16,21 @@ import { can } from '@/server/auth/policy';
 import { requireAdmin } from '@/server/auth/session';
 import { getPortalForAdmin, portalActivity } from '@/server/portal/admin';
 import { adminAgreementSummary } from '@/server/portal/agreements';
-import { storageMode } from '@/server/portal/storage';
+import { listAdminDocuments } from '@/server/portal/documents';
 import { dateInputValue } from '@/server/portal/schemas';
+import { storageMode } from '@/server/portal/storage';
 
 export const metadata = { title: 'Portal' };
 
 export default async function PortalPage({ params }: { params: Promise<{ id: string }> }) {
   const admin = await requireAdmin('view_customers');
   const { id } = await params;
-  const [portal, activity, agreement] = await Promise.all([getPortalForAdmin(id), portalActivity(id), adminAgreementSummary(id)]);
+  const [portal, activity, documents, agreement] = await Promise.all([
+    getPortalForAdmin(id),
+    portalActivity(id),
+    listAdminDocuments(id),
+    adminAgreementSummary(id),
+  ]);
   if (!portal) notFound();
 
   const canManage = can(admin.role, 'manage_portals');
@@ -89,6 +96,7 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
             storage={storageMode() === 'blob' ? 'blob' : storageMode() === 'local' ? 'server' : 'none'}
             agreement={agreement}
           />
+          <PortalDocumentsPanel portalId={portal.id} canManage={canManage} documents={documents} />
           <RequirementList
             portalId={portal.id}
             editable={editable}

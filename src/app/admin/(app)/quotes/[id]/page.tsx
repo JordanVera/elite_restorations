@@ -131,6 +131,9 @@ export default async function QuotePage({ params }: { params: Promise<{ id: stri
                     <ButtonLink href={`/admin/portals/${portal.id}`} variant="primary">
                       <ListChecks /> {canManage ? 'Manage portal' : 'View portal'}
                     </ButtonLink>
+                    <ButtonLink href={`/admin/portals/${portal.id}#documents`} variant="secondary">
+                      Documents
+                    </ButtonLink>
                     {portal.submitted ? (
                       <ButtonLink href={`/admin/selections?portal=${portal.id}&status=SUBMITTED`} variant="secondary">
                         Review

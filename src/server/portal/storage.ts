@@ -28,12 +28,23 @@ function localPath(pathname: string): string {
   return resolved;
 }
 
-export async function storeFile(pathname: string, body: Buffer, contentType: string): Promise<void> {
-  await storeNewFile(pathname, body, contentType);
+export async function storeFile(
+  pathname: string,
+  body: Buffer,
+  contentType: string,
+  options?: { overwrite?: boolean },
+): Promise<void> {
+  await storeNewFile(pathname, body, contentType, options);
 }
 
 /** Stores a new private object. The Blob URL is private and may be null on local disk. */
-export async function storeNewFile(pathname: string, body: Buffer, contentType: string): Promise<string | null> {
+export async function storeNewFile(
+  pathname: string,
+  body: Buffer,
+  contentType: string,
+  options?: { overwrite?: boolean },
+): Promise<string | null> {
+  const overwrite = options?.overwrite ?? false;
   const mode = storageMode();
   if (mode === "blob") {
     const stored = await put(pathname, body, {
@@ -41,14 +52,14 @@ export async function storeNewFile(pathname: string, body: Buffer, contentType: 
       token: privateBlobToken(),
       contentType,
       addRandomSuffix: false,
-      allowOverwrite: false,
+      allowOverwrite: overwrite,
     });
-    return stored.url;
+    return stored.url ?? null;
   }
   if (mode === "local") {
     const target = localPath(pathname);
     await mkdir(path.dirname(target), { recursive: true });
-    await writeFile(target, body, { flag: "wx" });
+    await writeFile(target, body, { flag: overwrite ? "w" : "wx" });
     return null;
   }
   throw new Error(STORAGE_MISSING);
