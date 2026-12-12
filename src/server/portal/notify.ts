@@ -25,7 +25,7 @@ type Outbound = PortalMessage & {
   cc?: string;
   bcc?: string;
   replyTo?: string;
-  kind: "submission" | "changes";
+  kind: "submission" | "changes" | "access";
 };
 
 function smtpConfig() {
@@ -99,6 +99,11 @@ async function deliverPortalEmail(message: Outbound): Promise<void> {
     text: message.text,
   });
   console.info("[portal-mail] sent", message.kind);
+}
+
+/** Lookup-page code. Sent only to the address already stored on the Jobber client. */
+export function schedulePortalAccessEmail(message: { to: string; subject: string; text: string }): void {
+  schedulePortalNotify(() => deliverPortalEmail({ ...message, kind: "access" }));
 }
 
 /** Run after the response so a mail failure or a slow SMTP connection cannot fail the action. */

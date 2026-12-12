@@ -114,6 +114,34 @@ export function customerChangesEmail(
   };
 }
 
+/** Code and one-time link for the lookup page. The long-lived portal token stays out of this email. */
+export function portalAccessEmail(
+  input: { code: string; linkUrl: string; quoteNumber: string },
+  locale: PortalLocale = "en",
+): PortalMessage {
+  const copy = portalCopy(locale).lookupEmail;
+  const quote = oneLine(input.quoteNumber) || (locale === "es" ? "su proyecto" : "your project");
+  const code = oneLine(input.code);
+  const link = input.linkUrl.trim();
+  return {
+    subject: subjectLine(copy.subject(quote)),
+    text: [
+      PORTAL_MAIL_BRAND,
+      "",
+      copy.intro(quote),
+      "",
+      copy.codeLine(code),
+      "",
+      copy.linkIntro,
+      link,
+      "",
+      copy.ignore,
+      "",
+      site.phone.display,
+    ].join("\n"),
+  };
+}
+
 /** Mail failures are logged and swallowed so a submit or review still succeeds. */
 export async function guardPortalNotify(task: () => Promise<void>, log: (message: string) => void = console.error): Promise<void> {
   try {
