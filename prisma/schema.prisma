@@ -264,6 +264,7 @@ model CustomerPortal {
   requirements SelectionRequirement[]
   activity     ActivityLog[]
   documents    PortalDocument[]
+  accessCodes  PortalAccessCode[]
 
   @@index([quoteId])
   @@index([status])
@@ -311,6 +312,40 @@ model PortalDocument {
 
   @@index([portalId])
   @@index([portalId, customerVisible, category])
+}
+
+/// Short-lived proof that the person controls the email on the Jobber client.
+/// Quote numbers are not a secret (they are short and sequential), so a code
+/// is issued only after the email matches. The code and the one-time link are
+/// stored as hashes. SMS is not used.
+model PortalAccessCode {
+  id            String         @id @default(cuid())
+  portalId      String
+  portal        CustomerPortal @relation(fields: [portalId], references: [id], onDelete: Cascade)
+  /// HMAC-SHA256 of the 6-digit code. The code itself is never stored.
+  codeHash      String
+  /// SHA-256 of the one-time link token. The token itself is never stored.
+  linkTokenHash String         @unique
+  expiresAt     DateTime
+  /// Wrong 6-digit entries against this row. The row is burned at the cap.
+  attempts      Int            @default(0)
+  usedAt        DateTime?
+  createdAt     DateTime       @default(now())
+
+  @@index([portalId, createdAt])
+  @@index([expiresAt])
+  @@index([createdAt])
+}
+
+/// Lookup and code-entry attempts. Same shape as LoginAttempt, in its own
+/// table so customer portal guesses do not lock staff sign-in.
+model PortalLookupAttempt {
+  id        String   @id @default(cuid())
+  key       String
+  success   Boolean
+  createdAt DateTime @default(now())
+
+  @@index([key, createdAt])
 }
 
 model SelectionRequirement {
