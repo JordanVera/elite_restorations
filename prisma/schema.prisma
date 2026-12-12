@@ -251,6 +251,8 @@ model CustomerPortal {
   resourcesCustomized   Boolean      @default(false)
   /// Explicit PortalResource.slug values. Ignored until customized.
   resourceSlugs         String[]     @default([])
+  /// Google Drive folder for this customer's document backups, once found or created.
+  googleDriveFolderId   String?
   expiresAt             DateTime?
   publishedAt    DateTime?
   revokedAt      DateTime?
@@ -261,9 +263,54 @@ model CustomerPortal {
 
   requirements SelectionRequirement[]
   activity     ActivityLog[]
+  documents    PortalDocument[]
 
   @@index([quoteId])
   @@index([status])
+}
+
+enum PortalDocumentCategory {
+  CONTRACT
+  WARRANTY
+  COMPLETION_CERTIFICATE
+  PERMIT
+  SIGNED_AGREEMENT
+  OTHER
+}
+
+enum PortalDriveSyncStatus {
+  NOT_CONFIGURED
+  PENDING
+  SYNCED
+  FAILED
+}
+
+/// Private customer-portal files. Bytes live in the private Blob store, never at a public URL.
+model PortalDocument {
+  id               String                 @id @default(cuid())
+  portalId         String
+  portal           CustomerPortal         @relation(fields: [portalId], references: [id], onDelete: Cascade)
+  category         PortalDocumentCategory @default(OTHER)
+  title            String
+  notes            String?
+  customerVisible  Boolean                @default(true)
+  fileName         String
+  mimeType         String
+  sizeBytes        Int
+  blobPathname     String
+  sha256           String
+  uploadedBy       String?
+  driveFileId      String?
+  driveFolderId    String?
+  driveWebViewLink String?
+  driveSyncStatus  PortalDriveSyncStatus  @default(NOT_CONFIGURED)
+  driveSyncedAt    DateTime?
+  driveError       String?
+  createdAt        DateTime               @default(now())
+  updatedAt        DateTime               @updatedAt
+
+  @@index([portalId])
+  @@index([portalId, customerVisible, category])
 }
 
 model SelectionRequirement {

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
+import { PortalDocumentsPanel } from '@/components/admin/portal/document-panel';
 import { PortalLinkCard, PortalSettingsCard } from '@/components/admin/portal/portal-controls';
 import { ResourcePicker } from '@/components/admin/portal/resource-picker';
 import { RequirementList } from '@/components/admin/portal/requirement-list';
@@ -13,6 +14,7 @@ import { isComplete, type SelectionStatus } from '@/lib/selections/status';
 import { can } from '@/server/auth/policy';
 import { requireAdmin } from '@/server/auth/session';
 import { getPortalForAdmin, portalActivity } from '@/server/portal/admin';
+import { listAdminDocuments } from '@/server/portal/documents';
 import { dateInputValue } from '@/server/portal/schemas';
 
 export const metadata = { title: 'Portal' };
@@ -20,7 +22,7 @@ export const metadata = { title: 'Portal' };
 export default async function PortalPage({ params }: { params: Promise<{ id: string }> }) {
   const admin = await requireAdmin('view_customers');
   const { id } = await params;
-  const [portal, activity] = await Promise.all([getPortalForAdmin(id), portalActivity(id)]);
+  const [portal, activity, documents] = await Promise.all([getPortalForAdmin(id), portalActivity(id), listAdminDocuments(id)]);
   if (!portal) notFound();
 
   const canManage = can(admin.role, 'manage_portals');
@@ -80,6 +82,7 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
 
       <div className="grid gap-6 xl:grid-cols-[1fr_22rem]">
         <div className="min-w-0 space-y-6">
+          <PortalDocumentsPanel portalId={portal.id} canManage={canManage} documents={documents} />
           <RequirementList
             portalId={portal.id}
             editable={editable}

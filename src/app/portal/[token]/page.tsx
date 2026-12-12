@@ -5,6 +5,7 @@ import { after } from 'next/server';
 import { Suspense } from 'react';
 
 import { PortalLanguageToggle } from '@/components/portal/language-toggle';
+import { PortalDocuments } from '@/components/portal/portal-documents';
 import { ResourceCards } from '@/components/portal/resource-cards';
 import { PortalSelections } from '@/components/portal/portal-selections';
 import { SetHtmlLang } from '@/components/portal/set-html-lang';
@@ -13,6 +14,7 @@ import { portalCopy, parsePortalLocale, type PortalLocale } from '@/lib/selectio
 import type { PortalClosedReason } from '@/lib/selections/portal-http';
 import { site } from '@/lib/site';
 import { getCustomerPortal, recordPortalView, resolvePortal } from '@/server/portal/customer';
+import { listCustomerDocuments } from '@/server/portal/documents';
 import { storageMode } from '@/server/portal/storage';
 
 export const dynamic = 'force-dynamic';
@@ -104,7 +106,7 @@ export default async function CustomerPortalPage({
   if (resolved.access === 'invalid') notFound();
   if (resolved.access !== 'open') return <Unavailable reason={resolved.access} locale={locale} />;
 
-  const view = await getCustomerPortal(resolved.portal.id);
+  const [view, documents] = await Promise.all([getCustomerPortal(resolved.portal.id), listCustomerDocuments(resolved.portal.id)]);
   if (!view) return <Unavailable reason="invalid" locale={locale} />;
   after(() => recordPortalView(resolved.portal).catch(() => undefined));
 
@@ -119,6 +121,7 @@ export default async function CustomerPortalPage({
         {view.propertyAddress ? <p className="mt-1 text-sm text-muted-foreground">{view.propertyAddress}</p> : null}
         {view.expiresAt ? <p className="mt-2 text-sm text-muted-foreground">{formatPortalExpiry(view.expiresAt, locale)}</p> : null}
         <p className="mt-4 leading-relaxed whitespace-pre-line text-foreground/85">{view.welcomeMessage}</p>
+        <PortalDocuments token={token} locale={locale} documents={documents} />
         <ResourceCards resources={view.resources} heading={copy.resources.heading} description={copy.resources.description} />
         <PortalSelections
           token={token}
