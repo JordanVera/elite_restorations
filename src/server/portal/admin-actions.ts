@@ -398,6 +398,7 @@ export async function getPortalLinkAction(portalId: string): Promise<PortalActio
 
 export async function deleteDraftPortalAction(portalId: string): Promise<PortalActionResult> {
   const admin = await assertAdmin("manage_portals");
+  let agreementFiles: string[] = [];
   const result = await db().$transaction(async (tx) => {
     const portal = await tx.customerPortal.findUnique({
       where: { id: portalId },
@@ -406,6 +407,7 @@ export async function deleteDraftPortalAction(portalId: string): Promise<PortalA
         quoteId: true,
         publishedAt: true,
         requirements: { select: { selection: { select: { id: true } } } },
+        agreements: { select: { originalBlobPathname: true, signedBlobPathname: true } },
       },
     });
     if (!portal) return { ok: false, message: "Portal not found." };
@@ -413,6 +415,9 @@ export async function deleteDraftPortalAction(portalId: string): Promise<PortalA
       return { ok: false, message: "Only drafts that were never published can be deleted. Revoke it instead." };
     }
     if (portal.requirements.some((r) => r.selection)) return { ok: false, message: "This draft has customer data. Revoke it instead." };
+    agreementFiles = portal.agreements.flatMap((row) =>
+      [row.originalBlobPathname, row.signedBlobPathname].filter((item): item is string => Boolean(item)),
+    );
     await tx.customerPortal.delete({ where: { id: portalId } });
     await logActivity(
       { ...actor(admin), action: "portal.deleted", entityType: "CustomerPortal", entityId: portalId, metadata: { quoteId: portal.quoteId } },
@@ -421,6 +426,7 @@ export async function deleteDraftPortalAction(portalId: string): Promise<PortalA
     return { ok: true, message: "Draft deleted.", quoteId: portal.quoteId };
   });
   if (!result.ok) return result;
+  await deleteFiles(agreementFiles);
   revalidatePath("/admin/portals");
   redirect("quoteId" in result && result.quoteId ? `/admin/quotes/${result.quoteId}` : "/admin/portals");
 }

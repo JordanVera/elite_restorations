@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
 import { PortalLinkCard, PortalSettingsCard } from '@/components/admin/portal/portal-controls';
+import { AgreementCard } from '@/components/admin/portal/agreement-card';
 import { ResourcePicker } from '@/components/admin/portal/resource-picker';
 import { RequirementList } from '@/components/admin/portal/requirement-list';
 import { SourceBadge } from '@/components/admin/records';
@@ -13,6 +14,8 @@ import { isComplete, type SelectionStatus } from '@/lib/selections/status';
 import { can } from '@/server/auth/policy';
 import { requireAdmin } from '@/server/auth/session';
 import { getPortalForAdmin, portalActivity } from '@/server/portal/admin';
+import { adminAgreementSummary } from '@/server/portal/agreements';
+import { storageMode } from '@/server/portal/storage';
 import { dateInputValue } from '@/server/portal/schemas';
 
 export const metadata = { title: 'Portal' };
@@ -20,7 +23,7 @@ export const metadata = { title: 'Portal' };
 export default async function PortalPage({ params }: { params: Promise<{ id: string }> }) {
   const admin = await requireAdmin('view_customers');
   const { id } = await params;
-  const [portal, activity] = await Promise.all([getPortalForAdmin(id), portalActivity(id)]);
+  const [portal, activity, agreement] = await Promise.all([getPortalForAdmin(id), portalActivity(id), adminAgreementSummary(id)]);
   if (!portal) notFound();
 
   const canManage = can(admin.role, 'manage_portals');
@@ -80,6 +83,12 @@ export default async function PortalPage({ params }: { params: Promise<{ id: str
 
       <div className="grid gap-6 xl:grid-cols-[1fr_22rem]">
         <div className="min-w-0 space-y-6">
+          <AgreementCard
+            portalId={portal.id}
+            editable={editable}
+            storage={storageMode() === 'blob' ? 'blob' : storageMode() === 'local' ? 'server' : 'none'}
+            agreement={agreement}
+          />
           <RequirementList
             portalId={portal.id}
             editable={editable}
