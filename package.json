@@ -10,7 +10,7 @@
   ],
   "scripts": {
     "dev": "next dev --webpack",
-    "build": "next build --webpack",
+    "build": "if [ \"$VERCEL_ENV\" = \"production\" ] || [ -n \"$DATABASE_URL_UNPOOLED\" ] || [ -n \"$DATABASE_URL\" ]; then prisma migrate deploy; fi && next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
