@@ -23,11 +23,11 @@ function isUnder(pathname: string, prefix: string) {
 }
 
 /** Private areas are never indexed, cached, or leaked through the Referer header. */
-function privateResponse(response: NextResponse) {
+function privateResponse(response: NextResponse, frame: 'DENY' | 'SAMEORIGIN' = 'DENY') {
   response.headers.set('X-Robots-Tag', 'noindex, nofollow');
   response.headers.set('Cache-Control', 'private, no-store');
   response.headers.set('Referrer-Policy', 'no-referrer');
-  response.headers.set('X-Frame-Options', 'DENY');
+  response.headers.set('X-Frame-Options', frame);
   return response;
 }
 
@@ -66,7 +66,9 @@ export async function proxy(request: NextRequest) {
         console.error('[portal] access check skipped', error instanceof Error ? error.name : 'error');
       }
     }
-    return privateResponse(NextResponse.next());
+    // The agreement PDF is framed by the portal page. Every other private response stays unframeable.
+    const frame = /^\/api\/portal\/[^/]+\/agreement\/?$/.test(pathname) ? 'SAMEORIGIN' : 'DENY';
+    return privateResponse(NextResponse.next(), frame);
   }
 
   if (isWordPressJunk(pathname)) {

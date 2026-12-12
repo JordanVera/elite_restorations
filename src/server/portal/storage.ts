@@ -34,23 +34,33 @@ export async function storeFile(
   contentType: string,
   options?: { overwrite?: boolean },
 ): Promise<void> {
+  await storeNewFile(pathname, body, contentType, options);
+}
+
+/** Stores a new private object. The Blob URL is private and may be null on local disk. */
+export async function storeNewFile(
+  pathname: string,
+  body: Buffer,
+  contentType: string,
+  options?: { overwrite?: boolean },
+): Promise<string | null> {
   const overwrite = options?.overwrite ?? false;
   const mode = storageMode();
   if (mode === "blob") {
-    await put(pathname, body, {
+    const stored = await put(pathname, body, {
       access: "private",
       token: privateBlobToken(),
       contentType,
       addRandomSuffix: false,
       allowOverwrite: overwrite,
     });
-    return;
+    return stored.url ?? null;
   }
   if (mode === "local") {
     const target = localPath(pathname);
     await mkdir(path.dirname(target), { recursive: true });
     await writeFile(target, body, { flag: overwrite ? "w" : "wx" });
-    return;
+    return null;
   }
   throw new Error(STORAGE_MISSING);
 }
@@ -85,6 +95,24 @@ export async function readFileStream(pathname: string): Promise<ReadableStream<U
     return new Response(new Uint8Array(data)).body;
   }
   return null;
+}
+
+export async function readFileBytes(pathname: string): Promise<Uint8Array | null> {
+  const stream = await readFileStream(pathname);
+  if (!stream) return null;
+  const data = await new Response(stream).arrayBuffer();
+  return new Uint8Array(data);
+}
+
+/** Private Blob URL for an object that is already stored. Null on local disk. */
+export async function privateFileUrl(pathname: string): Promise<string | null> {
+  if (storageMode() !== "blob") return null;
+  try {
+    const meta = await head(pathname, { token: privateBlobToken() });
+    return meta.url ?? null;
+  } catch {
+    return null;
+  }
 }
 
 /** First bytes of a stored upload, used to confirm the file type before it is kept. */

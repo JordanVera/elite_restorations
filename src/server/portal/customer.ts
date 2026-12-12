@@ -12,6 +12,7 @@ import {
   type PortalResource,
 } from "@/lib/selections/resources";
 import type { SelectionStatus } from "@/lib/selections/status";
+import type { CustomerAgreementSummary } from "@/lib/agreements/types";
 import { db } from "@/server/db/client";
 import { listPortalResources } from "@/server/portal/resources";
 import { hashPortalToken, isPortalTokenShape } from "@/server/portal/tokens";
@@ -72,6 +73,7 @@ export type CustomerPortalView = {
   expiresAt: Date | null;
   resources: PortalResource[];
   items: CustomerItem[];
+  agreement: CustomerAgreementSummary | null;
 };
 
 export type PortalRef = { id: string; quoteId: string; clientName: string; locale: PortalLocale };
@@ -131,6 +133,20 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
       resourcesCustomized: true,
       resourceSlugs: true,
       quote: { select: { propertyAddress: true } },
+      agreements: {
+        where: { status: { in: ["PENDING", "SIGNED"] } },
+        orderBy: { createdAt: "desc" },
+        take: 1,
+        select: {
+          id: true,
+          title: true,
+          status: true,
+          originalFilename: true,
+          signerName: true,
+          signedAt: true,
+          signedSha256: true,
+        },
+      },
       requirements: {
         where: { archivedAt: null },
         orderBy: [{ sortOrder: "asc" }, { createdAt: "asc" }],
@@ -197,6 +213,7 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
     propertyAddress: portal.quote.propertyAddress,
     expiresAt: portal.expiresAt,
     resources: resourcesFromSlugs(catalog, resourceSlugs),
+    agreement: customerAgreement(portal.agreements[0] ?? null),
     items: portal.requirements.map((req) => {
       const sel = req.selection;
       const categorySlug = categorySlugForRequirement(req.category?.slug, req.categoryName);
@@ -240,6 +257,29 @@ export async function getCustomerPortal(portalId: string): Promise<CustomerPorta
           : emptySelection(),
       };
     }),
+  };
+}
+
+function customerAgreement(
+  row: {
+    id: string;
+    title: string;
+    status: "PENDING" | "SIGNED" | "VOIDED";
+    originalFilename: string;
+    signerName: string | null;
+    signedAt: Date | null;
+    signedSha256: string | null;
+  } | null,
+): CustomerAgreementSummary | null {
+  if (!row || row.status === "VOIDED") return null;
+  return {
+    id: row.id,
+    title: row.title,
+    status: row.status,
+    originalFilename: row.originalFilename,
+    signerName: row.signerName,
+    signedAt: row.signedAt?.toISOString() ?? null,
+    signedSha256: row.signedSha256,
   };
 }
 

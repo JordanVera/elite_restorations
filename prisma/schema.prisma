@@ -32,10 +32,11 @@ model AdminUser {
   createdAt    DateTime  @default(now())
   updatedAt    DateTime  @updatedAt
 
-  sessions        AdminSession[]
-  portalsCreated  CustomerPortal[]  @relation("PortalCreatedBy")
-  reviews         SelectionReview[]
-  syncRuns        JobberSyncRun[]
+  sessions           AdminSession[]
+  portalsCreated     CustomerPortal[]  @relation("PortalCreatedBy")
+  agreementsCreated  PortalAgreement[] @relation("AgreementCreatedBy")
+  reviews            SelectionReview[]
+  syncRuns           JobberSyncRun[]
 }
 
 model AdminSession {
@@ -262,6 +263,7 @@ model CustomerPortal {
   updatedAt      DateTime     @updatedAt
 
   requirements SelectionRequirement[]
+  agreements   PortalAgreement[]
   activity     ActivityLog[]
   documents    PortalDocument[]
   accessCodes  PortalAccessCode[]
@@ -312,6 +314,54 @@ model PortalDocument {
 
   @@index([portalId])
   @@index([portalId, customerVisible, category])
+}
+
+enum AgreementStatus {
+  PENDING
+  SIGNED
+  VOIDED
+}
+
+enum SignatureMode {
+  DRAW
+  TYPE
+}
+
+/// Representation Agreement uploaded by staff and signed in the customer portal.
+/// A signed row is never overwritten. Replacing an unsigned file voids the pending row first.
+model PortalAgreement {
+  id                   String          @id @default(cuid())
+  portalId             String
+  portal               CustomerPortal  @relation(fields: [portalId], references: [id], onDelete: Cascade)
+  status               AgreementStatus @default(PENDING)
+  title                String
+  originalBlobPathname String          @unique
+  /// Private Blob URL. Null for local disk storage. Never sent to the browser.
+  originalBlobUrl      String?
+  originalFilename     String
+  originalSizeBytes    Int
+  originalSha256       String
+  signedBlobPathname   String?         @unique
+  /// Private Blob URL of the finalized PDF. Null until signed, or on local disk.
+  signedBlobUrl        String?
+  signedSha256         String?
+  signerName           String?
+  signerEmail          String?
+  signatureMode        SignatureMode?
+  esignConsentAccepted Boolean         @default(false)
+  esignConsentVersion  String?
+  signedAt             DateTime?
+  signerIp             String?
+  signerUserAgent      String?
+  driveFileId          String?
+  driveSyncedAt        DateTime?
+  createdById          String?
+  createdBy            AdminUser?      @relation("AgreementCreatedBy", fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt            DateTime        @default(now())
+  updatedAt            DateTime        @updatedAt
+
+  @@index([portalId, status])
+  @@index([createdById])
 }
 
 /// Short-lived proof that the person controls the email on the Jobber client.

@@ -6,6 +6,7 @@ import { Suspense } from 'react';
 
 import { PortalLanguageToggle } from '@/components/portal/language-toggle';
 import { PortalDocuments } from '@/components/portal/portal-documents';
+import { RepresentationAgreement } from '@/components/portal/representation-agreement';
 import { ResourceCards } from '@/components/portal/resource-cards';
 import { PortalSelections } from '@/components/portal/portal-selections';
 import { SetHtmlLang } from '@/components/portal/set-html-lang';
@@ -121,6 +122,7 @@ export default async function CustomerPortalPage({
         {view.propertyAddress ? <p className="mt-1 text-sm text-muted-foreground">{view.propertyAddress}</p> : null}
         {view.expiresAt ? <p className="mt-2 text-sm text-muted-foreground">{formatPortalExpiry(view.expiresAt, locale)}</p> : null}
         <p className="mt-4 leading-relaxed whitespace-pre-line text-foreground/85">{view.welcomeMessage}</p>
+        {view.agreement ? <RepresentationAgreement token={token} locale={locale} agreement={view.agreement} /> : null}
         <PortalDocuments token={token} locale={locale} documents={documents} />
         <ResourceCards resources={view.resources} heading={copy.resources.heading} description={copy.resources.description} />
         <PortalSelections

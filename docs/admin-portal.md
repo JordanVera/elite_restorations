@@ -105,6 +105,10 @@ Each action is recorded with who did it and when.
 - Responses are `no-store`, `nosniff`, and sandboxed, so an uploaded file can't run scripts on the site.
 - When a selection is submitted, its files become part of that revision and the customer can no longer delete them.
 
+## Representation agreements
+
+Staff can upload one Representation Agreement PDF on the portal page. The customer reads and signs it on the portal link. See `docs/representation-agreements.md` for the private file storage, the signature record, and the optional Google Drive copy. The site does not email or text the customer about the agreement.
+
 ## Audit log
 
 Every write records an `ActivityLog` row in the same transaction: who (admin, customer, or system), what, which record, and a small amount of metadata. Secrets, tokens, and file contents are never logged. Recent activity appears on the dashboard, on each portal, and on each selection.
