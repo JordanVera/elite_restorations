@@ -171,6 +171,17 @@ export const nav: readonly NavItem[] = [
   },
 ];
 
+/**
+ * Resources menu and the mobile drawer. A top-level header item crowds the
+ * bar at 1280px. The footer keeps its own material-selections portal link.
+ */
+export const customerPortalLink = {
+  href: '/portal',
+  label: 'Customer Portal',
+  esHref: '/portal?lang=es',
+  esLabel: 'Portal de clientes',
+} as const;
+
 /** Dropdown links that are not already their own item in the bar, footer, and mobile menu. */
 export function navSubmenu(item: NavItem) {
   return (item.children ?? []).filter(

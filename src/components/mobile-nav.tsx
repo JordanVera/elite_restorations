@@ -14,7 +14,15 @@ import { brandServiceLinks } from '@/lib/brand-nav';
 import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { isLocalLandingPath } from '@/lib/local-paths';
 import { isServicePagePath, orderedServiceNav } from '@/lib/service-nav';
-import { ctaHref, emergencyHref, nav, navSubmenu, site, type NavItem } from '@/lib/site';
+import {
+  ctaHref,
+  customerPortalLink,
+  emergencyHref,
+  nav,
+  navSubmenu,
+  site,
+  type NavItem,
+} from '@/lib/site';
 import { cn } from '@/lib/utils';
 
 const esNavLabels: Record<string, string> = {
@@ -24,6 +32,7 @@ const esNavLabels: Record<string, string> = {
   '/resources': 'Recursos',
   '/resources/homeowners': 'Propietarios',
   '/resources/realtors': 'Agentes inmobiliarios',
+  [customerPortalLink.href]: customerPortalLink.esLabel,
   '/about': 'Nosotros',
   '/blog': 'Blog',
   '/contact': 'Contacto',
@@ -127,6 +136,7 @@ export function MobileNav({
                   '/resources': '/es/resources',
                   '/resources/homeowners': '/es/resources/homeowners',
                   '/resources/realtors': '/es/resources/realtors',
+                  [customerPortalLink.href]: customerPortalLink.esHref,
                 };
                 const href = es ? (esHref[item.href] ?? item.href) : item.href;
                 const label = es ? (esNavLabels[item.href] ?? item.label) : item.label;
@@ -252,7 +262,16 @@ export function MobileNav({
                     )}
                     {'children' in item && item.children ? (
                       <ul className="flex flex-col gap-1 pb-5 pl-[3.25rem]">
-                        {navSubmenu(item as NavItem).map((child) => {
+                        {(item.href === '/resources'
+                          ? [
+                              ...navSubmenu(item as NavItem),
+                              {
+                                href: customerPortalLink.href,
+                                label: customerPortalLink.label,
+                              },
+                            ]
+                          : navSubmenu(item as NavItem)
+                        ).map((child) => {
                           const childHref = es ? (esHref[child.href] ?? child.href) : child.href;
                           const childActive =
                             pathname === childHref || pathname.startsWith(`${childHref}/`);

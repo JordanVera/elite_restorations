@@ -15,7 +15,7 @@ import { brandServiceLinks } from '@/lib/brand-nav';
 import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
 import { isLocalLandingPath } from '@/lib/local-paths';
 import { isServicePagePath, orderedServiceNav } from '@/lib/service-nav';
-import { ctaHref, nav, site, type NavItem } from '@/lib/site';
+import { ctaHref, customerPortalLink, nav, site, type NavItem } from '@/lib/site';
 import { cx } from '@/lib/cx';
 
 import './site-header.css';
@@ -37,14 +37,17 @@ export function SiteHeader() {
 
         <nav aria-label="Primary" className="relative hidden lg:block">
           <ul className="flex items-center gap-2 xl:gap-5 2xl:gap-10">
-            {nav.map((item, i) => (
-              <NavEntry
-                key={item.href}
-                item={es ? localizeNavItem(item) : item}
-                index={i}
-                pathname={pathname}
-              />
-            ))}
+            {nav.map((item, i) => {
+              const entry = withCustomerPortal(item);
+              return (
+                <NavEntry
+                  key={item.href}
+                  item={es ? localizeNavItem(entry) : entry}
+                  index={i}
+                  pathname={pathname}
+                />
+              );
+            })}
           </ul>
         </nav>
 
@@ -167,6 +170,7 @@ const esNavLabels: Record<string, string> = {
   '/resources': 'Recursos',
   '/resources/homeowners': 'Propietarios',
   '/resources/realtors': 'Agentes inmobiliarios',
+  [customerPortalLink.href]: customerPortalLink.esLabel,
   '/about': 'Nosotros',
   '/blog': 'Blog',
   '/contact': 'Contacto',
@@ -175,6 +179,17 @@ const esNavLabels: Record<string, string> = {
   'Water emergency': 'Agua urgente',
   'Roof and water help': 'Techo y agua',
 };
+
+function withCustomerPortal(item: NavItem): NavItem {
+  if (item.href !== '/resources') return item;
+  return {
+    ...item,
+    children: [
+      ...(item.children ?? []),
+      { href: customerPortalLink.href, label: customerPortalLink.label },
+    ],
+  };
+}
 
 function localizeNavItem(item: NavItem): NavItem {
   const esHref: Record<string, string> = {
@@ -187,6 +202,7 @@ function localizeNavItem(item: NavItem): NavItem {
     '/resources': '/es/resources',
     '/resources/homeowners': '/es/resources/homeowners',
     '/resources/realtors': '/es/resources/realtors',
+    [customerPortalLink.href]: customerPortalLink.esHref,
   };
   const href = esHref[item.href] ?? item.href;
   return {
