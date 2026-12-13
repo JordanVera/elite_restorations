@@ -70,7 +70,7 @@ export const katyHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'Cards for the kinds of Katy houses on this page. Photographs are not attached. Cinco Ranch has its own page. These are not named jobs.',
+    'Cards for the kinds of Katy houses on this page. These are not named jobs. The photographs show a wide kitchen, a range, a sink, cabinets, a marble tub, a second view of that tub, light cabinets, and a wood-look floor. Cinco Ranch has its own page.',
   projects: [
     projectCard(
       'An open kitchen on a newer slab',

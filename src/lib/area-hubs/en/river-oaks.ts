@@ -70,7 +70,7 @@ export const riverOaksHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'The cards are types of River Oaks work, with empty image fields. They are not a portfolio of named houses. We still measure the one you own.',
+    'The cards are types of River Oaks work and are not a portfolio of named houses. The photograph shows a home office. We still measure the one you own.',
   projects: [
     projectCard(
       'A kitchen beside a dining room you are keeping',

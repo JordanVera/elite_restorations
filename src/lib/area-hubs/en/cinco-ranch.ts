@@ -70,7 +70,7 @@ export const cincoRanchHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'Placeholder cards for the Cinco Ranch work we actually see. No photos are attached, and no owner is named. Your section and your slab still get their own visit.',
+    'The cards describe kinds of Cinco Ranch work and name no owner. The photographs show vinyl plank in a living room, kitchen, family room, entry hall, long hall, and dining room, vinyl plank at a front door, and stairs in progress. Your section and your slab still get their own visit.',
   projects: [
     projectCard(
       'An island that is too small for the room',

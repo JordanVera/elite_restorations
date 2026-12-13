@@ -70,7 +70,7 @@ export const cincoRanchHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Tarjetas de reserva para el trabajo de Cinco Ranch que de verdad vemos. No hay fotos, y no se nombra a un dueño. Su sección y su losa igual tienen su propia visita.',
+    'Las tarjetas describen tipos de trabajo en Cinco Ranch y no nombran a un dueño. Las fotografías muestran piso de vinil en sala, cocina, sala familiar, vestíbulo, pasillo largo y comedor, vinil junto a una puerta principal, y una escalera en proceso. Su sección y su losa igual tienen su propia visita.',
   projects: [
     projectCard(
       'Una isla chica para el cuarto',

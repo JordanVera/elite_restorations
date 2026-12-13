@@ -259,6 +259,7 @@ export function AreaPageView({
           heading={page.hub.projectsHeading}
           intro={page.hub.projectsIntro}
           projects={page.hub.projects}
+          photos={page.hub.photos}
           emptyLabel={es ? 'Sin fotografía' : 'No photograph yet'}
         />
       ) : null}

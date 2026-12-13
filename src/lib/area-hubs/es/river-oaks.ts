@@ -70,7 +70,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Las tarjetas son tipos de trabajo en River Oaks, con los campos de imagen vacíos. No son un portafolio de casas con nombre. Igual medimos la que usted tiene.',
+    'Las tarjetas son tipos de trabajo en River Oaks y no son un portafolio de casas con nombre. La fotografía muestra una oficina en casa. Igual medimos la que usted tiene.',
   projects: [
     projectCard(
       'Una cocina junto a un comedor que se conserva',

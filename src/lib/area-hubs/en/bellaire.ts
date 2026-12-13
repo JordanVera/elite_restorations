@@ -71,7 +71,7 @@ export const bellaireHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'These cards are the kinds of Bellaire work we schedule. They are not named jobs, and no photograph is attached yet. A visit still starts with the house on this lot.',
+    'These cards are the kinds of Bellaire work we schedule. They are not named jobs. The photographs show wall demolition, drying equipment, drying fans, open framing, cabinet installation, rebuilt cabinets, a finished laundry, and a finished hall. A visit still starts with the house on this lot.',
   projects: [
     projectCard(
       'A closed ranch kitchen',

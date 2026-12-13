@@ -25,6 +25,16 @@ const expectedZips: Record<ExpandedHubSlug, readonly string[]> = {
   pearland: ['77581', '77584', '77588'],
 };
 
+const photoCounts: Partial<Record<ExpandedHubSlug, number>> = {
+  bellaire: 8,
+  memorial: 8,
+  'cinco-ranch': 8,
+  'the-heights': 8,
+  katy: 8,
+  'the-woodlands': 8,
+  'river-oaks': 1,
+};
+
 const enCta = 'Request an estimate or call (713) 909-0034.';
 const esCta = 'Pida un estimado o llame al (713) 909-0034.';
 
@@ -167,6 +177,22 @@ export function assertHubSet(locale: 'en' | 'es', hubs: readonly AreaHubExpansio
         errors.push(`${locale} ${hub.slug} project image is not empty: ${project.title}`);
       }
     }
+    const expectedPhotos = photoCounts[hub.slug] ?? 0;
+    const photos = hub.photos ?? [];
+    if (photos.length !== expectedPhotos) {
+      errors.push(`${locale} ${hub.slug} has ${photos.length} photos, expected ${expectedPhotos}`);
+    }
+    for (const photo of photos) {
+      if (!photo.src.startsWith(`/images/areas/${hub.slug}/`)) {
+        errors.push(`${locale} ${hub.slug} photo is outside its folder: ${photo.src}`);
+      }
+      if (!photo.width || !photo.height) {
+        errors.push(`${locale} ${hub.slug} photo is missing dimensions: ${photo.src}`);
+      }
+      if (/\b\d{2,}\b/.test(photo.alt)) {
+        errors.push(`${locale} ${hub.slug} photo alt has a number: ${photo.alt}`);
+      }
+    }
     const words = hubBodyWords(hub);
     if (words < 1500) errors.push(`${locale} ${hub.slug} is ${words} words`);
     const plain = hubPlainText(hub);
@@ -229,6 +255,9 @@ export function assertHubParity(english: readonly AreaHubExpansion[], spanish: r
     if (!en || !es) continue;
     if (en.faqs.length !== es.faqs.length) errors.push(`${slug} FAQ count differs`);
     if (en.projects.length !== es.projects.length) errors.push(`${slug} project count differs`);
+    const enSrc = (en.photos ?? []).map((photo) => photo.src).join('|');
+    const esSrc = (es.photos ?? []).map((photo) => photo.src).join('|');
+    if (enSrc !== esSrc) errors.push(`${slug} photo files differ between languages`);
     const enZips = [...new Set(zipsIn(scannedText(en)))].sort().join();
     const esZips = [...new Set(zipsIn(scannedText(es)))].sort().join();
     if (enZips !== esZips) errors.push(`${slug} ZIP parity ${enZips} != ${esZips}`);

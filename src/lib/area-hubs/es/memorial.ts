@@ -70,7 +70,7 @@ export const memorialHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Las tarjetas de abajo son los tipos de casas de Memorial que recorremos. No hay fotografía, y ninguna es un trabajo con nombre de cliente. La visita sigue siendo esta dirección.',
+    'Las tarjetas de abajo son los tipos de casas de Memorial que recorremos. Ninguna es un trabajo con nombre de cliente. Las fotografías muestran un deck compuesto, una pérgola con luces LED de noche, cubiertas de cocina, una parrilla, vigas de sala, mármol de cocina, un lavabo de baño y un piso de madera. La visita sigue siendo esta dirección.',
   projects: [
     projectCard(
       'Una isla junto a un comedor formal',

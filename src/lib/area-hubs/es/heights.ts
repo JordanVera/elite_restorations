@@ -70,7 +70,7 @@ export const heightsHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Estas son las condiciones de The Heights que esperamos recorrer, escritas como tarjetas sin fotografías. No son trabajos terminados con nombre de cliente. Su casa se mide sola.',
+    'Estas tarjetas describen tipos de trabajo en The Heights y no son trabajos terminados con nombre de cliente. Las fotografías muestran un estudio terminado, una escalera en el estudio, una vista amplia del estudio, empotrados de día, una tina con patas, pérgola y deck, un deck de porche terminado y la estructura del porche. Su casa se mide sola.',
   projects: [
     projectCard(
       'Una cocina de bungalow todavía cerrada',

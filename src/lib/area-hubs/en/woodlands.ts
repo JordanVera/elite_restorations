@@ -70,7 +70,7 @@ export const woodlandsHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'These cards are Woodlands house types without photographs and without owner names. Grogan’s Mill and a later village are measured separately.',
+    'These cards are Woodlands house types and are not named jobs. The photographs show a stair landing, stair treads, a room floor, a floor at a stair landing, a glass shower, a glass shower with marble, a dark bath vanity, and a wood-look floor. Grogan’s Mill and a later village are measured separately.',
   projects: [
     projectCard(
       'An open kitchen under a bulkhead',

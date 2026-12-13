@@ -70,7 +70,7 @@ export const heightsHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'These are the Heights conditions we expect to walk, written as cards without photographs. They are not finished jobs with customer names. Your house is measured on its own.',
+    'These cards describe kinds of work in The Heights and are not finished jobs with customer names. The photographs show a finished study, a ladder in a study, a wide view of a study, built-ins in daylight, a clawfoot bath, a pergola and deck, a finished porch deck, and porch framing. Your house is measured on its own.',
   projects: [
     projectCard(
       'A bungalow kitchen that is still closed',

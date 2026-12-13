@@ -70,7 +70,7 @@ export const memorialHub: AreaHubExpansion = {
   ],
   projectsHeading: 'Local projects',
   projectsIntro:
-    'The cards below are the kinds of Memorial houses we walk. No photograph is attached, and none of them is a named customer job. The visit is still this address.',
+    'The cards below are the kinds of Memorial houses we walk. None of them is a named customer job. The photographs show a composite deck, a pergola with LED lights at night, kitchen counters, a kitchen cooktop, living room beams, kitchen marble, a bath vanity, and a wood floor. The visit is still this address.',
   projects: [
     projectCard(
       'An island beside a formal dining room',

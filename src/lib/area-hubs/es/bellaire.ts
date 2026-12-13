@@ -71,7 +71,7 @@ export const bellaireHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Estas tarjetas son los tipos de trabajo que agendamos en Bellaire. No son obras con nombre, y todavía no hay fotografía. La visita sigue empezando por la casa de este lote.',
+    'Estas tarjetas son los tipos de trabajo que agendamos en Bellaire. No son obras con nombre. Las fotografías muestran demolición de un muro, equipo de secado, ventiladores de secado, estructura abierta, instalación de gabinetes, gabinetes reconstruidos, una lavandería terminada y un pasillo terminado. La visita sigue empezando por la casa de este lote.',
   projects: [
     projectCard(
       'Una cocina de rancho todavía cerrada',

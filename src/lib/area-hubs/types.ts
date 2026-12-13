@@ -1,4 +1,6 @@
-/** Expanded copy for 12 area hubs. Photographs stay empty on purpose. */
+import type { Img } from '@/lib/images';
+
+/** Expanded copy for 12 area hubs. Text cards keep empty image fields. */
 
 export const expandedHubSlugs = [
   'bellaire',
@@ -48,6 +50,8 @@ export type AreaHubExpansion = {
   projectsHeading: string;
   projectsIntro: string;
   projects: readonly LocalProjectCard[];
+  /** Real photographs for this hub. Absent on hubs that have no pictures yet. */
+  photos?: readonly Img[];
   faqs: readonly { q: string; a: string }[];
   ctaTitle: string;
   ctaBody: string;
@@ -67,6 +71,7 @@ export function hubPlainText(hub: AreaHubExpansion) {
     hub.projectsHeading,
     hub.projectsIntro,
     ...hub.projects.flatMap((project) => [project.title, project.trade, project.summary]),
+    ...(hub.photos ?? []).map((photo) => photo.alt),
     ...hub.faqs.flatMap((faq) => [faq.q, faq.a]),
     hub.ctaTitle,
     hub.ctaBody,

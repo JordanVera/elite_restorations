@@ -1,3 +1,4 @@
+import { withAreaPhotos } from '@/lib/area-hubs/attach-photos';
 import { areaHubsEn } from '@/lib/area-hubs/en';
 import { assertHubParity, assertHubSet } from '@/lib/area-hubs/guard';
 import type { AreaHubExpansion } from '@/lib/area-hubs/types';
@@ -28,7 +29,7 @@ export const areaHubsEs: readonly AreaHubExpansion[] = [
   katyHubEs,
   woodlandsHubEs,
   pearlandHubEs,
-];
+].map((hub) => withAreaPhotos(hub, 'es'));
 
 assertHubSet('es', areaHubsEs);
 assertHubParity(areaHubsEn, areaHubsEs);

@@ -70,7 +70,7 @@ export const katyHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Tarjetas de los tipos de casas de Katy en esta página. No hay fotografías. Cinco Ranch tiene su propia página. Estos no son trabajos con nombre.',
+    'Tarjetas de los tipos de casas de Katy en esta página. Estos no son trabajos con nombre. Las fotografías muestran una cocina amplia, una estufa, un fregadero, gabinetes, una tina con mármol, una segunda vista de esa tina, gabinetes claros y un piso con aspecto de madera. Cinco Ranch tiene su propia página.',
   projects: [
     projectCard(
       'Una cocina abierta sobre una losa nueva',

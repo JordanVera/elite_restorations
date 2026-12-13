@@ -70,7 +70,7 @@ export const woodlandsHubEs: AreaHubExpansion = {
   ],
   projectsHeading: 'Proyectos locales',
   projectsIntro:
-    'Estas tarjetas son tipos de casa de The Woodlands, sin fotografías y sin nombres de dueño. Grogan’s Mill y una villa posterior se miden aparte.',
+    'Estas tarjetas son tipos de casa de The Woodlands y no son trabajos con nombre. Las fotografías muestran un descanso de escalera, huellas, el piso de un cuarto, piso y descanso, una regadera de vidrio, una regadera de vidrio con mármol, un lavabo oscuro y un piso con aspecto de madera. Grogan’s Mill y una villa posterior se miden aparte.',
   projects: [
     projectCard(
       'Una cocina abierta bajo un bulkhead',
