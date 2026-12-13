@@ -5,6 +5,7 @@ import { AreaConsultationPopup } from '@/components/area-consultation-popup';
 import { CtaBand } from '@/components/cta-band';
 import { Faq } from '@/components/faq';
 import { LinkedCopy } from '@/components/linked-copy';
+import { LocalProjectShowcase } from '@/components/local-project-showcase';
 import { JsonLd } from '@/components/json-ld';
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
@@ -107,9 +108,15 @@ export function AreaPageView({
               <p className="eyebrow text-accent-ink">
                 {page.aboutEyebrow ?? (es ? 'Oeste de Houston' : 'West Houston')}
               </p>
-              <h2 id="area-about-heading" className="sr-only">
-                {copy.working}
-              </h2>
+              {page.hub ? (
+                <h2 id="area-about-heading" className="font-display t-lg mt-4 max-w-[18ch]">
+                  {page.hub.introHeading}
+                </h2>
+              ) : (
+                <h2 id="area-about-heading" className="sr-only">
+                  {copy.working}
+                </h2>
+              )}
             </Reveal>
             <div className="mt-6 space-y-7">
               {page.paragraphs.map((paragraph, index) => (
@@ -124,9 +131,11 @@ export function AreaPageView({
                   {paragraph}
                 </p>
               ))}
-              <p className="measure text-lg leading-relaxed text-muted-foreground">
-                <LinkedCopy text={areaCaseStudyNote(page.name, es ? 'es' : 'en')} />
-              </p>
+              {page.hub ? null : (
+                <p className="measure text-lg leading-relaxed text-muted-foreground">
+                  <LinkedCopy text={areaCaseStudyNote(page.name, es ? 'es' : 'en')} />
+                </p>
+              )}
             </div>
           </div>
           <Reveal className="lg:col-span-5" delay={0.1}>
@@ -148,6 +157,30 @@ export function AreaPageView({
           </Reveal>
         </div>
       </section>
+
+      {page.hub ? (
+        <section aria-labelledby="area-scope-heading" className="border-t border-border py-20 md:py-28">
+          <div className="gutter mx-auto max-w-[120rem]">
+            <h2 id="area-scope-heading" className="font-display t-lg max-w-[18ch]">
+              {page.hub.servicesHeading}
+            </h2>
+            <div className="mt-12 grid gap-12 lg:grid-cols-2">
+              {page.hub.services.map((section) => (
+                <article key={section.heading}>
+                  <h3 className="font-display text-3xl leading-tight">{section.heading}</h3>
+                  <div className="mt-4 space-y-5">
+                    {section.paragraphs.map((paragraph) => (
+                      <p key={paragraph} className="measure text-lg leading-relaxed text-muted-foreground">
+                        <LinkedCopy text={paragraph} />
+                      </p>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section
         aria-labelledby="area-services-heading"
@@ -199,6 +232,37 @@ export function AreaPageView({
         </div>
       </section>
 
+      {page.hub ? (
+        <section aria-labelledby="area-timeline-heading" className="border-t border-border py-20 md:py-28">
+          <div className="gutter mx-auto max-w-[120rem]">
+            <h2 id="area-timeline-heading" className="font-display t-lg max-w-[16ch]">
+              {page.hub.timelineHeading}
+            </h2>
+            <ol className="mt-12 grid gap-10 md:grid-cols-2">
+              {page.hub.timeline.map((item, index) => (
+                <li key={item.heading}>
+                  <p className="eyebrow text-accent-ink">{String(index + 1).padStart(2, '0')}</p>
+                  <h3 className="font-display mt-3 text-2xl leading-tight">{item.heading}</h3>
+                  <p className="measure mt-4 leading-relaxed text-muted-foreground">
+                    <LinkedCopy text={item.body} />
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      ) : null}
+
+      {page.hub ? (
+        <LocalProjectShowcase
+          headingId="local-projects-heading"
+          heading={page.hub.projectsHeading}
+          intro={page.hub.projectsIntro}
+          projects={page.hub.projects}
+          emptyLabel={es ? 'Sin fotografía' : 'No photograph yet'}
+        />
+      ) : null}
+
       {page.faqs.length > 0 && (
         <section aria-labelledby="area-faq-heading" className="border-t border-border py-20 md:py-28">
           <div className="gutter mx-auto grid max-w-[120rem] gap-12 lg:grid-cols-12">
@@ -209,7 +273,7 @@ export function AreaPageView({
               </h2>
             </Reveal>
             <div className="lg:col-span-8">
-              <Faq items={[...page.faqs]} />
+              <Faq items={[...page.faqs]} inLanguage={es ? 'es' : 'en'} />
             </div>
           </div>
         </section>
@@ -247,12 +311,12 @@ export function AreaPageView({
       )}
 
       <CtaBand
-        title={copy.ctaTitle}
-        body={copy.ctaBody}
+        title={page.hub?.ctaTitle ?? copy.ctaTitle}
+        body={page.hub?.ctaBody ?? copy.ctaBody}
         href={es ? '/es/contact' : undefined}
         buttonLabel={es ? 'Pedir un estimado' : undefined}
         textLabel={es ? 'Envíanos un texto' : undefined}
-        sectionLabel={es ? 'Pedir un estimado' : undefined}
+        sectionLabel={es ? 'Pedir un estimado' : 'Request an estimate'}
       />
 
       <JsonLd data={areaPageJsonLd(page, locale)} />
