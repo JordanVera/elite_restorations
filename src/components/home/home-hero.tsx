@@ -17,7 +17,9 @@ export function HomeHero() {
           Remodeling & restoration · Greater Houston
         </p>
         <h1 id="hero-heading">
-          Houston remodeling & restoration.{' '}
+          West Houston kitchen, bath
+          <br />
+          {'& floor remodeling.'}
           <br />
           <em>Beautifully lived in.</em>
         </h1>

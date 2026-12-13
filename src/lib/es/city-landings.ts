@@ -10,6 +10,7 @@ import { areaMiles, getAreaProfile } from '@/lib/local/areas';
 import { hashString } from '@/lib/local/speak';
 import type { LocalLanding } from '@/lib/local-landings';
 import { localLandingSlug } from '@/lib/local-paths';
+import { composeMeta } from '@/lib/meta-fit';
 import { postalPlaceLabel } from '@/lib/place-labels';
 import { riverOaksMetaEs, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { titleFits } from '@/lib/seo';
@@ -709,23 +710,29 @@ function pageTitle(trade: Trade, areaName: string, areaSlug: string) {
 }
 
 function pageDescription(trade: Trade, areaName: string, areaSlug: string) {
-  const tail = ' Llame al (713) 909-0034.';
+  const phone = ' Llame al (713) 909-0034.';
   const place = postalPlaceLabel(areaName, areaSlug);
   const westchase = areaSlug === 'westchase';
-  const named = westchase ? `${areaName} 77042` : areaName;
   const located = westchase ? `${place} (77042)` : place;
-  const options = [
-    `${trade.short} en ${located}. ${trade.blurb}${tail}`,
-    `${trade.blurb} Para una casa en ${named}.${tail}`,
-    `${trade.short} en ${named}. ${trade.blurb}${tail}`,
-  ];
-  const fit = options.find((item) => item.length <= 155);
-  if (!fit || (westchase && !fit.includes('77042'))) {
-    throw new Error(
-      `No Spanish description fits for ${trade.slug} in ${areaName}: ${options[0]?.length}`,
-    );
+  const area = esAreaCopy[areaSlug];
+  const profile = getAreaProfile(areaSlug);
+  if (!area || !profile) {
+    throw new Error(`Missing Spanish description facts for ${areaSlug}`);
   }
-  return fit;
+  const near = `Cerca de ${profile.landmark}.`;
+  const text = composeMeta(
+    `${esServiceNames[trade.slug]} en ${located}.`,
+    area.housesNote,
+    [trade.blurb, near, 'Empresa familiar desde 1993.', 'La visita es en la casa.', 'Desde 1993.'],
+    phone,
+  );
+  if (westchase && !text.includes('77042')) {
+    throw new Error(`Westchase Spanish description dropped 77042: ${trade.slug}`);
+  }
+  if (text.includes('77082')) {
+    throw new Error(`Spanish description markets 77082: ${trade.slug} ${areaSlug}`);
+  }
+  return text;
 }
 
 function nearbyFor(trade: Trade, areaSlug: string) {
@@ -897,6 +904,7 @@ const bySlug = new Map(esCityLandings.map((page) => [page.slug, page]));
 function assertSpanish(pages: readonly LocalLanding[]) {
   const titles = new Set<string>();
   const descriptions = new Set<string>();
+  const serviceSkeletons = new Map<string, Set<string>>();
   const ledes = new Set<string>();
   const openings = new Set<string>();
   const errors: string[] = [];
@@ -913,6 +921,13 @@ function assertSpanish(pages: readonly LocalLanding[]) {
     }
     if (descriptions.has(page.description)) errors.push(`Duplicate description: ${page.path}`);
     descriptions.add(page.description);
+    const skeleton = page.description.split(page.areaName).join('');
+    const seenSkeleton = serviceSkeletons.get(page.serviceSlug) ?? new Set<string>();
+    if (seenSkeleton.has(skeleton)) {
+      errors.push(`Template description: ${page.path}`);
+    }
+    seenSkeleton.add(skeleton);
+    serviceSkeletons.set(page.serviceSlug, seenSkeleton);
     if (ledes.has(page.lede)) errors.push(`Duplicate lede: ${page.path}`);
     ledes.add(page.lede);
     const opening = page.paragraphs[0] ?? '';

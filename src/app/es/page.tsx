@@ -60,7 +60,10 @@ export default function SpanishHomePage() {
             Remodelación y restauración · Houston
           </p>
           <h1 id="hero-heading">
-            Remodelación y restauración en Houston. <br />
+            Cocinas, baños y pisos
+            <br />
+            en el oeste de Houston.
+            <br />
             <em>Para vivir en ella.</em>
           </h1>
           <p className="kitchen-description">
