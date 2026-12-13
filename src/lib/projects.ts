@@ -259,15 +259,15 @@ const stoneHomeReRoof = gallery('stone-home-re-roof-katy', [
 ]);
 
 const woodlandsStairs = gallery('stairs-floors-refresh-the-woodlands', [
-  'memorial-stairs-01.jpg',
-  'memorial-stairs-02.jpg',
-  'memorial-stairs-03.jpg',
-  'memorial-stairs-04.jpg',
-  'memorial-stairs-05.jpg',
-  'memorial-stairs-06.jpg',
-  'memorial-stairs-07.jpg',
-  'memorial-stairs-08.jpg',
-  'memorial-stairs-09.jpg',
+  'woodlands-stairs-01.jpg',
+  'woodlands-stairs-02.jpg',
+  'woodlands-stairs-03.jpg',
+  'woodlands-stairs-04.jpg',
+  'woodlands-stairs-05.jpg',
+  'woodlands-stairs-06.jpg',
+  'woodlands-stairs-07.jpg',
+  'woodlands-stairs-08.jpg',
+  'woodlands-stairs-09.jpg',
 ]);
 
 const katyWoodLook = gallery('wood-look-flooring-katy', [
@@ -894,8 +894,8 @@ export const projects: Project[] = [
     cover: woodlandsStairs[7],
     gallery: woodlandsStairs,
     video: {
-      src: '/images/projects/stairs-floors-refresh-the-woodlands/memorial-stairs-flooring-2026.mp4',
-      poster: '/images/projects/stairs-floors-refresh-the-woodlands/memorial-stairs-poster.jpg',
+      src: '/images/projects/stairs-floors-refresh-the-woodlands/woodlands-stairs.mp4',
+      poster: '/images/projects/stairs-floors-refresh-the-woodlands/woodlands-stairs-poster.jpg',
       width: 1080,
       height: 1920,
       lead: true,

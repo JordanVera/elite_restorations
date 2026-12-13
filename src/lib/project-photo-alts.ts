@@ -300,23 +300,23 @@ export const projectPhotoAlts: Record<string, string> = {
     'Flooring in a Katy, Texas home, wood-look planks in a bedroom seen through a doorway',
   'wood-look-flooring-katy/katy-wood-look-flooring-7.jpg':
     'Flooring in a Katy, Texas living room, wood-look planks beside carpeted stairs and a stone fireplace',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-01.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-01.jpg':
     'Stairs and a landing with wood flooring, dark iron balusters, and white trim in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-02.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-02.jpg':
     'A stair landing with wood flooring, dark iron balusters, and white trim in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-03.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-03.jpg':
     'Stair treads and risers matching the new wood floors in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-04.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-04.jpg':
     'Wood flooring upstairs beside the stair, with white trim, in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-05.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-05.jpg':
     'New wood flooring in an upstairs room in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-06.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-06.jpg':
     'Wood stair treads and a landing with dark iron balusters and white trim in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-07.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-07.jpg':
     'New wood flooring in an upstairs room, seen from a doorway, in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-08.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-08.jpg':
     'A landing with wood flooring and dark iron rails, looking toward the game room in The Woodlands, Texas',
-  'stairs-floors-refresh-the-woodlands/memorial-stairs-09.jpg':
+  'stairs-floors-refresh-the-woodlands/woodlands-stairs-09.jpg':
     'Wood flooring in a hallway in The Woodlands, Texas',
 };
 
