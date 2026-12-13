@@ -101,6 +101,28 @@ export function AreaPageView({
         ]}
       />
 
+      {page.hub?.proof ? (
+        <section aria-label={es ? 'Pedir un estimado' : 'Request an estimate'} className="border-t border-border">
+          <div className="gutter mx-auto flex max-w-[120rem] flex-col gap-6 py-10 md:flex-row md:items-end md:justify-between">
+            <p className="measure text-lg leading-relaxed">{page.hub.proof}</p>
+            <div className="flex flex-col items-start gap-3">
+              <Link
+                href={es ? '/es/contact' : '/contact'}
+                className="underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+              >
+                {es ? 'Pedir un estimado' : 'Request an estimate'}
+              </Link>
+              <a
+                href={site.phone.href}
+                className="text-lg tracking-wide underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+              >
+                {site.phone.display}
+              </a>
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       <section aria-labelledby="area-about-heading" className="py-20 md:py-28">
         <div className="gutter mx-auto grid max-w-[120rem] gap-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
@@ -158,12 +180,49 @@ export function AreaPageView({
         </div>
       </section>
 
+      {page.hub?.streets && page.hub.streetsHeading ? (
+        <section aria-labelledby="area-streets-heading" className="border-t border-border py-20 md:py-28">
+          <div className="gutter mx-auto max-w-[120rem]">
+            <h2 id="area-streets-heading" className="font-display t-lg max-w-[22ch]">
+              {page.hub.streetsHeading}
+            </h2>
+            <div className="mt-8 max-w-3xl space-y-6">
+              {page.hub.streets.map((paragraph) => (
+                <p key={paragraph} className="text-lg leading-relaxed text-muted-foreground">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {page.hub?.issues && page.hub.issuesHeading ? (
+        <section aria-labelledby="area-issues-heading" className="border-t border-border bg-surface py-20 md:py-28">
+          <div className="gutter mx-auto max-w-[120rem]">
+            <h2 id="area-issues-heading" className="font-display t-lg max-w-[18ch]">
+              {page.hub.issuesHeading}
+            </h2>
+            <div className="mt-8 max-w-3xl space-y-6">
+              {page.hub.issues.map((paragraph) => (
+                <p key={paragraph} className="text-lg leading-relaxed text-muted-foreground">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {page.hub ? (
         <section aria-labelledby="area-scope-heading" className="border-t border-border py-20 md:py-28">
           <div className="gutter mx-auto max-w-[120rem]">
             <h2 id="area-scope-heading" className="font-display t-lg max-w-[18ch]">
               {page.hub.servicesHeading}
             </h2>
+            {page.hub.fullRemodel ? (
+              <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">{page.hub.fullRemodel}</p>
+            ) : null}
             <div className="mt-12 grid gap-12 lg:grid-cols-2">
               {page.hub.services.map((section) => (
                 <article key={section.heading}>
@@ -260,6 +319,7 @@ export function AreaPageView({
           intro={page.hub.projectsIntro}
           projects={page.hub.projects}
           photos={page.hub.photos}
+          photoNote={page.hub.photoNote}
           emptyLabel={es ? 'Sin fotografía' : 'No photograph yet'}
         />
       ) : null}

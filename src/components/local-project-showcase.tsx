@@ -15,6 +15,7 @@ export function LocalProjectShowcase({
   intro,
   projects,
   photos,
+  photoNote,
   emptyLabel,
 }: {
   headingId: string;
@@ -22,6 +23,7 @@ export function LocalProjectShowcase({
   intro: string;
   projects: readonly LocalProjectCard[];
   photos?: readonly Img[];
+  photoNote?: string;
   emptyLabel: string;
 }) {
   const gallery = photos ?? [];
@@ -34,6 +36,11 @@ export function LocalProjectShowcase({
         <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
           <LinkedCopy text={intro} />
         </p>
+        {photoNote ? (
+          <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
+            <LinkedCopy text={photoNote} />
+          </p>
+        ) : null}
         {gallery.length > 0 ? (
           <ul className="mt-12 grid gap-px bg-border sm:grid-cols-2">
             {gallery.map((photo) => (

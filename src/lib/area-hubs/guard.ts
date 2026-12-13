@@ -35,9 +35,6 @@ const photoCounts: Partial<Record<ExpandedHubSlug, number>> = {
   'river-oaks': 1,
 };
 
-const enCta = 'Request an estimate or call (713) 909-0034.';
-const esCta = 'Pida un estimado o llame al (713) 909-0034.';
-
 const bannedExtra =
   /\b(?:gratis|free estimate|moho|mold)\b|281-748-0227|\b77082\b|\bInc\./i;
 
@@ -64,6 +61,13 @@ function bodyParts(hub: AreaHubExpansion) {
     hub.projectsHeading,
     hub.projectsIntro,
     ...hub.projects.flatMap((project) => [project.title, project.trade, project.summary]),
+    hub.proof ?? '',
+    hub.fullRemodel ?? '',
+    hub.streetsHeading ?? '',
+    ...(hub.streets ?? []),
+    hub.issuesHeading ?? '',
+    ...(hub.issues ?? []),
+    hub.photoNote ?? '',
     ...hub.faqs.flatMap((faq) => [faq.q, faq.a]),
     hub.ctaTitle,
     hub.ctaBody,
@@ -81,7 +85,13 @@ function paragraphsOf(hub: AreaHubExpansion) {
     ...hub.timeline.map((item) => item.body),
     hub.projectsIntro,
     ...hub.projects.map((project) => project.summary),
+    hub.proof ?? '',
+    hub.fullRemodel ?? '',
+    ...(hub.streets ?? []),
+    ...(hub.issues ?? []),
+    hub.photoNote ?? '',
     ...hub.faqs.map((faq) => faq.a),
+    hub.ctaBody,
   ];
 }
 
@@ -95,6 +105,8 @@ function assertLinks(hub: AreaHubExpansion, locale: 'en' | 'es', errors: string[
     const path = locale === 'es' ? href.replace(/^\/es/, '') : href;
     if (path === '/warranty' || path === '/contact') continue;
     const slug = path.replace(/^\//, '');
+    const areaBare = slug.endsWith('-tx') ? slug.slice(0, -3) : '';
+    if ((expandedHubSlugs as readonly string[]).includes(areaBare)) continue;
     if (!parseLocalLandingSlug(slug)) {
       errors.push(`${locale} ${hub.slug} links an unknown path: ${href}`);
     }
@@ -104,19 +116,48 @@ function assertLinks(hub: AreaHubExpansion, locale: 'en' | 'es', errors: string[
 function keywordPhrases(hub: AreaHubExpansion, locale: 'en' | 'es') {
   const area = areaKeyword(hub.slug, locale);
   if (locale === 'es') {
+    const place = hub.slug === 'energy-corridor' ? 'el Energy Corridor' : area;
     return [
       `remodelación de cocinas en ${area}, TX`,
       `remodelación de baños en ${area}, TX`,
       `pisos en ${area}, TX`,
       `restauración por daño de agua en ${area}, TX`,
+      `remodelación de cocina en ${place}`,
+      `remodelación de baño en ${place}`,
+      `pisos en ${place}`,
+      `restauración por daño de agua en ${place}`,
     ];
   }
+  const short = slugShortName(hub.slug);
   return [
     `kitchen remodeling in ${area}, TX`,
     `bathroom remodeling in ${area}, TX`,
     `flooring in ${area}, TX`,
     `water damage restoration in ${area}, TX`,
+    `${short} kitchen remodel`,
+    `${short} bathroom remodel`,
+    `${short} flooring`,
+    `${short} water damage restoration`,
   ];
+}
+
+function slugShortName(slug: ExpandedHubSlug) {
+  if (slug === 'energy-corridor') return 'Energy Corridor';
+  const names: Record<ExpandedHubSlug, string> = {
+    bellaire: 'Bellaire',
+    memorial: 'Memorial',
+    'cinco-ranch': 'Cinco Ranch',
+    'the-heights': 'The Heights',
+    'spring-branch': 'Spring Branch',
+    'sugar-land': 'Sugar Land',
+    'west-university': 'West University',
+    'river-oaks': 'River Oaks',
+    'energy-corridor': 'Energy Corridor',
+    katy: 'Katy',
+    'the-woodlands': 'The Woodlands',
+    pearland: 'Pearland',
+  };
+  return names[slug];
 }
 
 function areaKeyword(slug: ExpandedHubSlug, locale: 'en' | 'es') {
@@ -204,8 +245,58 @@ export function assertHubSet(locale: 'en' | 'es', hubs: readonly AreaHubExpansio
     const office =
       locale === 'es' ? 'nuestra oficina en el oeste de Houston' : 'our office in west Houston';
     if (!plain.toLowerCase().includes(office.toLowerCase())) errors.push(`${label} missing office line`);
-    const cta = locale === 'es' ? esCta : enCta;
-    if (hub.ctaBody !== cta) errors.push(`${label} CTA is not the required sentence`);
+    if (!hub.proof) errors.push(`${label} missing the top proof line`);
+    if (!hub.fullRemodel) errors.push(`${label} missing the full-remodel line`);
+    if (!hub.streets || hub.streets.length < 2) errors.push(`${label} missing streets and ZIP codes`);
+    if (!hub.issues || hub.issues.length < 2) errors.push(`${label} missing common home issues`);
+    const photoHubs = new Set([
+      'bellaire',
+      'memorial',
+      'cinco-ranch',
+      'the-heights',
+      'katy',
+      'the-woodlands',
+      'river-oaks',
+    ]);
+    if (photoHubs.has(hub.slug)) {
+      if (hub.photoNote) errors.push(`${label} should not point away from its own photographs`);
+    } else if (!hub.photoNote) {
+      errors.push(`${label} missing links to photographed neighbors`);
+    }
+    const neighborTokens: Partial<Record<ExpandedHubSlug, readonly string[]>> = {
+      'spring-branch': ['memorial-tx'],
+      'energy-corridor': ['memorial-tx'],
+      'sugar-land': ['cinco-ranch-tx', 'katy-tx'],
+      pearland: ['cinco-ranch-tx', 'katy-tx'],
+      'west-university': ['bellaire-tx', 'river-oaks-tx'],
+    };
+    for (const token of neighborTokens[hub.slug] ?? []) {
+      if (!hub.photoNote?.includes(token)) errors.push(`${label} photo note missing ${token}`);
+    }
+    if (locale === 'en' && !/one company/i.test(hub.fullRemodel ?? '')) {
+      errors.push(`${label} does not say the work is one company`);
+    }
+    if (locale === 'es' && !/una empresa/i.test(hub.fullRemodel ?? '')) {
+      errors.push(`${label} does not say the work is one company`);
+    }
+    if (locale === 'en') {
+      if (!hub.proof?.includes('Family-owned in Houston since 1993')) {
+        errors.push(`${label} missing the family line`);
+      }
+      if (!hub.proof?.includes('4.8 stars from 91 Google reviews')) {
+        errors.push(`${label} missing the review line`);
+      }
+      if (!/request an estimate/i.test(hub.ctaBody)) errors.push(`${label} CTA does not request an estimate`);
+    } else {
+      if (!hub.proof?.includes('Empresa familiar en Houston desde 1993')) {
+        errors.push(`${label} missing the Spanish family line`);
+      }
+      if (!hub.proof?.includes('4.8 estrellas de 91 reseñas de Google')) {
+        errors.push(`${label} missing the Spanish review line`);
+      }
+      if (!/pida un estimado/i.test(hub.ctaBody)) errors.push(`${label} CTA does not request an estimate`);
+    }
+    if (!hub.ctaBody.includes('(713) 909-0034')) errors.push(`${label} CTA is missing the phone`);
     const adjuster = locale === 'es' ? 'No somos ajustadores públicos.' : 'We are not public adjusters.';
     const adjusterCount = plain.split(adjuster).length - 1;
     if (adjusterCount !== 1) errors.push(`${label} insurance sentence count is ${adjusterCount}`);
@@ -238,7 +329,8 @@ export function assertHubSet(locale: 'en' | 'es', hubs: readonly AreaHubExpansio
     assertLinks(hub, locale, errors);
     for (const paragraph of paragraphsOf(hub)) {
       const key = paragraph.replace(/\s+/g, ' ').trim();
-      if (paragraphs.has(key)) errors.push(`${label} reuses a paragraph`);
+      if (!key) continue;
+      if (paragraphs.has(key)) errors.push(`${label} reuses a paragraph: ${key.slice(0, 140)}`);
       paragraphs.add(key);
     }
   }

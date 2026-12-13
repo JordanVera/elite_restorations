@@ -55,6 +55,16 @@ export type AreaHubExpansion = {
   faqs: readonly { q: string; a: string }[];
   ctaTitle: string;
   ctaBody: string;
+  /** Proof and phone near the top of the page. */
+  proof?: string;
+  /** Kitchen, bath, flooring, and water-damage rebuild in one company. */
+  fullRemodel?: string;
+  streetsHeading?: string;
+  streets?: readonly string[];
+  issuesHeading?: string;
+  issues?: readonly string[];
+  /** Hubs without photographs point at nearby hubs that have them. */
+  photoNote?: string;
 };
 
 export function hubPlainText(hub: AreaHubExpansion) {
@@ -72,6 +82,13 @@ export function hubPlainText(hub: AreaHubExpansion) {
     hub.projectsIntro,
     ...hub.projects.flatMap((project) => [project.title, project.trade, project.summary]),
     ...(hub.photos ?? []).map((photo) => photo.alt),
+    hub.proof ?? '',
+    hub.fullRemodel ?? '',
+    hub.streetsHeading ?? '',
+    ...(hub.streets ?? []),
+    hub.issuesHeading ?? '',
+    ...(hub.issues ?? []),
+    hub.photoNote ?? '',
     ...hub.faqs.flatMap((faq) => [faq.q, faq.a]),
     hub.ctaTitle,
     hub.ctaBody,
