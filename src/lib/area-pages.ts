@@ -1,7 +1,9 @@
 import { getArticle } from '@/lib/articles';
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { generalAreaNotes, generalAreaSlugs, type GeneralAreaSlug } from '@/lib/general-area-notes';
+import { getAreaProfile } from '@/lib/local/areas';
 import { localLandingSlug, parseLocalLandingSlug } from '@/lib/local-paths';
+import { composeMeta, zipListPhrase } from '@/lib/meta-fit';
 import { postalPlaceLabel } from '@/lib/place-labels';
 import { titleFits } from '@/lib/seo';
 import { getServiceArea } from '@/lib/service-areas';
@@ -137,6 +139,29 @@ const notes: Record<
   },
 };
 
+function hubDetail(slug: string) {
+  const area = getServiceArea(slug);
+  if (area) return area.clause;
+  if (slug === 'fort-bend-county') {
+    return 'kitchens, baths, and floors in the county cities, then water damage restoration';
+  }
+  throw new Error(`Missing area clause for ${slug}`);
+}
+
+function hubDescription(name: string, slug: string, current: string) {
+  const profile = getAreaProfile(slug);
+  const zips = zipListPhrase(current, { inWord: 'in', andWord: 'and' });
+  const near = profile ? `Near ${profile.landmark}.` : '';
+  const text = composeMeta(
+    `${name} kitchen, bath, and floor remodeling${zips}.`,
+    `for ${hubDetail(slug)}`,
+    ['Water damage restoration follows.', near, 'Family-owned since 1993.', 'Since 1993.'],
+    ' Call (713) 909-0034.',
+  );
+  if (text.includes('77082')) throw new Error(`${slug} area description markets 77082`);
+  return text;
+}
+
 function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
   const area = getServiceArea(areaSlug);
   const note = notes[areaSlug];
@@ -151,7 +176,7 @@ function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
     path: `/${area.slug}-tx`,
     name: area.name,
     title,
-    description: note.description,
+    description: hubDescription(area.name, area.slug, note.description),
     lede: note.lede,
     paragraphs: note.paragraphs,
     faqs: note.faqs,
@@ -230,7 +255,7 @@ function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
       path: '/fort-bend-county-tx',
       name,
       title: remodelingTitle(name),
-      description: note.description,
+      description: hubDescription(name, areaSlug, note.description),
       lede: note.lede,
       paragraphs: note.paragraphs,
       faqs: note.faqs,
@@ -253,7 +278,7 @@ function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
     path: `/${area.slug}-tx`,
     name: area.name,
     title,
-    description: note.description,
+    description: hubDescription(area.name, area.slug, note.description),
     lede: note.lede,
     paragraphs: note.paragraphs,
     faqs: note.faqs,
