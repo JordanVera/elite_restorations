@@ -4,7 +4,7 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const sugarLandHubEs: AreaHubExpansion = {
   slug: 'sugar-land',
   h1: ['Remodelación de cocinas de dos pisos', 'en Sugar Land, TX'],
-  title: 'Cocinas de dos pisos, Sugar Land',
+  title: 'Cocinas de dos pisos en Sugar Land',
   description:
     'Remodelación de cocinas en Sugar Land, TX, en casas abiertas de dos pisos, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
   lede:

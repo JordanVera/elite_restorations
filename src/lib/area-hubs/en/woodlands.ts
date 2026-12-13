@@ -3,7 +3,7 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 
 export const woodlandsHub: AreaHubExpansion = {
   slug: 'the-woodlands',
-  h1: ['Open kitchens in village homes', 'The Woodlands, TX'],
+  h1: ['Open kitchens in village homes', 'in The Woodlands, TX'],
   title: 'Woodlands village remodeling',
   description:
     'Kitchen remodeling in The Woodlands, TX for village homes, then baths, flooring, and water damage restoration. Call (713) 909-0034.',

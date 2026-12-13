@@ -3,7 +3,7 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 
 export const westUniversityHubEs: AreaHubExpansion = {
   slug: 'west-university',
-  h1: ['Cuartos compactos en un lote de West U', 'cocinas, baños y pisos'],
+  h1: ['Cuartos compactos en un lote de West U:', 'cocinas, baños y pisos'],
   title: 'Lotes cortos en West University',
   description:
     'Remodelación de cocinas en West University, TX, en lotes estrechos, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
@@ -11,7 +11,7 @@ export const westUniversityHubEs: AreaHubExpansion = {
     'La remodelación de cocinas, baños y pisos en West University, en 77005, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
   introHeading: 'Una ciudad de lotes chicos',
   intro: [
-    'West University Place es su propia ciudad dentro del Loop, cerca de Rice Village y de Bellaire, al este de nuestra oficina en el oeste de Houston. Las cuadras son calles residenciales de lotes más chicos, y un cottage viejo y una casa posterior construida hasta los retiros son planos distintos aunque compartan la cerca. La remodelación de cocinas en West University, TX en el cottage es un cuarto compacto, a menudo de pilares y vigas, con muros de yeso y moldura puesta a mano. La casa posterior suele ser más alta, con una escalera que se lleva parte de la planta baja y una cocina abierta que igual no es ancha.',
+    'West University Place es su propia ciudad dentro del Loop, cerca de Rice Village y de Bellaire, al este de nuestra oficina en el oeste de Houston. Las cuadras son calles residenciales de lotes más chicos, y un cottage viejo y una casa posterior construida hasta los retiros son planos distintos aunque compartan la cerca. La remodelación de cocinas en West University, TX en el cottage es un cuarto compacto, a menudo de pilares y vigas, con muros de yeso y perfil de madera puesto a mano. La casa posterior suele ser más alta, con una escalera que se lleva parte de la planta baja y una cocina abierta que igual no es ancha.',
     'Los muros viejos no siempre están a escuadra, y el yeso no se parcha como una hoja de drywall. Empatamos con el muro que está. Un drenaje bajo un cottage de pilares a veces se alcanza desde el hueco. Una casa rehecha sobre losa deja el drenaje en el concreto, salvo que lo cortemos. El piso de las casas viejas a menudo es la madera original, levantada en unos cuartos y blanda en otros. La casa nueva puede tener ya otro material en cada nivel. Medimos antes de pedir gabinetes, cubiertas o loseta.',
     'West University Place da sus propios permisos. Ese mostrador no es el de la Ciudad de Houston, y tampoco es el de Bellaire. Confirmamos la dirección. Las calles son estrechas. Una entrega se planea para el acceso y la banqueta que este lote tiene, que a menudo es corta y con sombra. El camino desde nuestra oficina en el oeste de Houston es el Westpark Tollway hacia el este. No hay local en West University. La visita es en la propiedad.',
     'Brays Bayou es el corredor de drenaje. El terreno bajo más cerca del bayou ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos no todas vieron la misma agua. Una fuga bajo un cottage y el agua que subió de afuera son visitas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Trabajamos desde nuestra oficina en el oeste de Houston y aun así recorremos esta casa.',
@@ -38,7 +38,7 @@ export const westUniversityHubEs: AreaHubExpansion = {
       heading: 'Pisos',
       paragraphs: [
         'Los [pisos en West University, TX](/es/wood-flooring-west-university-tx) en las casas viejas son una conversación de madera: qué tablas tienen espesor para lijar, cuáles están blandas sobre un pilar, y cómo el piso encuentra una adición posterior. La [loseta](/es/tile-flooring-west-university-tx) va en los cuartos húmedos y necesita una base rígida y pareja. El [vinil](/es/vinyl-flooring-west-university-tx) y el [laminado](/es/laminate-flooring-west-university-tx) enseñan cada joroba que una alfombra tapaba. Pasamos la regla antes de prometer un piso al ras.',
-        'Las escaleras de las casas más altas son un alcance aparte de la madera de la planta baja. Los giros de puerta en un lote chico ya están justos, así que un piso más grueso se revisa contra cada puerta que se conserva. Los perfiles de moldura se empatan cuando usted quiere que la casa siga siendo ella.',
+        'Las escaleras de las casas más altas son un alcance aparte de la madera de la planta baja. Los giros de puerta en un lote chico ya están justos, así que un piso más grueso se revisa contra cada puerta que se conserva. Los perfiles de madera se empatan cuando usted quiere que la casa siga siendo ella.',
       ],
     },
     {

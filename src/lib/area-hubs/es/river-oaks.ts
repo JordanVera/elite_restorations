@@ -11,7 +11,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
     'La remodelación de cocinas, baños y pisos en River Oaks, incluidos 77019 y 77027, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando hay una fuga o agua de tormenta.',
   introHeading: 'Cuartos formales y tramos largos',
   intro: [
-    'River Oaks es un vecindario de Houston dentro del Loop, al este de nuestra oficina en el oeste de Houston. Las casas son residencias a medida y casas de predio más viejas, con más moldura de madera y más cuartos formales que un plano de suburbio. La remodelación de cocinas en River Oaks, TX suele ser un tramo largo de gabinetes, una despensa o una puerta de servicio, y un comedor que la cocina todavía tiene que respetar. No tratamos la planta baja como una sola caja abierta salvo que usted lo quiera y la estructura lo permita. La madera de las aperturas se mide, porque un chambrán nuevo que ignora el perfil viejo es lo que se nota.',
+    'River Oaks es un vecindario de Houston dentro del Loop, al este de nuestra oficina en el oeste de Houston. Las casas son residencias a medida y casas de predio más viejas, con más perfil de madera y más cuartos formales que un plano de suburbio. La remodelación de cocinas en River Oaks, TX suele ser un tramo largo de gabinetes, una despensa o una puerta de servicio, y un comedor que la cocina todavía tiene que respetar. No tratamos la planta baja como una sola caja abierta salvo que usted lo quiera y la estructura lo permita. La madera de las aperturas se mide, porque un chambrán nuevo que ignora el perfil viejo es lo que se nota.',
     'Las cimentaciones no son de un solo tipo. Las casas viejas pueden estar sobre pilares. El trabajo posterior puede ser losa, incluidas adiciones que dejaron un escalón que la alfombra tapaba. Identificamos la estructura antes de dibujar un drenaje en un lugar nuevo. Un ala de pilares a veces puede tomar una línea movida desde abajo. Un ala de losa no, sin un corte. El piso puede ser duela en los cuartos de recibo, piedra o loseta en una galería, y otra cosa en un pasillo de servicio. Cada encuentro de esos materiales es un detalle, no un después.',
     'El vecindario está dentro de la Ciudad de Houston. Un permiso, cuando el trabajo lo necesita, es de la Ciudad de Houston. Algunas propiedades también tienen una restricción de escritura o una revisión de los propietarios para lo que ve la calle. Leemos la dirección y preguntamos antes de pedir materiales de exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. El camino es Westheimer o San Felipe, hacia River Oaks Boulevard. No hay showroom en River Oaks. Dejar una entrega de piedra en un acceso con jardín se planea, no se supone.',
     'Buffalo Bayou pasa cerca. El terreno bajo junto al bayou ha recibido agua cuando el bayou subió. Las casas más lejos del bayou no todas vieron la misma agua. Una fuga de suministro en un muro y el agua de afuera pueden ser pólizas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. La visita se agenda desde nuestra oficina en el oeste de Houston, y el alcance es esta casa.',
@@ -23,7 +23,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
     {
       heading: 'Cocinas',
       paragraphs: [
-        'La [remodelación de cocinas en River Oaks, TX](/es/kitchen-remodeling-river-oaks-tx) empieza por los cuartos alrededor de la cocina: el comedor, la despensa y cualquier pasillo de servicio. El largo de gabinete y las uniones de la piedra son la sustancia del trabajo. Plantillamos después de que las cajas están puestas y niveladas, incluidas las cajas que tienen que morir en un lambrín que ya está. Una isla se dibuja para que el cuarto formal siga leyéndose como tal. La electricidad, la campana y un refrigerador de panel van en el plano antes de demoler, porque perseguirlos después marca una moldura que usted quería conservar.',
+        'La [remodelación de cocinas en River Oaks, TX](/es/kitchen-remodeling-river-oaks-tx) empieza por los cuartos alrededor de la cocina: el comedor, la despensa y cualquier pasillo de servicio. El largo de gabinete y las uniones de la piedra son la sustancia del trabajo. Plantillamos después de que las cajas están puestas y niveladas, incluidas las cajas que tienen que morir en un lambrín que ya está. Una isla se dibuja para que el cuarto formal siga leyéndose como tal. La electricidad, la campana y un refrigerador de panel van en el plano antes de demoler, porque perseguirlos después marca un perfil de madera que usted quería conservar.',
         'Las cocinas viejas de estas casas a veces estaban cerradas y después se abrieron a medias. Decimos qué está haciendo el muro que queda antes de quitar más. Los aparatos que se conservan se miden. Un muro de cocina y una antecocina son dibujos distintos. El piso que cruza de la cocina al comedor es una decisión, tomada antes de cortar la piedra.',
       ],
     },
@@ -31,7 +31,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
       heading: 'Baños',
       paragraphs: [
         'La [remodelación de baños en River Oaks, TX](/es/bathroom-remodeling-river-oaks-tx) puede ser una suite principal con una regadera grande y un sanitario aparte, o un baño más chico de un ala de recámaras que no se ha abierto en décadas. La impermeabilización va detrás de la loseta en los dos casos. El lugar del drenaje sigue la estructura bajo esa ala. El vidrio y la piedra se piden a la banqueta construida y al nicho, no a la fotografía de otra casa. El mármol y otra piedra quieren una base pareja y una junta de la que hablamos con la luz de este cuarto.',
-        'La moldura, el botiquín y el marco de la puerta son parte del baño cuando son originales. Los protegemos o los cambiamos a propósito. El extractor tiene que salir afuera aunque el cuarto sea grande. La humedad no mira el tamaño de la casa. Un medio baño de la planta baja es su propio alcance chico.',
+        'El perfil de madera, el botiquín y el marco de la puerta son parte del baño cuando son originales. Los protegemos o los cambiamos a propósito. El extractor tiene que salir afuera aunque el cuarto sea grande. La humedad no mira el tamaño de la casa. Un medio baño de la planta baja es su propio alcance chico.',
       ],
     },
     {
@@ -53,7 +53,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
   timeline: [
     {
       heading: 'Un recorrido de los cuartos que se tocan',
-      body: 'Vemos la cocina, el comedor, los baños que usted nombró y los pisos entre ellos. Se anotan la estructura, los drenajes y la moldura que quiere conservar. El estimado son esos cuartos. Una suposición de toda la casa desde la banqueta no es un estimado.',
+      body: 'Vemos la cocina, el comedor, los baños que usted nombró y los pisos entre ellos. Se anotan la estructura, los drenajes y el perfil de madera que quiere conservar. El estimado son esos cuartos. Una suposición de toda la casa desde la banqueta no es un estimado.',
     },
     {
       heading: 'Permiso de Houston y plazos largos',
@@ -107,7 +107,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
       a: 'La Ciudad de Houston, cuando el trabajo necesita permiso. Algunas propiedades también tienen una restricción de escritura o una revisión de propietarios para el exterior. Una cocina por dentro suele quedar fuera de esa revisión. Leemos la dirección antes de pedir materiales de exterior.',
     },
     {
-      q: '¿Empatan la moldura que ya está?',
+      q: '¿Empatan el perfil de madera que ya está?',
       a: 'Cuando usted quiere conservarla, medimos el perfil y o la protegemos o la cambiamos a propósito. Un marco nuevo que ignora el viejo es una decisión, no un accidente. Decimos cuál necesita la apertura.',
     },
     {

@@ -38,7 +38,7 @@ export const heightsHubEs: AreaHubExpansion = {
       heading: 'Pisos',
       paragraphs: [
         'Los [pisos en The Heights, TX](/es/wood-flooring-the-heights-tx) sobre un hueco suelen ser madera, a veces original, a veces una capa posterior sobre un piso que se mueve con la estación. Buscamos tablas blandas y jorobas en los pilares antes de hablar de lijar. La [loseta](/es/tile-flooring-the-heights-tx) de un baño es un armado húmedo sobre un piso que tiene que estar lo bastante rígido. El [vinil](/es/vinyl-flooring-the-heights-tx) y el [laminado](/es/laminate-flooring-the-heights-tx) necesitan una base pareja, y el piso de un bungalow a menudo no está parejo hasta que se refuerza o se nivela. Eso se dice en la visita.',
-        'Una losa nueva al lado es el otro caso: la planicidad es una pregunta de concreto, no de joists. Las transiciones en porches y en cuartos añadidos son donde cambia la altura. El zoclo y el chambrana de un bungalow a menudo son un perfil que vale la pena empatar. Medimos la moldura que está.',
+        'Una losa nueva al lado es el otro caso: la planicidad es una pregunta de concreto, no de joists. Las transiciones en porches y en cuartos añadidos son donde cambia la altura. El zoclo y el chambrana de un bungalow a menudo son un perfil que vale la pena empatar. Medimos el perfil de madera que está.',
       ],
     },
     {

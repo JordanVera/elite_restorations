@@ -3,7 +3,7 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 
 export const woodlandsHubEs: AreaHubExpansion = {
   slug: 'the-woodlands',
-  h1: ['Cocinas abiertas en casas de villa', 'The Woodlands, TX'],
+  h1: ['Cocinas abiertas en casas de villa', 'en The Woodlands, TX'],
   title: 'Casas de villa en Woodlands',
   description:
     'Remodelación de cocinas en The Woodlands, TX, en casas de villa, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',

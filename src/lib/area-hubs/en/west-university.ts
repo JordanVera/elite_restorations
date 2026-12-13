@@ -3,7 +3,7 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 
 export const westUniversityHub: AreaHubExpansion = {
   slug: 'west-university',
-  h1: ['Compact rooms on a West U lot', 'kitchens, baths, and floors'],
+  h1: ['Compact rooms on a West U lot:', 'kitchens, baths, and floors'],
   title: 'West University compact remodel',
   description:
     'Kitchen remodeling in West University, TX on tight lots, then baths, flooring, and water damage restoration. Call (713) 909-0034.',
