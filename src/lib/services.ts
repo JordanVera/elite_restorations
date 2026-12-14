@@ -419,6 +419,30 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         href: '/expo-stone-countertops-houston',
         label: 'Expo Stone countertops in Houston',
       },
+      {
+        href: '/copperfield-kitchen-cabinet-countertop-replacement',
+        label: 'Cabinets and counters in a Copperfield kitchen',
+      },
+      {
+        href: '/kitchen-remodeling-copperfield-tx',
+        label: 'Kitchen remodeling in Copperfield',
+      },
+      {
+        href: '/kitchen-remodeling-katy-tx',
+        label: 'Kitchen remodeling in Katy',
+      },
+      {
+        href: '/kitchen-remodeling-cypress-tx',
+        label: 'Kitchen remodeling in Cypress',
+      },
+      {
+        href: '/kitchen-remodeling-memorial-tx',
+        label: 'Kitchen remodeling in Memorial',
+      },
+      {
+        href: '/kitchen-remodeling-energy-corridor-tx',
+        label: 'Kitchen remodeling in the Energy Corridor',
+      },
     ],
     image: img(
       '/images/services/countertops.jpg',

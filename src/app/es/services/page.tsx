@@ -16,6 +16,7 @@ import { homeownerEsList } from '@/lib/faqs/homeowner';
 import { esServiceNames } from '@/lib/i18n';
 import { neighborhoods } from '@/lib/neighborhoods';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
+import { nearbyRemodelEs } from '@/lib/nearby-remodel-links';
 import { discoverServicesEs, homeRestorationEs } from '@/lib/seo-sections';
 import { servicesInDisplayOrder } from '@/lib/services';
 import { compareServicesPageOrder } from '@/lib/service-nav';
@@ -203,10 +204,16 @@ export default function SpanishServicesPage() {
       </section>
 
       <DiscoverLinks
-        id="services-discover-heading"
+        id="es-services-discover-heading"
         heading={discoverServicesEs.heading}
         intro={discoverServicesEs.intro}
         links={discoverServicesEs.links}
+      />
+      <DiscoverLinks
+        id="es-services-nearby-remodel-heading"
+        heading={nearbyRemodelEs.heading}
+        intro={nearbyRemodelEs.intro}
+        links={nearbyRemodelEs.links}
       />
 
       <FaqSection

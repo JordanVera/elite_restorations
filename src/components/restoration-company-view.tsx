@@ -2,12 +2,14 @@ import Link from 'next/link';
 import { ArrowUpRight, Phone } from 'lucide-react';
 
 import { CtaBand } from '@/components/cta-band';
+import { DiscoverLinks } from '@/components/seo-sections';
 import { Faq } from '@/components/faq';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
 import { esGroupNames, serviceHref } from '@/lib/i18n';
 import { img } from '@/lib/images';
+import { nearbyRemodelEn, nearbyRemodelEs } from '@/lib/nearby-remodel-links';
 import { cityPageLinks, serviceAreaPageLinks } from '@/lib/restoration-company-links';
 import type { RestorationCompanyCopy } from '@/lib/restoration-company-types';
 import { compareServiceOrder, serviceGroups } from '@/lib/service-nav';
@@ -219,6 +221,13 @@ export function RestorationCompanyView({ copy }: { copy: RestorationCompanyCopy 
           </ul>
         </div>
       </section>
+
+      <DiscoverLinks
+        id={es ? 'es-restoration-nearby-remodel' : 'restoration-nearby-remodel'}
+        heading={es ? nearbyRemodelEs.heading : nearbyRemodelEn.heading}
+        intro={es ? nearbyRemodelEs.intro : nearbyRemodelEn.intro}
+        links={es ? nearbyRemodelEs.links : nearbyRemodelEn.links}
+      />
 
       <section aria-labelledby="hub-faq-heading" className="border-b border-border py-16 md:py-24">
         <div className="gutter mx-auto grid max-w-[120rem] gap-12 lg:grid-cols-12">
