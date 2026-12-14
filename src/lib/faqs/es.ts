@@ -273,6 +273,26 @@ export const esServiceFaqs: Record<string, Faq[]> = {
     { q: "¿Tengo que estar en la inspección?", a: "Alguien debe abrir la reja y contestar el teléfono. No tiene que quedarse en el driveway. Díganos de los perros y de qué lado goteó. Si hay una mancha en el cielo, necesitamos entrar a la casa o al ático." },
     { q: "¿Cómo pido la inspección?", a: "Llame o envíe un texto al " + phone + ". Si está entrando agua, dígalo. Un techo cerrado es una cita de lunes a sábado, de 8:00 AM a 6:00 PM, desde nuestra oficina en el oeste de Houston. El formulario pide que le regresemos la llamada. No aparta una camioneta." },
   ],
+  "entire-home-repipe": [
+    { q: "¿Tengo que estar en la casa durante el cambio de tubería?", a: "Alguien debe recorrer los muebles con nosotros y contestar mientras el agua está cerrada. No tiene que ver cada unión. Díganos de las mascotas y de cómo se entra al ático." },
+    { q: "¿Cuánto tarda cambiar la tubería de la casa?", a: "Un rancho de un piso, con la línea por el ático, suele ser unos días cuando el material ya está. Dos pisos, o muchos muros abiertos, tardan más. El orden va en el estimado. No imprimimos una semana falsa en esta página." },
+    { q: "¿Qué pasa con el drywall que abren?", a: "Se repara después de probar las líneas. La textura y la pintura pueden seguir, y se cotizan cuando ya sabemos qué muros se abrieron. No cerramos un muro en la misma hora en que se une el tubo." },
+    { q: "¿El tubo galvanizado justifica cambiar toda la casa?", a: "A menudo, cuando la presión está baja en varios cuartos o el tubo ya goteó más de una vez. Un aireador oxidado, solo, no lo es. Vemos cuánto de la línea sigue siendo ese galvanizado." },
+    { q: "¿Puede esperar a la remodelación de la cocina o del baño?", a: "Sí, cuando el muro ya se va a abrir para el cuarto. Si la línea ya gotea, no espere el pedido de gabinetes. Cierre el agua y llame al " + phone + ". La remodelación puede seguir cuando la casa esté seca." },
+    { q: "¿Y si el agua sigue corriendo?", a: "Ciérrela en la válvula de la casa si puede hacerlo sin riesgo, y aléjese de contactos mojados. Llame al " + phone + ". El agua en el piso es restauración. La tubería nueva es el paso de después." },
+    { q: "¿Cambian tubería en apartamentos y en casas?", a: "La casa es la llamada común. Un administrador puede llamar por un edificio, y decimos si el acceso y la columna son un trabajo que podemos tomar. No entramos a una unidad ocupada sin quien pueda aprobarlo." },
+    { q: "¿El seguro paga un tubo de suministro reventado?", a: "Lo decide su aseguradora. Un quiebre de pronto y un tubo que se adelgazó por años son hechos distintos. Podemos fotografiar la fuga y la reparación. No somos ajustadores públicos. No decimos que el reclamo va a pagar." },
+  ],
+  "sewer-drain-line-replacement": [
+    { q: "¿Tengo que estar mientras cambian la línea?", a: "Alguien que conozca los regresos de agua debe empezar la visita. En una zanja del patio no tiene que quedarse en el lodo. Las mascotas se quedan adentro. Si hay que abrir el piso, necesitamos el cuarto despejado." },
+    { q: "¿Cuánto tarda el reemplazo de la línea de drenaje?", a: "Una corrida sencilla en el patio suele ser un día o dos cuando la ruta ya se vio y los servicios están marcados. Bajo la losa, bajo un driveway o en una conexión honda tarda más. La lluvia detiene una zanja abierta." },
+    { q: "¿Una línea nueva evita las raíces para siempre?", a: "No. Cambiamos el tubo que falló y las uniones que dejaban entrar raíces. Un encino en Memorial o Bellaire puede encontrar otra unión después. No decimos que el patio ya no va a tener raíces." },
+    { q: "¿Qué pasa si el tapón está del lado de la calle?", a: "Entonces la línea de la casa puede no ser la reparación. Lo decimos cuando el regreso está después de la conexión de la propiedad. No excavamos un colector de la calle y lo llamamos su drenaje." },
+    { q: "¿Se puede cambiar el drenaje en una remodelación de baño?", a: "Sí. Si el piso del baño ya se va a quitar, esa abertura puede servir para un drenaje que hay que corregir. El precio del baño y el del drenaje se quedan separados. Un fregadero que se mueve es la misma idea, en la cocina." },
+    { q: "¿Qué hago si hay aguas negras en el piso?", a: "Saque a las personas y a las mascotas, y no eche más agua si la línea sigue regresando. Llame al " + phone + ". La limpieza y el secado son restauración por daño de agua. La línea nueva es para que el siguiente regreso no use el mismo camino." },
+    { q: "¿Trabajan en townhomes y en casas?", a: "Sí. Un townhome puede compartir muro y tener un patio más corto, y una asociación puede revisar la zanja aunque ignore el tubo interior. Preguntamos. Un lote en Katy o Alief es la excavación más común." },
+    { q: "¿El seguro paga el reemplazo de la línea de drenaje?", a: "No podemos decirlo. Un quiebre de pronto y una línea hundida por años son distintos, y su aseguradora decide. Fotografiamos el regreso y el tubo. No somos ajustadores públicos. El estimado es el precio del trabajo." },
+  ],
 };
 
 export const esStormFaqs: Faq[] = [

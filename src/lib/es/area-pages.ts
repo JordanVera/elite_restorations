@@ -62,6 +62,8 @@ const coreAlsoEs = [
   { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
   { href: '/es/laminate-flooring', label: 'Pisos laminados' },
   { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+  { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
+  { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
 ] as const;
 
 const fortBendCityLinksEs = [
@@ -167,6 +169,8 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     services: servicesFor('westchase'),
     also: [
       { href: '/es/laminate-flooring', label: 'Pisos laminados en Houston' },
+      { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
+      { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
       { href: '/es/alief-tx', label: 'Alief' },
       { href: '/es/energy-corridor-tx', label: 'Energy Corridor' },
     ],
@@ -212,6 +216,8 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     services: servicesFor('alief'),
     also: [
       { href: '/es/laminate-flooring', label: 'Pisos laminados en Houston' },
+      { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
+      { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
       { href: '/es/westchase-tx', label: 'Westchase' },
       { href: '/es/energy-corridor-tx', label: 'Energy Corridor' },
     ],

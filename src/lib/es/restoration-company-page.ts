@@ -68,6 +68,7 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   groupIntros: {
     Interiors:
       'Baños, cocinas, cubiertas y el acabado interior, para una remodelación planeada o un cuarto que se reconstruye después de secarse.',
+    Plumbing: 'La tubería de suministro por la casa, y la línea de drenaje hacia la calle.',
     Floors: 'El piso nuevo espera a que la losa o el contrapiso estén secos y planos.',
     'Roof & exterior':
       'Techo, siding, canaletas, bardas y el patio. Un techo abierto se cubre, cuando es seguro, antes de una cocina nueva.',
@@ -76,6 +77,8 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
   serviceLabels: {
     'kitchen-remodeling': 'Remodelación de cocinas',
     'bathroom-remodeling': 'Remodelación de baños',
+    'entire-home-repipe': 'Reemplazo de tubería de toda la casa',
+    'sewer-drain-line-replacement': 'Reemplazo de la línea de drenaje',
     backsplash: 'Backsplash',
     countertops: 'Cubiertas de cocina',
     'wood-flooring': 'Pisos de madera',
@@ -107,6 +110,8 @@ export const restorationCompanyEs: RestorationCompanyCopy = {
       'Distribución, gabinetes, cubiertas e iluminación como una sola cocina, incluso si un muro o un desagüe no se pueden mover.',
     'bathroom-remodeling':
       'Regaderas, lavabos y loseta, con la impermeabilización puesta antes del acabado.',
+    'entire-home-repipe': 'Líneas de suministro reemplazadas por la casa.',
+    'sewer-drain-line-replacement': 'El drenaje principal de la casa hacia la calle.',
     backsplash: 'Loseta entre la cubierta y los gabinetes de arriba.',
     countertops: 'La superficie que usted eligió, cortada a la medida de los gabinetes que sí están en el cuarto.',
     'wood-flooring': 'Madera que se aclimata en la casa, sobre un sustrato plano y seco.',

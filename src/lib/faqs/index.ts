@@ -1,6 +1,7 @@
 import { exteriorFaqs } from "@/lib/faqs/exterior";
 import { floorFaqs } from "@/lib/faqs/floors";
 import { interiorFaqs } from "@/lib/faqs/interiors";
+import { plumbingFaqs } from "@/lib/faqs/plumbing";
 import { recoveryFaqs } from "@/lib/faqs/recovery";
 import { assertFaqMap, type Faq } from "@/lib/faqs/types";
 
@@ -9,11 +10,12 @@ export const extraServiceFaqs: Record<string, readonly Faq[]> = {
   ...floorFaqs,
   ...exteriorFaqs,
   ...recoveryFaqs,
+  ...plumbingFaqs,
 };
 
 const keys = Object.keys(extraServiceFaqs);
-if (keys.length !== 27) {
-  throw new Error(`Expected 27 service FAQ sets, found ${keys.length}`);
+if (keys.length !== 29) {
+  throw new Error(`Expected 29 service FAQ sets, found ${keys.length}`);
 }
 assertFaqMap(extraServiceFaqs);
 

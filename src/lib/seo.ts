@@ -43,6 +43,8 @@ export function absoluteUrl(path: string) {
 const serviceLedTitleSlugs = new Set([
   "kitchen-remodeling",
   "bathroom-remodeling",
+  "entire-home-repipe",
+  "sewer-drain-line-replacement",
   "backsplash",
   "countertops",
   "wood-flooring",

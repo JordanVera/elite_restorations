@@ -6,6 +6,8 @@ import { areaOverviewSlugs, costGuideSlugs, houstonPostSlugs, insurerSlugs, lega
 export const spanishServiceSlugs = [
   "kitchen-remodeling",
   "bathroom-remodeling",
+  "entire-home-repipe",
+  "sewer-drain-line-replacement",
   "backsplash",
   "countertops",
   "wood-flooring",
@@ -138,12 +140,15 @@ export const esGroupNames: Record<string, string> = {
   Interiors: "Interiores",
   Floors: "Pisos",
   "Roof & exterior": "Techo y exterior",
+  Plumbing: "Plomería",
   Recovery: "Restauración",
 };
 
 export const esServiceNames: Record<(typeof spanishServiceSlugs)[number], string> = {
   "kitchen-remodeling": "Remodelación de cocinas",
   "bathroom-remodeling": "Remodelación de baños",
+  "entire-home-repipe": "Reemplazo de tubería de toda la casa",
+  "sewer-drain-line-replacement": "Reemplazo de la línea de drenaje",
   backsplash: "Backsplash",
   countertops: "Cubiertas de cocina",
   "wood-flooring": "Pisos de madera",

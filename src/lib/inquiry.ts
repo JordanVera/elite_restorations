@@ -64,6 +64,8 @@ const slugToService: Record<string, LeadService> = {
   backsplash: "kitchen-remodel",
   countertops: "kitchen-remodel",
   "bathroom-remodeling": "bathroom-remodel",
+  "entire-home-repipe": "other",
+  "sewer-drain-line-replacement": "other",
   roofing: "roof-repair",
   "roof-replacement": "roof-repair",
   "roofing-emergency-tarp-repair": "storm-hail",

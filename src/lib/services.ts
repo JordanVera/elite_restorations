@@ -1,5 +1,6 @@
 import { duplicateQuestions, extraServiceFaqs } from '@/lib/faqs';
 import { addedServiceInputs } from '@/lib/guides/added-service-inputs';
+import { plumbingServiceInputs } from '@/lib/guides/plumbing-service-inputs';
 import { serviceGuides } from '@/lib/guides/index';
 import type { ServiceGuide } from '@/lib/guides/types';
 import { img, type Img } from '@/lib/images';
@@ -53,6 +54,8 @@ export const serviceGroupBlurbs: Record<ServiceGroup, string> = {
     'Wood, tile, vinyl and laminate, installed over a properly prepared subfloor.',
   'Roof & exterior':
     'What keeps the weather out: roofs, siding, and the decks and patios beside the house.',
+  Plumbing:
+    'Supply lines through the house, and the sewer drain from the house toward the street.',
   Recovery:
     'Water damage restoration first, then fire and storm recovery, painting and drywall, and documentation for an insurance claim.',
 };
@@ -102,7 +105,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         a: 'Yes. Copperfield kitchen remodeling is scheduled from our office in west Houston, at 511 Crestwater Ct, Houston, TX 77082. Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.',
       },
     ],
-    related: ['countertops', 'backsplash', 'wood-flooring', 'carpentry'],
+    related: ['countertops', 'backsplash', 'wood-flooring', 'carpentry', 'entire-home-repipe'],
     links: [
       {
         href: '/kitchen-remodel-cost-houston',
@@ -214,6 +217,8 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'carpentry',
       'water-damage-restoration',
       'countertops',
+      'entire-home-repipe',
+      'sewer-drain-line-replacement',
     ],
     links: [
       {
@@ -277,6 +282,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       ],
     },
   },
+  ...plumbingServiceInputs,
   {
     slug: 'backsplash',
     name: 'Backsplash',
@@ -614,7 +620,13 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         a: 'Yes. Shower floors and bathroom floors are waterproofed. Living areas and entries are set for flatness, movement joints and the grout the room needs.',
       },
     ],
-    related: ['wood-flooring', 'laminate-flooring', 'bathroom-remodeling', 'tile-fireplaces'],
+    related: [
+      'wood-flooring',
+      'laminate-flooring',
+      'bathroom-remodeling',
+      'tile-fireplaces',
+      'sewer-drain-line-replacement',
+    ],
     links: [
       {
         href: '/floor-and-decor-flooring-installation-houston',
@@ -1623,6 +1635,8 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'roofing-emergency-tarp-repair',
       'insurance-claims',
       'fire-damage-restoration',
+      'entire-home-repipe',
+      'sewer-drain-line-replacement',
     ],
     links: [
       { href: '/restoration-company-houston', label: 'Houston restoration company' },
@@ -1767,6 +1781,8 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'water-damage-restoration',
       'roofing-emergency-tarp-repair',
       'roofing',
+      'entire-home-repipe',
+      'sewer-drain-line-replacement',
     ],
     links: [
       { href: '/insurance-log', label: 'Open the insurance photo log' },
@@ -1878,7 +1894,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         a: 'Yes. Once the drywall and tile are finished, interior paint is part of closing the project, matched to the rooms around the work.',
       },
     ],
-    related: ['water-damage-restoration', 'carpentry', 'kitchen-remodeling'],
+    related: ['water-damage-restoration', 'carpentry', 'kitchen-remodeling', 'entire-home-repipe'],
     links: [
       {
         href: '/sherwin-williams-painting-houston',

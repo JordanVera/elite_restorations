@@ -11,6 +11,8 @@ export const permitLinkedServiceSlugs = [
   "roofing",
   "roof-replacement",
   "water-damage-restoration",
+  "entire-home-repipe",
+  "sewer-drain-line-replacement",
 ] as const;
 
 export const permitServiceSlugSet = new Set<string>(permitLinkedServiceSlugs);
@@ -210,6 +212,8 @@ const en: PermitPageCopy = {
     { href: "/roof-replacement", label: "Roof replacement" },
     { href: "/restoration", label: "Houston restoration services" },
     { href: "/water-damage-restoration", label: "Water damage restoration" },
+    { href: "/entire-home-repipe", label: "Entire home re-pipe" },
+    { href: "/sewer-drain-line-replacement", label: "Sewer drain line replacement" },
     { href: "/the-heights-tx", label: "The Heights" },
     { href: "/west-university-tx", label: "West University" },
   ],
@@ -412,6 +416,8 @@ const es: PermitPageCopy = {
     { href: "/es/roof-replacement", label: "Reemplazo de techo" },
     { href: "/es/restoration", label: "Restauración en Houston" },
     { href: "/es/water-damage-restoration", label: "Restauración por daño de agua" },
+    { href: "/es/entire-home-repipe", label: "Reemplazo de tubería de toda la casa" },
+    { href: "/es/sewer-drain-line-replacement", label: "Reemplazo de la línea de drenaje" },
     { href: "/es/the-heights-tx", label: "The Heights" },
     { href: "/es/west-university-tx", label: "West University" },
   ],
