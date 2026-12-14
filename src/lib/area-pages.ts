@@ -190,6 +190,8 @@ function buildAreaPage(areaSlug: (typeof nearOfficeSlugs)[number]): AreaPage {
         href: '/laminate-flooring',
         label: 'Laminate floor installation in Houston',
       },
+      { href: '/entire-home-repipe', label: 'Entire home re-pipe in Houston' },
+      { href: '/sewer-drain-line-replacement', label: 'Sewer drain line replacement in Houston' },
     ],
   };
 }
@@ -206,6 +208,8 @@ const coreServiceLinks = [
   { href: '/vinyl-flooring', label: 'Vinyl flooring' },
   { href: '/laminate-flooring', label: 'Laminate flooring' },
   { href: '/water-damage-restoration', label: 'Water damage restoration' },
+  { href: '/entire-home-repipe', label: 'Entire home re-pipe' },
+  { href: '/sewer-drain-line-replacement', label: 'Sewer drain line replacement' },
 ] as const;
 
 /** City hubs inside Fort Bend. The county page links here instead of inventing county trade URLs. */
