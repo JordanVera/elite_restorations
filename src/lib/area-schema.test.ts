@@ -35,9 +35,9 @@ const expectedZips: Record<string, readonly string[]> = {
 };
 
 const leadServiceTypes = [
-  "Kitchen Remodeling",
   "Bathroom Remodeling",
   "Flooring",
+  "Kitchen Remodeling",
   "Wood Flooring",
   "Tile Flooring",
   "Vinyl Flooring",
@@ -127,6 +127,9 @@ describe("area hub JSON-LD", () => {
     ]);
     assert.equal(hours[0]?.opens, "08:00");
     assert.equal(hours[0]?.closes, "18:00");
+    assert.equal(hours[1]?.dayOfWeek, "Sunday");
+    assert.equal(hours[1]?.opens, "00:00");
+    assert.equal(hours[1]?.closes, "00:00");
     assert.deepEqual(business.aggregateRating, {
       "@type": "AggregateRating",
       ratingValue: googleReviews.score,

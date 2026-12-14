@@ -3,10 +3,12 @@ import type { Metadata } from "next";
 import { LongformPage } from "@/components/longform-page";
 import { getEsWaterCause } from "@/lib/es/water-causes";
 import { getWaterCause, waterCauses } from "@/lib/water-causes";
+import { plumbingGuideLinks } from "@/lib/plumbing-links";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 const relatedEn = [
+  { href: "/bathroom-remodeling", label: "Bathroom remodeling" },
   { href: "/water-damage-restoration", label: "Water damage restoration" },
   { href: "/insurance-claims", label: "Insurance claims help" },
   { href: "/how-to-build-an-insurance-photo-log", label: "How to build an insurance photo log" },
@@ -16,6 +18,7 @@ const relatedEn = [
 ];
 
 const relatedEs = [
+  { href: "/es/bathroom-remodeling", label: "Remodelación de baños" },
   { href: "/es/water-damage-restoration", label: "Restauración por daño de agua" },
   { href: "/es/insurance-claims", label: "Ayuda con reclamos de seguro" },
   { href: "/es/blog/how-to-build-an-insurance-photo-log", label: "Cómo armar un registro de fotos" },
@@ -56,7 +59,9 @@ export function WaterCauseView({ slug, locale = "en" }: { slug: string; locale?:
   const page = es ? spanish : english;
   if (!page || !english) return null;
   const path = es ? `/es/${slug}` : english.path;
-  const links = (es ? relatedEs : relatedEn).filter((link) => link.href !== path);
+  const links = [...(es ? relatedEs : relatedEn), ...plumbingGuideLinks(slug, locale)].filter(
+    (link, index, all) => link.href !== path && all.findIndex((item) => item.href === link.href) === index,
+  );
   return (
     <LongformPage
       locale={locale}

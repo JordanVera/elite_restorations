@@ -41,7 +41,8 @@ import { cityHeroPools, pickFromPool } from '@/lib/topic-photos';
 import { claimHelpFaqs } from '@/lib/claim-help';
 import { spanishPathFor } from '@/lib/i18n';
 import { NeighborhoodPageView } from '@/components/neighborhood-page';
-import { absoluteUrl, languageAlternates, pageMetadata, servicePageTitle } from '@/lib/seo';
+import { languageAlternates, pageMetadata, servicePageTitle } from '@/lib/seo';
+import { servicePageJsonLd } from '@/lib/service-schema';
 import {
   getService,
   servicePath,
@@ -657,23 +658,14 @@ export default async function ServicePage({
       />
 
       <JsonLd
-        data={{
-          '@context': 'https://schema.org',
-          '@type': 'Service',
+        data={servicePageJsonLd({
           name: service.name,
           serviceType: service.name,
           description: service.metaDescription,
-          url: absoluteUrl(path),
-          ...(service.image ? { image: absoluteUrl(service.image.src) } : {}),
-          provider: { '@id': `${site.url}/#business` },
-          areaServed: [
-            { '@type': 'AdministrativeArea', name: 'Greater Houston, Texas' },
-            ...service.local.neighborhoods.map((name) => ({
-              '@type': 'Place',
-              name,
-            })),
-          ],
-        }}
+          path,
+          image: service.image?.src,
+          neighborhoods: service.local.neighborhoods,
+        })}
       />
     </>
   );

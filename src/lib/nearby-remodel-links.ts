@@ -21,8 +21,8 @@ const westHoustonAreas = [
 ] as const;
 
 const trades = [
-  ['kitchen-remodeling', 'Kitchen remodeling in', 'Remodelación de cocinas en'],
   ['bathroom-remodeling', 'Bathroom remodeling in', 'Remodelación de baños en'],
+  ['kitchen-remodeling', 'Kitchen remodeling in', 'Remodelación de cocinas en'],
   ['water-damage-restoration', 'Water damage in', 'Daño de agua en'],
 ] as const;
 
@@ -82,6 +82,10 @@ export const nearbyRemodelEs = {
     'Estas páginas locales son la cocina, el baño y el daño de agua en comunidades del oeste de Houston distintas de Houston y Copperfield. La remodelación de cocinas y de baños va primero. La restauración por daño de agua sigue. Las visitas salen de nuestra oficina en el oeste de Houston. Llame al (713) 909-0034.',
   links: nearbyRemodelLinks('es'),
 };
+
+if (nearbyRemodelEn.links[0]?.href.includes('kitchen-remodeling')) {
+  throw new Error('Nearby remodel links lead with kitchen');
+}
 
 for (const block of [nearbyRemodelEn, nearbyRemodelEs, copperfieldNeighborEn, copperfieldNeighborEs]) {
   assertCopyAllowed(

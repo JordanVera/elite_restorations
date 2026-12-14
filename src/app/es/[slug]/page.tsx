@@ -226,6 +226,8 @@ export default async function SpanishServicePage({
             : `Somos una empresa familiar en Houston desde 1993. Llame al ${site.phone.display} para pedir un estimado, o envíe un texto.`
         }
         serviceName={`${hub.name} en Houston`}
+        serviceType={hub.name}
+        neighborhoods={service.local.neighborhoods}
         description={hub.description}
         emergency={emergency}
         insert={slug === "water-damage-restoration" ? <WaterCauseSections locale="es" /> : null}
