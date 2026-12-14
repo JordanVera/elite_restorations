@@ -123,7 +123,7 @@ export const entireHomeRepipeGuide: ServiceGuide = {
       heading: "Slab houses, hard water, and a city that stays humid.",
       paragraphs: [
         "West Houston, Katy, Sugar Land, Memorial, and The Woodlands are full of slab houses from the 1970s through the 1990s. Supply lines of that age are a common reason we are called. Humidity does not rust a pipe that is dry inside a wall, but a slow leak in that climate does not stay a stain. It wets the gypsum, and the repair gets larger the longer it sits. That is why we test the new lines before the wall closes.",
-        "We work from our office in west Houston. Elite Restorations is family-owned here since 1993. Call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM. If water is coming in now, that visit starts as water damage restoration. We do not publish a trade license number. At the visit we say which permit office matches the address.",
+        "We work from our office in west Houston. Elite Restorations is family-owned here since 1993. Call " + phone + ". If water is coming in now, that visit starts as water damage restoration. Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber). This work is covered by Elite Restorations' 1-year workmanship warranty. At the visit we say which permit office matches the address.",
       ],
       points: [
         {
@@ -290,7 +290,7 @@ export const sewerDrainLineGuide: ServiceGuide = {
       heading: "Clay yards, flat lots, and drains that share a slab.",
       paragraphs: [
         "Clay in Katy, Alief, Westchase, and much of Sugar Land shifts. A drain with a belly shows up as a backup, then as a wet spot, then as sewage at the lowest fixture. Flat lots do not forgive a trench that is left low against the house. We put the grade back so rain leaves the slab. Trees in Memorial, Bellaire, and The Woodlands send roots toward a joint that was already open. We replace the failed pipe. We do not promise a yard will never grow another root.",
-        "Elite Restorations is family-owned in Houston since 1993. Call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM, from our office in west Houston. If sewage is in the house now, say so. We do not publish a trade license number. The visit is where we match the permit office to the address.",
+        "Elite Restorations is family-owned in Houston since 1993. Call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM, from our office in west Houston. If sewage is in the house now, say so. Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber). This work is covered by Elite Restorations' 1-year workmanship warranty. The visit is where we match the permit office to the address.",
       ],
       points: [
         {
