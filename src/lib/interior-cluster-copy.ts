@@ -16,6 +16,8 @@ export type InteriorClusterCopy = {
   projectsHeading?: string;
   projectsIntro?: string;
   projects?: readonly ProjectWriteup[];
+  /** Extra in-section links, remodeling trades before restoration. */
+  links?: readonly { href: string; label: string }[];
 };
 
 export type InteriorClusterId =
@@ -165,7 +167,7 @@ function kitchenTimeline(locale: Locale): NonNullable<InteriorClusterCopy['timel
     return {
       heading: 'Las etapas de una remodelación de cocina.',
       intro:
-        'El orden es el mismo tipo de secuencia en una cocina cerrada de Copperfield y en un plano abierto de Houston. La casa decide qué puede cambiar cada etapa. No fijamos semanas en esta página. El estimado nombra la secuencia de la casa que medimos.',
+        'El orden es el mismo tipo de secuencia en una cocina cerrada de Copperfield y en un plano abierto de Houston. La casa decide qué puede cambiar cada etapa. Una nota de planeación que ya está en el sitio pone el diseño y las selecciones en a menudo 2 a 6 semanas, los permisos y la aprobación de la asociación en a menudo 2 a 6 semanas, los gabinetes a la medida y la loseta de pedido especial en 6 a 12 semanas, y la construcción en unas 6 a 12 semanas para una cocina típica. Esos rangos varían con el trabajo. El estimado nombra la secuencia de la casa que medimos.',
       steps: [
         {
           title: 'Medir el cuarto',
@@ -193,7 +195,7 @@ function kitchenTimeline(locale: Locale): NonNullable<InteriorClusterCopy['timel
   return {
     heading: 'The stages of a kitchen remodel.',
     intro:
-      'The order is the same kind of sequence in a closed Copperfield kitchen and in an open Houston plan. The house decides what each stage can change. We do not print a number of weeks on this page. The estimate names the sequence for the house we measured.',
+      'The order is the same kind of sequence in a closed Copperfield kitchen and in an open Houston plan. The house decides what each stage can change. A planning note already on this site puts design and selections at often 2 to 6 weeks, permits and HOA approval at often 2 to 6 weeks, custom cabinets and special-order tile at 6 to 12 weeks, and construction at about 6 to 12 weeks for a typical kitchen. Those are typical planning ranges, and they vary by the job. The estimate names the sequence for the house we measured.',
     steps: [
       {
         title: 'Measure the room',
@@ -281,7 +283,7 @@ function bathTimeline(locale: Locale): NonNullable<InteriorClusterCopy['timeline
     return {
       heading: 'Las etapas de una remodelación de baño.',
       intro:
-        'La secuencia es distribución, impermeabilización y después el acabado que se ve. No fijamos días en esta página. El estimado dice qué días el baño está fuera de servicio, y si la casa tiene otro baño que pueda usar.',
+        'La secuencia es distribución, impermeabilización y después el acabado que se ve. Una nota de planeación que ya está en el sitio pone el diseño y las selecciones en a menudo 2 a 6 semanas, los permisos y la aprobación de la asociación en a menudo 2 a 6 semanas, la loseta de pedido especial en 6 a 12 semanas, y la construcción en unas 3 a 6 semanas para un baño típico. Esos rangos varían con el trabajo. El estimado dice qué días el baño está fuera de servicio, y si la casa tiene otro baño que pueda usar.',
       steps: [
         {
           title: 'Medir el cuarto mojado',
@@ -309,7 +311,7 @@ function bathTimeline(locale: Locale): NonNullable<InteriorClusterCopy['timeline
   return {
     heading: 'The stages of a bathroom remodel.',
     intro:
-      'The sequence is layout, waterproofing, then the finish you see. We do not print a number of days on this page. The estimate says which days the bath is out of service, and whether the house has another bath it can use.',
+      'The sequence is layout, waterproofing, then the finish you see. A planning note already on this site puts design and selections at often 2 to 6 weeks, permits and HOA approval at often 2 to 6 weeks, special-order tile at 6 to 12 weeks, and construction at about 3 to 6 weeks for a typical bath. Those are typical planning ranges, and they vary by the job. The estimate says which days the bath is out of service, and whether the house has another bath it can use.',
     steps: [
       {
         title: 'Measure the wet room',
@@ -398,6 +400,72 @@ function officeLine(locale: Locale) {
     : ' Visits are scheduled from our office in west Houston. Elite Restorations is family-owned and has been serving Houston since 1993. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM.';
 }
 
+function cabinetHref(locale: Locale) {
+  return locale === 'es'
+    ? '/es/blog/copperfield-kitchen-cabinet-countertop-replacement'
+    : '/copperfield-kitchen-cabinet-countertop-replacement';
+}
+
+function primaryBathGuideHref(locale: Locale) {
+  return locale === 'es'
+    ? '/es/blog/copperfield-primary-bathroom-shower-vanity-floor'
+    : '/copperfield-primary-bathroom-shower-vanity-floor';
+}
+
+function planHref(locale: Locale) {
+  return locale === 'es' ? '/es/blog/plan-kitchen-bath-remodel-2027' : '/plan-kitchen-bath-remodel-2027';
+}
+
+/** The Copperfield cabinet guide and the primary-bath guide. Both already exist. */
+function cabinetParagraph(locale: Locale): Chunk[] {
+  const es = locale === 'es';
+  return [
+    es
+      ? 'Cambiar gabinetes y cubiertas en una cocina de Copperfield, sin rehacer todo el cuarto, está en la '
+      : 'Replacing cabinets and counters in a Copperfield kitchen, without rebuilding the whole room, is on the ',
+    {
+      href: cabinetHref(locale),
+      label: es ? 'página de gabinetes y cubiertas' : 'cabinet and countertop page',
+    },
+    es ? '. El baño principal de esas casas está en la ' : '. The primary bath in those houses is on the ',
+    {
+      href: primaryBathGuideHref(locale),
+      label: es ? 'página del baño principal' : 'primary bath page',
+    },
+    '.',
+  ];
+}
+
+function planningLink(locale: Locale): { href: string; label: string } {
+  return {
+    href: planHref(locale),
+    label: locale === 'es' ? 'Rangos para planear una remodelación de 2027' : 'Planning ranges for a 2027 remodel',
+  };
+}
+
+const copperfieldNeighbors = [
+  ['energy-corridor', 'the Energy Corridor'],
+  ['jersey-village', 'Jersey Village'],
+  ['bear-creek', 'Bear Creek'],
+] as const;
+
+/** Kitchen, then bath, then water damage, in the three areas next to Copperfield. */
+function neighborLinks(locale: Locale): { href: string; label: string }[] {
+  const es = locale === 'es';
+  const prefix = es ? '/es' : '';
+  const rows = [
+    ['kitchen-remodeling', es ? 'Cocinas en' : 'Kitchens in'],
+    ['bathroom-remodeling', es ? 'Baños en' : 'Baths in'],
+    ['water-damage-restoration', es ? 'Daño de agua en' : 'Water damage in'],
+  ] as const;
+  return rows.flatMap(([service, label]) =>
+    copperfieldNeighbors.map(([slug, name]) => ({
+      href: `${prefix}/${service}-${slug}-tx`,
+      label: `${label} ${name}`,
+    })),
+  );
+}
+
 function hubKitchen(locale: Locale): InteriorClusterCopy {
   const es = locale === 'es';
   return {
@@ -450,7 +518,9 @@ function hubKitchen(locale: Locale): InteriorClusterCopy {
           : ' has its own neighborhood page, with the streets, the slab, and the permit office.',
         officeLine(locale),
       ],
+      cabinetParagraph(locale),
     ],
+    links: [planningLink(locale)],
     timeline: kitchenTimeline(locale),
     cost: kitchenCost(locale),
     projectsHeading: es ? 'Cocinas que se pueden ver.' : 'Kitchens we can show.',
@@ -509,7 +579,9 @@ function hubBath(locale: Locale): InteriorClusterCopy {
           : ' explains the houses, the slab, and which office permits the work.',
         officeLine(locale),
       ],
+      cabinetParagraph(locale),
     ],
+    links: [planningLink(locale)],
     timeline: bathTimeline(locale),
     cost: bathCost(locale),
     projectsHeading: es ? 'Baños que se pueden ver.' : 'Bathrooms we can show.',
@@ -579,7 +651,9 @@ function cityKitchen(locale: Locale, area: 'houston' | 'copperfield'): InteriorC
         '.',
         officeLine(locale),
       ],
+      cabinetParagraph(locale),
     ],
+    links: area === 'copperfield' ? neighborLinks(locale) : undefined,
     projectsHeading: es ? 'Cocinas fechadas en el sitio.' : 'Dated kitchens on this site.',
     projectsIntro: es
       ? 'Ninguna de estas dos es una casa de Copperfield. Están en Cypress y en Crosby, y muestran gabinetes, cubiertas y backsplash que ya fotografiamos.'
@@ -645,7 +719,9 @@ function cityBath(locale: Locale, area: 'houston' | 'copperfield'): InteriorClus
         '.',
         officeLine(locale),
       ],
+      cabinetParagraph(locale),
     ],
+    links: area === 'copperfield' ? neighborLinks(locale) : undefined,
     projectsHeading: es ? 'Baños fechados en el sitio.' : 'Dated bathrooms on this site.',
     projectsIntro: es
       ? 'Ninguno de estos dos es una casa de Copperfield. Están en Katy y en Crosby.'
@@ -698,7 +774,9 @@ function copperfieldCity(locale: Locale): InteriorClusterCopy {
         '.',
         officeLine(locale),
       ],
+      cabinetParagraph(locale),
     ],
+    links: neighborLinks(locale),
     timeline: {
       heading: es ? 'Las etapas en estas casas.' : 'The stages in these houses.',
       intro: es
@@ -847,6 +925,7 @@ function clusterBlob(copy: InteriorClusterCopy) {
     copy.projectsHeading,
     copy.projectsIntro,
     ...(copy.projects?.flatMap((project) => [project.label, project.note]) ?? []),
+    ...(copy.links?.map((item) => item.label) ?? []),
   ]
     .filter(Boolean)
     .join('\n');

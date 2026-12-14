@@ -7,7 +7,7 @@ const phone = "(713) 909-0034";
 export const homeFaqsEn = [
   {
     q: "How long does a kitchen or bathroom remodel typically take in Houston?",
-    a: `It depends on the room, whether the layout moves, and how long cabinets, stone, and tile take to arrive. A bathroom that keeps the drain is a shorter job than a kitchen that moves plumbing and waits on cabinets. Houston humidity can slow paint and some finishes. We do not print a week count on this page. The sequence is in the estimate after we see the house. Call ${phone}.`,
+    a: `It depends on the room, whether the layout moves, and how long cabinets, stone, and tile take to arrive. A bathroom that keeps the drain is a shorter job than a kitchen that moves plumbing and waits on cabinets. A planning note already on this site puts design and selections at often 2 to 6 weeks, permits and HOA approval at often 2 to 6 weeks, custom cabinets and special-order tile at 6 to 12 weeks, and construction at about 3 to 6 weeks for a typical bath and 6 to 12 weeks for a typical kitchen. Those ranges vary by the job. The estimate names the sequence after we see the house. Call ${phone}.`,
   },
   {
     q: "Do you handle building permits and inspections for remodeling projects?",
@@ -35,7 +35,7 @@ export const homeFaqsEn = [
 export const homeFaqsEs = [
   {
     q: "¿Cuánto tarda normalmente una remodelación de cocina o de baño en Houston?",
-    a: `Depende del cuarto, de si se mueve la distribución y de cuánto tardan los gabinetes, la piedra y la loseta. Un baño que conserva el desagüe es un trabajo más corto que una cocina que mueve la plomería y espera gabinetes. La humedad de Houston puede retrasar la pintura y algunos acabados. No ponemos un número de semanas en esta página. La secuencia va en el estimado después de ver la casa. Llame al ${phone}.`,
+    a: `Depende del cuarto, de si se mueve la distribución y de cuánto tardan los gabinetes, la piedra y la loseta. Un baño que conserva el desagüe es un trabajo más corto que una cocina que mueve la plomería y espera gabinetes. Una nota de planeación que ya está en el sitio pone el diseño y las selecciones en a menudo 2 a 6 semanas, los permisos y la aprobación de la asociación en a menudo 2 a 6 semanas, los gabinetes a la medida y la loseta de pedido especial en 6 a 12 semanas, y la construcción en unas 3 a 6 semanas para un baño típico y de 6 a 12 semanas para una cocina típica. Esos rangos varían con el trabajo. El estimado nombra la secuencia después de ver la casa. Llame al ${phone}.`,
   },
   {
     q: "¿Se encargan de los permisos de construcción y de las inspecciones en una remodelación?",

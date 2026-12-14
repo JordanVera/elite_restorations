@@ -9,6 +9,8 @@ import { PageHero } from '@/components/page-hero';
 import type { NeighborhoodPage } from '@/lib/neighborhood-types';
 import { isHoustonNeighborhoodSlug, servedPlace } from '@/lib/place-labels';
 import { InteriorCluster } from '@/components/interior-cluster';
+import { DiscoverLinks } from '@/components/seo-sections';
+import { copperfieldNeighborEn, copperfieldNeighborEs } from '@/lib/nearby-remodel-links';
 import { restorationCompanyLink } from '@/lib/restoration-anchor';
 import { absoluteUrl } from '@/lib/seo';
 import { site } from '@/lib/site';
@@ -130,6 +132,14 @@ export function NeighborhoodPageView({
 
       {page.slug === 'copperfield-tx' ? (
         <InteriorCluster id="copperfield-city" locale={locale} />
+      ) : null}
+      {page.slug === 'copperfield-tx' ? (
+        <DiscoverLinks
+          id={es ? 'es-copperfield-nearby' : 'copperfield-nearby'}
+          heading={es ? copperfieldNeighborEs.heading : copperfieldNeighborEn.heading}
+          intro={es ? copperfieldNeighborEs.intro : copperfieldNeighborEn.intro}
+          links={es ? copperfieldNeighborEs.links : copperfieldNeighborEn.links}
+        />
       ) : null}
 
       <section

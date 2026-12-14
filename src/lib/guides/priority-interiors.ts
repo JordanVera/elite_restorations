@@ -157,7 +157,7 @@ export const kitchenRemodeling: ServiceGuide = {
     },
     {
       q: 'What are the usual stages of a Houston kitchen remodel?',
-      a: 'We measure the room first. Then the layout, the cabinets, the stone, and the light are settled, and materials are ordered from that plan. The house is protected, the room is opened, and plumbing or electrical changes go in before the cabinets. Stone is templated after the boxes are set. The backsplash and the floor follow. We walk the kitchen with you at the end. We do not print a number of weeks on this page. The sequence is in the estimate.',
+      a: 'We measure the room first. Then the layout, the cabinets, the stone, and the light are settled, and materials are ordered from that plan. The house is protected, the room is opened, and plumbing or electrical changes go in before the cabinets. Stone is templated after the boxes are set. The backsplash and the floor follow. We walk the kitchen with you at the end. A planning note already on this site puts design and selections at often 2 to 6 weeks, permits and HOA approval at often 2 to 6 weeks, custom cabinets and special-order tile at 6 to 12 weeks, and construction at about 6 to 12 weeks for a typical kitchen. Those ranges vary by the job. The estimate names the sequence for the house we measured.',
     },
     {
       q: 'What changes the cost besides the finishes?',
@@ -335,7 +335,7 @@ export const bathroomRemodeling: ServiceGuide = {
     },
     {
       q: 'What are the usual stages of a Houston bathroom remodel?',
-      a: 'We measure the room and find the drain first. Then the shower or tub, the tile, the glass, and the vanity are chosen together, with waterproofing in the plan. The hall is protected, the walls the plan calls for are opened, and a wet wall is dried before it is closed. The membrane and the sloped pan go in before the finish tile. We walk the bath with the water running. We do not print a number of days on this page.',
+      a: 'We measure the room and find the drain first. Then the shower or tub, the tile, the glass, and the vanity are chosen together, with waterproofing in the plan. The hall is protected, the walls the plan calls for are opened, and a wet wall is dried before it is closed. The membrane and the sloped pan go in before the finish tile. We walk the bath with the water running. A planning note already on this site puts construction at about 3 to 6 weeks for a typical bath, with design and selections at often 2 to 6 weeks and special-order tile at 6 to 12 weeks. Those ranges vary by the job. The estimate says which days this bath is out of service.',
     },
     {
       q: 'What changes the cost of a bathroom besides the tile?',

@@ -88,7 +88,11 @@ const englishExact: ReadonlyArray<readonly [string, string]> = [
   ['/fire-restoration-houston', '/fire-damage-restoration'],
   ['/fire-damage', '/fire-damage-restoration'],
   ['/restoration-fire', '/fire-damage-restoration'],
-  ['/FIRE RESTORATION', '/fire-damage-restoration'],
+  // A space in the source does not match the encoded request, so
+  // /FIRE%20RESTORATION was falling through to a 404. The encoded form is
+  // what browsers and Google request. The proxy also catches other casings.
+  ['/FIRE%20RESTORATION', '/fire-damage-restoration'],
+  ['/fire%20restoration', '/fire-damage-restoration'],
   ['/water-damage-mediation', '/water-damage-restoration'],
   ['/water_damage', '/water-damage-restoration'],
   ['/countertop-installation-houston', '/countertops-houston-tx'],
