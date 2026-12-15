@@ -125,11 +125,10 @@ describe("area hub JSON-LD", () => {
       "Friday",
       "Saturday",
     ]);
+    assert.equal(hours.length, 1);
     assert.equal(hours[0]?.opens, "08:00");
     assert.equal(hours[0]?.closes, "18:00");
-    assert.equal(hours[1]?.dayOfWeek, "Sunday");
-    assert.equal(hours[1]?.opens, "00:00");
-    assert.equal(hours[1]?.closes, "00:00");
+    assert.equal(JSON.stringify(hours).includes("Sunday"), false);
     assert.deepEqual(business.aggregateRating, {
       "@type": "AggregateRating",
       ratingValue: googleReviews.score,

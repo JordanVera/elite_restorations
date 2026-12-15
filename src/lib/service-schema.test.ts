@@ -77,9 +77,18 @@ describe("service page JSON-LD", () => {
     assert.equal(address.addressRegion, "TX");
     assert.equal(address.postalCode, "77082");
     const hours = business.openingHoursSpecification as Record<string, unknown>[];
-    assert.equal(hours[1]?.dayOfWeek, "Sunday");
-    assert.equal(hours[1]?.opens, "00:00");
-    assert.equal(hours[1]?.closes, "00:00");
+    assert.equal(hours.length, 1);
+    assert.deepEqual(hours[0]?.dayOfWeek, [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+    ]);
+    assert.equal(hours[0]?.opens, "08:00");
+    assert.equal(hours[0]?.closes, "18:00");
+    assert.equal(JSON.stringify(hours).includes("Sunday"), false);
 
     for (const slug of serviceSlugs) {
       const service = getService(slug);
