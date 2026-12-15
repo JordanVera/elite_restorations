@@ -126,7 +126,7 @@ export const callbackPromise = `Requests that reach us during office hours (${of
 export const callbackPromiseEs = `Las solicitudes que llegan en horario de oficina (lunes a sábado, 8:00 a. m. a 6:00 p. m.) reciben una llamada el mismo día. Fuera de horario, llamamos a la mañana siguiente que abrimos.`;
 
 export const emergencyCallback =
-  "For water coming in now, call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. Online requests sent after hours are returned the next morning.";
+  "For water coming in now, call (713) 909-0034, 24 hours a day, 7 days a week. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed. Online requests sent after office hours are returned the next morning we are open.";
 
 export const emergencyCallbackEs =
-  "Si el agua está entrando ahora, llame al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m. Las solicitudes en línea enviadas fuera de horario se responden a la mañana siguiente.";
+  "Si el agua está entrando ahora, llame al (713) 909-0034, las 24 horas, los 7 días. La oficina y las visitas programadas son de lunes a sábado, de 8 a.m. a 6 p.m. El domingo la oficina está cerrada. Las solicitudes en línea enviadas fuera de horario de oficina se responden a la mañana siguiente que abrimos.";

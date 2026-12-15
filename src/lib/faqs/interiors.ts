@@ -68,7 +68,7 @@ export const interiorFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How fast can you look at a leaking shower?",
-      a: `If water is spreading, call ${phone}, Monday through Saturday, 8:00 AM to 6:00 PM. We will tell you the next safe step. A planned bath remodel is a scheduled visit, Monday through Saturday, 8:00 AM to 6:00 PM. Stop using that shower if the ceiling below is staining.`,
+      a: `If water is spreading, call ${phone}, 24 hours a day, 7 days a week. We will tell you the next safe step. A planned bath remodel is a scheduled visit, Monday through Saturday, 8:00 AM to 6:00 PM. Stop using that shower if the ceiling below is staining.`,
     },
   ],
   backsplash: [

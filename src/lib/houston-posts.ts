@@ -18,6 +18,7 @@ const staticHrefs = new Set([
   '/insurance-log',
   '/blog',
   '/houston-storm-damage',
+  '/katy-tx',
   '/restoration',
   '/burst-frozen-pipe-water-damage-houston',
   '/water-heater-leak-damage-houston',
@@ -92,6 +93,7 @@ for (const article of houstonPosts) {
     article.lede,
     article.ctaTitle,
     article.ctaBody,
+    ...(article.bodyPhoto ? [article.bodyPhoto.image.alt, article.bodyPhoto.caption] : []),
     ...article.sections.flatMap((section) => [
       section.heading,
       ...section.blocks.flatMap((block) => {

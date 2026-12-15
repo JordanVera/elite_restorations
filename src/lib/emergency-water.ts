@@ -15,7 +15,7 @@ export const emergencyWaterPathEs = "/es/emergency-water-damage";
 
 const phone = site.phone.display;
 const availabilityEn = "24 hours a day, 7 days a week";
-const availabilityEs = "24 horas al día, los 7 días de la semana";
+const availabilityEs = "las 24 horas, los 7 días";
 
 export type EmergencyWaterCopy = {
   path: string;
@@ -54,11 +54,11 @@ export type EmergencyWaterCopy = {
 export const emergencyWaterEn: EmergencyWaterCopy = {
   path: emergencyWaterPath,
   metaTitle: "Emergency Water Damage, Houston",
-  description: `Burst pipe, flood, or storm water in Houston. Call ${phone}, 24 hours a day. Family-owned since 1993. ${restorationWarrantyEn}.`,
+  description: `Burst pipe, flood, or storm water in Houston, answered 24 hours a day, 7 days a week. Office Monday–Saturday, 8 AM–6 PM. Call ${phone}.`,
   eyebrow: "Water emergency",
   title: ["Water in the house?", "Call now."],
   lede: `${site.name} remodels kitchens, baths, and floors in Houston. This page is for water in the house right now.`,
-  availability: `Family-owned, serving Houston since 1993. Water emergencies are answered ${availabilityEn}. Call ${phone}.`,
+  availability: `Family-owned, serving Houston since 1993. Water emergencies are answered ${availabilityEn}. Call ${phone}. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed.`,
   callNow: "Call now",
   estimate: "Request an estimate",
   text: "Text us",
@@ -131,7 +131,7 @@ export const emergencyWaterEn: EmergencyWaterCopy = {
     },
   ],
   ctaTitle: "Water still coming in?",
-  ctaBody: `Call ${phone}, ${availabilityEn}. For a kitchen, a bath, or floors after the drying, request an estimate.`,
+  ctaBody: `Call ${phone}, ${availabilityEn}. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed. For a kitchen, a bath, or floors after the drying, request an estimate.`,
   serviceName: "Emergency water damage in Houston",
   photoAlt: "Air movers drying a water-damaged room in a Houston home",
 };
@@ -139,11 +139,11 @@ export const emergencyWaterEn: EmergencyWaterCopy = {
 export const emergencyWaterEs: EmergencyWaterCopy = {
   path: emergencyWaterPathEs,
   metaTitle: "Emergencia de agua en Houston",
-  description: `Tubo reventado, inundación o agua de tormenta en Houston. Llame al ${phone}, 24 horas. Empresa familiar desde 1993. Pida un estimado.`,
+  description: `Tubo reventado o agua de tormenta en Houston. Emergencias, las 24 horas, los 7 días. Oficina, lunes a sábado, de 8 a.m. a 6 p.m. Llame al ${phone}.`,
   eyebrow: "Emergencia de agua",
   title: ["¿Hay agua en la casa?", "Llame ahora."],
   lede: `${site.name} remodela cocinas, baños y pisos en Houston. Esta página es para el agua que está en la casa ahora.`,
-  availability: `Empresa familiar, en Houston desde 1993. Las emergencias de agua se atienden ${availabilityEs}. Llame al ${phone}.`,
+  availability: `Empresa familiar, en Houston desde 1993. Las emergencias de agua se atienden ${availabilityEs}. Llame al ${phone}. La oficina y las visitas programadas son de lunes a sábado, de 8 a.m. a 6 p.m. El domingo la oficina está cerrada.`,
   callNow: "Llamar ahora",
   estimate: "Pedir un estimado",
   text: "Envíenos un texto",
@@ -216,7 +216,7 @@ export const emergencyWaterEs: EmergencyWaterCopy = {
     },
   ],
   ctaTitle: "¿Sigue entrando agua?",
-  ctaBody: `Llame al ${phone}, ${availabilityEs}. Para una cocina, un baño o pisos después del secado, pida un estimado.`,
+  ctaBody: `Llame al ${phone}, ${availabilityEs}. La oficina y las visitas programadas son de lunes a sábado, de 8 a.m. a 6 p.m. El domingo la oficina está cerrada. Para una cocina, un baño o pisos después del secado, pida un estimado.`,
   serviceName: "Emergencia por daño de agua en Houston",
   photoAlt: "Ventiladores secando un cuarto con daño de agua en una casa de Houston",
 };

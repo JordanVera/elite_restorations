@@ -24,6 +24,7 @@ import { getService } from "@/lib/services";
 import { compareServiceOrder } from "@/lib/service-nav";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { hailStormLeadEs } from "@/lib/topic-photos";
 import { warrantyRelatedEs } from "@/lib/warranty-links";
 
 type Params = { slug: string };
@@ -157,6 +158,7 @@ export default async function SpanishServicePage({
         ]}
         path={`/es/${slug}`}
         image={service.image}
+        lead={slug === "hail-damage-roof-repair" ? hailStormLeadEs : undefined}
         claimHelp={claimSlugs.has(slug)}
         propertyScope={
           slug === "water-damage-restoration" ||

@@ -563,6 +563,41 @@ export const esProjectPages: readonly EsProjectPage[] = [
         'Video vertical de un piso con aspecto de madera en la sala de una casa de Katy, Texas, terminado en 2026',
     },
   ),
+  page(
+    'stairs-floors-refresh-the-woodlands',
+    'Pisos y escaleras, The Woodlands',
+    'Escaleras y pisos renovados, recién hechos en The Woodlands, Texas (2026)',
+    'Pisos',
+    'Pisos de madera preacabados y escaleras a juego en The Woodlands, Texas, terminados en 2026.',
+    'Pisos de madera preacabados y huellas a juego en The Woodlands, Texas, terminados en 2026. Sala de juegos, pasillo y recámaras.',
+    [
+      'Elite Restorations instaló duela de madera preacabada nueva en el piso de arriba de una casa en The Woodlands, Texas, en 2026, con huellas y contrahuellas a juego, moldura blanca y barandales de hierro oscuro.',
+      `El piso corre desde la escalera y el descanso por la sala de juegos, el pasillo y las recámaras. ¿Planea pisos o escaleras nuevas? Pida un estimado o llame al ${phone}. ${office}`,
+    ],
+    [
+      'Duela de madera preacabada en el piso de arriba',
+      'Huellas y contrahuellas a juego',
+      'Moldura blanca y barandales de hierro oscuro',
+      'Piso desde la escalera y el descanso por la sala de juegos, el pasillo y las recámaras',
+    ],
+    [{ href: '/es/wood-flooring', label: 'Pisos de madera' }],
+    {
+      ctaTitle: '¿Planea pisos o escaleras nuevas?',
+      alts: [
+        'Escaleras y un descanso con piso de madera, balaustres de hierro oscuro y moldura blanca en The Woodlands, Texas',
+        'Un descanso de escalera con piso de madera, balaustres de hierro oscuro y moldura blanca en The Woodlands, Texas',
+        'Huellas y contrahuellas de escalera que coinciden con los pisos de madera nuevos en The Woodlands, Texas',
+        'Piso de madera en el piso de arriba, junto a la escalera, con moldura blanca, en The Woodlands, Texas',
+        'Piso de madera nuevo en un cuarto de arriba en The Woodlands, Texas',
+        'Huellas de escalera de madera y un descanso con balaustres de hierro oscuro y moldura blanca en The Woodlands, Texas',
+        'Piso de madera nuevo en un cuarto de arriba, visto desde una puerta, en The Woodlands, Texas',
+        'Un descanso con piso de madera y barandales de hierro oscuro, hacia la sala de juegos, en The Woodlands, Texas',
+        'Piso de madera en un pasillo en The Woodlands, Texas',
+      ],
+      videoAlt:
+        'Video vertical de pisos de madera nuevos y escaleras a juego en The Woodlands, Texas, terminado en 2026',
+    },
+  ),
 ];
 
 export const esTransformationSection = {

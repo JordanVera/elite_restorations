@@ -86,6 +86,7 @@ const projectSeoNames: Record<string, string> = {
   'stone-home-re-roof-katy': 'Stone Home Re-Roof in Katy, TX',
   'little-woodrows-katy-freeway': "Little Woodrow's Flooring & Tile",
   'wood-look-flooring-katy': 'Katy Wood-Look Flooring',
+  'stairs-floors-refresh-the-woodlands': 'Stairs & Floors Refresh, The Woodlands',
 };
 
 export function projectSeoName(slug: string) {
@@ -255,6 +256,18 @@ const stoneHomeReRoof = gallery('stone-home-re-roof-katy', [
   'trailer-stone-home.webp',
   'tear-off-decking.webp',
   'brown-shingles-pergola.webp',
+]);
+
+const woodlandsStairs = gallery('stairs-floors-refresh-the-woodlands', [
+  'woodlands-stairs-01.jpg',
+  'woodlands-stairs-02.jpg',
+  'woodlands-stairs-03.jpg',
+  'woodlands-stairs-04.jpg',
+  'woodlands-stairs-05.jpg',
+  'woodlands-stairs-06.jpg',
+  'woodlands-stairs-07.jpg',
+  'woodlands-stairs-08.jpg',
+  'woodlands-stairs-09.jpg',
 ]);
 
 const katyWoodLook = gallery('wood-look-flooring-katy', [
@@ -858,6 +871,37 @@ export const projects: Project[] = [
       alt: 'Vertical video of wood-look flooring in a living room in Katy, Texas, finished in 2026',
     },
     cta: 'Planning wood-look floors? Call (713) 909-0034, or tell us what you need on the contact page.',
+    story: true,
+  },
+  {
+    slug: 'stairs-floors-refresh-the-woodlands',
+    title: 'Stairs & Floors Refresh, Recently Done in The Woodlands, Texas (2026)',
+    category: 'Floors',
+    tagline: 'New wood floors and matching stairs in The Woodlands, Texas, finished in 2026.',
+    description:
+      'Pre-finished wood floors and matching stair treads in The Woodlands, Texas, finished in 2026. The floor runs through the game room, hallway, and bedrooms.',
+    summary: [
+      'Elite Restorations installed new pre-finished wood flooring planks upstairs in The Woodlands, Texas, in 2026, with matching stair treads and risers, white trim, and dark iron rails.',
+      'The floor runs from the staircase and landing through the game room, hallway, and bedrooms.',
+    ],
+    notes: [
+      'Pre-finished wood flooring planks upstairs',
+      'Matching stair treads and risers',
+      'White trim and dark iron rails',
+      'Floor through the game room, hallway, and bedrooms',
+    ],
+    services: ['wood-flooring'],
+    cover: woodlandsStairs[7],
+    gallery: woodlandsStairs,
+    video: {
+      src: '/images/projects/stairs-floors-refresh-the-woodlands/woodlands-stairs.mp4',
+      poster: '/images/projects/stairs-floors-refresh-the-woodlands/woodlands-stairs-poster.jpg',
+      width: 1080,
+      height: 1920,
+      lead: true,
+      alt: 'Vertical video of new wood floors and matching stairs in The Woodlands, Texas, finished in 2026',
+    },
+    cta: 'Planning new floors or stairs? Request an estimate or call (713) 909-0034, or tell us what you need on the contact page.',
     story: true,
   },
 ];
