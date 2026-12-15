@@ -15,6 +15,7 @@ import {
 } from '@/lib/articles';
 import { esServiceNames, serviceHref } from '@/lib/i18n';
 import { img } from '@/lib/images';
+import { plumbingGuideLinks } from '@/lib/plumbing-links';
 import { absoluteUrl } from '@/lib/seo';
 import { getService } from '@/lib/services';
 import { site } from '@/lib/site';
@@ -31,6 +32,7 @@ export function ArticleView({
   const es = locale === 'es';
   const path = es ? `/es/blog/${article.slug}` : articlePath(article.slug);
   const service = article.service ? getService(article.service) : undefined;
+  const plumbingLinks = plumbingGuideLinks(article.slug, locale);
   const hero =
     article.image && article.imageAlt ? img(article.image, article.imageAlt) : undefined;
   const related = (relatedArticles ??
@@ -145,6 +147,26 @@ export function ArticleView({
                 </div>
               </section>
             ))}
+            {plumbingLinks.length > 0 ? (
+              <section className="mt-14">
+                <h2 className="font-display text-3xl tracking-[-0.03em] text-balance md:text-4xl">
+                  {es ? 'Tubería y drenaje' : 'Pipe and drain work'}
+                </h2>
+                <ul className="mt-5 space-y-3">
+                  {plumbingLinks.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        className="inline-flex items-center gap-2 text-foreground underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                      >
+                        {item.label}
+                        <IconArrowUpRight className="size-4" aria-hidden />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ) : null}
           </div>
 
           {article.faqs && article.faqs.length > 0 ? (

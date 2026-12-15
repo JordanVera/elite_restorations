@@ -48,16 +48,35 @@ export type AreaPage = {
 };
 
 /**
- * City-indexed services with kitchens, baths, and floors first, then
+ * The twelve area hubs that must link the core Houston services.
+ * Baths and floors lead. Kitchen is on the list and is not the first item.
+ */
+export const featuredAreaHubSlugs = [
+  'bellaire',
+  'memorial',
+  'cinco-ranch',
+  'the-heights',
+  'spring-branch',
+  'sugar-land',
+  'west-university',
+  'river-oaks',
+  'energy-corridor',
+  'katy',
+  'the-woodlands',
+  'pearland',
+] as const;
+
+/**
+ * City-indexed services with baths and floors first, then kitchens, then
  * water damage, then the remaining trades in catalog order.
  */
 export const generalAreaServiceOrder = [
-  'kitchen-remodeling',
   'bathroom-remodeling',
   'wood-flooring',
   'tile-flooring',
   'vinyl-flooring',
   'laminate-flooring',
+  'kitchen-remodeling',
   'backsplash',
   'countertops',
   'carpentry',
@@ -206,13 +225,14 @@ const serviceLeadRank = new Map<string, number>(
 );
 
 const coreServiceLinks = [
-  { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
   { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
   { href: '/wood-flooring', label: 'Wood flooring' },
   { href: '/tile-flooring', label: 'Tile flooring' },
   { href: '/vinyl-flooring', label: 'Vinyl flooring' },
   { href: '/laminate-flooring', label: 'Laminate flooring' },
+  { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
   { href: '/water-damage-restoration', label: 'Water damage restoration' },
+  { href: '/fire-damage-restoration', label: 'Fire damage restoration' },
   { href: '/entire-home-repipe', label: 'Entire home re-pipe' },
   { href: '/sewer-drain-line-replacement', label: 'Sewer drain line replacement' },
 ] as const;
@@ -348,6 +368,42 @@ for (const page of areaPages) {
   for (const href of ['/kitchen-remodeling', '/bathroom-remodeling', '/wood-flooring', '/tile-flooring', '/vinyl-flooring', '/laminate-flooring']) {
     if (!page.also.some((link) => link.href === href)) {
       throw new Error(`${page.path} missing ${href}`);
+    }
+  }
+  if (page.also.some((link) => /fire%20|fire restoration|\/fire-restoration/i.test(link.href))) {
+    throw new Error(`${page.path} links the old fire URL`);
+  }
+  const featuredHub = new Set(featuredAreaHubSlugs.map((slug) => `${slug}-tx`));
+  if (featuredHub.has(page.slug)) {
+    const hrefs = page.also.map((link) => link.href);
+    const at = (href: string) => hrefs.indexOf(href);
+    if (hrefs[0] !== '/bathroom-remodeling' || at('/kitchen-remodeling') === 0) {
+      throw new Error(`${page.path} leads with kitchen`);
+    }
+    const remodel = [
+      '/bathroom-remodeling',
+      '/wood-flooring',
+      '/tile-flooring',
+      '/vinyl-flooring',
+      '/laminate-flooring',
+      '/kitchen-remodeling',
+    ];
+    const recovery = [
+      '/water-damage-restoration',
+      '/fire-damage-restoration',
+      '/entire-home-repipe',
+      '/sewer-drain-line-replacement',
+    ];
+    for (const href of recovery) {
+      if (at(href) < 0) throw new Error(`${page.path} missing ${href}`);
+    }
+    const firstRecovery = Math.min(...recovery.map((href) => at(href)));
+    for (const href of remodel) {
+      if (at(href) > firstRecovery) throw new Error(`${page.path} puts ${href} after restoration`);
+    }
+    const leadCard = page.services[0]?.cityHref ?? '';
+    if (!leadCard.includes('bathroom-remodeling')) {
+      throw new Error(`${page.path} service cards lead with ${leadCard}`);
     }
   }
   if (page.slug === 'fort-bend-county-tx') {

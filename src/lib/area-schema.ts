@@ -14,11 +14,11 @@ const FLOORING_SLUGS = [
   'laminate-flooring',
 ] as const;
 
-/** Remodel first, then restoration and roofing, then the other trades on the hub. */
+/** Remodel first, with baths and floors ahead of kitchens, then restoration and roofing. */
 const SERVICE_SLUG_ORDER = [
-  'kitchen-remodeling',
   'bathroom-remodeling',
   ...FLOORING_SLUGS,
+  'kitchen-remodeling',
   'water-damage-restoration',
   'roofing',
   'roof-replacement',
@@ -115,9 +115,9 @@ function serviceTypesFor(page: AreaPage) {
   const push = (name: string) => {
     if (!types.includes(name)) types.push(name);
   };
-  if (present.has('kitchen-remodeling')) push('Kitchen Remodeling');
   if (present.has('bathroom-remodeling')) push('Bathroom Remodeling');
   if (FLOORING_SLUGS.some((slug) => present.has(slug))) push('Flooring');
+  if (present.has('kitchen-remodeling')) push('Kitchen Remodeling');
   for (const slug of SERVICE_SLUG_ORDER) {
     if (!present.has(slug)) continue;
     if (slug === 'kitchen-remodeling' || slug === 'bathroom-remodeling') continue;
@@ -130,9 +130,9 @@ function serviceTypesFor(page: AreaPage) {
     if (service) push(service.name);
   }
   const lead: string[] = [];
-  if (present.has('kitchen-remodeling')) lead.push('Kitchen Remodeling');
   if (present.has('bathroom-remodeling')) lead.push('Bathroom Remodeling');
   if (FLOORING_SLUGS.some((slug) => present.has(slug))) lead.push('Flooring');
+  if (present.has('kitchen-remodeling')) lead.push('Kitchen Remodeling');
   for (let index = 0; index < lead.length; index += 1) {
     if (types[index] !== lead[index]) {
       throw new Error(`${page.path} serviceType is not remodel-first`);

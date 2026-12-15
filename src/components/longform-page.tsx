@@ -15,7 +15,7 @@ import { ImageReveal } from "@/components/motion";
 import type { GuideSection } from "@/lib/guides/types";
 import { withSpanishImage } from "@/lib/es/image-text";
 import type { Img } from "@/lib/images";
-import { absoluteUrl } from "@/lib/seo";
+import { servicePageJsonLd } from "@/lib/service-schema";
 import { site } from "@/lib/site";
 
 type LinkItem = { href: string; label: string };
@@ -38,7 +38,9 @@ export function LongformPage({
   ctaTitle,
   ctaBody,
   serviceName,
+  serviceType,
   description,
+  neighborhoods,
   locale = "en",
   emergency = false,
   insert,
@@ -62,7 +64,9 @@ export function LongformPage({
   ctaTitle: string;
   ctaBody: string;
   serviceName: string;
+  serviceType?: string;
   description: string;
+  neighborhoods?: readonly string[];
   locale?: "en" | "es";
   emergency?: boolean;
   insert?: ReactNode;
@@ -152,19 +156,15 @@ export function LongformPage({
         textLabel={es ? "Envíenos un texto" : "Text us"}
       />
       <JsonLd
-        data={{
-          "@context": "https://schema.org",
-          "@type": "Service",
+        data={servicePageJsonLd({
           name: serviceName,
-          serviceType: serviceName,
+          serviceType: serviceType ?? serviceName,
           description,
-          url: absoluteUrl(path),
-          inLanguage: es ? "es" : "en",
-          ...(image ? { image: absoluteUrl(image.src) } : {}),
-          provider: { "@id": `${site.url}/#business` },
-          areaServed: { "@type": "AdministrativeArea", name: "Greater Houston, Texas" },
-          telephone: site.phone.e164,
-        }}
+          path,
+          image: image?.src,
+          neighborhoods,
+          locale,
+        })}
       />
     </>
   );

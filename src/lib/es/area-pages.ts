@@ -5,7 +5,7 @@ import { esAreaCopy } from '@/lib/es/city-area-copy';
 import { generalAreaNotesEs } from '@/lib/es/general-area-notes';
 import { generalAreaSlugs } from '@/lib/general-area-notes';
 import { esServiceNames, spanishServiceSlugs } from '@/lib/i18n';
-import { generalAreaServiceOrder, type AreaPage } from '@/lib/area-pages';
+import { featuredAreaHubSlugs, generalAreaServiceOrder, type AreaPage } from '@/lib/area-pages';
 import { getAreaProfile } from '@/lib/local/areas';
 import { localLandingSlug } from '@/lib/local-paths';
 import { composeMeta, zipListPhrase } from '@/lib/meta-fit';
@@ -57,13 +57,14 @@ function servicesForOrdered(areaSlug: string): AreaPage['services'] {
 }
 
 const coreAlsoEs = [
-  { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
   { href: '/es/bathroom-remodeling', label: 'Remodelación de baños' },
   { href: '/es/wood-flooring', label: 'Pisos de madera' },
   { href: '/es/tile-flooring', label: 'Pisos de loseta' },
   { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
   { href: '/es/laminate-flooring', label: 'Pisos laminados' },
+  { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
   { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+  { href: '/es/fire-damage-restoration', label: 'Restauración por fuego y humo' },
   { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
   { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
 ] as const;
@@ -256,6 +257,39 @@ for (const page of esAreaPages) {
     page.hub ? hubPlainText(page.hub) : '',
   ].join('\n');
   if (!blob.includes(office)) throw new Error(`${page.slug} missing office line`);
+  const featuredHub = new Set(featuredAreaHubSlugs.map((slug) => `${slug}-tx`));
+  if (featuredHub.has(page.slug)) {
+    const hrefs = page.also.map((link) => link.href);
+    const at = (href: string) => hrefs.indexOf(href);
+    if (hrefs[0] !== '/es/bathroom-remodeling') {
+      throw new Error(`${page.path} leads with kitchen`);
+    }
+    const remodel = [
+      '/es/bathroom-remodeling',
+      '/es/wood-flooring',
+      '/es/tile-flooring',
+      '/es/vinyl-flooring',
+      '/es/laminate-flooring',
+      '/es/kitchen-remodeling',
+    ];
+    const recovery = [
+      '/es/water-damage-restoration',
+      '/es/fire-damage-restoration',
+      '/es/entire-home-repipe',
+      '/es/sewer-drain-line-replacement',
+    ];
+    for (const href of recovery) {
+      if (at(href) < 0) throw new Error(`${page.path} missing ${href}`);
+    }
+    const firstRecovery = Math.min(...recovery.map((href) => at(href)));
+    for (const href of remodel) {
+      if (at(href) > firstRecovery) throw new Error(`${page.path} puts ${href} after restoration`);
+    }
+    const leadCard = page.services[0]?.cityHref ?? '';
+    if (!leadCard.includes('bathroom-remodeling')) {
+      throw new Error(`${page.path} service cards lead with ${leadCard}`);
+    }
+  }
   if (page.slug === 'fort-bend-county-tx') {
     const invented = [...page.services.map((link) => link.cityHref), ...page.also.map((link) => link.href)].filter(
       (href) => href.includes('fort-bend-county'),
