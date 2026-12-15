@@ -1,3 +1,6 @@
+import { getAreaHubEn } from '@/lib/area-hubs/en';
+import type { AreaHubExpansion } from '@/lib/area-hubs/types';
+import { hubPlainText } from '@/lib/area-hubs/types';
 import { getArticle } from '@/lib/articles';
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { generalAreaNotes, generalAreaSlugs, type GeneralAreaSlug } from '@/lib/general-area-notes';
@@ -35,6 +38,8 @@ export type AreaPage = {
   servicesIntro?: string;
   /** Replaces "In {name}" under each service card. */
   serviceCaption?: string;
+  /** Long-form neighborhood copy, timelines, and text-only project cards. */
+  hub?: AreaHubExpansion;
   /**
    * ZIP codes this hub serves. When set, schema uses this list instead of
    * codes mentioned in the copy. The office ZIP is never a service target.
@@ -297,21 +302,24 @@ function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
   const area = getServiceArea(areaSlug);
   if (!area) throw new Error(`Missing service area for ${areaSlug}`);
   const title = remodelingTitle(area.name);
+  const hub = getAreaHubEn(areaSlug);
   return {
     slug: `${area.slug}-tx`,
     path: `/${area.slug}-tx`,
     name: area.name,
-    title,
-    description: hubDescription(area.name, area.slug, note.description),
-    lede: note.lede,
-    paragraphs: note.paragraphs,
-    faqs: note.faqs,
+    title: hub?.title ?? title,
+    description: hub?.description ?? hubDescription(area.name, area.slug, note.description),
+    lede: hub?.lede ?? note.lede,
+    paragraphs: hub?.intro ?? note.paragraphs,
+    faqs: hub?.faqs ?? note.faqs,
     heroEyebrow: 'Service area',
-    heroTitle: [`${area.name} remodeling`, 'Kitchens, baths, and floors'],
+    heroTitle: hub?.h1 ?? [`${area.name} remodeling`, 'Kitchens, baths, and floors'],
     aboutEyebrow: 'Remodeling',
     schemaName: postalPlaceLabel(area.name, area.slug),
+    servicesIntro: hub?.servicesIntro,
     services: orderedServiceLinks((serviceSlug) => `/${localLandingSlug(serviceSlug, area.slug)}`),
     also: coreServiceLinks,
+    ...(hub ? { hub } : {}),
   };
 }
 
@@ -349,6 +357,7 @@ for (const page of areaPages) {
     ...page.paragraphs,
     ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
     ...page.also.map((link) => link.label),
+    page.hub ? hubPlainText(page.hub) : '',
   ].join('\n');
   if (blockedAreaCopy.test(blob)) {
     throw new Error(`${page.path} includes a blocked phrase`);

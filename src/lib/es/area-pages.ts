@@ -1,3 +1,5 @@
+import { hubPlainText } from '@/lib/area-hubs/types';
+import { getAreaHubEs } from '@/lib/area-hubs/es';
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { esAreaCopy } from '@/lib/es/city-area-copy';
 import { generalAreaNotesEs } from '@/lib/es/general-area-notes';
@@ -102,21 +104,23 @@ function hubDescriptionEs(name: string, slug: string, current: string) {
 function generalEsPages(): readonly AreaPage[] {
   return generalAreaNotesEs.map((note) => {
     const county = note.areaSlug === 'fort-bend-county';
+    const hub = getAreaHubEs(note.areaSlug);
     return {
       slug: `${note.areaSlug}-tx`,
       path: `/es/${note.areaSlug}-tx`,
       name: note.name,
-      title: remodelingTitleEs(note.name),
-      description: hubDescriptionEs(note.name, note.areaSlug, note.description),
-      lede: note.lede,
-      paragraphs: note.paragraphs,
-      faqs: note.faqs,
+      title: hub?.title ?? remodelingTitleEs(note.name),
+      description: hub?.description ?? hubDescriptionEs(note.name, note.areaSlug, note.description),
+      lede: hub?.lede ?? note.lede,
+      paragraphs: hub?.intro ?? note.paragraphs,
+      faqs: hub?.faqs ?? note.faqs,
       services: servicesForOrdered(note.areaSlug),
       also: county ? [...coreAlsoEs, ...fortBendCityLinksEs] : coreAlsoEs,
       heroEyebrow: 'Zona de servicio',
-      heroTitle: [`Remodelación en ${note.name}`, 'Cocinas, baños y pisos'],
+      heroTitle: hub?.h1 ?? [`Remodelación en ${note.name}`, 'Cocinas, baños y pisos'],
       aboutEyebrow: 'Remodelación',
       schemaName: note.schemaName,
+      ...(hub ? { servicesIntro: hub.servicesIntro, hub } : {}),
       ...(county
         ? {
             servicesIntro:
@@ -250,6 +254,7 @@ for (const page of esAreaPages) {
     page.serviceCaption ?? '',
     ...page.paragraphs,
     ...page.faqs.flatMap((faq) => [faq.q, faq.a]),
+    page.hub ? hubPlainText(page.hub) : '',
   ].join('\n');
   if (!blob.includes(office)) throw new Error(`${page.slug} missing office line`);
   const featuredHub = new Set(featuredAreaHubSlugs.map((slug) => `${slug}-tx`));
