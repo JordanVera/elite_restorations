@@ -1089,6 +1089,16 @@ const legacyArticles: Article[] = [
       caption:
         'Un techo cubierto con lona después de una tormenta para evitar que entre agua hasta la reparación.',
     },
+    moreBodyPhotos: [
+      {
+        image: img(
+          '/images/projects/roofing/hurricane-harvey-houston-flooding-2017.jpg',
+          'Vista aérea de vecindarios y casas inundadas en Houston después del huracán Harvey en 2017.',
+        ),
+        caption:
+          'Vecindarios inundados en Houston después del huracán Harvey en 2017. Foto: Fuerza Aérea de EE. UU. / Tech. Sgt. Larry E. Reid Jr., dominio público.',
+      },
+    ],
     service: 'roofing',
     ctaTitle: '¿Quiere que vean el techo mientras se puede?',
     ctaBody: `Llame al ${phone}, o use el formulario de contacto. Antes de una tormenta, o después de una, díganos lo que puede ver desde el suelo. Salimos de ${office}.`,
@@ -2241,6 +2251,7 @@ function articleBlob(article: EsLegacyArticle) {
     article.ctaTitle,
     article.ctaBody,
     ...(article.bodyPhoto ? [article.bodyPhoto.image.alt, article.bodyPhoto.caption] : []),
+    ...(article.moreBodyPhotos ?? []).flatMap((photo) => [photo.image.alt, photo.caption]),
     ...article.sections.flatMap((section) => [
       section.heading,
       ...section.blocks.flatMap((block) => {
