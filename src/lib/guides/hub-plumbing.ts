@@ -290,7 +290,7 @@ export const sewerDrainLineGuide: ServiceGuide = {
       heading: "Clay yards, flat lots, and drains that share a slab.",
       paragraphs: [
         "Clay in Katy, Alief, Westchase, and much of Sugar Land shifts. A drain with a belly shows up as a backup, then as a wet spot, then as sewage at the lowest fixture. Flat lots do not forgive a trench that is left low against the house. We put the grade back so rain leaves the slab. Trees in Memorial, Bellaire, and The Woodlands send roots toward a joint that was already open. We replace the failed pipe. We do not promise a yard will never grow another root.",
-        "Elite Restorations is family-owned in Houston since 1993. Call " + phone + ", Monday through Saturday, 8:00 AM to 6:00 PM, from our office in west Houston. If sewage is in the house now, say so. Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber). This work is covered by Elite Restorations' 1-year workmanship warranty. The visit is where we match the permit office to the address.",
+        "Elite Restorations is family-owned in Houston since 1993. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM, from our office in west Houston. Sunday the office is closed. If sewage is in the house now, call " + phone + ", 24 hours a day, 7 days a week. Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber). This work is covered by Elite Restorations' 1-year workmanship warranty. The visit is where we match the permit office to the address.",
       ],
       points: [
         {

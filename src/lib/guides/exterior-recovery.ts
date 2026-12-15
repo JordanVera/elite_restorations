@@ -237,7 +237,7 @@ export const emergencyTarp: ServiceGuide = {
       heading: 'Houses, apartments, and low commercial roofs.',
       paragraphs: [
         'The same storm that opens a house in Katy can open a stairwell roof on an apartment building in the Energy Corridor or a low commercial roof in Westchase. The sequence does not change because the building is bigger: stay off it until it is safe, photograph the opening, cover what we can reach, and note which ceilings are wet. A property manager usually needs those photos the same day.',
-        'Board-up is the wall and the glass. A tarp is the roof. A limb can make both true. We say which openings we can secure on that visit. Flat roofs pond, so a loose cover is worse than none. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM, for an active storm or water emergency. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled visit.',
+        'Board-up is the wall and the glass. A tarp is the roof. A limb can make both true. We say which openings we can secure on that visit. Flat roofs pond, so a loose cover is worse than none. Call (713) 909-0034, 24 hours a day, 7 days a week, for an active storm or water emergency. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for a scheduled visit.',
       ],
       points: [
         { title: 'Many units', body: 'Water in a top-floor ceiling can be one unit or a stack. We ask which ceilings are wet before we treat the building as a single room.' },
@@ -273,7 +273,7 @@ export const emergencyTarp: ServiceGuide = {
     },
     {
       q: 'Can a manager reach you after office hours?',
-      a: 'For an active storm or water emergency, call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for scheduled visits. You can also text that number.',
+      a: 'For an active storm or water emergency, call (713) 909-0034, 24 hours a day, 7 days a week. Our office in west Houston is open Monday through Saturday, 8:00 AM to 6:00 PM for scheduled visits. Sunday the office is closed. You can also text that number.',
     },
   ],
 };
