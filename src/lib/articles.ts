@@ -27,9 +27,7 @@ export type Article = {
   image?: string;
   /** Visible hero alt. Set only when this photograph should render on the page. */
   imageAlt?: string;
-  /** Main body photograph when it is not the Open Graph image. */
-  hero?: Img;
-  /** Second body photograph, with a visible caption. */
+  /** Body photograph with a visible caption. Not the Open Graph image. */
   bodyPhoto?: { image: Img; caption: string };
   service?: string;
   emergency?: boolean;

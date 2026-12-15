@@ -92,7 +92,6 @@ for (const article of houstonPosts) {
     article.lede,
     article.ctaTitle,
     article.ctaBody,
-    ...(article.hero ? [article.hero.alt] : []),
     ...(article.bodyPhoto ? [article.bodyPhoto.image.alt, article.bodyPhoto.caption] : []),
     ...article.sections.flatMap((section) => [
       section.heading,
