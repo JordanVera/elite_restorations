@@ -80,6 +80,7 @@ export const spanishProjectSlugs = [
   'stone-home-re-roof-katy',
   'little-woodrows-katy-freeway',
   'wood-look-flooring-katy',
+  'stairs-floors-refresh-the-woodlands',
 ] as const;
 
 export const insurerSlugs = [
