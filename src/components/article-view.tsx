@@ -95,7 +95,7 @@ export function ArticleView({
           </ImageReveal>
         </div>
       ) : null}
-      <article className={`pb-8 md:pb-14${article.bodyPhoto ? ' pt-6 md:pt-8' : ''}`}>
+      <article className={`pb-8 md:pb-14${article.bodyPhoto || article.moreBodyPhotos?.length ? ' pt-6 md:pt-8' : ''}`}>
         <div className="gutter mx-auto max-w-[120rem]">
           <div className="max-w-[42rem] space-y-14">
             {article.bodyPhoto ? (
@@ -111,6 +111,18 @@ export function ArticleView({
                 </figcaption>
               </figure>
             ) : null}
+            {article.moreBodyPhotos?.map((photo) => (
+              <figure key={photo.image.src}>
+                <Photo
+                  image={photo.image}
+                  intrinsic
+                  sizes="(min-width: 42rem) 42rem, calc(100vw - 2.5rem)"
+                />
+                <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  {photo.caption}
+                </figcaption>
+              </figure>
+            ))}
             {article.sections.map((section) => (
               <section key={section.heading}>
                 <h2 className="font-display text-3xl tracking-[-0.03em] text-balance md:text-4xl">

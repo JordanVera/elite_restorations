@@ -471,6 +471,16 @@ export const restorationGuides: Article[] = [
       ),
       caption: 'A roof tarped after a storm to keep water out until repairs.',
     },
+    moreBodyPhotos: [
+      {
+        image: img(
+          '/images/projects/roofing/hurricane-harvey-houston-flooding-2017.jpg',
+          'Aerial view of flooded neighborhoods and homes in Houston after Hurricane Harvey in 2017.',
+        ),
+        caption:
+          'Flooded neighborhoods in Houston after Hurricane Harvey in 2017. Photo: U.S. Air Force / Tech. Sgt. Larry E. Reid Jr., public domain.',
+      },
+    ],
     service: 'roofing',
     ctaTitle: 'Want the roof looked at while you can?',
     ctaBody:
@@ -685,6 +695,7 @@ for (const article of restorationGuides) {
   const photoCopy = [
     article.bodyPhoto?.image.alt,
     article.bodyPhoto?.caption,
+    ...(article.moreBodyPhotos ?? []).flatMap((photo) => [photo.image.alt, photo.caption]),
   ].filter((line): line is string => Boolean(line));
   const blob = [article.ctaBody, ...photoCopy, ...article.sections.flatMap((section) =>
     section.blocks.flatMap((block) => (block.type === 'p' ? [block.text] : [])),

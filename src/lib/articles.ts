@@ -29,6 +29,8 @@ export type Article = {
   imageAlt?: string;
   /** Body photograph with a visible caption. Not the Open Graph image. */
   bodyPhoto?: { image: Img; caption: string };
+  /** Further captioned photographs under the first body photo. Not the Open Graph image. */
+  moreBodyPhotos?: readonly { image: Img; caption: string }[];
   service?: string;
   emergency?: boolean;
   ctaTitle: string;
