@@ -22,6 +22,7 @@ export const houstonPostsA: Article[] = [
       'houston-roof-replacement-guide',
       'storm-and-hail-roof-repair-houston',
       'friendswood-storm-prep-hail-wind',
+      'katy-tomball-hail-wind-damage-december-2026',
     ],
     faqs: [
       {

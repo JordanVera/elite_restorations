@@ -18,6 +18,7 @@ const staticHrefs = new Set([
   '/insurance-log',
   '/blog',
   '/houston-storm-damage',
+  '/katy-tx',
   '/restoration',
   '/burst-frozen-pipe-water-damage-houston',
   '/water-heater-leak-damage-houston',

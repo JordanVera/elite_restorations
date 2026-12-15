@@ -21,6 +21,7 @@ export const esPostsA: Article[] = [
       'emergency-tarp-and-board-up-houston',
       'houston-roof-replacement-guide',
       'friendswood-storm-prep-hail-wind',
+      'katy-tomball-hail-wind-damage-december-2026',
     ],
     faqs: [
       {

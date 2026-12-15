@@ -50,6 +50,7 @@ export const houstonPostSlugs = [
   'copperfield-primary-bathroom-shower-vanity-floor',
   'attic-water-heater-leak-memorial-spring-branch',
   'heights-pier-and-beam-freeze-burst-pipes',
+  'katy-tomball-hail-wind-damage-december-2026',
 ] as const;
 
 export type NeighborhoodSlug = (typeof neighborhoodSlugs)[number];
