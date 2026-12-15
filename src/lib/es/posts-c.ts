@@ -893,6 +893,7 @@ export const esPostsC: Article[] = [
       'houston-leaks-pipes-heater-dishwasher-toilet',
       'first-24-hours-water-damage-houston',
       'heights-pier-and-beam-freeze-burst-pipes',
+      'waller-west-houston-freeze-line-december-2026',
     ],
     faqs: [
       {
@@ -2170,6 +2171,7 @@ export const esPostsC: Article[] = [
       'woodlands-spring-first-freeze-prep',
       'first-24-hours-water-damage-houston',
       'houston-leaks-pipes-heater-dishwasher-toilet',
+      'waller-west-houston-freeze-line-december-2026',
     ],
     faqs: [
       {
@@ -2324,6 +2326,7 @@ export const esPostsC: Article[] = [
       'houston-hail-storm-roof-claims',
       'emergency-tarp-and-board-up-houston',
       'friendswood-storm-prep-hail-wind',
+      'waller-west-houston-freeze-line-december-2026',
     ],
     faqs: [
       {
@@ -2478,6 +2481,160 @@ export const esPostsC: Article[] = [
                 label: 'Tubos bajo una casa de The Heights',
               },
               { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
+              { href: '/es/insurance-log', label: 'Registro de fotos para el seguro' },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'waller-west-houston-freeze-line-december-2026',
+    title: 'Tubería exterior en la línea de helada del condado de Waller, 15 de diciembre',
+    metaTitle: 'Helada en Waller, 15 dic',
+    crumb: 'Helada del 15',
+    lines: ['La advertencia se detuvo', 'en el límite del condado.'],
+    description:
+      'Qué revisar en el condado de Waller y del lado de Harris, en Katy y Cypress, tras la helada del 15 de diciembre de 2026.',
+    lede: 'El martes 15 de diciembre de 2026, una advertencia de helada cubrió el condado de Waller hasta las 8:00 AM, y el condado de Harris quedó fuera. Esta nota es el recorrido por la tubería exterior en Brookshire, Waller, Hempstead y Prairie View, y la revisión más corta en Katy, Cypress, Jersey Village, Copperfield y Cinco Ranch. No es la revisión del techo tras el granizo del domingo, ni una guía para tubos en el ático.',
+    image: '/images/projects/siding/finished-exterior-corner.jpg',
+    imageAlt: 'Ladrillo y siding en el costado de una casa, donde la llave de manguera llega al jardín',
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: '¿Sale agua de una llave de manguera o entra al muro?',
+    ctaBody: `Llame al ${phone}. Las emergencias se atienden las 24 horas, los 7 días de la semana. La oficina abre de lunes a sábado, de 8:00 AM a 6:00 PM, hora del centro. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'woodlands-spring-first-freeze-prep',
+      'heights-pier-and-beam-freeze-burst-pipes',
+      'katy-tomball-hail-wind-damage-december-2026',
+    ],
+    faqs: [
+      {
+        q: '¿El condado de Harris estaba en la advertencia de helada del 15 de diciembre?',
+        a: 'No. ABC13 y el Houston Standard informaron que Harris quedó fuera. ABC13 aun así esperaba escarcha en gran parte de Harris y en los condados al sur de la Interestatal 10. KHOU esperaba que Houston y buena parte de Harris se mantuvieran sobre el punto de congelación.',
+      },
+      {
+        q: '¿Qué lugares del oeste sí entraron?',
+        a: 'El condado de Waller. Ahí están Brookshire, Waller, Hempstead y Prairie View. ABC13 también listó los condados de Austin, Washington y Montgomery, entre otros, hasta las 8:00 AM del martes. El Houston Standard reportó mínimas de hasta 28 grados en la zona advertida, que incluye Conroe. FOX 26 nombró Brenham, The Woodlands, Conroe y Livingston, sobre todo al norte de la Interestatal 10. Sealy y Bellville están en el condado de Austin, justo al oeste de Katy.',
+      },
+      {
+        q: '¿Los tubos interiores piden la misma revisión que la llave de manguera?',
+        a: 'Para esta helada ligera, ABC13 dijo que los tubos interiores van a estar bien y que la tubería exterior sin protección sí se puede dañar. FOX 26 dijo que la mayoría de los tubos deben aguantar con mínimas entre los 20 altos y los 30 bajos, y que igual conviene ver los tubos expuestos. Esta página es la llave de manguera y el contraflujo del riego. Un tubo del ático es otra página.',
+      },
+      {
+        q: '¿Quién decide si el seguro paga una línea exterior rota?',
+        a: 'Su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura, el deducible y el monto.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Lo que dijeron los reportes el martes por la mañana',
+        blocks: [
+          {
+            type: 'p',
+            text: 'El frente frío que siguió a las tormentas del domingo dejó una advertencia de helada al norte y al oeste de Houston. FOX 26 publicó una alerta del Servicio Meteorológico Nacional emitida a las 12:32 AM, hora del centro, el 15 de diciembre, con vencimiento a las 8:00 AM. La alerta nombró el condado de Waller. El Houston Standard dijo que el lunes por la mañana la vigilancia pasó a advertencia para Montgomery, Waller y condados vecinos, de la medianoche a las 8:00 AM del martes, y que Harris quedó fuera. Los pronosticadores esperaban mínimas de hasta 28 grados en la zona advertida, que incluye Conroe, y dijeron que la tubería exterior expuesta podía dañarse. El domingo, el mismo medio dijo que la vigilancia ya se había extendido al oeste, hacia el condado de Waller, con un primer pronóstico de hasta 31 grados.',
+          },
+          {
+            type: 'p',
+            text: 'ABC13 describió una helada ligera y escarcha capaces de matar plantas sensibles al frío y de dañar la tubería exterior sin protección. Dijo que los tubos interiores van a estar bien. Igual esperaba escarcha en gran parte de Harris y al sur de la Interestatal 10. KHOU, actualizado a las 6:33 AM, dijo que fuera de Houston podía haber una helada breve y escarcha en campos abiertos, mientras Houston y buena parte de Harris seguían sin congelarse. La tarde del martes se pronosticó en los 50 medios, unos 10 grados bajo la máxima normal de 65. El domingo por la noche puso el despertar de esa vigilancia entre 29 y 32 grados al norte de Houston, y Houston en los 30 medios el martes y el miércoles.',
+          },
+        ],
+      },
+      {
+        heading: 'El condado de Waller y los pueblos de ese lado',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Brookshire, Waller, Hempstead y Prairie View quedaron dentro de la advertencia porque están en el condado de Waller. Sealy y Bellville están en el condado de Austin, que ABC13 listó, y FOX 26 nombró Brenham. Después del amanecer, quite cualquier manguera de la llave. Una manguera conectada deja agua pegada al grifo. Revise la cubierta, o el grifo descubierto. Busque el contraflujo del riego cerca del medidor y mire si gotea, si saltó una tapa o si un accesorio se abrió. En un lote de Brookshire o de Hempstead, revise la llave de un taller o de un granero, y una línea de alberca o de cocina exterior si está a la intemperie. ABC13 dijo que la escarcha se derrite en una o dos horas después del amanecer, con la tarde en los 50 altos. Si las llaves están cerradas y el medidor sigue girando, el agua se está yendo.',
+          },
+          {
+            type: 'p',
+            text: 'KHOU dijo que la congelación iba a ser breve. Estas casas suelen estar sobre losa.',
+          },
+        ],
+      },
+      {
+        heading: 'Katy, Cypress, Jersey Village y Copperfield',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Katy abarca los condados de Harris, Fort Bend y Waller. Solo una dirección de Katy en el condado de Waller estaba dentro de la advertencia. Fort Bend no apareció en las listas de ABC13 ni del Houston Standard, y Harris tampoco. Cypress, Jersey Village y Copperfield están en Harris. Cinco Ranch está sobre todo en Fort Bend, con una parte en Harris. Revise una manguera que se haya quedado puesta, una llave que mire al norte en una casa de Cypress o de Copperfield, y el contraflujo del jardín en Cinco Ranch o en Jersey Village. No hace falta dejar un hilo de agua en cada llave por esta advertencia.',
+          },
+          {
+            type: 'p',
+            text: 'Si el granizo del domingo abrió el techo, eso está en la página del 13 de diciembre para Katy, Cypress y Tomball. Una mancha en el cielo por la lluvia de esa tarde no es una llave de manguera que se partió el 15 de diciembre. Tomball está en Harris, así que quedó fuera de esta advertencia, igual que Cypress.',
+          },
+        ],
+      },
+      {
+        heading: 'El mismo recorrido el miércoles por la mañana',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La advertencia que publicó FOX 26 venció a las 8:00 AM del martes. ABC13 dijo que el miércoles por la mañana va a estar casi igual de frío, con mínimas entre los 30 bajos y medios y posible escarcha otra vez, y que para el jueves las mañanas vuelven a los 40. KHOU puso las mañanas del miércoles y del jueves en los 30 y 40, con máximas en los 50 y 60, y tiempo seco esos días. Recorra las mismas llaves el miércoles 16 de diciembre, antes de volver a conectar las mangueras. KHOU dio al viernes una probabilidad ligera de lluvia con otro frente frío. FOX 26 espera chubascos el viernes y el sábado, que bajan el domingo, sin amenaza de tormentas severas y con probabilidades que no son muy altas. Cierre una llave que gotee antes de esa lluvia. ABC13 dijo que un frente en Nochebuena podría dejar una helada ligera la mañana de Navidad, y que la precipitación congelada queda demasiado lejos para afirmarla.',
+          },
+        ],
+      },
+      {
+        heading: 'Si la línea exterior se abrió',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cuando se derrita la escarcha, mire el ladrillo, el jardín y la tierra bajo la llave. Una raya oscura en el muro, un charco que sigue ahí cuando el pasto ya secó, o un grifo que no cierra, quiere decir que falló la llave o el tramo corto dentro del muro. Ciérrela si la manija todavía gira. Si no gira, cierre el agua en el medidor y abra una llave adentro para que la línea no quede con presión. Fotografíe la llave, el muro y el medidor antes de cambiar el grifo. Una rotura de golpe y un goteo de meses no son lo mismo.',
+          },
+          {
+            type: 'p',
+            text: 'Si el agua entró al muro o al garaje, llame al (713) 909-0034. Una toalla sobre el ladrillo no seca la cavidad. Buscamos el borde húmedo y lo secamos. Plomería realizada bajo la Licencia de Maestro Plomero de Texas #39809 (Christopher M. Powell, Responsible Master Plumber). La restauración por agua lleva un año de mano de obra. Ese año no cubre materiales. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura, el deducible y el monto. No espere esa llamada para cerrar el agua.',
+          },
+          {
+            type: 'list',
+            items: [
+              'En el condado de Waller, revise llaves, el contraflujo y cualquier grifo de taller después del amanecer.',
+              'En Katy, Cypress, Jersey Village, Copperfield y Cinco Ranch, revise una manguera puesta y cualquier llave expuesta.',
+              'Haga el mismo recorrido el miércoles por la mañana.',
+              'Si el agua corre, ciérrela, tome fotos y llame.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+              { href: '/es/insurance-claims', label: 'Ayuda con reclamos de seguro' },
+              { href: '/es/katy-tx', label: 'Katy' },
+              { href: '/es/cypress-tx', label: 'Cypress' },
+              { href: '/es/jersey-village-tx', label: 'Jersey Village' },
+              { href: '/es/copperfield-tx', label: 'Copperfield' },
+              { href: '/es/water-damage-restoration-katy-tx', label: 'Daño de agua en Katy' },
+              { href: '/es/water-damage-restoration-cypress-tx', label: 'Daño de agua en Cypress' },
+              {
+                href: '/es/water-damage-restoration-jersey-village-tx',
+                label: 'Daño de agua en Jersey Village',
+              },
+              {
+                href: '/es/water-damage-restoration-copperfield-tx',
+                label: 'Daño de agua en Copperfield',
+              },
+              {
+                href: '/es/blog/woodlands-spring-first-freeze-prep',
+                label: 'Preparar The Woodlands y Spring para una helada',
+              },
+              {
+                href: '/es/blog/heights-pier-and-beam-freeze-burst-pipes',
+                label: 'Tubos bajo una casa de The Heights',
+              },
+              {
+                href: '/es/blog/katy-tomball-hail-wind-damage-december-2026',
+                label: 'Granizo y viento del 13 de diciembre en Katy y Tomball',
+              },
+              {
+                href: '/es/blog/first-24-hours-water-damage-houston',
+                label: 'Las primeras 24 horas tras un daño de agua',
+              },
+              {
+                href: '/es/blog/houston-leaks-pipes-heater-dishwasher-toilet',
+                label: 'Tuberías, calentadores, lavavajillas e inodoros',
+              },
               { href: '/es/insurance-log', label: 'Registro de fotos para el seguro' },
               { href: '/es/contact', label: 'Contacto' },
             ],
