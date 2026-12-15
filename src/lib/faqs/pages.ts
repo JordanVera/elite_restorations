@@ -115,7 +115,7 @@ export const waterFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How fast can you get there after a pipe breaks?",
-      a: `Call ${phone}, Monday through Saturday, 8:00 AM to 6:00 PM, if water is still moving. Shut the main if you can do it safely. We tell you the next step. We do not promise a drive time. The morning after a hard freeze, a lot of Houston calls at once. Calling still puts you in line.`,
+      a: `Call ${phone}, 24 hours a day, 7 days a week, if water is still moving. Shut the main if you can do it safely. We tell you the next step. We do not promise a drive time. The morning after a hard freeze, a lot of Houston calls at once. Calling still puts you in line. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed.`,
     },
     {
       q: "What did the February 2021 freeze do to Houston pipes?",
@@ -149,7 +149,7 @@ export const waterFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How fast can you come for a water heater flood?",
-      a: `Call ${phone} if water is spreading. We answer Monday through Saturday, 8:00 AM to 6:00 PM for an active water emergency, and tell you the next safe step. A garage heater that has already emptied into the yard is urgent if it also ran into the house. We do not promise a minute count.`,
+      a: `Call ${phone} if water is spreading. We answer 24 hours a day, 7 days a week, for an active water emergency, and tell you the next safe step. A garage heater that has already emptied into the yard is urgent if it also ran into the house. We do not promise a minute count. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed.`,
     },
     {
       q: "Are attic and garage water heaters different in Houston?",
@@ -183,7 +183,7 @@ export const waterFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How fast can you come out?",
-      a: `If water is spreading across the kitchen, call ${phone}, Monday through Saturday, 8:00 AM to 6:00 PM. Stop the cycle. Shut the valve under the sink if you can do it safely. We tell you the next step. A dried stain from last month is a scheduled visit, Monday through Saturday, 8:00 AM to 6:00 PM.`,
+      a: `If water is spreading across the kitchen, call ${phone}, 24 hours a day, 7 days a week. Stop the cycle. Shut the valve under the sink if you can do it safely. We tell you the next step. A dried stain from last month is a scheduled visit, Monday through Saturday, 8:00 AM to 6:00 PM.`,
     },
     {
       q: "Is a burst supply line different from a bad door gasket?",
@@ -217,7 +217,7 @@ export const waterFaqs: Record<string, Faq[]> = {
     },
     {
       q: "How fast can you come for a toilet overflow?",
-      a: `Call ${phone} if water is still spreading or it smells like sewage. We answer Monday through Saturday, 8:00 AM to 6:00 PM for active water, and tell you the next safe step. A small overflow you already stopped is still worth a look if it reached the baseboard or the unit below.`,
+      a: `Call ${phone} if water is still spreading or it smells like sewage. We answer 24 hours a day, 7 days a week for active water, and tell you the next safe step. A small overflow you already stopped is still worth a look if it reached the baseboard or the unit below. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed.`,
     },
     {
       q: "Is a clogged toilet the same as a supply line that split?",
@@ -308,7 +308,7 @@ export const restorationFaqs: Faq[] = [
   },
   {
     q: "Do you restore apartments and commercial buildings too?",
-    a: "Yes. Managers and owners can call, Monday through Saturday, 8:00 AM to 6:00 PM, if the emergency is still going. Have the address, the access, and which units are wet. Houses use the same trades. We are a family company in Houston since 1993. We are independent of every insurer.",
+    a: "Yes. Managers and owners can call, 24 hours a day, 7 days a week, if the emergency is still going. Have the address, the access, and which units are wet. Houses use the same trades. We are a family company in Houston since 1993. We are independent of every insurer. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed.",
   },
 ];
 

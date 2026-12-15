@@ -67,7 +67,7 @@ export default async function SpanishContactPage({
               <div className="flex gap-3">
                 <Clock className="size-4 text-accent-ink" aria-hidden />
                 <dd>
-                  De lunes a sábado, de 8:00 AM a 6:00 PM. El domingo la oficina está cerrada. Si es una emergencia de agua o de tormenta, llame, lunes a sábado, de 8 a.m. a 6 p.m.
+                  De lunes a sábado, de 8:00 AM a 6:00 PM. El domingo la oficina está cerrada. Si es una emergencia de agua o de tormenta, llame las 24 horas, los 7 días.
                 </dd>
               </div>
               <div className="flex gap-3">

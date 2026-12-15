@@ -3,7 +3,7 @@ import { hailRidgeFigure } from "@/lib/topic-photos";
 
 export const commercialGuide: ServiceGuide = {
   process: [
-    { title: "Take the building facts", body: "Unit count or suite count, where water is showing, gate or roof access, and who can authorize the work. A house and a 40-unit building do not start the same way. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM, for an active storm or water emergency." },
+    { title: "Take the building facts", body: "Unit count or suite count, where water is showing, gate or roof access, and who can authorize the work. A house and a 40-unit building do not start the same way. Call (713) 909-0034, 24 hours a day, 7 days a week, for an active storm or water emergency." },
     { title: "Make it safer", body: "If lightning is close, or the wind makes the roof unsafe, we wait and tell you the next safe step. Broken glass and a sagging ceiling are reasons to keep people out of that area." },
     { title: "Photograph by unit", body: "Wide shots, close shots, and a note of which unit or suite is wet. Managers need a record they can hand to an owner and to an insurer. We take that set before covers and drywall hide it." },
     { title: "Stop more water", body: "Tarp a roof opening when it is safe. Board a broken storefront or stairwell. Extract standing water. Those steps limit more damage. They are not a promise the policy will pay them back." },
@@ -19,7 +19,7 @@ export const commercialGuide: ServiceGuide = {
         "We have done house work in Houston since 1993, and the same family company takes the building calls. You hire us for the repair, not a national brand and not the insurer. You hire us. The insurer decides the claim. If you need a crew that will also rebuild drywall and roofing after the dry-out, that is the point of keeping one team.",
       ],
       points: [
-        { title: "One number", body: "Call (713) 909-0034 for an active emergency, Monday through Saturday, 8:00 AM to 6:00 PM. Office hours for a scheduled walk are Monday through Saturday, 8:00 AM to 6:00 PM, at our office in west Houston." },
+        { title: "One number", body: "Call (713) 909-0034 for an active emergency, 24 hours a day, 7 days a week. Office hours for a scheduled walk are Monday through Saturday, 8:00 AM to 6:00 PM, at our office in west Houston." },
         { title: "Who can approve", body: "Tell us if a board, an owner, or an on-site manager has to authorize tarping or drywall. We would rather know before we open a ceiling." },
         { title: "Houses too", body: "The same company restores houses. The commercial page exists so a manager can see the building work without reading a kitchen page." },
       ],
@@ -79,7 +79,7 @@ export const commercialGuide: ServiceGuide = {
     },
   ],
   faqs: [
-    { q: "Do you respond to apartment communities and commercial buildings?", a: "Yes. Property managers, HOAs, and building owners can call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM, for an active storm or water emergency. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM." },
+    { q: "Do you respond to apartment communities and commercial buildings?", a: "Yes. Property managers, HOAs, and building owners can call (713) 909-0034, 24 hours a day, 7 days a week, for an active storm or water emergency. Scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM." },
     { q: "Do you work with insurance-company customers?", a: "Yes. We work for the owner or the manager who hires us. We do not represent the insurer. We are not public adjusters." },
     { q: "Can you tarp a low-slope roof and board up glass on the same building?", a: "Yes, when both are damaged and it is safe. They are different tasks. We will say which openings we can secure on that visit." },
     { q: "How do you handle water in more than one unit?", a: "We list the units that are wet, extract and dry those areas, and we do not assume the whole building is involved. You get photos tied to the locations." },
