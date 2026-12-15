@@ -23,6 +23,8 @@ export type Article = {
   description: string;
   lede: string;
   image?: string;
+  /** Visible hero alt. Set only when this photograph should render on the page. */
+  imageAlt?: string;
   service?: string;
   emergency?: boolean;
   ctaTitle: string;
@@ -499,7 +501,8 @@ export const articles: Article[] = [
     description:
       'What to do first when a Houston pipe freezes or bursts: shut off the water, open faucets, photograph the damage, and when to call for drying.',
     lede: 'A hard freeze is uncommon in Houston, and that is why the pipes that fail are usually the ones nobody looked at: an attic line, an exterior wall, or a hose bib. If water is already out, stop it before you do anything else.',
-    image: '/images/services/water-damage-restoration.jpg',
+    image: '/images/projects/restoration/freeze-burst-pipe-ceiling.jpg',
+    imageAlt: 'Ceiling water damage from a burst frozen pipe in a Houston home',
     service: 'water-damage-restoration',
     emergency: true,
     ctaTitle: 'Water still coming in?',

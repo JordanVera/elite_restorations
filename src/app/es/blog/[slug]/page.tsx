@@ -28,6 +28,7 @@ export async function generateMetadata({
     path: post.path,
     locale: 'es',
     image: post.image,
+    imageAlt: post.imageAlt,
     languages: languageAlternates(`/${slug}`, post.path),
   });
 }
