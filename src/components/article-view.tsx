@@ -32,7 +32,8 @@ export function ArticleView({
   const path = es ? `/es/blog/${article.slug}` : articlePath(article.slug);
   const service = article.service ? getService(article.service) : undefined;
   const hero =
-    article.image && article.imageAlt ? img(article.image, article.imageAlt) : undefined;
+    article.hero ??
+    (article.image && article.imageAlt ? img(article.image, article.imageAlt) : undefined);
   const related = (relatedArticles ??
     article.related
       .map((slug) => getArticle(slug))
@@ -95,9 +96,21 @@ export function ArticleView({
           </ImageReveal>
         </div>
       ) : null}
-      <article className="pb-8 md:pb-14">
+      <article className={`pb-8 md:pb-14${article.bodyPhoto ? ' pt-6 md:pt-8' : ''}`}>
         <div className="gutter mx-auto max-w-[120rem]">
           <div className="max-w-[42rem] space-y-14">
+            {article.bodyPhoto ? (
+              <figure>
+                <Photo
+                  image={article.bodyPhoto.image}
+                  intrinsic
+                  sizes="(min-width: 42rem) 42rem, calc(100vw - 2.5rem)"
+                />
+                <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  {article.bodyPhoto.caption}
+                </figcaption>
+              </figure>
+            ) : null}
             {article.sections.map((section) => (
               <section key={section.heading}>
                 <h2 className="font-display text-3xl tracking-[-0.03em] text-balance md:text-4xl">

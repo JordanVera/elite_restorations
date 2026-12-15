@@ -1,6 +1,7 @@
 import { fieldNotes } from '@/lib/field-notes';
 import { hoaTips } from '@/lib/hoa-tips';
 import { houstonPosts } from '@/lib/houston-posts';
+import type { Img } from '@/lib/images';
 import { restorationGuides } from '@/lib/restoration-guides';
 
 export type ArticleBlock =
@@ -22,9 +23,14 @@ export type Article = {
   lines: readonly string[];
   description: string;
   lede: string;
+  /** Open Graph image. Body photos are separate and do not replace this. */
   image?: string;
   /** Visible hero alt. Set only when this photograph should render on the page. */
   imageAlt?: string;
+  /** Main body photograph when it is not the Open Graph image. */
+  hero?: Img;
+  /** Second body photograph, with a visible caption. */
+  bodyPhoto?: { image: Img; caption: string };
   service?: string;
   emergency?: boolean;
   ctaTitle: string;
