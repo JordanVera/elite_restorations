@@ -1,4 +1,5 @@
 import type { Article } from '@/lib/articles';
+import { img } from '@/lib/images';
 
 export const houstonPostsA: Article[] = [
   {
@@ -467,6 +468,18 @@ export const houstonPostsA: Article[] = [
       'How flood water from a bayou or creek differs from a pipe break, and how a Houston house gets dried and rebuilt.',
     lede: 'Water that rises from a bayou, a creek, or a street isn\'t the same job as a burst pipe. The dry-out can look similar. The claim often does not.',
     image: '/images/projects/restoration/air-movers-drying.jpg',
+    // Page photos only. The ceiling file is an illustration, not a project photo.
+    hero: img(
+      '/images/projects/restoration/freeze-burst-pipe-ceiling.jpg',
+      'Ceiling water damage from a burst pipe in a Houston home',
+    ),
+    bodyPhoto: {
+      image: img(
+        '/images/projects/restoration/air-movers-drying.jpg',
+        'Air movers drying a water-damaged room before the rebuild',
+      ),
+      caption: 'Air movers drying a water-damaged room before the rebuild.',
+    },
     service: 'water-damage-restoration',
     emergency: true,
     ctaTitle: 'Did water rise into the house?',
