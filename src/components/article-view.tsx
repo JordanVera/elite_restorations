@@ -32,8 +32,7 @@ export function ArticleView({
   const path = es ? `/es/blog/${article.slug}` : articlePath(article.slug);
   const service = article.service ? getService(article.service) : undefined;
   const hero =
-    article.hero ??
-    (article.image && article.imageAlt ? img(article.image, article.imageAlt) : undefined);
+    article.image && article.imageAlt ? img(article.image, article.imageAlt) : undefined;
   const related = (relatedArticles ??
     article.related
       .map((slug) => getArticle(slug))
