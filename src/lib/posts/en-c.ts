@@ -891,6 +891,7 @@ export const houstonPostsC: Article[] = [
       'houston-leaks-pipes-heater-dishwasher-toilet',
       'first-24-hours-water-damage-houston',
       'heights-pier-and-beam-freeze-burst-pipes',
+      'waller-west-houston-freeze-line-december-2026',
     ],
     faqs: [
       {
@@ -2134,6 +2135,7 @@ export const houstonPostsC: Article[] = [
       'woodlands-spring-first-freeze-prep',
       'first-24-hours-water-damage-houston',
       'houston-leaks-pipes-heater-dishwasher-toilet',
+      'waller-west-houston-freeze-line-december-2026',
     ],
     faqs: [
       {
@@ -2289,6 +2291,7 @@ export const houstonPostsC: Article[] = [
       'houston-hail-storm-roof-claims',
       'emergency-tarp-and-board-up-houston',
       'friendswood-storm-prep-hail-wind',
+      'waller-west-houston-freeze-line-december-2026',
     ],
     faqs: [
       {
@@ -2434,6 +2437,169 @@ export const houstonPostsC: Article[] = [
                 label: 'Pipes under a Heights bungalow',
               },
               { href: '/houston-storm-damage', label: 'Houston storm damage help' },
+              { href: '/insurance-log', label: 'Room-by-room insurance photo log' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'waller-west-houston-freeze-line-december-2026',
+    title: 'Outdoor plumbing on the Waller County freeze line, December 15',
+    metaTitle: 'Waller Freeze Line, Dec 15',
+    crumb: 'Dec 15 freeze',
+    lines: ['The warning stopped', 'at the county line.'],
+    description:
+      'What to check in Waller County and on the Harris County side of Katy and Cypress after the December 15, 2026 freeze warning.',
+    lede: 'On Tuesday, December 15, 2026, a freeze warning covered Waller County until 8:00 AM, and Harris County was outside it. This note is the walk around exposed outdoor plumbing in Brookshire, Waller, Hempstead, and Prairie View, and the shorter look in Katy, Cypress, Jersey Village, Copperfield, and Cinco Ranch. It is not a roof check after Sunday\'s hail, and it is not a guide for pipes in an attic.',
+    image: '/images/projects/siding/finished-exterior-corner.jpg',
+    imageAlt: 'Brick and siding on the side of a house, where a hose bib meets the planted bed',
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: 'Is water coming off a hose bib or into the wall?',
+    ctaBody:
+      'Call (713) 909-0034. Emergencies are answered 24 hours a day, 7 days a week. The office is open Monday through Saturday, 8:00 AM to 6:00 PM CT. Family-owned, serving Houston since 1993.',
+    related: [
+      'woodlands-spring-first-freeze-prep',
+      'heights-pier-and-beam-freeze-burst-pipes',
+      'katy-tomball-hail-wind-damage-december-2026',
+    ],
+    faqs: [
+      {
+        q: 'Was Harris County under the freeze warning on December 15?',
+        a: 'No. ABC13 and the Houston Standard reported that Harris County was outside the warning. ABC13 still expected frost across large portions of Harris County and in counties south of Interstate 10. KHOU expected Houston and much of Harris County to stay above freezing.',
+      },
+      {
+        q: 'Which west-side places were inside the warning?',
+        a: 'Waller County was. Brookshire, Waller, Hempstead, and Prairie View are in that county. ABC13 also listed Austin, Washington, and Montgomery counties, among others, through 8:00 AM Tuesday. The Houston Standard reported lows as cold as 28 degrees in the warned area, including Conroe. FOX 26 named Brenham, The Woodlands, Conroe, and Livingston, mainly north of Interstate 10. Sealy and Bellville are in Austin County, just west of Katy.',
+      },
+      {
+        q: 'Do interior pipes need the same check as a hose bib?',
+        a: 'ABC13 said interior pipes will be just fine for this light freeze, and that unprotected outdoor plumbing could be damaged. FOX 26 said most pipes should be fine with lows in the upper 20s to low 30s, and that exposed pipes are still worth a look. This page is the hose bib and the backflow. An attic line is a different page.',
+      },
+      {
+        q: 'Who decides whether a split outdoor line is covered?',
+        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'What the reports said Tuesday morning',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The cold front behind Sunday\'s storms left a freeze warning north and west of Houston. FOX 26 carried a National Weather Service alert issued at 12:32 AM CST on December 15 and set to expire at 8:00 AM CST. The alert named Waller County. The Houston Standard said the watch was upgraded Monday morning for Montgomery, Waller, and surrounding counties, from midnight to 8:00 AM Tuesday, and that Harris County was outside it. Forecasters expected lows as cold as 28 degrees in the warned area, which includes Conroe, and said exposed outdoor plumbing could sustain damage. On Sunday the Houston Standard said the watch had already been extended west into Waller County, with an early forecast as low as 31 degrees.',
+          },
+          {
+            type: 'p',
+            text: 'ABC13 described a light freeze and frost that could kill cold-sensitive plants and possibly damage unprotected outdoor plumbing. It said interior pipes will be just fine. Frost was still expected across large portions of Harris County and south of Interstate 10. It should melt within an hour or two of sunrise, with afternoon temperatures in the upper 50s. KHOU, updated at 6:33 AM CST, said places outside Houston could see a brief light freeze and frost in open fields, while Houston and much of Harris County stayed above freezing. Tuesday afternoon was forecast in the mid-50s, about 10 degrees below Houston\'s normal high of 65. On Monday evening FOX 26 put the likely freeze mainly north of Interstate 10, at The Woodlands, Brenham, Conroe, and Livingston, and said most pipes should be fine with lows in the upper 20s to low 30s if exposed pipes were checked. On Sunday evening that station had wake-up readings as low as 29 to 32 degrees in the watch north of Houston, and Houston in the mid-30s Tuesday and Wednesday mornings.',
+          },
+        ],
+      },
+      {
+        heading: 'Waller County, and the towns on that side of the line',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Brookshire, Waller, Hempstead, and Prairie View were inside the warning because they are in Waller County. Sealy and Bellville are in Austin County, which ABC13 listed, and FOX 26 named Brenham. After sunrise, take any hose off the bib. A hose left connected holds water against the faucet. Check the cover, or the bare faucet. Find the irrigation backflow near the meter and look for a drip, a popped cap, or a fitting that opened. On an acreage lot in Brookshire or Hempstead, check a spigot on a shop or a barn in the wind, and any exposed pool fill line or outdoor kitchen faucet. ABC13 said frost melts within an hour or two, which is when a split usually shows. If the faucets are off and the meter is still turning, water is leaving somewhere.',
+          },
+          {
+            type: 'p',
+            text: 'KHOU said the freezing would be short-lived. These houses are mostly on slabs. Attic lines in The Woodlands, and pipes under a bungalow in the Heights, are other pages.',
+          },
+        ],
+      },
+      {
+        heading: 'Katy, Cypress, Jersey Village, and Copperfield',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Katy reaches across Harris, Fort Bend, and Waller counties. Only a Katy address in Waller County was inside the warning. Fort Bend was not on the lists ABC13 or the Houston Standard published, and Harris County was left off both. Cypress, Jersey Village, and Copperfield are in Harris County. Cinco Ranch is mostly in Fort Bend County, with a portion in Harris County. Check a hose left on a bib, a north-facing faucet on a house in Cypress or Copperfield, and a backflow in the yard at Cinco Ranch or Jersey Village. You do not need to drip every faucet for this warning.',
+          },
+          {
+            type: 'p',
+            text: 'If Sunday\'s hail opened the roof, that is the December 13 page for Katy, Cypress, and Tomball. A ceiling stain from rain that got in that afternoon is not a bib that split on December 15. Tomball is in Harris County, so it sat outside this warning the same way Cypress did.',
+          },
+        ],
+      },
+      {
+        heading: 'Walk it again Wednesday morning',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The warning FOX 26 carried expired at 8:00 AM Tuesday. ABC13 said Wednesday morning will be about as cold, with lows in the low-to-mid 30s and patchy frost possible again, then mornings back in the 40s by Thursday. KHOU put Wednesday and Thursday mornings in the 30s and 40s, with highs in the 50s and 60s and dry weather those days. Walk the same bibs on Wednesday, December 16, before the hoses go back on. KHOU gave Friday a slight chance of rain with another cold front. FOX 26 expects showers Friday and Saturday, winding down Sunday, with no severe threat and chances that are not extremely high. Close a dripping bib before that rain so you can tell a leak from the weather. ABC13 said a Christmas Eve front could mean a light freeze on Christmas morning, and that frozen precipitation is too far out to call. KHOU said those details can still change.',
+          },
+        ],
+      },
+      {
+        heading: 'If the outdoor line opened',
+        blocks: [
+          {
+            type: 'p',
+            text: 'After the frost melts, look at the brick, the planted bed, and the soil under the bib. A dark streak on the wall, a puddle that remains after the grass dries, or a faucet that will not close means the bib or the short pipe inside the wall gave up. Shut the bib if the handle still works. If it does not, shut the water at the meter, and open a faucet inside so the line is not holding pressure. Stay out of standing water near an outlet. Photograph the bib, the wall, and the meter before anyone changes the faucet. A sudden split and a bib that has dripped for months are different. We write down what we see. We do not rename an old drip as this freeze.',
+          },
+          {
+            type: 'p',
+            text: 'If water ran into the wall or the garage, call (713) 909-0034. A towel on the brick does not dry the cavity. We find the wet edge and dry it. Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber). Water restoration carries a 1-year workmanship warranty. There is no materials warranty. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount. Do not wait on that call to shut the water off. The office is open Monday through Saturday, 8:00 AM to 6:00 PM CT. Emergencies are answered 24 hours a day, 7 days a week.',
+          },
+          {
+            type: 'list',
+            items: [
+              'In Waller County, check bibs, the backflow, and any shop faucet after sunrise.',
+              'In Katy, Cypress, Jersey Village, Copperfield, and Cinco Ranch, check a hose left on and any exposed bib.',
+              'Walk the same spots again Wednesday morning.',
+              'If water is running, shut it off, take photos, and call.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              { href: '/insurance-claims', label: 'Insurance claim help' },
+              { href: '/katy-tx', label: 'Katy' },
+              { href: '/cypress-tx', label: 'Cypress' },
+              { href: '/jersey-village-tx', label: 'Jersey Village' },
+              { href: '/copperfield-tx', label: 'Copperfield' },
+              { href: '/water-damage-restoration-katy-tx', label: 'Water damage in Katy' },
+              { href: '/water-damage-restoration-cypress-tx', label: 'Water damage in Cypress' },
+              {
+                href: '/water-damage-restoration-jersey-village-tx',
+                label: 'Water damage in Jersey Village',
+              },
+              {
+                href: '/water-damage-restoration-copperfield-tx',
+                label: 'Water damage in Copperfield',
+              },
+              {
+                href: '/frozen-and-burst-pipes-in-houston',
+                label: 'Frozen and burst pipes in Houston',
+              },
+              {
+                href: '/burst-frozen-pipe-water-damage-houston',
+                label: 'Burst pipe water damage',
+              },
+              {
+                href: '/woodlands-spring-first-freeze-prep',
+                label: 'Freeze prep for The Woodlands and Spring',
+              },
+              {
+                href: '/heights-pier-and-beam-freeze-burst-pipes',
+                label: 'Pipes under a Heights bungalow',
+              },
+              {
+                href: '/katy-tomball-hail-wind-damage-december-2026',
+                label: 'December 13 hail and wind in Katy and Tomball',
+              },
+              {
+                href: '/first-24-hours-water-damage-houston',
+                label: 'The first 24 hours after water damage',
+              },
+              {
+                href: '/houston-leaks-pipes-heater-dishwasher-toilet',
+                label: 'Pipes, heaters, dishwashers, and toilets',
+              },
               { href: '/insurance-log', label: 'Room-by-room insurance photo log' },
               { href: '/contact', label: 'Contact' },
             ],
