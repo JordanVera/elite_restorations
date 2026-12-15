@@ -1364,6 +1364,7 @@ export const esPostsC: Article[] = [
       'houston-hail-storm-roof-claims',
       'emergency-tarp-and-board-up-houston',
       'gutter-size-for-houston-rain',
+      'katy-tomball-hail-wind-damage-december-2026',
     ],
     faqs: [
       {
@@ -2298,6 +2299,186 @@ export const esPostsC: Article[] = [
                 href: '/es/blog/houston-leaks-pipes-heater-dishwasher-toilet',
                 label: 'Tubos reventados, calentadores, lavavajillas e inodoros',
               },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'katy-tomball-hail-wind-damage-december-2026',
+    title: 'Granizo y viento del 13 de diciembre en Katy, Fulshear, Cypress y Tomball',
+    metaTitle: 'Granizo del 13 en Katy',
+    crumb: 'Granizo del 13',
+    lines: ['Tras el 13 de diciembre,', 'granizo y viento.'],
+    description:
+      'Qué revisar en Katy, Fulshear, Cypress y Tomball tras el granizo y el viento del 13 de diciembre de 2026.',
+    lede: 'El 15 de diciembre de 2026, las casas de Fulshear, Katy, Cypress y Tomball llevan dos días desde las tormentas del domingo por la tarde. KHOU informó que una de las tormentas más fuertes se formó cerca de Richmond y siguió hacia Katy, Cypress y Tomball. Esta nota dice qué mirar en la casa ahora, y qué vigilar mientras un frente frío y una vigilancia de helada siguen a esa lluvia.',
+    image: '/images/hail-damage-ridge-shingles.jpg',
+    service: 'hail-damage-roof-repair',
+    emergency: true,
+    ctaTitle: '¿El techo está abierto, o quiere que lo veamos?',
+    ctaBody: `Llame al ${phone}. Ponemos lona si hay una abertura y es seguro subir, y revisamos un techo cerrado de día. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'houston-hail-storm-roof-claims',
+      'emergency-tarp-and-board-up-houston',
+      'friendswood-storm-prep-hail-wind',
+    ],
+    faqs: [
+      {
+        q: '¿Dónde cayó el granizo más grande el 13 de diciembre?',
+        a: 'KHOU reportó granizo del tamaño de una pelota de golf, de 1.75 pulgadas, cerca de FM 2855 y Stockdick School Road, al noroeste de Katy. El mismo reporte incluyó granizo de 1 a 1.5 pulgadas en Katy y Fulshear. ABC13 reportó granizo del tamaño de una moneda de 25 centavos, con lluvia, en partes de Katy y Tomball.',
+      },
+      {
+        q: '¿Conviene subirse al techo?',
+        a: 'No. Quédese en el suelo si la pendiente está mojada o inclinada, y aléjese de cables y postes caídos. Desde abajo, busque tejas en el jardín, canaletas abolladas, vidrio roto, una barda vencida y una cubierta de patio corrida. Llame al (713) 909-0034 para una inspección cuando sea seguro subir.',
+      },
+      {
+        q: '¿Cuándo hace falta la lona?',
+        a: 'Cuando la madera del techo está abierta, cuando una rama la atravesó, o cuando la lluvia entra a la casa. Fotografíe primero, si puede hacerlo sin riesgo, y luego cubra. Un techo cerrado y solo abollado puede esperar al día. La lona cubre. No es un techo nuevo.',
+      },
+      {
+        q: '¿Quién decide si paga el reclamo de la casa?',
+        a: 'Su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura, el deducible y el monto.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Lo que dicen los reportes',
+        blocks: [
+          {
+            type: 'p',
+            text: 'KHOU informó que una de las tormentas más fuertes del domingo 13 de diciembre de 2026 se formó cerca de Richmond y avanzó hacia Katy, Cypress y Tomball esa tarde. Hubo granizo del tamaño de una pelota de golf, de 1.75 pulgadas, cerca de FM 2855 y Stockdick School Road, al noroeste de Katy. Otros reportes, de 1 a 1.5 pulgadas, salieron de Katy y de Fulshear.',
+          },
+          {
+            type: 'p',
+            text: 'ABC13 informó que granizo del tamaño de una moneda de 25 centavos, y lluvia, pegaron en partes de Katy y de Tomball, cortaron la luz y dañaron propiedad. En un festival de Market Street, en Tomball, se volaron toldos. El Houston Standard publicó un informe preliminar del Servicio Meteorológico Nacional: cayeron de cuatro a seis postes de luz en Hicks Street, al este de la Texas 249, en Tomball, con vientos estimados en 65 millas por hora. No se acerque a un poste o a un cable caído. El toldo de un festival y la cubierta del patio de una casa no son la misma estructura.',
+          },
+          {
+            type: 'p',
+            text: 'La vigilancia de tormenta severa se canceló a las 8:06 de la noche del domingo, según FOX 26 y el Houston Standard. Después pasó un frente frío. Había una vigilancia de helada al norte de Houston para la mañana del martes 15 de diciembre de 2026.',
+          },
+        ],
+      },
+      {
+        heading: 'El techo y las canaletas',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Desde el jardín, mire cada pendiente que alcance a ver, incluida la de atrás si una barda lateral se lo permite. Tejas en el pasto, gránulo junto a un bajante y una cumbrera levantada son las pistas desde el suelo. Un granizo de este tamaño puede golpear el asfalto y dejar el techo parejo desde la calle. El metal blando lo enseña antes. Revise canaletas, bajantes, tapas de ventilación y las aletas del aire que se vean sin escalera.',
+          },
+          {
+            type: 'p',
+            text: 'Un rancho en una calle vieja de Cypress y una casa de dos pisos en una sección nueva de Katy o de Fulshear pueden pasar la misma tormenta y mostrar marcas distintas. Vemos las pendientes que dieron a la tormenta en esta dirección. No se suba a una pendiente mojada o inclinada. Si entra luz por un hoyo, o hay agua en el cielo, el techo necesita cubierta. Un techo cerrado puede esperar una inspección de día.',
+          },
+        ],
+      },
+      {
+        heading: 'Siding, ventanas, bardas y cubiertas',
+        blocks: [
+          {
+            type: 'p',
+            text: 'El granizo puede marcar el siding de vinil o de metal, y puede romper una ventana o un mosquitero. El viento jala las esquinas, los plafones y el marco que ya estaba flojo. Una ventana rota, o una puerta que no cierra, pide tablas. Fotografíe la abertura, aleje a la gente del vidrio y llame al (713) 909-0034.',
+          },
+          {
+            type: 'p',
+            text: 'Revise los postes de la barda en las esquinas y junto a los portones, y anote el panel caído antes de reconstruir la línea. Un portón que no atranca puede encontrar un carro o una ventana en la próxima noche de viento. En la cubierta del patio, la cochera techada o el porche cerrado, busque un poste corrido, un panel levantado y tornillos salidos de la viga. Fotografíe eso antes de enderezarlo.',
+          },
+        ],
+      },
+      {
+        heading: 'Fotos y el reclamo',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Tome fotos amplias de cada lado y fotos de cerca de la abolladura, el vidrio roto, la teja levantada y cualquier mancha en el cielo. Deje la fecha de la cámara. Anote el cuarto y el lado de la casa.',
+          },
+          {
+            type: 'p',
+            text: 'Si va a abrir un reclamo del seguro de la casa, llame a su aseguradora y pregunte cómo quieren el aviso. No espere esa llamada para cubrir una abertura o para quitar el agua de los muebles. Muchas pólizas piden limitar el daño que sigue. Guarde los recibos de la lona, del triplay y del secado. Las fotos muestran lo que cambió. No deciden lo que paga la póliza.',
+          },
+          {
+            type: 'p',
+            text: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Podemos estar con el ajustador en la casa y explicar lo que vimos. Su aseguradora decide la cobertura, el deducible y el monto. Esta página es la tormenta del 13 de diciembre en el oeste y el noroeste.',
+          },
+        ],
+      },
+      {
+        heading: 'Lona ahora, inspección después',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cubra el techo si la madera está abierta o si el agua entra a la casa. Fotografíe la abertura primero, cuando sea seguro, y aléjese de los cables. Ponemos lona cuando se puede subir. La cubierta se queda hasta que el techo nuevo sea el trabajo que usted contrata. No es un techo terminado.',
+          },
+          {
+            type: 'p',
+            text: 'Un techo cerrado, con canaletas abolladas y sin mancha adentro, puede esperar la luz del día y una inspección. Caminamos las pendientes, fotografiamos lo que no se ve desde la entrada y decimos si una reparación aguanta o si el techo tiene que salir. La edad y el granizo pueden estar juntos. Los anotamos como dos hechos. No llamamos desgaste de todos los días a la tormenta del 13 de diciembre. La dirección de la casa elige el permiso.',
+          },
+        ],
+      },
+      {
+        heading: 'Gotera mientras pasa el frío',
+        blocks: [
+          {
+            type: 'p',
+            text: 'El frente frío es lo que sigue para una casa que ya recibió agua. Había una vigilancia de helada al norte de Houston para la mañana del martes 15 de diciembre de 2026. El agua que entró por una teja levantada o por una ventana rota puede quedarse en el aislamiento y salir como mancha cuando baja la temperatura, o cuando el siguiente goteo se descongela.',
+          },
+          {
+            type: 'p',
+            text: 'Busque una mancha que el sábado no estaba. Revise los clósets y mire por la escotilla del ático sin salirse de los travesaños. Ponga una cubeta bajo el goteo y mueva lo que pueda salvar. Si se fue la luz, confirme que la casa esté tibia, para no sumar un tubo congelado a una gotera. Una línea reventada y una abertura de la tormenta son pérdidas distintas. Estas casas suelen estar sobre losa. Vigile el cielo bajo el techo dañado.',
+          },
+          {
+            type: 'p',
+            text: 'Si el cielo está mojado, el secado no espera el color de la teja. Buscamos el borde húmedo, sacamos el aislamiento empapado y dejamos el cielo abierto hasta que seque. Llame al (713) 909-0034. La oficina abre de lunes a sábado, de 8:00 AM a 6:00 PM. Agendamos Katy, Fulshear, Cypress y Tomball desde la oficina del oeste de Houston. Si entra agua, o la madera del techo está abierta, dígalo.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Aléjese de los cables caídos y mire desde el suelo.',
+              'Fotografíe el techo, las canaletas, el siding, las ventanas, la barda y la cubierta del patio.',
+              'Ponga lona si hay una abertura. Pida inspección si el techo sigue cerrado.',
+              'Llame a su aseguradora si va a reclamar, y vigile los cielos mientras haga frío.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/hail-damage-roof-repair', label: 'Reparación de techos por granizo' },
+              { href: '/es/roof-replacement', label: 'Reemplazo de techo' },
+              { href: '/es/roofing', label: 'Techos' },
+              { href: '/es/roofing-emergency-tarp-repair', label: 'Lona de emergencia para techos' },
+              { href: '/es/emergency-board-up', label: 'Tablas de emergencia' },
+              { href: '/es/gutters', label: 'Canaletas' },
+              { href: '/es/siding', label: 'Siding' },
+              { href: '/es/fence-installation-repair', label: 'Bardas' },
+              { href: '/es/patios-decks', label: 'Patios y cubiertas' },
+              { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+              { href: '/es/insurance-claims', label: 'Ayuda con reclamos de seguro' },
+              { href: '/es/katy-tx', label: 'Katy' },
+              { href: '/es/fulshear-tx', label: 'Fulshear' },
+              { href: '/es/cypress-tx', label: 'Cypress' },
+              { href: '/es/tomball-tx', label: 'Tomball' },
+              { href: '/es/roofing-katy-tx', label: 'Techos en Katy' },
+              { href: '/es/roof-replacement-tomball-tx', label: 'Reemplazo de techo en Tomball' },
+              {
+                href: '/es/blog/houston-hail-storm-roof-claims',
+                label: 'Granizo, techos y reclamos',
+              },
+              {
+                href: '/es/blog/emergency-tarp-and-board-up-houston',
+                label: 'Lona y tablas de emergencia',
+              },
+              {
+                href: '/es/blog/friendswood-storm-prep-hail-wind',
+                label: 'Preparar Friendswood ante granizo y viento',
+              },
+              {
+                href: '/es/blog/heights-pier-and-beam-freeze-burst-pipes',
+                label: 'Tubos bajo una casa de The Heights',
+              },
+              { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
+              { href: '/es/insurance-log', label: 'Registro de fotos para el seguro' },
               { href: '/es/contact', label: 'Contacto' },
             ],
           },

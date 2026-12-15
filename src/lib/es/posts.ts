@@ -21,6 +21,8 @@ const extraHrefs = new Set([
   '/es/emergency',
   '/es/contact',
   '/es/houston-storm-damage',
+  '/es/katy-tx',
+  '/es/insurance-log',
   '/es/restoration',
   '/emergency-board-up',
   // English hubs that do not have a Spanish page.

@@ -59,6 +59,7 @@ const esPostFiles: Record<string, string> = {
   'copperfield-primary-bathroom-shower-vanity-floor': 'src/lib/es/posts-c.ts',
   'attic-water-heater-leak-memorial-spring-branch': 'src/lib/es/posts-c.ts',
   'heights-pier-and-beam-freeze-burst-pipes': 'src/lib/es/posts-c.ts',
+  'katy-tomball-hail-wind-damage-december-2026': 'src/lib/es/posts-c.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;

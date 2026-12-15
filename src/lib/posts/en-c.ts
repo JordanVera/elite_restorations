@@ -1360,6 +1360,7 @@ export const houstonPostsC: Article[] = [
       'houston-hail-storm-roof-claims',
       'emergency-tarp-and-board-up-houston',
       'gutter-size-for-houston-rain',
+      'katy-tomball-hail-wind-damage-december-2026',
     ],
     faqs: [
       {
@@ -2262,6 +2263,178 @@ export const houstonPostsC: Article[] = [
                 href: '/houston-leaks-pipes-heater-dishwasher-toilet',
                 label: 'Pipes, heaters, dishwashers, and toilets',
               },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'katy-tomball-hail-wind-damage-december-2026',
+    title: 'Hail and wind in Katy, Fulshear, Cypress, and Tomball after December 13',
+    metaTitle: 'Katy Tomball Dec 13 Hail',
+    crumb: 'Dec 13 hail',
+    lines: ['After December 13,', 'hail and wind.'],
+    description:
+      'What to check in Katy, Fulshear, Cypress, and Tomball after hail and wind on December 13, 2026: the roof, a tarp, photos, and a claim.',
+    lede: 'On December 15, 2026, houses from Fulshear through Katy, Cypress, and Tomball are two days past the Sunday afternoon storms. KHOU reported that one of the strongest storms formed near Richmond and moved toward Katy, Cypress, and Tomball. This note is what to look at on the house now, and what to watch while a cold front and a freeze watch follow that rain.',
+    image: '/images/hail-damage-ridge-shingles.jpg',
+    service: 'hail-damage-roof-repair',
+    emergency: true,
+    ctaTitle: 'Is the roof open, or do you want it looked at?',
+    ctaBody:
+      'Call (713) 909-0034. We tarp an opening when it is safe, and we inspect a closed roof in daylight. Family-owned, serving Houston since 1993.',
+    related: [
+      'houston-hail-storm-roof-claims',
+      'emergency-tarp-and-board-up-houston',
+      'friendswood-storm-prep-hail-wind',
+    ],
+    faqs: [
+      {
+        q: 'Where was the largest hail reported on December 13?',
+        a: 'KHOU reported golf ball-size hail, 1.75 inches, near FM 2855 and Stockdick School Road northwest of Katy. The same report included hail of 1 to 1.5 inches in the Katy and Fulshear areas. ABC13 reported quarter-size hail and rain in parts of Katy and Tomball.',
+      },
+      {
+        q: 'Should I get on the roof?',
+        a: 'No. Stay off a wet or steep slope, and stay clear of downed lines and poles. From the ground, look for shingles in the yard, dented gutters, broken glass, a leaning fence, and a patio cover that shifted. Call (713) 909-0034 for an inspection when it is safe to be up there.',
+      },
+      {
+        q: 'When does the roof need a tarp?',
+        a: 'When the deck is open, a limb is through the roof, or rain is coming into the house. Photograph the opening first, if you can do it safely, then cover it. A closed roof with dents can wait for a daylight inspection. A tarp is a cover, not a new roof.',
+      },
+      {
+        q: 'Who decides whether a homeowners claim pays?',
+        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'What the reports say',
+        blocks: [
+          {
+            type: 'p',
+            text: 'KHOU reported that one of the strongest storms on Sunday, December 13, 2026, formed near Richmond and moved toward Katy, Cypress, and Tomball that afternoon. Golf ball-size hail, 1.75 inches, was reported near FM 2855 and Stockdick School Road, northwest of Katy. Other reports of hail from 1 to 1.5 inches came from the Katy and Fulshear areas.',
+          },
+          {
+            type: 'p',
+            text: 'ABC13 reported that quarter-size hail and rain hit parts of Katy and Tomball, knocked out power, and damaged property. Canopies blew over at a festival on Market Street in Tomball. The Houston Standard carried a preliminary National Weather Service report: four to six power poles fell along Hicks Street east of Texas 249 in Tomball, with winds estimated at 65 mph. Stay away from a downed pole or line. A festival canopy and a patio cover on a house are different structures.',
+          },
+          {
+            type: 'p',
+            text: 'The severe thunderstorm watch was canceled at 8:06 p.m. Sunday, FOX 26 and the Houston Standard reported. A cold front followed. A freeze watch covered areas north of Houston for Tuesday morning, December 15, 2026. The storm has passed. The walk around the house has not.',
+          },
+        ],
+      },
+      {
+        heading: 'The roof and the gutters',
+        blocks: [
+          {
+            type: 'p',
+            text: 'From the yard, look at each slope you can see, including the rear if a side fence lets you see it. Tabs in the grass, granules at a downspout, and a ridge that looks lifted are the clues from the ground. Hail this size can bruise asphalt and still leave the roof looking even from the curb. Soft metal shows the impact sooner. Check gutters, downspouts, vent caps, and air-conditioner fins you can see without a ladder.',
+          },
+          {
+            type: 'p',
+            text: 'A ranch on an older Cypress street and a two-story house in a newer Katy or Fulshear section can sit in the same storm and show different marks. We look at the slopes that faced the storm on this address. Do not climb a wet or steep slope. Daylight through a hole, or water on a ceiling, means the roof needs a cover. A closed roof can wait for an inspection in daylight.',
+          },
+        ],
+      },
+      {
+        heading: 'Siding, windows, fences, and covers',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Hail can ding vinyl and metal siding, and it can crack a window or a screen. Wind pulls at outside corners, soffits, and trim that was already loose. A broken window or a door that will not lock is board-up. Photograph the opening, keep people away from the glass, and call (713) 909-0034. Plywood is a cover until the glass or the door is replaced.',
+          },
+          {
+            type: 'p',
+            text: 'Check fence posts at the corners and beside the gates, and note a panel that is down before anyone rebuilds the line. A gate that will not latch will meet a car or a window on the next windy night. On a patio cover, a carport, or a screened porch, look for a post that shifted, a panel that lifted, and screws that pulled out of the beam. Photograph the cover before anyone straightens it.',
+          },
+        ],
+      },
+      {
+        heading: 'Photos and the homeowners claim',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Take wide shots of each side of the house and close shots of the dent, the broken pane, the lifted shingle, and any ceiling stain. Leave the camera date on. Note the room and the side of the house, so the pictures still make sense next week.',
+          },
+          {
+            type: 'p',
+            text: 'If you plan to file a homeowners claim, call your insurer and ask how they want notice given. Do not wait on that call to cover an opening or to move water off furniture. Many policies expect you to limit further damage. Keep receipts for a tarp, for plywood, and for drying. The photos show what changed. They do not decide what the policy pays.',
+          },
+          {
+            type: 'p',
+            text: 'Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. We can meet the adjuster at the house and explain what we found. Your insurer decides coverage, the deductible, and the amount. This page is the December 13 storm on the west and northwest side.',
+          },
+        ],
+      },
+      {
+        heading: 'Tarp the opening, then inspect',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cover the roof when the deck is open or water is entering the house. Photograph the opening first when that is safe, and stay clear of power lines. We tarp when it is safe to be up there. The cover stays until the permanent roof is the job you hire. It is not a finished roof.',
+          },
+          {
+            type: 'p',
+            text: 'A closed roof, with dents in the gutters and no stain inside, can wait for daylight and an inspection. We walk the slopes, photograph what you cannot see from the driveway, and say whether a repair will hold or the roof needs to come off. Age and hail can both be on one roof. We write them as two facts. We do not rename ordinary wear as the December 13 storm. The legal address picks the permit office. In a newer section, ask the association about roof color before shingles are ordered.',
+          },
+        ],
+      },
+      {
+        heading: 'Leaks while the cold front is here',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The cold front is the next problem for a house that already took water. A freeze watch covered areas north of Houston for Tuesday morning, December 15, 2026. Water that came through a lifted shingle or a broken window can sit in the insulation and show up as a stain after the temperature drops, or when the next drip thaws.',
+          },
+          {
+            type: 'p',
+            text: 'Look for a stain that was not there on Saturday. Check closets, and look through the attic hatch without stepping off the joists. Put a bucket under a drip and move what you can save. If the power was out, make sure the house is warm enough that you are not adding a frozen pipe to a roof leak. A burst supply line and a storm opening are different losses. Most houses in these cities are on slabs, so the leak to watch is the ceiling and the wall under the damaged roof. Pipes under a raised bungalow are a different house.',
+          },
+          {
+            type: 'p',
+            text: 'If the ceiling is wet, drying does not wait on a shingle color. We find the wet edge, take out insulation that is soaked, and leave the ceiling open until it is dry. A box fan in the hall does not dry a closed attic in this humidity. Call (713) 909-0034. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. We schedule Katy, Fulshear, Cypress, and Tomball from our office in west Houston. If water is coming in, or the roof deck is open, say so.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Stay clear of downed lines, and look from the ground.',
+              'Photograph the roof, gutters, siding, windows, fence, and patio cover.',
+              'Tarp an opening. Schedule an inspection if the roof is still closed.',
+              'Call your insurer if you will file, and watch the ceilings while it is cold.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
+              { href: '/roof-replacement', label: 'Roof replacement' },
+              { href: '/roofing', label: 'Roofing' },
+              { href: '/roofing-emergency-tarp-repair', label: 'Emergency roof tarping' },
+              { href: '/emergency-board-up', label: 'Emergency board-up' },
+              { href: '/gutters', label: 'Gutters' },
+              { href: '/siding', label: 'Siding' },
+              { href: '/fence-installation-repair', label: 'Fence repair' },
+              { href: '/patios-decks', label: 'Patios and covers' },
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              { href: '/insurance-claims', label: 'Insurance claim help' },
+              { href: '/katy-tx', label: 'Katy' },
+              { href: '/fulshear-tx', label: 'Fulshear' },
+              { href: '/cypress-tx', label: 'Cypress' },
+              { href: '/tomball-tx', label: 'Tomball' },
+              { href: '/roofing-katy-tx', label: 'Roofing in Katy' },
+              { href: '/roof-replacement-tomball-tx', label: 'Roof replacement in Tomball' },
+              { href: '/houston-hail-storm-roof-claims', label: 'Hail, storm roofs, and claims' },
+              { href: '/emergency-tarp-and-board-up-houston', label: 'Emergency tarp and board-up' },
+              { href: '/friendswood-storm-prep-hail-wind', label: 'Hail and wind prep in Friendswood' },
+              {
+                href: '/heights-pier-and-beam-freeze-burst-pipes',
+                label: 'Pipes under a Heights bungalow',
+              },
+              { href: '/houston-storm-damage', label: 'Houston storm damage help' },
+              { href: '/insurance-log', label: 'Room-by-room insurance photo log' },
               { href: '/contact', label: 'Contact' },
             ],
           },
