@@ -1,5 +1,6 @@
 import type { Article } from '@/lib/articles';
 import { assertCopyAllowed } from '@/lib/copy-guards';
+import { img } from '@/lib/images';
 import { houstonPostSlugs } from '@/lib/locale-paths';
 import { parseLocalLandingSlug } from '@/lib/local-paths';
 import { spanishServiceSlugs } from '@/lib/i18n';
@@ -1080,6 +1081,14 @@ const legacyArticles: Article[] = [
       'Una lista de temporada de huracanes en Houston para el techo, las ventanas y el drenaje, y qué hacer en la casa cuando ya pasó la tormenta.',
     lede: 'La temporada de huracanes en el Golfo va de junio a noviembre. La preparación útil es ordinaria: el techo, las aberturas, la forma en que el agua se va de la casa, y un registro hecho mientras la casa está entera.',
     image: '/images/projects/roofing/brick-home-multi-gable.webp',
+    bodyPhoto: {
+      image: img(
+        '/images/projects/roofing/tarp-aerial-full-roof.jpg',
+        'Vista aérea de un techo completo cubierto con una lona protectora después de daños por tormenta en Houston',
+      ),
+      caption:
+        'Un techo cubierto con lona después de una tormenta para evitar que entre agua hasta la reparación.',
+    },
     service: 'roofing',
     ctaTitle: '¿Quiere que vean el techo mientras se puede?',
     ctaBody: `Llame al ${phone}, o use el formulario de contacto. Antes de una tormenta, o después de una, díganos lo que puede ver desde el suelo. Salimos de ${office}.`,
@@ -2231,6 +2240,7 @@ function articleBlob(article: EsLegacyArticle) {
     article.lede,
     article.ctaTitle,
     article.ctaBody,
+    ...(article.bodyPhoto ? [article.bodyPhoto.image.alt, article.bodyPhoto.caption] : []),
     ...article.sections.flatMap((section) => [
       section.heading,
       ...section.blocks.flatMap((block) => {

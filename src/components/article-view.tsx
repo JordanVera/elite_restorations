@@ -103,6 +103,7 @@ export function ArticleView({
                 <Photo
                   image={article.bodyPhoto.image}
                   intrinsic
+                  priority={!hero}
                   sizes="(min-width: 42rem) 42rem, calc(100vw - 2.5rem)"
                 />
                 <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
