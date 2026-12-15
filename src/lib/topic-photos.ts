@@ -229,6 +229,28 @@ export const hailTestSquareFigureEs: GuideFigure = {
 };
 
 /**
+ * Side-by-side hail and tornado damage, shown under the hail-page hero only.
+ * Not a project photo, and not used as the page share image.
+ */
+export const hailStormLead = {
+  image: img(
+    "/images/projects/roofing/hail-tornado-damage-composite.jpg",
+    "Hail damage on roof shingles and a tree fallen through a roof after a storm.",
+  ),
+  caption:
+    "Left: golf-ball-size hail on cracked shingles. Right: a fallen tree through a roof with exposed rafters.",
+};
+
+export const hailStormLeadEs = {
+  image: {
+    ...hailStormLead.image,
+    alt: "Daño por granizo en las tejas del techo y un árbol caído sobre un techo después de una tormenta.",
+  },
+  caption:
+    "Izquierda: granizo del tamaño de una pelota de golf sobre tejas agrietadas. Derecha: un árbol caído sobre un techo con las vigas expuestas.",
+};
+
+/**
  * Real roof photographs of wind damage on a brown 3-tab shingle roof in the
  * Houston area. No address or customer is named.
  */

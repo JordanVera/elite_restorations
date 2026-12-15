@@ -7,6 +7,7 @@ import { Faq } from "@/components/faq";
 import { InsuranceClaimHelp } from "@/components/insurance-claim-help";
 import { JsonLd } from "@/components/json-ld";
 import { PageHero } from "@/components/page-hero";
+import { PageLeadPhoto } from "@/components/page-lead-photo";
 import { bleedPhotoSizes, Photo } from "@/components/photo";
 import { PropertyScopeNote } from "@/components/property-scope-note";
 import { ProseSections } from "@/components/prose-sections";
@@ -26,6 +27,7 @@ export function LongformPage({
   crumbs,
   path,
   image,
+  lead,
   claimHelp = false,
   propertyScope = false,
   propertyLink = true,
@@ -48,6 +50,8 @@ export function LongformPage({
   crumbs: { name: string; path: string }[];
   path: string;
   image?: Img;
+  /** Visible photo under the hero. Does not change the share image or JSON-LD image. */
+  lead?: { image: Img; caption: string };
   claimHelp?: boolean;
   propertyScope?: boolean;
   propertyLink?: boolean;
@@ -97,6 +101,8 @@ export function LongformPage({
             <Photo image={shown} sizes={bleedPhotoSizes} priority />
           </ImageReveal>
         </div>
+      ) : lead ? (
+        <PageLeadPhoto image={lead.image} caption={lead.caption} />
       ) : null}
       {propertyScope ? <PropertyScopeNote locale={locale} showLink={propertyLink} /> : null}
       {claimHelp ? <InsuranceClaimHelp locale={locale} /> : null}

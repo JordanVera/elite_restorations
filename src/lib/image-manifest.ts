@@ -172,6 +172,7 @@ export const imageManifest: Record<string, { width: number; height: number }> = 
   "/images/projects/roofing/brick-home-shingles.jpg": { width: 675, height: 675 },
   "/images/projects/roofing/brick-house-missing-shingles.webp": { width: 3264, height: 2448 },
   "/images/projects/roofing/gable-stone-veneer.jpg": { width: 736, height: 550 },
+  "/images/projects/roofing/hail-tornado-damage-composite.jpg": { width: 1280, height: 720 },
   "/images/projects/roofing/roof-over-backyard-pool.webp": { width: 1536, height: 2048 },
   "/images/projects/roofing/roofer-ladder-underlayment.webp": { width: 3264, height: 2448 },
   "/images/projects/roofing/shingles-white-siding.jpg": { width: 736, height: 1104 },

@@ -22,6 +22,7 @@ import { ProseSections } from '@/components/prose-sections';
 import { JsonLd } from '@/components/json-ld';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
+import { PageLeadPhoto } from '@/components/page-lead-photo';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
 import { areaPages, getAreaPage } from '@/lib/area-pages';
 import { articlePath, articles, getArticle } from '@/lib/articles';
@@ -37,7 +38,7 @@ import { processSteps } from '@/lib/process';
 import { imagesForService, storyItemsForService } from '@/lib/projects';
 import { getServiceDepth } from '@/lib/service-depth';
 import { compareServiceOrder } from '@/lib/service-nav';
-import { cityHeroPools, pickFromPool } from '@/lib/topic-photos';
+import { cityHeroPools, hailStormLead, pickFromPool } from '@/lib/topic-photos';
 import { claimHelpFaqs } from '@/lib/claim-help';
 import { spanishPathFor } from '@/lib/i18n';
 import { NeighborhoodPageView } from '@/components/neighborhood-page';
@@ -325,6 +326,10 @@ export default async function ServicePage({
           </Reveal>
         )}
       </PageHero>
+
+      {service.slug === 'hail-damage-roof-repair' ? (
+        <PageLeadPhoto image={hailStormLead.image} caption={hailStormLead.caption} />
+      ) : null}
 
       {propertyScopeSlugs.has(service.slug) ? <PropertyScopeNote /> : null}
       {claimHelpSlugs.has(service.slug) ? <InsuranceClaimHelp /> : null}
