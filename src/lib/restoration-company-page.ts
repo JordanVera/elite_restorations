@@ -68,20 +68,23 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   servicesEyebrow: 'Services',
   servicesHeading: 'Water damage first, trade by trade.',
   servicesIntro:
-    'These are the services the site already offers. Each link opens that trade. A restoration job and a remodel can share a house, and they do not share one line on the scope.',
+    'Each link opens that trade. A restoration job and a remodel stay on separate lines.',
   groupIntros: {
     Interiors:
       'Baths, kitchens, counters, and finish work inside, for a planned remodel or a room rebuilt after it dries.',
+    Plumbing:
+      'Supply piping through the house, and the drain line out toward the street.',
     Floors: 'The new floor waits until the slab or the subfloor is dry and flat.',
     'Roof & exterior':
       'Roof, siding, gutters, fences, and the yard. An open roof is covered, when it is safe, before a new kitchen.',
     Recovery: 'Drying, board-up, paint, and the notes that go with a claim.',
   },
   serviceBlurbs: {
-    'kitchen-remodeling':
-      'Layout, cabinets, counters, and lighting planned as one kitchen, including houses where a wall or a drain may not move.',
+    'kitchen-remodeling': 'Layout, cabinets, counters, and lighting as one kitchen.',
     'bathroom-remodeling':
       'Showers, vanities, and tile, with waterproofing in place before the finish tile goes on.',
+    'entire-home-repipe': 'Supply lines replaced through the house.',
+    'sewer-drain-line-replacement': 'The main drain from the house toward the street.',
     backsplash: 'Tile between the counter and the upper cabinets.',
     countertops: 'The surface you chose, templated to the cabinets that are actually in the room.',
     'wood-flooring': 'Wood that acclimates in the house, over a substrate that is flat and dry.',
@@ -112,8 +115,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
       'Walls opened for drying, closed and painted only after the structure is dry.',
     'emergency-board-up':
       'Plywood over a broken window or a door that will not secure the room.',
-    'commercial-storm-restoration':
-      'Apartments, associations, and commercial buildings, with photos labeled by unit and by room.',
+    'commercial-storm-restoration': 'Apartments and commercial buildings, photos by unit.',
     'insurance-claims':
       'Photos, a written scope, and an on-site meeting with your adjuster when you want us there.',
     'fire-damage-restoration':

@@ -11,12 +11,15 @@ import { emergencyBoardUpGuide } from '@/lib/guides/hub-board-up';
 import { fireDamageGuide } from '@/lib/guides/hub-fire';
 import { hailRoofGuide } from '@/lib/guides/hub-hail';
 import { backsplash, carpentry, countertops, tileFireplaces } from '@/lib/guides/interiors';
+import { entireHomeRepipeGuide, sewerDrainLineGuide } from '@/lib/guides/hub-plumbing';
 import { bathroomRemodeling, kitchenRemodeling } from '@/lib/guides/priority-interiors';
 import { roofReplacement, roofing, waterDamage } from '@/lib/guides/priority-exterior';
 
 export const serviceGuides: Record<string, ServiceGuide> = {
   'kitchen-remodeling': kitchenRemodeling,
   'bathroom-remodeling': bathroomRemodeling,
+  'entire-home-repipe': entireHomeRepipeGuide,
+  'sewer-drain-line-replacement': sewerDrainLineGuide,
   backsplash,
   countertops,
   'wood-flooring': woodFlooring,

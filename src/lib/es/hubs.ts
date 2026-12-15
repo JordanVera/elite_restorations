@@ -94,7 +94,7 @@ const esHubInputs: readonly EsHub[] = [
     [
       { q: "¿Hacen la cocina completa o solo una parte?", a: "Las dos. A veces es la cocina completa. A veces solo son las cubiertas, la pared de loseta detrás de la estufa o el piso. Hacemos lo que esa cocina necesita." },
       { q: "¿Cuánto tarda?", a: "Depende del cambio de distribución y del tiempo de los materiales. Se lo decimos en la visita, antes de empezar." },
-      { q: "¿Cuáles son las etapas de una remodelación de cocina?", a: "Primero medimos el cuarto. Luego se cierran la distribución, los gabinetes, la piedra y la luz, y se piden los materiales de ese plano. Se protege la casa, se abre el cuarto, y la plomería o la electricidad van antes de los gabinetes. La piedra se mide cuando las cajas ya están asentadas. El backsplash y el piso van después. Recorremos la cocina con usted al final. No fijamos semanas en esta página." },
+      { q: "¿Cuáles son las etapas de una remodelación de cocina?", a: "Primero medimos el cuarto. Luego se cierran la distribución, los gabinetes, la piedra y la luz, y se piden los materiales de ese plano. Se protege la casa, se abre el cuarto, y la plomería o la electricidad van antes de los gabinetes. La piedra se mide cuando las cajas ya están asentadas. El backsplash y el piso van después. Recorremos la cocina con usted al final. Una nota de planeación que ya está en el sitio pone el diseño y las selecciones en a menudo 2 a 6 semanas, los permisos y la aprobación de la asociación en a menudo 2 a 6 semanas, los gabinetes a la medida y la loseta de pedido especial en 6 a 12 semanas, y la construcción en unas 6 a 12 semanas para una cocina típica. Esos rangos varían con el trabajo. El estimado nombra la secuencia de la casa que medimos." },
       { q: "¿Qué cambia el costo, además de los gabinetes?", a: "El tamaño de los tramos de gabinete y de piedra. Si la distribución se queda o se mueve un muro, el fregadero o el camino por el cuarto. Los materiales, incluida la caja, la piedra, la loseta y los aparatos que nos pide instalar. Y la plomería o la electricidad, que en una losa puede ser un corte de concreto. Los rangos de esta página andan, por lo general, entre $25,000 y $55,000 en la misma distribución, entre $40,000 y $80,000 si cambia el plano, y entre $70,000 y $135,000 en un desarme completo. No son una cotización." },
       { q: "¿Qué cocinas terminadas se pueden ver en el sitio?", a: "Las cocinas con fecha son una de octubre de 2026 en BlackHorse Ranch South, Cypress, con gabinetes estilo shaker, cubiertas de cuarzo, backsplash y un fregadero de acero empotrado, y una de Crosby terminada en abril de 2025 después de un daño de agua, con gabinetes shaker grises, granito claro, un backsplash subway blanco y un gabinete para microondas. Las otras páginas son fotografías de plafones, vigas, islas y muros de cocinar. Esas páginas están enlazadas en esta." },
     ],
@@ -109,7 +109,7 @@ const esHubInputs: readonly EsHub[] = [
     [
       { q: "¿Pueden cambiar la distribución?", a: "Casi siempre. Primero vemos qué permiten la plomería y la estructura." },
       { q: "¿Instalan loseta grande?", a: "Sí. El porcelanato de piezas grandes, los mosaicos y los patrones necesitan un piso parejo y un trazo cuidadoso." },
-      { q: "¿Cuáles son las etapas de una remodelación de baño?", a: "Medimos el cuarto y encontramos el drenaje. Luego se eligen juntos la regadera o la tina, la loseta, el vidrio y el lavabo, con la impermeabilización en el plano. Se protege el pasillo y se abren los muros que el plano pide. Un muro mojado se seca antes de cerrarlo. La membrana y la charola con pendiente van antes de la loseta de acabado. Recorremos el baño con el agua corriendo. No fijamos días en esta página." },
+      { q: "¿Cuáles son las etapas de una remodelación de baño?", a: "Medimos el cuarto y encontramos el drenaje. Luego se eligen juntos la regadera o la tina, la loseta, el vidrio y el lavabo, con la impermeabilización en el plano. Se protege el pasillo y se abren los muros que el plano pide. Un muro mojado se seca antes de cerrarlo. La membrana y la charola con pendiente van antes de la loseta de acabado. Recorremos el baño con el agua corriendo. Una nota de planeación que ya está en el sitio pone la construcción en unas 3 a 6 semanas para un baño típico, el diseño y las selecciones en a menudo 2 a 6 semanas, y la loseta de pedido especial en 6 a 12 semanas. Esos rangos varían con el trabajo. El estimado dice qué días este baño está fuera de servicio." },
       { q: "¿Qué cambia el costo de un baño, además de la loseta?", a: "El tamaño del cuarto mojado, si el plano y el drenaje se quedan, los materiales que usted elige, y si se mueve la plomería o la electricidad. Un medio baño no es un baño principal. En una losa, mover el drenaje es cortar concreto. Los rangos de esta página andan, por lo general, entre $6,000 y $15,000 para un mueble y acabados, entre $12,000 y $25,000 para una regadera en el mismo plano, y entre $30,000 y $65,000 si la remodelación mueve la plomería. No son una cotización." },
       { q: "¿Qué baños terminados se pueden ver en el sitio?", a: "Los baños con fecha son uno con aspecto de mármol en Katy, terminado en febrero de 2025, con regadera de vidrio sin marco, tina de hidromasaje en esquina, loseta grande, dos nichos, piso de piedritas y una banca, y un baño en Crosby terminado en abril de 2025 después de un daño de agua, con tina nueva, muro con aspecto de mármol blanco, llaves negras mate y un lavabo con cubierta de granito. Las otras páginas son fotografías de regaderas, lavabos y baños con papel tapiz. Esas páginas están enlazadas en esta." },
     ],
@@ -387,7 +387,7 @@ const esHubInputs: readonly EsHub[] = [
     "Tormenta comercial en Houston",
     "Restauración comercial por tormenta",
     "Emergencia",
-    "Administradores, asociaciones y dueños de edificios pueden llamar, lunes a sábado, de 8 a.m. a 6 p.m., si la tormenta o el agua siguen en un apartamento o un comercio.",
+    "Administradores, asociaciones y dueños de edificios pueden llamar, las 24 horas, los 7 días, si la tormenta o el agua siguen en un apartamento o un comercio. La oficina y las visitas programadas son de lunes a sábado, de 8 a.m. a 6 p.m. El domingo la oficina está cerrada.",
     "Ponemos lona cuando el techo es seguro, tablas en el vidrio roto, sacamos el agua, secamos lo que se mojó y reparamos lo que usted contrata. Enviamos el estimado a su aseguradora y lo trabajamos con el ajustador. No somos ajustadores públicos. Somos independientes de cada aseguradora.",
     [
       { q: "¿Para quién es esta página?", a: "Para administradores, mesas directivas y dueños de comunidades de apartamentos y edificios comerciales en el área de Houston. Las casas usan las otras páginas, con los mismos oficios." },
@@ -416,6 +416,30 @@ const esHubInputs: readonly EsHub[] = [
     [
       { q: "¿El granizo siempre significa techo nuevo?", a: "No. Puede marcar el metal y dejar un techo que se repara. Un techo gastado puede tener que salir aunque la última tormenta haya hecho poco. La pendiente se inspecciona." },
       { q: "¿Me subo a confirmarlo?", a: "No. Tejas mojadas y una pendiente empinada lastiman. Desde el jardín anote abolladuras, piezas faltantes y manchas en el cielo. Nosotros vemos el techo cuando es seguro." },
+    ],
+  ),
+  hub(
+    "entire-home-repipe",
+    "Tubería de la casa, Houston",
+    "Reemplazo de tubería de toda la casa",
+    "Plomería",
+    "Un reemplazo de tubería cambia las líneas de agua de la casa, no una llave suelta.",
+    "En el oeste de Houston la casa suele estar sobre losa. A veces la tubería nueva puede ir por el ático y bajar a los muebles. A veces hay que abrir muros. Lo vemos antes de prometer el camino. El cobre o el PEX se eligen para esa ruta, y el agua se prueba antes de cerrar. Si el agua sigue corriendo, eso empieza como restauración por daño de agua. La tubería es el paso para que no vuelva por la misma línea. Plomería realizada bajo la Licencia de Maestro Plomero de Texas #39809 (Christopher M. Powell, Responsible Master Plumber). Este trabajo está cubierto por la garantía de mano de obra de 1 año de Elite Restorations. Llame al " + phone + ". Empresa familiar desde 1993, desde nuestra oficina en el oeste de Houston.",
+    [
+      { q: "¿Reemplazan toda la casa o solo un baño?", a: "Toda la casa cuando el tubo viejo ya falló en más de un cuarto, o cuando sigue siendo el mismo material gastado. Una válvula bajo un lavabo es una reparación. No le cambiamos el nombre." },
+      { q: "¿Se puede hacer por el ático?", a: "En muchos ranchos de un piso, sí. Un ático bajo o una casa de dos pisos puede pedir muros abiertos. Lo decimos después de ver el ático, no desde la banqueta." },
+    ],
+  ),
+  hub(
+    "sewer-drain-line-replacement",
+    "Línea de drenaje, Houston",
+    "Reemplazo de la línea de drenaje",
+    "Plomería",
+    "La línea de drenaje es el tubo que sale de la casa hacia la calle. Esta página es el reemplazo, no una destapada.",
+    "Cuando varios muebles se regresan juntos, o el registro se desborda, el tubo compartido es el que hay que ver. En el patio suele ser una zanja. Bajo la losa puede hacer falta abrir el piso. La arcilla de Katy, Alief y Westchase mueve las líneas. No prometemos un método antes de ver la ruta. Si ya hay aguas negras dentro, la limpieza y el secado son restauración por daño de agua. El tubo nuevo es este trabajo. Plomería realizada bajo la Licencia de Maestro Plomero de Texas #39809 (Christopher M. Powell, Responsible Master Plumber). Este trabajo está cubierto por la garantía de mano de obra de 1 año de Elite Restorations. Llame al " + phone + ". Trabajamos desde nuestra oficina en el oeste de Houston.",
+    [
+      { q: "¿Destapan o reemplazan?", a: "Esta página es el reemplazo. Un cable puede abrir un tapón y dejar un tubo roto en la tierra. Si el tubo está separado o hundido, lo decimos antes de excavar." },
+      { q: "¿Abren el piso de la casa?", a: "Solo si la falla está bajo la losa. Una línea que ya salió al patio se cambia en el patio. El piso que se abre se escribe como piso, aparte del tubo." },
     ],
   ),
 ];
@@ -484,6 +508,16 @@ const westHoustonEs: Partial<Record<EsHub["slug"], { metaTitle: string; descript
     metaTitle: "Techos en el oeste de Houston",
     description:
       "Techos en el oeste de Houston: inspección, reparación y cambio. Empresa familiar desde 1993. Llame al (713) 909-0034 para pedir un estimado.",
+  },
+  "entire-home-repipe": {
+    metaTitle: "Tubería de la casa, Houston",
+    description:
+      "Reemplazo de tubería de toda la casa en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+  },
+  "sewer-drain-line-replacement": {
+    metaTitle: "Línea de drenaje, Houston",
+    description:
+      "Reemplazo de la línea de drenaje en el oeste de Houston. Empresa familiar desde 1993. Llame al (713) 909-0034.",
   },
 };
 

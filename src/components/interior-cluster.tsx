@@ -61,6 +61,17 @@ function ClusterBody({ cluster, id }: { cluster: InteriorClusterCopy; id: string
             </p>
           ))}
         </div>
+        {cluster.links && cluster.links.length > 0 ? (
+          <ul className="mt-8 flex max-w-5xl flex-wrap gap-x-8 gap-y-3">
+            {cluster.links.map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className={linkClass}>
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        ) : null}
         {cluster.timeline ? (
           <div className="mt-16 max-w-5xl">
             <h3 className="font-display text-4xl leading-tight">{cluster.timeline.heading}</h3>

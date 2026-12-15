@@ -1,11 +1,14 @@
 import { hubPlainText } from '@/lib/area-hubs/types';
 import { getAreaHubEs } from '@/lib/area-hubs/es';
 import { assertCopyAllowed } from '@/lib/copy-guards';
+import { esAreaCopy } from '@/lib/es/city-area-copy';
 import { generalAreaNotesEs } from '@/lib/es/general-area-notes';
 import { generalAreaSlugs } from '@/lib/general-area-notes';
 import { esServiceNames, spanishServiceSlugs } from '@/lib/i18n';
 import { generalAreaServiceOrder, type AreaPage } from '@/lib/area-pages';
+import { getAreaProfile } from '@/lib/local/areas';
 import { localLandingSlug } from '@/lib/local-paths';
+import { composeMeta, zipListPhrase } from '@/lib/meta-fit';
 import { titleFits } from '@/lib/seo';
 import { isCityIndexedService } from '@/lib/services';
 
@@ -61,6 +64,8 @@ const coreAlsoEs = [
   { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
   { href: '/es/laminate-flooring', label: 'Pisos laminados' },
   { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+  { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
+  { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
 ] as const;
 
 const fortBendCityLinksEs = [
@@ -73,6 +78,28 @@ const fortBendCityLinksEs = [
   { href: '/es/sienna-tx', label: 'Sienna' },
 ] as const;
 
+function hubDescriptionEs(name: string, slug: string, current: string) {
+  const area = esAreaCopy[slug];
+  const profile = getAreaProfile(slug);
+  const detail =
+    area?.housesNote ??
+    (slug === 'fort-bend-county'
+      ? 'Cocinas, baños y pisos en las ciudades del condado, y después el daño de agua.'
+      : '');
+  if (!detail) throw new Error(`Missing Spanish area clause for ${slug}`);
+  const codes = zipListPhrase(current, { inWord: 'en', andWord: 'y' }).replace(/^ en /, '');
+  const place = codes ? `${name}, ${codes}` : name;
+  const near = profile ? `Cerca de ${profile.landmark}.` : '';
+  const text = composeMeta(
+    `Remodelación de cocinas, baños y pisos en ${place}.`,
+    detail,
+    ['Luego, la restauración por daño de agua.', near, 'Empresa familiar desde 1993.', 'Desde 1993.'],
+    ' Llame al (713) 909-0034.',
+  );
+  if (text.includes('77082')) throw new Error(`${slug} Spanish area description markets 77082`);
+  return text;
+}
+
 function generalEsPages(): readonly AreaPage[] {
   return generalAreaNotesEs.map((note) => {
     const county = note.areaSlug === 'fort-bend-county';
@@ -82,7 +109,7 @@ function generalEsPages(): readonly AreaPage[] {
       path: `/es/${note.areaSlug}-tx`,
       name: note.name,
       title: hub?.title ?? remodelingTitleEs(note.name),
-      description: hub?.description ?? note.description,
+      description: hub?.description ?? hubDescriptionEs(note.name, note.areaSlug, note.description),
       lede: hub?.lede ?? note.lede,
       paragraphs: hub?.intro ?? note.paragraphs,
       faqs: hub?.faqs ?? note.faqs,
@@ -110,8 +137,11 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     path: '/es/westchase-tx',
     name: 'Westchase',
     title: 'Westchase 77042, oeste de Houston',
-    description:
+    description: hubDescriptionEs(
+      'Westchase',
+      'westchase',
       'Westchase 77042, Houston. Remodelación de cocinas, baños y pisos, luego restauración, cerca de nuestra oficina en el oeste de Houston.',
+    ),
     lede: 'Las visitas se agendan desde nuestra oficina en el oeste de Houston, en Crestwater, cerca de George Bush Park, un corto camino al oeste del distrito de Westchase. La remodelación, los techos y la restauración de Westchase salen de esa dirección.',
     paragraphs: [
       'Westchase es el distrito de oficinas, townhomes y casas unifamiliares a lo largo de Westheimer, Richmond y el Sam Houston Tollway. No es un solo plano. Un townhome con pared compartida y una casa de finales de los setenta pueden estar a unas cuadras, y el trabajo sigue el edificio.',
@@ -143,6 +173,8 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     services: servicesFor('westchase'),
     also: [
       { href: '/es/laminate-flooring', label: 'Pisos laminados en Houston' },
+      { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
+      { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
       { href: '/es/alief-tx', label: 'Alief' },
       { href: '/es/energy-corridor-tx', label: 'Energy Corridor' },
     ],
@@ -152,8 +184,11 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     path: '/es/alief-tx',
     name: 'Alief',
     title: areaTitleEs('Alief'),
-    description:
+    description: hubDescriptionEs(
+      'Alief',
+      'alief',
       'Alief, Houston, TX, justo al sur de nuestra oficina en el oeste de Houston. Remodelación, techos y restauración.',
+    ),
     lede: 'Alief es la comunidad del suroeste de Houston, justo al sur de la oficina en el oeste de Houston. Agendamos el trabajo desde nuestra oficina en el oeste de Houston.',
     paragraphs: [
       'Alief corre a lo largo de Bellaire Boulevard, al sur de la oficina: ranchos y casas de dos pisos, no un distrito de torres. La mayoría de las casas data de los setenta a los noventa y está sobre losa. Las cocinas y los baños a menudo se actualizaron por partes, así que un cuarto puede mezclar décadas. Vemos lo que usted quiere cambiar.',
@@ -185,6 +220,8 @@ const nearOfficeEsPages: readonly AreaPage[] = [
     services: servicesFor('alief'),
     also: [
       { href: '/es/laminate-flooring', label: 'Pisos laminados en Houston' },
+      { href: '/es/entire-home-repipe', label: 'Reemplazo de tubería de toda la casa' },
+      { href: '/es/sewer-drain-line-replacement', label: 'Reemplazo de la línea de drenaje' },
       { href: '/es/westchase-tx', label: 'Westchase' },
       { href: '/es/energy-corridor-tx', label: 'Energy Corridor' },
     ],

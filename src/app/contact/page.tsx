@@ -41,7 +41,7 @@ export default async function ContactPage({
       <PageHero
         eyebrow="Contact"
         title={['Start a conversation.']}
-        lede="Call, email, or send a note. If water is coming in, or the roof is open to the weather, call first. Then tell us what happened."
+        lede="Call, email, or send a note. Water and storm emergencies are answered 24 hours a day, 7 days a week. If water is coming in, or the roof is open to the weather, call first. Then tell us what happened."
         crumbs={[{ name: 'Contact', path: '/contact' }]}
       />
       <ContactPathCards />

@@ -1,4 +1,5 @@
 import type { Article } from '@/lib/articles';
+import { img } from '@/lib/images';
 
 export const houstonPostsA: Article[] = [
   {
@@ -21,6 +22,7 @@ export const houstonPostsA: Article[] = [
       'houston-roof-replacement-guide',
       'storm-and-hail-roof-repair-houston',
       'friendswood-storm-prep-hail-wind',
+      'katy-tomball-hail-wind-damage-december-2026',
     ],
     faqs: [
       {
@@ -465,8 +467,15 @@ export const houstonPostsA: Article[] = [
     lines: ['Water from outside', 'is its own job.'],
     description:
       'How flood water from a bayou or creek differs from a pipe break, and how a Houston house gets dried and rebuilt.',
-    lede: 'Water that rises from a bayou, a creek, or a street isn\'t the same job as a burst pipe. The dry-out can look similar. The claim often does not.',
+    lede: 'Water from a bayou and water from a burst pipe can lead to dry-outs that look alike. The insurance claim is often different. Your insurance company decides coverage.',
     image: '/images/projects/restoration/air-movers-drying.jpg',
+    bodyPhoto: {
+      image: img(
+        '/images/projects/restoration/air-movers-drying.jpg',
+        'Air movers drying a water-damaged room before the rebuild',
+      ),
+      caption: 'Air movers drying a water-damaged room before the rebuild.',
+    },
     service: 'water-damage-restoration',
     emergency: true,
     ctaTitle: 'Did water rise into the house?',

@@ -6,6 +6,7 @@
 
 export type ServiceGroup =
   | 'Interiors'
+  | 'Plumbing'
   | 'Floors'
   | 'Roof & exterior'
   | 'Recovery';
@@ -18,6 +19,7 @@ export const serviceGroups: ServiceGroup[] = [
   'Recovery',
   'Floors',
   'Interiors',
+  'Plumbing',
   'Roof & exterior',
 ];
 
@@ -46,6 +48,8 @@ export type ServiceNavItem = {
 export const serviceNav: ServiceNavItem[] = [
   { slug: "kitchen-remodeling", name: "Kitchen Remodeling", group: "Interiors" },
   { slug: "bathroom-remodeling", name: "Bathroom Remodeling", group: "Interiors" },
+  { slug: "entire-home-repipe", name: "Entire Home Re-pipe", group: "Plumbing" },
+  { slug: "sewer-drain-line-replacement", name: "Sewer Drain Line Replacement", group: "Plumbing" },
   { slug: "backsplash", name: "Backsplash", group: "Interiors" },
   { slug: "countertops", name: "Countertops", group: "Interiors" },
   { slug: "wood-flooring", name: "Wood Flooring", group: "Floors" },

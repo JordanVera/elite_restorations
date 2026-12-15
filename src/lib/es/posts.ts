@@ -21,6 +21,8 @@ const extraHrefs = new Set([
   '/es/emergency',
   '/es/contact',
   '/es/houston-storm-damage',
+  '/es/katy-tx',
+  '/es/insurance-log',
   '/es/restoration',
   '/emergency-board-up',
   // English hubs that do not have a Spanish page.
@@ -63,7 +65,9 @@ function postWords(article: Article) {
 function linkOk(href: string) {
   if (extraHrefs.has(href)) return true;
   if (href.startsWith('/es/blog/')) return postSlugs.has(href.slice('/es/blog/'.length));
-  if (parseLocalLandingSlug(href.replace(/^\//, ''))) return true;
+  const bare = href.replace(/^\//, '');
+  if (parseLocalLandingSlug(bare)) return true;
+  if (bare.startsWith('es/') && parseLocalLandingSlug(bare.slice(3))) return true;
   if (!href.startsWith('/es/')) return href === '/emergency-board-up';
   const slug = href.slice(4);
   return spanishServices.has(slug) || neighborhoods.has(slug);

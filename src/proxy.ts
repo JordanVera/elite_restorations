@@ -8,6 +8,29 @@ import type { NextRequest } from 'next/server';
  * On Vercel production, the platform firewall often denies the same paths
  * with 403 before this code runs. See the pull request notes.
  */
+/**
+ * The old "/FIRE RESTORATION" URL 404s when the space is encoded, because a
+ * redirect source with a literal space does not match. Any casing of that
+ * phrase, including the Spanish and /services copies, goes to the fire page.
+ * next.config lists the encoded forms too. This catches a casing those rules miss.
+ */
+function fireRestorationDestination(pathname: string) {
+  let decoded = pathname;
+  try {
+    decoded = decodeURIComponent(pathname);
+  } catch {
+    return null;
+  }
+  const key = (decoded.replace(/\/+$/, '') || '/').toLowerCase();
+  const table: Record<string, string> = {
+    '/fire restoration': '/fire-damage-restoration',
+    '/es/fire restoration': '/es/fire-damage-restoration',
+    '/services/fire restoration': '/fire-damage-restoration',
+    '/es/services/fire restoration': '/es/fire-damage-restoration',
+  };
+  return table[key] ?? null;
+}
+
 function isWordPressJunk(pathname: string) {
   const path = pathname.replace(/\/+$/, '') || '/';
   if (/^\/wp-admin(?:\/|$)/i.test(pathname)) return true;
@@ -69,6 +92,14 @@ export async function proxy(request: NextRequest) {
     // The agreement PDF is framed by the portal page. Every other private response stays unframeable.
     const frame = /^\/api\/portal\/[^/]+\/agreement\/?$/.test(pathname) ? 'SAMEORIGIN' : 'DENY';
     return privateResponse(NextResponse.next(), frame);
+  }
+
+  const fireDestination = fireRestorationDestination(pathname);
+  if (fireDestination) {
+    const url = request.nextUrl.clone();
+    url.pathname = fireDestination;
+    url.search = '';
+    return NextResponse.redirect(url, 308);
   }
 
   if (isWordPressJunk(pathname)) {

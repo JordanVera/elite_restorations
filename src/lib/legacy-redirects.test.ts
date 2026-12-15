@@ -14,6 +14,11 @@ describe('legacy redirects', () => {
     assert.equal(paths.get('/es/services/kitchens'), '/es/kitchen-remodeling');
     assert.equal(paths.get('/flooring-installation-houston'), '/wood-flooring');
     assert.equal(paths.get('/fire-restoration-houston'), '/fire-damage-restoration');
+    assert.equal(paths.get('/FIRE%20RESTORATION'), '/fire-damage-restoration');
+    assert.equal(paths.get('/fire%20restoration'), '/fire-damage-restoration');
+    assert.equal(paths.get('/services/FIRE%20RESTORATION'), '/fire-damage-restoration');
+    assert.equal(paths.get('/es/FIRE%20RESTORATION'), '/es/fire-damage-restoration');
+    assert.equal(paths.get('/es/services/fire%20restoration'), '/es/fire-damage-restoration');
     assert.equal(paths.get('/water-damage-mediation'), '/water-damage-restoration');
     assert.equal(paths.get('/about-elite-restorations'), '/about');
     assert.equal(paths.get('/remodeling-houston'), '/houston-tx');

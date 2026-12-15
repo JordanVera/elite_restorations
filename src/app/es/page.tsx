@@ -15,6 +15,7 @@ import { withSpanishImage } from "@/lib/es/image-text";
 import { servicesInDisplayOrder } from "@/lib/services";
 import { compareHomeServiceOrder } from "@/lib/service-nav";
 import { homeFaqsEs } from "@/lib/faqs/home";
+import { nearbyRemodelEs } from "@/lib/nearby-remodel-links";
 import { discoverEs, homeRestorationEs } from "@/lib/seo-sections";
 import { site } from "@/lib/site";
 
@@ -60,7 +61,10 @@ export default function SpanishHomePage() {
             Remodelación y restauración · Houston
           </p>
           <h1 id="hero-heading">
-            Remodelación y restauración en Houston. <br />
+            Cocinas, baños y pisos
+            <br />
+            en el oeste de Houston.
+            <br />
             <em>Para vivir en ella.</em>
           </h1>
           <p className="kitchen-description">
@@ -141,6 +145,12 @@ export default function SpanishHomePage() {
         heading={discoverEs.heading}
         intro={discoverEs.intro}
         links={discoverEs.links}
+      />
+      <DiscoverLinks
+        id="es-nearby-remodel-heading"
+        heading={nearbyRemodelEs.heading}
+        intro={nearbyRemodelEs.intro}
+        links={nearbyRemodelEs.links}
       />
       <FaqSection
         id="es-home-faq-heading"

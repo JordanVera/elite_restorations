@@ -53,7 +53,7 @@ export default function HoustonStormDamagePage() {
         { href: "/burst-frozen-pipe-water-damage-houston", label: "Frozen or burst pipes" },
       ]}
       ctaTitle="Is the roof open, or is there water inside?"
-      ctaBody={`Call ${site.phone.display}, Monday through Saturday, 8:00 AM to 6:00 PM. Text the same number if you cannot talk. We can tarp the roof, board up broken windows and doors, and dry houses, apartments, and commercial buildings. Your insurer decides the claim.`}
+      ctaBody={`Call ${site.phone.display}, 24 hours a day, 7 days a week, if the roof is open or water is inside. Text the same number if you cannot talk. Office hours and scheduled visits are Monday through Saturday, 8:00 AM to 6:00 PM. Sunday the office is closed. We can tarp the roof, board up broken windows and doors, and dry houses, apartments, and commercial buildings. Your insurer decides the claim.`}
       serviceName="Houston storm damage help"
       description={stormPage.description}
       emergency

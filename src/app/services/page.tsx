@@ -16,6 +16,7 @@ import { servicePath, servicesInDisplayOrder } from '@/lib/services';
 import { compareServicesPageOrder } from '@/lib/service-nav';
 import { servicesIndexCardPhoto } from '@/lib/services-index-photos';
 import { homeownerEnList } from '@/lib/faqs/homeowner';
+import { nearbyRemodelEn } from '@/lib/nearby-remodel-links';
 import { discoverServicesEn, homeRestorationEn } from '@/lib/seo-sections';
 
 export const metadata: Metadata = pageMetadata({
@@ -196,6 +197,12 @@ export default function ServicesPage() {
         heading={discoverServicesEn.heading}
         intro={discoverServicesEn.intro}
         links={discoverServicesEn.links}
+      />
+      <DiscoverLinks
+        id="services-nearby-remodel-heading"
+        heading={nearbyRemodelEn.heading}
+        intro={nearbyRemodelEn.intro}
+        links={nearbyRemodelEn.links}
       />
 
       <FaqSection

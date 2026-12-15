@@ -1,4 +1,6 @@
 import type { Article } from '@/lib/articles';
+import { assertCopyAllowed } from '@/lib/copy-guards';
+import { img } from '@/lib/images';
 import { localLandingSlug } from '@/lib/local-paths';
 import { titleFits } from '@/lib/seo';
 import { serviceAreas } from '@/lib/service-areas';
@@ -462,6 +464,13 @@ export const restorationGuides: Article[] = [
       'A Houston hurricane-season checklist for the roof, windows, and drainage, plus what to do at the house after the storm passes.',
     lede: 'Hurricane season on the Gulf runs from June through November. The useful preparation is ordinary: the roof, the openings, the way water leaves the house, and a record made while the house is whole.',
     image: '/images/projects/roofing/brick-home-multi-gable.webp',
+    bodyPhoto: {
+      image: img(
+        '/images/projects/roofing/tarp-aerial-full-roof.jpg',
+        'Aerial view of a full roof covered with a protective tarp after storm damage in Houston',
+      ),
+      caption: 'A roof tarped after a storm to keep water out until repairs.',
+    },
     service: 'roofing',
     ctaTitle: 'Want the roof looked at while you can?',
     ctaBody:
@@ -673,9 +682,14 @@ for (const article of restorationGuides) {
   for (const href of hrefs) {
     if (!guideLinkOk(href)) throw new Error(`Guide ${article.slug} links an unknown path: ${href}`);
   }
-  const blob = [article.ctaBody, ...article.sections.flatMap((section) =>
+  const photoCopy = [
+    article.bodyPhoto?.image.alt,
+    article.bodyPhoto?.caption,
+  ].filter((line): line is string => Boolean(line));
+  const blob = [article.ctaBody, ...photoCopy, ...article.sections.flatMap((section) =>
     section.blocks.flatMap((block) => (block.type === 'p' ? [block.text] : [])),
   )].join('\n');
+  if (photoCopy.length > 0) assertCopyAllowed(`${article.slug} photo`, photoCopy.join('\n'));
   if (!blob.includes('(713) 909-0034') || !article.ctaBody.includes('(713) 909-0034')) {
     throw new Error(`Guide ${article.slug} is missing the phone number`);
   }

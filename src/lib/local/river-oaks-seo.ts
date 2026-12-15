@@ -1,4 +1,5 @@
 import { assertCopyAllowed } from '@/lib/copy-guards';
+import { composeMeta } from '@/lib/meta-fit';
 import { documentTitle, titleFits } from '@/lib/seo';
 
 /** City-indexed trades. Order matches the River Oaks hub: remodel, then recovery. */
@@ -282,6 +283,27 @@ function assertMeta(locale: 'en' | 'es', slug: RiverOaksServiceSlug, meta: Meta)
     throw new Error(`${label} remodel trade is missing a remodel keyword`);
   }
   assertCopyAllowed(label, blob);
+}
+
+function expandRiverOaksDescription(description: string, locale: 'en' | 'es') {
+  if (description.length >= 135 && description.length <= 155) return description;
+  const phone = locale === 'es' ? ' Llame al (713) 909-0034.' : ' Call (713) 909-0034.';
+  if (!description.endsWith(phone.trim())) {
+    throw new Error(`River Oaks description is missing the phone: ${description}`);
+  }
+  const lead = description.slice(0, description.length - phone.trim().length).trim();
+  const detail =
+    locale === 'es'
+      ? 'casas grandes y formales, con más moldura de madera'
+      : 'larger houses with formal rooms and more wood trim';
+  const since = locale === 'es' ? 'Desde 1993.' : 'Since 1993.';
+  const owned = locale === 'es' ? 'Empresa familiar desde 1993.' : 'Family-owned since 1993.';
+  return composeMeta(lead, detail, [owned, since], phone);
+}
+
+for (const slug of riverOaksServiceSlugs) {
+  riverOaksMetaEn[slug].description = expandRiverOaksDescription(riverOaksMetaEn[slug].description, 'en');
+  riverOaksMetaEs[slug].description = expandRiverOaksDescription(riverOaksMetaEs[slug].description, 'es');
 }
 
 const enTitles = new Set<string>();

@@ -89,7 +89,7 @@ export default function SpanishRestorationPage() {
               },
               {
                 q: "¿Atienden apartamentos y comercios?",
-                a: "Sí. Administradores, la asociación de propietarios y los dueños pueden llamar al (713) 909-0034, lunes a sábado, de 8 a.m. a 6 p.m., si la emergencia de agua o tormenta sigue.",
+                a: "Sí. Administradores, la asociación de propietarios y los dueños pueden llamar al (713) 909-0034, las 24 horas, los 7 días, si la emergencia de agua o tormenta sigue. La oficina y las visitas programadas son de lunes a sábado, de 8 a.m. a 6 p.m. El domingo la oficina está cerrada.",
               },
               {
                 q: "¿Hablan por la aseguradora?",

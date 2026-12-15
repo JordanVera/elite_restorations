@@ -14,6 +14,7 @@ import { homeFaqsEn } from '@/lib/faqs/home';
 import { servicesInDisplayOrder } from '@/lib/services';
 import { compareHomeServiceOrder } from '@/lib/service-nav';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
+import { nearbyRemodelEn } from '@/lib/nearby-remodel-links';
 import { discoverEn, homeRestorationEn } from '@/lib/seo-sections';
 
 const HomeProcess = dynamic(() =>
@@ -83,6 +84,12 @@ export default function HomePage() {
         heading={discoverEn.heading}
         intro={discoverEn.intro}
         links={discoverEn.links}
+      />
+      <DiscoverLinks
+        id="home-nearby-remodel-heading"
+        heading={nearbyRemodelEn.heading}
+        intro={nearbyRemodelEn.intro}
+        links={nearbyRemodelEn.links}
       />
       <HomeProcess />
       <HomeTestimonials />

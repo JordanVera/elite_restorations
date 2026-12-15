@@ -12,7 +12,8 @@ import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
 import { riverOaksMetaEn, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
-import { documentTitle, fitDescription, servicePageTitle, titleFits } from '@/lib/seo';
+import { composeMeta } from '@/lib/meta-fit';
+import { documentTitle, servicePageTitle, titleFits } from '@/lib/seo';
 import { getService, isCityIndexedService, services, servicesInDisplayOrder, type Service } from '@/lib/services';
 import { compareServiceOrder } from '@/lib/service-nav';
 import { getServiceArea, serviceAreas, type ServiceArea } from '@/lib/service-areas';
@@ -560,25 +561,48 @@ function pageTitle(service: Service, area: ServiceArea) {
   return fit;
 }
 
+/** One service sentence. The area clause is what keeps two cities from sharing a description. */
+const serviceHints: Record<string, string> = {
+  'kitchen-remodeling': 'Cabinets, counters, and the layout are one project.',
+  'bathroom-remodeling': 'The shower is waterproofed before the finish tile.',
+  backsplash: 'The pattern is centered before the tile is set.',
+  countertops: 'The stone is templated to the cabinets in place.',
+  'wood-flooring': 'New planks or a refinish, after the wood acclimates.',
+  'tile-flooring': 'Tile is set on a floor checked for flatness.',
+  'vinyl-flooring': 'Plank or tile goes on a flat, dry floor.',
+  'laminate-flooring': 'Click-lock or glue-down, for dry rooms.',
+  carpentry: 'Trim, doors, and built-ins are matched to this house.',
+  'tile-fireplaces': 'The surround is heat-rated tile, new or rebuilt.',
+  roofing: 'Repair or a new roof, plus a tarp when a storm opens it.',
+  'roof-replacement': 'The new roof is detailed as one system.',
+  'roofing-emergency-tarp-repair': 'The roof is covered when weather has it open.',
+  siding: 'Boards are matched to the wall that has already faded.',
+  'patios-decks': 'The deck or patio is sloped away from the house.',
+  'water-damage-restoration': 'Drying and repairs follow a leak or storm water.',
+  'insurance-claims': 'We document the damage and give your insurer a repair estimate.',
+  'painting-drywall-repair': 'The patch is feathered and primed once the wall is dry.',
+};
+
 function pageDescription(service: Service, area: ServiceArea, blurb: string, n: number) {
-  const tail = ` Call ${site.phone.display}.`;
+  const phone = ` Call ${site.phone.display}.`;
   const place = postalPlaceLabel(area.name, area.slug);
   const westchase = area.slug === 'westchase';
-  const named = westchase ? `${area.name} 77042` : place;
   const located = westchase ? `${place} (77042)` : place;
-  const options = [
-    `${service.name} in ${located}. ${blurb}${tail}`,
-    `${blurb} For houses in ${named}.${tail}`,
-    `${service.name} for a house in ${named}. ${blurb}${tail}`,
-  ];
-  const ordered = rotate(options, n);
-  const fit = ordered.find((item) => item.replace(/\s+/g, ' ').trim().length <= 155);
-  const text = (fit ?? `${service.name} in ${named}.${tail}`).replace(/\s+/g, ' ').trim();
-  const trimmed = text.length <= 155 ? text : fitDescription(text);
-  if (westchase && !trimmed.includes('77042')) {
+  const profile = getAreaProfile(area.slug);
+  const hint = serviceHints[service.slug] ?? blurb;
+  const near = profile ? `Near ${profile.landmark}.` : '';
+  const optional = rotate(
+    [hint, near, 'Family-owned since 1993.', 'The visit is at the house.', 'Since 1993.'],
+    n,
+  );
+  const text = composeMeta(`${service.name} in ${located}.`, `for ${area.clause}`, optional, phone);
+  if (westchase && !text.includes('77042')) {
     throw new Error(`Westchase description dropped 77042: ${service.slug}`);
   }
-  return trimmed;
+  if (text.includes('77082')) {
+    throw new Error(`Description markets 77082: ${service.slug} ${area.slug}`);
+  }
+  return text;
 }
 
 function buildLanding(service: Service, area: ServiceArea): LocalLanding {
@@ -653,7 +677,7 @@ const metaOverrides: Record<string, { title: string; description: string }> = {
   'carpentry-galveston-tx': {
     title: 'Carpenters Galveston TX',
     description:
-      'Carpenters Galveston TX: trim, stairs, and built-ins for raised island houses. Family-owned since 1993. Call (713) 909-0034.',
+      'Carpenters Galveston TX: trim, stairs, and built-ins for raised island houses in salt air. Family-owned since 1993. Call (713) 909-0034.',
   },
 };
 
@@ -676,6 +700,7 @@ const banned = [
 function assertLandings(pages: readonly LocalLanding[]) {
   const titles = new Set<string>();
   const descriptions = new Set<string>();
+  const serviceSkeletons = new Map<string, Set<string>>();
   const ledes = new Set<string>();
   const openings = new Set<string>();
   const slugs = new Set<string>();
@@ -697,6 +722,13 @@ function assertLandings(pages: readonly LocalLanding[]) {
       throw new Error(`Duplicate description for ${page.path}: ${page.description}`);
     }
     descriptions.add(page.description);
+    const skeleton = page.description.split(page.areaName).join('');
+    const seenSkeleton = serviceSkeletons.get(page.serviceSlug) ?? new Set<string>();
+    if (seenSkeleton.has(skeleton)) {
+      throw new Error(`Template description for ${page.path}: ${page.description}`);
+    }
+    seenSkeleton.add(skeleton);
+    serviceSkeletons.set(page.serviceSlug, seenSkeleton);
     if (ledes.has(page.lede)) throw new Error(`Duplicate lede for ${page.path}`);
     ledes.add(page.lede);
     const opening = page.paragraphs[0];
