@@ -167,6 +167,7 @@ export const imageManifest: Record<string, { width: number; height: number }> = 
   "/images/projects/little-woodrows-katy-freeway/little-woodrows-18.jpg": { width: 1600, height: 2134 },
   "/images/projects/little-woodrows-katy-freeway/little-woodrows-poster.jpg": { width: 1920, height: 1080 },
   "/images/projects/restoration/air-movers-drying.jpg": { width: 1200, height: 628 },
+  "/images/projects/restoration/freeze-burst-pipe-ceiling.jpg": { width: 1280, height: 720 },
   "/images/projects/roofing/brick-gable-attic-vent.jpg": { width: 736, height: 736 },
   "/images/projects/roofing/brick-home-multi-gable.webp": { width: 736, height: 736 },
   "/images/projects/roofing/brick-home-shingles.jpg": { width: 675, height: 675 },

@@ -176,6 +176,7 @@ export async function generateMetadata({
       description: article.description,
       path,
       image: article.image,
+      imageAlt: article.imageAlt,
       languages: esPath ? languageAlternates(path, esPath) : undefined,
     });
   }

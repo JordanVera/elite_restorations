@@ -465,7 +465,8 @@ const legacyArticles: Article[] = [
     description:
       'Qué hacer primero si un tubo de Houston se congela o se revienta: cierre el agua, abra las llaves, tome fotos y sepa cuándo pedir el secado.',
     lede: 'Una helada fuerte es poco común en Houston, y por eso los tubos que fallan suelen ser los que nadie miró: una línea del ático, un muro exterior o una llave de manguera. Si el agua ya salió, párela antes de hacer cualquier otra cosa.',
-    image: '/images/services/water-damage-restoration.jpg',
+    image: '/images/projects/restoration/freeze-burst-pipe-ceiling.jpg',
+    imageAlt: 'Daño por agua en el techo causado por una tubería congelada que reventó en una casa de Houston',
     service: 'water-damage-restoration',
     emergency: true,
     ctaTitle: '¿Sigue entrando agua?',

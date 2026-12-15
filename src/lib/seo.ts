@@ -15,6 +15,7 @@ type PageMetaInput = {
   description: string;
   path: string;
   image?: string;
+  imageAlt?: string;
   locale?: "en" | "es";
   languages?: Record<string, string>;
 };
@@ -140,6 +141,7 @@ export function pageMetadata({
   description,
   path,
   image,
+  imageAlt,
   locale = "en",
   languages,
 }: PageMetaInput): Metadata {
@@ -147,6 +149,7 @@ export function pageMetadata({
   const desc = fitDescription(description);
   const canonical = absoluteUrl(path);
   const ogImage = image ?? DEFAULT_IMAGE;
+  const ogAlt = imageAlt ?? fullTitle;
   return {
     title: { absolute: fullTitle },
     description: desc,
@@ -161,13 +164,13 @@ export function pageMetadata({
       type: "website",
       siteName: site.name,
       locale: locale === "es" ? "es_US" : "en_US",
-      images: [{ url: ogImage, alt: fullTitle }],
+      images: [{ url: ogImage, alt: ogAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description: desc,
-      images: [ogImage],
+      images: imageAlt ? [{ url: ogImage, alt: imageAlt }] : [ogImage],
     },
   };
 }
