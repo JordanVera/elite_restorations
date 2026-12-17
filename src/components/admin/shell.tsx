@@ -3,6 +3,7 @@
 import {
   ClipboardCheck,
   FileText,
+  PenLine,
   LayoutDashboard,
   LogOut,
   Menu,
@@ -26,6 +27,7 @@ const NAV = [
   { href: '/admin/customers', label: 'Customers', icon: Users },
   { href: '/admin/quotes', label: 'Quotes', icon: FileText },
   { href: '/admin/portals', label: 'Customer Portals', icon: SquareStack },
+  { href: '/admin/agreements', label: 'Agreements', icon: PenLine },
   { href: '/admin/selections', label: 'Material Selections', icon: ClipboardCheck },
   { href: '/admin/settings', label: 'Settings', icon: Settings },
 ] as const;

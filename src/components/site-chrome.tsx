@@ -2,9 +2,9 @@
 
 import { usePathname } from 'next/navigation';
 
-/** /admin and /portal have their own chrome. */
+/** /admin, /portal, and /sign have their own chrome. */
 export function isAppPath(pathname: string) {
-  return /^\/(admin|portal)(\/|$)/.test(pathname);
+  return /^\/(admin|portal|sign)(\/|$)/.test(pathname);
 }
 
 /**
