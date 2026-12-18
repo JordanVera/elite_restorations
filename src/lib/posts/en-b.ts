@@ -164,7 +164,11 @@ export const houstonPostsB: Article[] = [
     ctaTitle: 'Not sure which floor fits?',
     ctaBody:
       'Call (713) 909-0034. We look at the slab or the subfloor before we recommend vinyl, tile, or wood. We\'ve been family-owned in Houston since 1993.',
-    related: ['houston-bathroom-remodel-guide', 'houston-flood-damage-repair'],
+    related: [
+      'houston-bathroom-remodel-guide',
+      'houston-flood-damage-repair',
+      'flooring-replacement-clear-lake-league-city',
+    ],
     faqs: [
       {
         q: 'Will vinyl hide a wavy slab?',

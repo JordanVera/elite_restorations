@@ -52,6 +52,7 @@ export const houstonPostSlugs = [
   'heights-pier-and-beam-freeze-burst-pipes',
   'katy-tomball-hail-wind-damage-december-2026',
   'waller-west-houston-freeze-line-december-2026',
+  'flooring-replacement-clear-lake-league-city',
 ] as const;
 
 export type NeighborhoodSlug = (typeof neighborhoodSlugs)[number];

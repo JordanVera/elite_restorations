@@ -2608,4 +2608,169 @@ export const houstonPostsC: Article[] = [
       },
     ],
   },
+  {
+    slug: 'flooring-replacement-clear-lake-league-city',
+    title: 'Choosing flooring for a Clear Lake or League City house',
+    metaTitle: 'Clear Lake and League City Floors',
+    crumb: 'Clear Lake floors',
+    lines: ['A bay-side slab,', 'then the floor on it.'],
+    description:
+      'Replace downstairs carpet, cupped wood, or dated tile on a Clear Lake or League City slab. Compare vinyl, porcelain, and engineered wood.',
+    lede: 'On Friday, December 18, 2026, the downstairs floor in a Clear Lake or League City house is usually carpet on a concrete slab, wood that has cupped, or tile that dates the house. Galveston Bay keeps the air humid after the room has cooled, and the slab can hold moisture after the room smells fine. This page compares waterproof luxury vinyl plank, porcelain wood-look tile, and engineered hardwood for the kitchen, the living room, and the hall.',
+    image: '/images/projects/flooring/plank-hallway-arch.jpg',
+    imageAlt: 'Light wood-look plank flooring running through a hallway and an arched opening',
+    service: 'vinyl-flooring',
+    ctaTitle: 'Not sure which floor fits this slab?',
+    ctaBody:
+      'Call (713) 909-0034. We look at the slab before we recommend vinyl, porcelain, or engineered wood. Family-owned, serving Houston since 1993.',
+    related: [
+      'houston-flooring-for-humidity',
+      'remodeling-a-houston-ranch-house',
+      'houston-kitchen-remodel-ideas',
+    ],
+    faqs: [
+      {
+        q: 'Can engineered hardwood go on a Clear Lake slab?',
+        a: 'Sometimes, when the product is made for concrete and the meter says the slab is dry. We do not install them off the truck. The living room is the usual room. A kitchen with a daily splash is usually vinyl or porcelain, and the wood starts at the doorway.',
+      },
+      {
+        q: 'Is vinyl plank or porcelain the better League City kitchen floor?',
+        a: 'Both can work when the slab is flat and dry. Vinyl is quieter where the hall meets a different height. Large porcelain shows every dip the carpet hid, and it is the harder surface at the sink. We check the slab with a straightedge before either one is ordered. A shower stays tile. Waterproof plank handles a splash. It is not a system for standing water.',
+      },
+      {
+        q: 'The carpet looks dry. Does the slab still need a moisture test?',
+        a: 'Yes. Carpet can feel dry and still have sat on a damp slab, especially near Clear Creek or closer to the lake. We meter the concrete after the carpet and the pad are up. A floor over a slow leak locks the water in. The new floor waits until the meter says the slab is ready.',
+      },
+      {
+        q: 'If the old floor got wet, who decides whether insurance pays?',
+        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount. You can hire the new floor whether or not a claim is open. The floor still waits until the slab is dry.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'The houses, and the slab under them',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Clear Lake covers the communities around the lake and near Johnson Space Center, mostly one-story and two-story slabs from the NASA years on. Much of it is inside Houston, with smaller cities beside it, so the address decides who permits work that needs a permit. League City is its own city on Interstate 45, mostly in Galveston County, with a portion in Harris County. Our League City page uses 77573. League City issues its own permits. Houses near Main Street and FM 518 are often a conventional slab and a kitchen that is still its own room. Later sections along the lake are larger two-story plans, and many of those slabs are post-tension.',
+          },
+          {
+            type: 'p',
+            text: 'Low ground near Clear Creek has taken storm water in past tropical storms. Many newer pads only pond in a hard rain. A supply leak and water from outside are different visits. The floor question is the concrete under the downstairs rooms. Friendswood sits between the two on the same kind of slab. The drive from our office in west Houston is Beltway 8 and Interstate 45. There is no Clear Lake or League City storefront.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/friendswood-tx', label: 'Friendswood' },
+              { href: '/kitchen-remodeling-clear-lake-tx', label: 'Kitchen remodeling in Clear Lake' },
+              { href: '/kitchen-remodeling-league-city-tx', label: 'Kitchen remodeling in League City' },
+              { href: '/vinyl-flooring-clear-lake-tx', label: 'Vinyl flooring in Clear Lake' },
+              { href: '/vinyl-flooring-league-city-tx', label: 'Vinyl flooring in League City' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Carpet, cupped wood, and dated tile',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Downstairs carpet is still common in living rooms and halls. The pad hid the ridge and held moisture the concrete gave off. Tack strips and pad residue come off before a new floor can lie flat. A straightedge then shows whether vinyl or large tile will print that ridge. Cupped wood is a moisture problem, not a finish problem. Solid boards cup when vapor moves through the concrete, and sanding them does not stop the next humid month. Dated tile is often smaller ceramic with stained grout. It can stay when it is bonded and the new floor can meet it at a planned height. Hollow tile comes up.',
+          },
+          {
+            type: 'p',
+            text: 'We do not cover a damp slab to make a closing date. After a dishwasher leak, a supply break, or storm water on the pad, the meter comes first. The order is the same in a Clear Lake ranch and a two-story League City house: lift the old floor, read the slab, then choose the product.',
+          },
+        ],
+      },
+      {
+        heading: 'Waterproof luxury vinyl plank',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Waterproof luxury vinyl plank is what a lot of these houses choose when carpet leaves the living room, the hall, and the kitchen in one run. It takes a splash better than wood. It does not hide a hump, and a thick pad is not the repair. On a slab, glue-down is often steadier. Click-lock or a floating floor is the choice when the product and that slab allow it. The plank needs a dry slab. The moisture barrier is the one that product asks for. A glue-down floor and a floating floor do not take the same sheet.',
+          },
+          {
+            type: 'p',
+            text: 'We buy luxury vinyl plank from Floor & Decor and install it, or we install boxes you already bought once the quantity, the dye lot, and the room are right. A shortage stops the job in the hall. A different dye lot shows at the seam. Floor & Decor is a trademark of its owner, and we are an independent contractor. Vinyl does not go in a shower pan. The plank stops at a transition we measured.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/vinyl-flooring', label: 'Vinyl plank flooring' },
+              {
+                href: '/floor-and-decor-flooring-installation-houston',
+                label: 'Floor & Decor flooring installation',
+              },
+              { href: '/tile-flooring-clear-lake-tx', label: 'Tile flooring in Clear Lake' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Porcelain wood-look tile',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Porcelain with a wood look is the harder floor at the sink. Large rectangles show every dip the carpet hid. A smaller tile and a joint hide more of a slab that has moved. We grind or fill what the size requires, and we check door clearance before the order. A post-tension slab in a newer League City house is a surface we tile on. We do not cut it for a decorative border. If a drain has to move, the cables are located first. The bath still needs slope, a drain, and a waterproof layer. Clay soil moves these slabs. We cannot promise a slab will never move.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/tile-flooring', label: 'Tile flooring' },
+              { href: '/bathroom-remodeling', label: 'Bathroom tile and waterproofing' },
+              { href: '/wood-flooring-league-city-tx', label: 'Wood flooring in League City' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Engineered hardwood',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Engineered hardwood can be the living-room floor on a dry slab when the product is made for concrete. The moisture barrier is the one that product expects. The boxes acclimate in the house, with the cooling running the way you live. Fastening them the day they arrive is how gaps open after a dry front, or how the field buckles in August. Leave the expansion gap the maker specifies, and cover it with the base or the shoe. Do not pin that shoe through the plank into the slab, and do not caulk the gap shut. Solid wood that already cupped here should not go back the same way. A daily splash belongs on vinyl or porcelain, and the wood starts at the doorway. The stair is where an upstairs subfloor and the downstairs slab have to meet.',
+          },
+        ],
+      },
+      {
+        heading: 'Kitchens, living rooms, and hallways',
+        blocks: [
+          {
+            type: 'p',
+            text: 'The hallway is where a good field becomes a trip. A reducer between the porcelain in the bath and the plank in the hall has to match both heights. Measure every door first, including closets and the garage. An expansion gap at a doorway still needs a transition that lets the field move. In an open League City kitchen and family room, one floor across the opening reads as one room. Put a change of material under a casing, or at the island, not in the walking line.',
+          },
+          {
+            type: 'p',
+            text: 'Kitchens take spills from the sink and the dishwasher. Laminate can be a dry bedroom once the slab is dry. It is a poor choice where water sits, and the wrong floor after the slab took on water, because the core swells and does not return. Flooring carries a one-year workmanship warranty. The year covers how we installed the floor. It does not cover the material. The maker may have its own warranty, and we do not rewrite it.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Meter the slab after the old floor is up.',
+              'Flatten what vinyl or large tile would show.',
+              'Use the moisture barrier and the expansion gap that product calls for.',
+              'Plan the transition at every doorway before the boxes arrive.',
+              'Keep laminate out of the kitchen and the bath.',
+            ],
+          },
+          {
+            type: 'p',
+            text: 'Call (713) 909-0034 and say what is down now, and which rooms in Clear Lake or League City. We have been family-owned since 1993. If the slab is still wet, drying comes first. Your insurer decides any claim. We install when the floor is ready and you have hired the work.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/wood-flooring', label: 'Wood flooring' },
+              { href: '/laminate-flooring', label: 'Laminate, and where it fails' },
+              { href: '/houston-flooring-for-humidity', label: 'Floors and Houston humidity' },
+              { href: '/water-damage-restoration', label: 'Drying the slab before the new floor' },
+              { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
