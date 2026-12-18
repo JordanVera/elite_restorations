@@ -61,6 +61,7 @@ const esPostFiles: Record<string, string> = {
   'heights-pier-and-beam-freeze-burst-pipes': 'src/lib/es/posts-c.ts',
   'katy-tomball-hail-wind-damage-december-2026': 'src/lib/es/posts-c.ts',
   'waller-west-houston-freeze-line-december-2026': 'src/lib/es/posts-c.ts',
+  'flooring-replacement-clear-lake-league-city': 'src/lib/es/posts-c.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;

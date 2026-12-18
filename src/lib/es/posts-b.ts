@@ -164,7 +164,11 @@ export const esPostsB: Article[] = [
     service: 'vinyl-flooring',
     ctaTitle: '¿No sabe qué piso le queda?',
     ctaBody: `Llame al ${phone}. Vemos la losa o el contrapiso antes de recomendar vinil, loseta o madera. Empresa familiar en Houston desde 1993.`,
-    related: ['houston-bathroom-remodel-guide', 'houston-flood-damage-repair'],
+    related: [
+      'houston-bathroom-remodel-guide',
+      'houston-flood-damage-repair',
+      'flooring-replacement-clear-lake-league-city',
+    ],
     faqs: [
       {
         q: '¿El vinil esconde una losa ondulada?',

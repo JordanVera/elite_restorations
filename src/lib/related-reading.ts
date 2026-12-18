@@ -13,6 +13,11 @@ const alsoOn: Record<string, readonly string[]> = {
     "vinyl-flooring",
     "laminate-flooring",
   ],
+  "flooring-replacement-clear-lake-league-city": [
+    "wood-flooring",
+    "tile-flooring",
+    "laminate-flooring",
+  ],
   "what-to-do-after-a-fire-your-first-5-steps": [
     "emergency-board-up",
     "roofing-emergency-tarp-repair",

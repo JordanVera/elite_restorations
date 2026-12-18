@@ -2643,4 +2643,169 @@ export const esPostsC: Article[] = [
       },
     ],
   },
+
+  {
+    slug: 'flooring-replacement-clear-lake-league-city',
+    title: 'Elegir el piso de una casa en Clear Lake o League City',
+    metaTitle: 'Pisos en Clear Lake y League City',
+    crumb: 'Pisos en Clear Lake',
+    lines: ['La losa de la bahía,', 'y el piso de encima.'],
+    description:
+      'Cambiar alfombra, madera combada o loseta vieja en una losa de Clear Lake o League City. Vinil, porcelana y madera de ingeniería.',
+    lede: 'El viernes 18 de diciembre de 2026, el piso de abajo en una casa de Clear Lake o de League City suele ser alfombra sobre losa, madera que se combó, o loseta de otra época. La bahía de Galveston mantiene el aire húmedo después de que el cuarto ya se enfrió, y la losa puede guardar humedad después de que el cuarto ya huele bien. Esta página compara el tablón de vinil de lujo hecho para agua, la porcelana con aspecto de madera y la madera de ingeniería.',
+    image: '/images/projects/flooring/plank-hallway-arch.jpg',
+    imageAlt: 'Duela con aspecto de madera clara en un pasillo y un arco',
+    service: 'vinyl-flooring',
+    ctaTitle: '¿No sabe qué piso le queda a esta losa?',
+    ctaBody: `Llame al ${phone}. Vemos la losa antes de recomendar vinil, porcelana o madera de ingeniería. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'houston-flooring-for-humidity',
+      'remodeling-a-houston-ranch-house',
+      'houston-kitchen-remodel-ideas',
+    ],
+    faqs: [
+      {
+        q: '¿La madera de ingeniería puede ir sobre una losa de Clear Lake?',
+        a: 'A veces, cuando el producto está hecho para concreto y el medidor dice que la losa está seca. No la instalamos al bajar del camión. La sala es el cuarto habitual. Una cocina con salpicadura diaria suele ser de vinil o de porcelana, y la madera empieza en la puerta.',
+      },
+      {
+        q: '¿En una cocina de League City conviene más el vinil o la porcelana?',
+        a: 'Los dos pueden servir si la losa está pareja y seca. El vinil es más quieto donde el pasillo se encuentra con otra altura. La porcelana grande enseña cada hundimiento que escondía la alfombra, y es la superficie más dura junto al fregadero. Revisamos la losa con una regla antes de ordenar cualquiera de los dos. La regadera se queda en loseta. El tablón aguanta una salpicadura. No es un sistema para agua estancada.',
+      },
+      {
+        q: 'La alfombra se ve seca. ¿Igual hay que medir la humedad de la losa?',
+        a: 'Sí. La alfombra puede sentirse seca y haber estado sobre una losa húmeda, sobre todo cerca de Clear Creek o más cerca del lago. Medimos el concreto después de quitar la alfombra y el acolchonado. Un piso sobre una fuga lenta encierra el agua. El piso nuevo espera a que el medidor diga que la losa está lista.',
+      },
+      {
+        q: 'Si el piso viejo se mojó, ¿quién decide si el seguro paga?',
+        a: 'Su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura, el deducible y el monto. Usted puede contratar el piso nuevo haya o no un reclamo abierto. El piso igual espera a que la losa esté seca.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Las casas, y la losa de abajo',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Clear Lake son las comunidades alrededor del lago y cerca de Johnson Space Center, losas de uno o dos pisos desde los años de la NASA. League City es su propia ciudad sobre la Interestatal 45, sobre todo en el condado de Galveston y en parte en Harris, en el código 77573. League City da sus propios permisos. Cerca de Main Street y de FM 518 la losa suele ser convencional y la cocina todavía es su propio cuarto. Las secciones más nuevas junto al lago son casas de dos pisos, y muchas de esas losas son postensadas.',
+          },
+          {
+            type: 'p',
+            text: 'Las zonas bajas cerca de Clear Creek han tomado agua en tormentas tropicales pasadas. Muchas casas nuevas solo se encharcan con una lluvia fuerte. Una fuga de suministro y el agua que entró de afuera son visitas distintas. La pregunta del piso es el concreto bajo los cuartos de abajo. Friendswood queda entre las dos, sobre el mismo tipo de losa. No hay local en Clear Lake ni en League City.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/friendswood-tx', label: 'Friendswood' },
+              { href: '/es/kitchen-remodeling-clear-lake-tx', label: 'Remodelación de cocinas en Clear Lake' },
+              { href: '/es/kitchen-remodeling-league-city-tx', label: 'Remodelación de cocinas en League City' },
+              { href: '/es/vinyl-flooring-clear-lake-tx', label: 'Pisos de vinil en Clear Lake' },
+              { href: '/es/vinyl-flooring-league-city-tx', label: 'Pisos de vinil en League City' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Alfombra, madera combada y loseta vieja',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La alfombra de abajo sigue siendo común en salas y pasillos. El acolchonado escondió el lomo y guardó la humedad que soltaba el concreto. Las tachuelas y el residuo del acolchonado salen primero. Una regla muestra entonces si el vinil o la loseta grande van a copiar ese lomo. La madera combada es un problema de humedad, no de acabado. Las tablas sólidas se comban cuando el vapor atraviesa el concreto, y lijarlas no detiene el siguiente mes húmedo. La loseta vieja puede quedarse si está pegada y el piso nuevo puede encontrarla a una altura pensada. La que suena hueca sale.',
+          },
+          {
+            type: 'p',
+            text: 'No tapamos una losa húmeda para llegar a una fecha de cierre. Después de una fuga del lavavajillas, una rotura de suministro o agua de tormenta en el acolchonado, el medidor va primero. El orden es el mismo en un rancho de Clear Lake y en una casa de dos pisos de League City: se levanta el piso viejo, se lee la losa y luego se elige el producto.',
+          },
+        ],
+      },
+      {
+        heading: 'Tablón de vinil hecho para agua',
+        blocks: [
+          {
+            type: 'p',
+            text: 'El tablón de vinil de lujo hecho para agua es el piso que muchas de estas casas eligen cuando la alfombra sale de la sala, el pasillo y la cocina en un solo tendido. Aguanta una salpicadura mejor que la madera. No esconde un lomo, y un acolchonado grueso no es la reparación. Sobre losa, el pegado suele ser más estable. El de clic o el flotante se elige cuando el producto y esa losa lo permiten. El tablón necesita una losa seca. La barrera de humedad es la que pide ese producto. Un piso pegado y un piso flotante no llevan la misma lámina.',
+          },
+          {
+            type: 'p',
+            text: 'Compramos el tablón de vinil de lujo en Floor & Decor y lo instalamos, o instalamos las cajas que usted ya compró cuando la cantidad, el lote y el cuarto son los correctos. Un lote distinto se ve en la junta. Floor & Decor es marca de su dueño, y somos un contratista independiente. El vinil no va en el plato de una regadera.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
+              {
+                href: '/es/floor-and-decor-flooring-installation-houston',
+                label: 'Instalación de pisos Floor & Decor',
+              },
+              { href: '/es/tile-flooring-clear-lake-tx', label: 'Pisos de loseta en Clear Lake' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Porcelana con aspecto de madera',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La porcelana con aspecto de madera es el piso más duro junto al fregadero. Los rectángulos grandes enseñan cada hundimiento que escondía la alfombra. Una loseta más chica y una junta esconden más. Esmerilamos o rellenamos lo que pide el tamaño, y revisamos el claro de las puertas antes del pedido. Una losa postensada en una casa nueva de League City es una superficie que enlosetamos. No la cortamos por un borde decorativo. Si hay que mover un drenaje, primero se localizan los cables. El baño todavía necesita pendiente, drenaje y una capa impermeable. No podemos prometer que una losa nunca se mueva.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/tile-flooring', label: 'Pisos de loseta' },
+              { href: '/es/bathroom-remodeling', label: 'Loseta de baño e impermeabilización' },
+              { href: '/es/wood-flooring-league-city-tx', label: 'Pisos de madera en League City' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Madera de ingeniería',
+        blocks: [
+          {
+            type: 'p',
+            text: 'La madera de ingeniería puede ser el piso de la sala sobre una losa seca cuando el producto está hecho para concreto. La barrera de humedad es la que espera ese producto. Las cajas se acostumbran en la casa, con el aire acondicionado como usted vive. Si se fijan el día que llegan, salen separaciones después de un frente seco, o el campo se abomba en agosto. Deje el espacio de expansión que indica el fabricante, y cúbralo con el zoclo o la moldura. No clave esa moldura a través del tablón hasta la losa, ni selle el espacio. La madera sólida que ya se combó aquí no debería volver igual. Una salpicadura diaria va en vinil o en porcelana, y la madera empieza en la puerta.',
+          },
+        ],
+      },
+      {
+        heading: 'Cocinas, salas y pasillos',
+        blocks: [
+          {
+            type: 'p',
+            text: 'El pasillo es donde un campo bien puesto se vuelve un tropiezo. Un reducidor entre la porcelana del baño y el tablón del pasillo tiene que igualar las dos alturas. Mida cada puerta primero, incluidos los clósets y el garaje. Un espacio de expansión en una puerta necesita una transición que deje mover el campo. En una cocina abierta de League City, un solo piso a través de la abertura se lee como un solo cuarto. Ponga el cambio de material bajo un marco, o en la isla, no en el paso.',
+          },
+          {
+            type: 'p',
+            text: 'La cocina recibe salpicaduras del fregadero y del lavavajillas. El laminado puede ser el piso de una recámara seca cuando la losa ya está seca. Es mala elección donde el agua se queda, y el piso equivocado si la losa recibió agua, porque el núcleo se hincha y no regresa. El piso lleva un año de mano de obra. Ese año cubre cómo lo instalamos. No cubre el material.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Mida la losa después de levantar el piso viejo.',
+              'Empareje lo que el vinil o la loseta grande enseñarían.',
+              'Use la barrera de humedad y el espacio de expansión que pide el producto.',
+              'Planee la transición en cada puerta antes de que lleguen las cajas.',
+              'Deje el laminado fuera de la cocina y del baño.',
+            ],
+          },
+          {
+            type: 'p',
+            text: 'Llame al (713) 909-0034 y diga qué hay ahora, y en qué cuartos de Clear Lake o de League City. Empresa familiar desde 1993. Si la losa sigue húmeda, primero se seca. Su aseguradora decide cualquier reclamo. Instalamos cuando el piso está listo y usted ya contrató el trabajo.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/wood-flooring', label: 'Pisos de madera' },
+              { href: '/es/laminate-flooring', label: 'Pisos laminados, y dónde fallan' },
+              { href: '/es/blog/houston-flooring-for-humidity', label: 'Pisos y humedad en Houston' },
+              { href: '/es/water-damage-restoration', label: 'Secar la losa antes del piso nuevo' },
+              { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];
