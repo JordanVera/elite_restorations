@@ -71,6 +71,15 @@ export async function proxy(request: NextRequest) {
     return privateResponse(NextResponse.next());
   }
 
+  if (isUnder(pathname, '/sign') || isUnder(pathname, '/api/sign')) {
+    const frame = /^\/api\/sign\/[^/]+\/pdf\/?$/.test(pathname) ? 'SAMEORIGIN' : 'DENY';
+    return privateResponse(NextResponse.next(), frame);
+  }
+
+  if (/^\/api\/admin\/agreements\/[^/]+\/file\/?$/.test(pathname)) {
+    return privateResponse(NextResponse.next(), 'SAMEORIGIN');
+  }
+
   if (isUnder(pathname, '/portal') || isUnder(pathname, '/api/portal') || isUnder(pathname, '/api/admin')) {
     const token = pathname.startsWith('/portal/') ? pathname.slice('/portal/'.length).split('/')[0] : '';
     if (/^[A-Za-z0-9_-]{43}$/.test(token)) {

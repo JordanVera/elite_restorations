@@ -209,8 +209,8 @@ test("the marketing footer links to /portal in English and Spanish, and the entr
   assert.match(footer, /'\/portal'/);
   assert.equal(footer.includes("77082"), false);
   const chrome = readFileSync("src/components/site-chrome.tsx", "utf8");
-  assert.ok(chrome.includes("/^\\/(admin|portal)(\\/|$)/"));
-  const appPath = /^\/(admin|portal)(\/|$)/;
+  assert.ok(chrome.includes("/^\\/(admin|portal|sign)(\\/|$)/"));
+  const appPath = /^\/(admin|portal|sign)(\/|$)/;
   assert.equal(appPath.test("/portal"), true);
   assert.equal(appPath.test("/portal/access/token"), true);
   assert.equal(appPath.test("/contact"), false);

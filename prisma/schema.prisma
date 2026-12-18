@@ -35,6 +35,8 @@ model AdminUser {
   sessions           AdminSession[]
   portalsCreated     CustomerPortal[]  @relation("PortalCreatedBy")
   agreementsCreated  PortalAgreement[] @relation("AgreementCreatedBy")
+  signingRequests    SigningRequest[]  @relation("SigningCreatedBy")
+  countersigned      SigningRequest[]  @relation("SigningCountersignedBy")
   reviews            SelectionReview[]
   syncRuns           JobberSyncRun[]
 }
@@ -164,8 +166,9 @@ model JobberQuote {
   syncedAt          DateTime     @default(now())
   createdAt         DateTime     @default(now())
 
-  lineItems JobberQuoteLineItem[]
-  portals   CustomerPortal[]
+  lineItems       JobberQuoteLineItem[]
+  portals         CustomerPortal[]
+  signingRequests SigningRequest[]
 
   @@index([clientId])
   @@index([status])
@@ -362,6 +365,112 @@ model PortalAgreement {
 
   @@index([portalId, status])
   @@index([createdById])
+}
+
+// ---------------------------------------------------------------------------
+// Standalone e-sign requests (/sign/[token]). Independent of CustomerPortal.
+// CONSTRUCTION is reserved so a later contract can reuse this engine.
+// ---------------------------------------------------------------------------
+
+enum SigningDocumentType {
+  REPRESENTATION
+  CONSTRUCTION
+}
+
+enum SigningRequestStatus {
+  DRAFT
+  SENT
+  VIEWED
+  SIGNED
+  VOIDED
+  EXPIRED
+}
+
+enum SigningPartyRole {
+  CLIENT
+  CO_OWNER
+  ELITE
+}
+
+/// One private signing link. The token is stored as a hash plus an encrypted copy.
+model SigningRequest {
+  id                  String               @id @default(cuid())
+  documentType        SigningDocumentType
+  templateVersion     String
+  tokenHash           String               @unique
+  tokenEncrypted      String
+  status              SigningRequestStatus @default(DRAFT)
+  /// Unsigned links stop working at this time. Defaults to 30 days from creation.
+  expiresAt           DateTime
+  jobberQuoteId       String?
+  jobberQuote         JobberQuote?         @relation(fields: [jobberQuoteId], references: [id], onDelete: SetNull)
+  /// Staff-entered blanks for this job (names, address, claim, services, deposit).
+  fields              Json
+  coOwnerEnabled      Boolean              @default(false)
+  esignConsentVersion String?
+  signerName          String?
+  /// Instant the customer signed. Displayed in America/Chicago.
+  signedAt            DateTime?
+  signerIp            String?
+  signerUserAgent     String?
+  /// Section 2.3 deductible.
+  initialDeductible   String?
+  initialDeductibleAt DateTime?
+  /// Section 2.6 estimate preparation and documentation fee.
+  initialEstimateFee   String?
+  initialEstimateFeeAt DateTime?
+  /// Section 6.2 liquidated damages.
+  initialLiquidated   String?
+  initialLiquidatedAt DateTime?
+  /// Section 10, Texas Property Code §53.255 acknowledgment.
+  initialDisclosure   String?
+  initialDisclosureAt DateTime?
+  originalBlobPath    String?              @unique
+  originalSha256      String?
+  signedBlobPath      String?              @unique
+  signedSha256        String?
+  driveFileId         String?
+  notifiedAt          DateTime?
+  eliteSignerName     String?
+  eliteSignedAt       DateTime?
+  eliteSignatureMode  SignatureMode?
+  eliteSignedById     String?
+  eliteSignedBy       AdminUser?           @relation("SigningCountersignedBy", fields: [eliteSignedById], references: [id], onDelete: SetNull)
+  createdById         String?
+  createdBy           AdminUser?           @relation("SigningCreatedBy", fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt           DateTime             @default(now())
+  updatedAt           DateTime             @updatedAt
+
+  parties SigningParty[]
+
+  @@index([status, expiresAt])
+  @@index([jobberQuoteId])
+  @@index([createdById])
+}
+
+/// Client, optional spouse or co-owner, and the optional Elite countersignature.
+model SigningParty {
+  id                   String           @id @default(cuid())
+  requestId            String
+  request              SigningRequest   @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  role                 SigningPartyRole
+  name                 String
+  email                String?
+  phone                String?
+  signatureMode        SignatureMode?
+  signatureText        String?
+  /// Private blob path of a drawn signature PNG.
+  signatureBlobPath    String?
+  esignConsentAccepted Boolean          @default(false)
+  esignConsentVersion  String?
+  signedAt             DateTime?
+  signerIp             String?
+  signerUserAgent      String?
+  createdAt            DateTime         @default(now())
+  updatedAt            DateTime         @updatedAt
+
+  @@unique([requestId, role])
+  @@index([requestId])
 }
 
 /// Short-lived proof that the person controls the email on the Jobber client.

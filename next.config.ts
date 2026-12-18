@@ -9,6 +9,14 @@ const nextConfig: NextConfig = {
   // Airo's sandbox denies the loopback port Turbopack uses for PostCSS child
   // processes, which crashes compilation of globals.css. Worker threads stay
   // inside this process. Requires Next.js 16.4+.
+  outputFileTracingIncludes: {
+    '/sign/[token]': ['./private/templates/**/*'],
+    '/api/sign/[token]': ['./private/templates/**/*'],
+    '/api/sign/[token]/pdf': ['./private/templates/**/*'],
+    '/admin/agreements/[id]': ['./private/templates/**/*'],
+    '/api/admin/agreements/[id]/file': ['./private/templates/**/*'],
+    '/api/admin/agreements/[id]/countersign': ['./private/templates/**/*'],
+  },
   experimental: {
     turbopackPluginRuntimeStrategy: 'workerThreads',
     // Tailwind CSS is one render-blocking request. Inlining it removes that
@@ -198,6 +206,8 @@ const nextConfig: NextConfig = {
       { source: '/admin/:path*', headers: security },
       { source: '/portal', headers: security },
       { source: '/portal/:path*', headers: security },
+      { source: '/sign', headers: security },
+      { source: '/sign/:path*', headers: security },
     ];
   },
 };
