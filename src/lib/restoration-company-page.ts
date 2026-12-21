@@ -4,9 +4,9 @@ import type { RestorationCompanyCopy } from '@/lib/restoration-company-types';
 export const restorationCompanyEn: RestorationCompanyCopy = {
   locale: 'en',
   path: '/restoration-company-houston',
-  metaTitle: 'Houston Restoration Company',
+  metaTitle: 'Houston Water Damage Restoration',
   description:
-    'A Houston restoration company for water, fire, storm, and insurance claims. Family-owned since 1993. West Houston. Call (713) 909-0034.',
+    'Houston water damage restoration company for leaks, storms, and floods. Dry first, then rebuild. Family-owned since 1993. Call (713) 909-0034.',
   eyebrow: 'Houston',
   title: ['Houston', 'Restoration Company'],
   h1: 'Houston Restoration Company',
@@ -169,8 +169,8 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   faqHeading: 'Good to know.',
   faqs: [
     {
-      q: 'What does a restoration company in Houston handle?',
-      a: 'Water damage, storm and hail damage, fire and smoke cleanup, and the repairs that follow. The same company also remodels kitchens, baths, floors, and the other trades on this page. A remodel can wait until the house is dry.',
+      q: 'What does a Houston water damage restoration company handle first?',
+      a: 'Water comes first: leaks, burst pipes, storm water, and floods. Storm, hail, fire, and smoke follow. Remodeling kitchens, baths, and floors waits until the house is dry.',
     },
     {
       q: 'Do you work with insurance?',
@@ -189,8 +189,8 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
       a: 'Yes. Owners and managers can call about an open roof, broken glass, or water inside. Photos for a multi-unit building are labeled by unit or suite. A house is a different scope, written on its own.',
     },
     {
-      q: 'Should new finishes go in while the house is wet?',
-      a: 'No. Flooring, drywall, and cabinets go in after the structure is dry. We can talk about a new layout during the dry-out. We do not close finishes over damp material.',
+      q: 'Should new finishes go in while the house is still wet?',
+      a: 'No. After water damage, flooring, drywall, and cabinets go in after the structure is dry. We can talk about a new layout during the dry-out. We do not close finishes over damp material.',
     },
   ],
   relatedHeading: 'Also on this site',

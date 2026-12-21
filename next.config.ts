@@ -90,11 +90,12 @@ const nextConfig: NextConfig = {
   // Own the slash redirect so legacy paths can jump straight to the new address.
   skipTrailingSlashRedirect: true,
   async redirects() {
-    // Host rule: https://www.eliterestorations.com/* → https://eliterestorations.com/*
-    // with the path kept. Next.js sends this as a permanent redirect (308).
-    // Vercel domain settings can also redirect www before this file runs, so
-    // the dashboard should be checked. http:// still upgrades to https on the
-    // same host first; that TLS hop cannot be collapsed here.
+    // Host rule: www.eliterestorations.com → https://eliterestorations.com
+    // with the path kept. proxy.ts answers this with a 301 when the request
+    // reaches the app. These next.config rules stay as a fallback and use
+    // Next's permanent redirect (308). Vercel still upgrades http:// to
+    // https:// on the same host first, so http://www is two hops until the
+    // domain dashboard sends http and www straight to https://eliterestorations.com.
     //
     // Each legacy URL, with and without a trailing slash, points at the final
     // page. The slash form is listed here so it does not stop at the

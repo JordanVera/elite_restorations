@@ -34,6 +34,18 @@ describe('legacy redirects', () => {
     assert.equal(paths.get('/spring-branch'), '/spring-branch-tx');
     assert.equal(paths.get('/cinco-ranch'), '/cinco-ranch-tx');
     assert.equal(paths.get('/es/cinco-ranch'), '/es/cinco-ranch-tx');
+    assert.equal(paths.get('/clear-lake'), '/bathroom-remodeling-clear-lake-tx');
+    assert.equal(paths.get('/clear-lake-tx'), '/bathroom-remodeling-clear-lake-tx');
+    assert.equal(paths.get('/es/clear-lake-tx'), '/es/bathroom-remodeling-clear-lake-tx');
+    assert.equal(paths.get('/services/clear-lake-tx'), '/bathroom-remodeling-clear-lake-tx');
+    assert.equal(paths.get('/galleria-area-tx'), '/bathroom-remodeling-galleria-area-tx');
+    assert.equal(paths.get('/medical-center-tx'), '/bathroom-remodeling-medical-center-tx');
+    assert.equal(paths.get('/stafford-tx'), '/bathroom-remodeling-stafford-tx');
+    assert.equal(paths.get('/baytown-tx'), '/bathroom-remodeling-baytown-tx');
+    assert.equal(paths.get('/galveston-tx'), '/bathroom-remodeling-galveston-tx');
+    assert.equal(paths.get('/texas-city-tx'), '/bathroom-remodeling-texas-city-tx');
+    assert.equal(paths.get('/magnolia-tx'), '/bathroom-remodeling-magnolia-tx');
+    assert.equal(paths.get('/bear-creek-tx'), '/bathroom-remodeling-bear-creek-tx');
     assert.equal(
       paths.get('/bathroom-remodeling-houston'),
       '/bathroom-remodeling-houston-tx',
@@ -80,6 +92,8 @@ describe('legacy redirects', () => {
       '/restoration-vs-remodel',
       '/es/restoration-vs-remodel',
       '/rice-village-tx',
+      '/bathroom-remodeling-clear-lake-tx',
+      '/es/bathroom-remodeling-clear-lake-tx',
     ]) {
       assert.equal(paths.has(path), false, path);
       assert.equal(isPublicRedirectSource(path), false, path);
@@ -101,6 +115,9 @@ describe('legacy redirects', () => {
     assert.equal(isPublicRedirectSource('/es/services/kitchen-remodeling'), true);
     assert.equal(isPublicRedirectSource('/2017/07/16/hello-world'), true);
     assert.equal(isPublicRedirectSource('/es/services'), false);
+    assert.equal(isPublicRedirectSource('/clear-lake-tx'), true);
+    assert.equal(isPublicRedirectSource('/clear-lake'), true);
+    assert.equal(isPublicRedirectSource('/bathroom-remodeling-clear-lake-tx'), false);
   });
 
   it('keeps every redirect source inside the platform limit', () => {

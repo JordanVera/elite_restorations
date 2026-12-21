@@ -135,6 +135,8 @@ export const discoverEn = {
     { href: '/houston-flooring-for-humidity', label: 'Flooring and Houston humidity' },
     { href: '/first-24-hours-water-damage-houston', label: 'The first day after water damage' },
     { href: '/houston-flood-damage-repair', label: 'Flood damage repair' },
+    { href: '/backsplash', label: 'Backsplash remodeling in Houston' },
+    { href: '/floor-and-decor-flooring-installation-houston', label: 'Floor & Decor flooring installation' },
     { href: '/blog', label: 'All guides' },
   ] satisfies TextLink[],
 };
@@ -150,6 +152,8 @@ export const discoverServicesEn = {
     { href: '/vinyl-flooring-pearland-tx', label: 'Vinyl flooring in Pearland' },
     { href: '/water-damage-restoration-houston-tx', label: 'Water damage in Houston' },
     { href: '/roofing-magnolia-tx', label: 'Roofing in Magnolia' },
+    { href: '/backsplash', label: 'Backsplash remodeling in Houston' },
+    { href: '/floor-and-decor-flooring-installation-houston', label: 'Floor & Decor flooring installation' },
     { href: '/kitchen-remodeling-the-heights-tx', label: 'Kitchens in The Heights' },
     { href: '/bathroom-remodeling-memorial-tx', label: 'Bathroom remodeling in Memorial' },
     { href: '/wood-flooring-memorial-tx', label: 'Wood flooring in Memorial' },
