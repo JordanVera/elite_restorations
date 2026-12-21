@@ -138,6 +138,33 @@ const englishExact: ReadonlyArray<readonly [string, string]> = [
   ['/springbranch-tx', '/spring-branch-tx'],
   ['/cincoranch', '/cinco-ranch-tx'],
   ['/cincoranch-tx', '/cinco-ranch-tx'],
+  // Service areas that have city pages and no `/{area}-tx` hub. The bare
+  // name and the `-tx` hub both 404 today, including `/clear-lake-tx`.
+  // Bathroom remodeling is the remodel-first city page for that place.
+  ['/galleria-area', '/bathroom-remodeling-galleria-area-tx'],
+  ['/galleria-area-tx', '/bathroom-remodeling-galleria-area-tx'],
+  ['/medical-center', '/bathroom-remodeling-medical-center-tx'],
+  ['/medical-center-tx', '/bathroom-remodeling-medical-center-tx'],
+  ['/bunker-hill', '/bathroom-remodeling-bunker-hill-tx'],
+  ['/bunker-hill-tx', '/bathroom-remodeling-bunker-hill-tx'],
+  ['/piney-point', '/bathroom-remodeling-piney-point-tx'],
+  ['/piney-point-tx', '/bathroom-remodeling-piney-point-tx'],
+  ['/hunters-creek', '/bathroom-remodeling-hunters-creek-tx'],
+  ['/hunters-creek-tx', '/bathroom-remodeling-hunters-creek-tx'],
+  ['/bear-creek', '/bathroom-remodeling-bear-creek-tx'],
+  ['/bear-creek-tx', '/bathroom-remodeling-bear-creek-tx'],
+  ['/stafford', '/bathroom-remodeling-stafford-tx'],
+  ['/stafford-tx', '/bathroom-remodeling-stafford-tx'],
+  ['/clear-lake', '/bathroom-remodeling-clear-lake-tx'],
+  ['/clear-lake-tx', '/bathroom-remodeling-clear-lake-tx'],
+  ['/baytown', '/bathroom-remodeling-baytown-tx'],
+  ['/baytown-tx', '/bathroom-remodeling-baytown-tx'],
+  ['/galveston', '/bathroom-remodeling-galveston-tx'],
+  ['/galveston-tx', '/bathroom-remodeling-galveston-tx'],
+  ['/texas-city', '/bathroom-remodeling-texas-city-tx'],
+  ['/texas-city-tx', '/bathroom-remodeling-texas-city-tx'],
+  ['/magnolia', '/bathroom-remodeling-magnolia-tx'],
+  ['/magnolia-tx', '/bathroom-remodeling-magnolia-tx'],
 ];
 
 function spanishDestination(destination: string) {

@@ -54,7 +54,25 @@ function privateResponse(response: NextResponse, frame: 'DENY' | 'SAMEORIGIN' = 
   return response;
 }
 
+/** Send www, and http when the app can see it, to https://eliterestorations.com. */
+function canonicalHostRedirect(request: NextRequest) {
+  const host = (request.headers.get('host') ?? '').split(':')[0]?.toLowerCase();
+  const forwarded = request.headers.get('x-forwarded-proto')?.split(',')[0]?.trim().toLowerCase();
+  const proto = forwarded || request.nextUrl.protocol.replace(':', '');
+  const www = host === 'www.eliterestorations.com';
+  const insecure = proto === 'http' && (host === 'eliterestorations.com' || www);
+  if (!www && !insecure) return null;
+  const url = request.nextUrl.clone();
+  url.protocol = 'https:';
+  url.hostname = 'eliterestorations.com';
+  url.port = '';
+  return NextResponse.redirect(url, 301);
+}
+
 export async function proxy(request: NextRequest) {
+  const canonical = canonicalHostRedirect(request);
+  if (canonical) return canonical;
+
   const { pathname, searchParams } = request.nextUrl;
 
   // Cookie presence only. Every admin page, action, and route still checks the

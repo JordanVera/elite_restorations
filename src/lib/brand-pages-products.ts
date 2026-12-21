@@ -141,9 +141,9 @@ const floorEn = {
   path: "/floor-and-decor-flooring-installation-houston",
   enPath: "/floor-and-decor-flooring-installation-houston",
   esPath: "/es/floor-and-decor-flooring-installation-houston",
-  metaTitle: "Floor & Decor Flooring Houston",
+  metaTitle: "Floor & Decor Install Houston",
   description:
-    "Floor & Decor flooring installation in Houston: tile, luxury vinyl plank, wood, and laminate. Call (713) 909-0034 to schedule an estimate.",
+    "Houston remodel flooring from Floor & Decor: tile, LVP, wood, and laminate, with slab prep before install. Call (713) 909-0034.",
   eyebrow: "Floor & Decor",
   title: ["Floor & Decor flooring", "in Houston."],
   lede: `Looking for Floor & Decor flooring installation in Houston? Elite Restorations installs the tile, luxury vinyl plank, wood and laminate you pick out at Floor & Decor, with careful prep so your new floors look great and last. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
@@ -209,8 +209,8 @@ const floorEn = {
   ],
   faqs: [
     {
-      q: "Do you install Floor & Decor flooring in Houston?",
-      a: `Yes. We install tile, LVP, wood, and laminate from Floor & Decor on the floor you already have. Call ${phone} to schedule an estimate, and we will come take a look.`,
+      q: "Do you install Floor & Decor flooring for Houston remodels?",
+      a: `Yes. We install tile, LVP, wood, and laminate from Floor & Decor for Houston flooring remodels. Call ${phone} to schedule an estimate, and we will come take a look.`,
     },
     {
       q: "Can I buy the flooring and have you install it?",
@@ -233,7 +233,7 @@ const floorEn = {
       a: "We photograph the wet floor and the repair. The estimate is the price of the removal, the prep, and the installation. Elite works with your insurance company as your contractor, documents the damage and gives your insurer a repair estimate. Your insurer decides coverage and payment. We are not public adjusters.",
     },
     {
-      q: "How long does the installation take, and where do you work?",
+      q: "How long does Houston flooring installation take?",
       a: "A dry, flat room of click-together LVP is often a day once the old floor is out. Leveling, moisture, and tile add days. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
@@ -255,9 +255,9 @@ const stoneEn = {
   path: "/expo-stone-countertops-houston",
   enPath: "/expo-stone-countertops-houston",
   esPath: "/es/expo-stone-countertops-houston",
-  metaTitle: "Expo Stones Houston Countertops",
+  metaTitle: "Houston Countertop Installation",
   description:
-    "Expo Stones Houston: Elite installs granite, quartz, quartzite, and marble, cut to your cabinets. Family-owned since 1993. Call (713) 909-0034.",
+    "Houston countertop installation for kitchen and bath remodels. Expo Stone quartz, granite, quartzite, and marble. Call (713) 909-0034.",
   eyebrow: "Expo Stone",
   title: ["Expo Stone countertops", "in Houston."],
   lede: `Want new countertops in Houston? Elite Restorations installs quartz, granite, quartzite, and marble countertops from Expo Stone for kitchens and bathrooms, cut to fit the cabinets you already have. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
@@ -292,7 +292,7 @@ const stoneEn = {
       eyebrow: "Install",
       heading: "Setting the top, the sink, and a backsplash.",
       paragraphs: [
-        "On install day the pieces are dry-fit, the seams are set, and the sink goes in. A cooktop cutout is part of the template, made before the stone reaches the house. Faucet holes are decided before the stone is cut. Edges, whether eased, a small bevel, or a mitered waterfall on an island, are chosen with the slab, because a thin edge on a busy veined stone chips more easily at a doorway. We level the cabinets as part of the set. Plumbing is reconnected and checked for a leak before we leave the sink.",
+        "On install day the pieces are dry-fit, the seams are set, and the sink goes in. A cooktop cutout is part of the template, made before the stone reaches the house. Faucet holes are decided before the stone is cut. Edges, whether eased, a small bevel, or a mitered waterfall on an island, are chosen with the slab, because a thin edge on a busy veined stone chips more easily at a doorway. We level the cabinets as part of the set. Plumbing is reconnected and checked for a leak before we leave the sink. Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber).",
         "A stone backsplash can be cut from the same material when the slab has the length for it, so the vein can continue up the wall. A full tile backsplash is a separate layout, set after the counter is in, so the tile meets the stone on a clean line. Bath vanities are the same stone conversation at a smaller size: the top, the backsplash if you want one, and the faucet holes. We use Expo Stone for this work. You buy the slab from them. We template and install.",
       ],
     },
@@ -323,8 +323,8 @@ const stoneEn = {
   ],
   faqs: [
     {
-      q: "Do you install Expo Stone countertops in Houston?",
-      a: `Yes. We template and install granite, quartz, quartzite, and marble from Expo Stone. We use the stone. Call ${phone} to look at the kitchen or the bath.`,
+      q: "Do you install Expo Stone countertops in Houston kitchens and baths?",
+      a: `Yes. We template and install granite, quartz, quartzite, and marble from Expo Stone for Houston remodeling. Call ${phone} to schedule an estimate for the kitchen or the bath.`,
     },
     {
       q: "Can we pick the slab at the Expo Stone yard?",
@@ -335,7 +335,7 @@ const stoneEn = {
       a: "Quartz is manufactured and does not etch from lemon the way marble does. Keep hot pans off quartz. Granite and quartzite are natural stone, and each slab varies. Marble will mark with acid. Names that have been on their lists include Taj Mahal quartzite and Calacatta marble. We confirm what is in the yard.",
     },
     {
-      q: "When do you template the counters?",
+      q: "When do you template Houston countertops?",
       a: "After the cabinets are set and level. Sinks, cooktops, faucet holes, and seams are on that template. We measure the room, including older kitchens that are out of square.",
     },
     {
@@ -347,7 +347,7 @@ const stoneEn = {
       a: "When the slab is long enough, a stone backsplash can be cut from the same material. A full tile backsplash is a separate layout, set after the counter is in.",
     },
     {
-      q: "How long does a counter take, and where do you work?",
+      q: "How long does a Houston countertop installation take?",
       a: "A straight kitchen is often one install day once the pieces are cut. Templating and fabrication are the wait before that day. We work from our office in west Houston, including Katy, Sugar Land, Bellaire, The Woodlands, River Oaks, Memorial, and West University.",
     },
   ],
@@ -633,7 +633,7 @@ const stoneEs = {
       eyebrow: "La instalación",
       heading: "Poner la cubierta, el fregadero y un backsplash.",
       paragraphs: [
-        "El día de la instalación las piezas se prueban, se cierran las uniones y entra el fregadero. El corte de la parrilla es parte de la plantilla, hecho antes de que la piedra llegue a la casa. Los hoyos de la llave se deciden antes de cortar la piedra. Los bordes, ya sea suavizado, un bisel pequeño o una cascada en la isla, se eligen con la placa, porque un borde delgado en una piedra con mucha veta se despostilla más fácil en un pasillo. Nivelamos los gabinetes al asentar. La plomería se reconecta y se revisa que no gotee antes de dejar el fregadero.",
+        "El día de la instalación las piezas se prueban, se cierran las uniones y entra el fregadero. El corte de la parrilla es parte de la plantilla, hecho antes de que la piedra llegue a la casa. Los hoyos de la llave se deciden antes de cortar la piedra. Los bordes, ya sea suavizado, un bisel pequeño o una cascada en la isla, se eligen con la placa, porque un borde delgado en una piedra con mucha veta se despostilla más fácil en un pasillo. Nivelamos los gabinetes al asentar. La plomería se reconecta y se revisa que no gotee antes de dejar el fregadero. Plomería realizada bajo la Licencia de Maestro Plomero de Texas #39809 (Christopher M. Powell, Responsible Master Plumber).",
         "Un backsplash de piedra se puede cortar del mismo material cuando la placa alcanza, para que la veta siga por la pared. Un backsplash de loseta completo es otro trazo, y se pone después de la cubierta, para que la loseta encuentre la piedra en una línea limpia. Las cubiertas de baño son la misma conversación en un tamaño menor: la tapa, el backsplash si lo quiere, y los hoyos de la llave. Usamos Expo Stone para este trabajo. Usted compra la placa con ellos. Nosotros hacemos la plantilla y la instalación.",
       ],
     },

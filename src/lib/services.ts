@@ -291,9 +291,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'The smallest surface in the kitchen that gets the most attention.',
     summary:
       'We lay out, grout and seal ceramic, porcelain, glass, marble and stone tile.',
-    metaTitle: 'Houston Backsplash Installation',
+    metaTitle: 'Houston Backsplash Remodeling',
     metaDescription:
-      'Backsplash installation in Houston: ceramic, porcelain, glass, marble, and stone, laid out before it is set. Call (713) 909-0034.',
+      'Houston kitchen backsplash remodeling: ceramic, porcelain, glass, marble, and stone, laid out before it is set. Call (713) 909-0034.',
     intro: [
       'A backsplash is the wall that finishes the kitchen. Chevron, herringbone, geometric and hand-finished tile all depend on a careful layout.',
       'We lay the pattern out on the wall before we set it, so cuts land where they should and the design centers on the range, the hood or the window. Grout and sealer are chosen so a working kitchen can be wiped down.',
@@ -329,8 +329,8 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         a: 'Chevron, herringbone and geometric tile all can. On a short Heights or West University wall we plan the repeat so the end of the wall gets a clean cut, and the pattern centers on the range or the hood.',
       },
       {
-        q: 'Can a backsplash be part of a larger remodel?',
-        a: 'Yes. It is often the last visible layer of a kitchen project, set after the counters are measured so the tile meets the stone cleanly.',
+        q: 'Can a Houston backsplash be part of a kitchen remodel?',
+        a: 'Yes. It is often the last visible layer of a Houston kitchen remodel, set after the counters are measured so the tile meets the stone cleanly.',
       },
     ],
     related: ['kitchen-remodeling', 'countertops', 'tile-fireplaces'],
