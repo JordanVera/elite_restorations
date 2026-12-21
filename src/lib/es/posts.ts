@@ -3,7 +3,8 @@ import { assertCopyAllowed } from '@/lib/copy-guards';
 import { esPostsA } from '@/lib/es/posts-a';
 import { esPostsB } from '@/lib/es/posts-b';
 import { esPostsC } from '@/lib/es/posts-c';
-import { houstonPostSlugs, neighborhoodSlugs } from '@/lib/locale-paths';
+import { esPostsD } from '@/lib/es/posts-d';
+import { areaOverviewSlugs, houstonPostSlugs, neighborhoodSlugs } from '@/lib/locale-paths';
 import { parseLocalLandingSlug } from '@/lib/local-paths';
 import { spanishServiceSlugs } from '@/lib/i18n';
 import { titleFits } from '@/lib/seo';
@@ -13,6 +14,7 @@ export type EsPost = Article & { path: string };
 
 const spanishServices = new Set<string>(spanishServiceSlugs);
 const neighborhoods = new Set<string>(neighborhoodSlugs);
+const areaOverviews = new Set<string>(areaOverviewSlugs);
 const postSlugs = new Set<string>(houstonPostSlugs);
 
 const extraHrefs = new Set([
@@ -40,7 +42,7 @@ function withPath(article: Article): EsPost {
   return { ...article, path: `/es/blog/${article.slug}` };
 }
 
-export const esPosts: readonly EsPost[] = [...esPostsA, ...esPostsB, ...esPostsC].map(withPath);
+export const esPosts: readonly EsPost[] = [...esPostsA, ...esPostsB, ...esPostsC, ...esPostsD].map(withPath);
 
 const bySlug = new Map(esPosts.map((post) => [post.slug, post]));
 
@@ -70,7 +72,7 @@ function linkOk(href: string) {
   if (bare.startsWith('es/') && parseLocalLandingSlug(bare.slice(3))) return true;
   if (!href.startsWith('/es/')) return href === '/emergency-board-up';
   const slug = href.slice(4);
-  return spanishServices.has(slug) || neighborhoods.has(slug);
+  return spanishServices.has(slug) || neighborhoods.has(slug) || areaOverviews.has(slug);
 }
 
 const errors: string[] = [];
@@ -95,7 +97,9 @@ for (const post of esPosts) {
     section.blocks.flatMap((block) => (block.type === 'links' ? block.items.map((item) => item.href) : [])),
   );
   const linkedNeighborhood = hrefs.some(
-    (href) => href.startsWith('/es/') && neighborhoods.has(href.slice(4)),
+    (href) =>
+      href.startsWith('/es/') &&
+      (neighborhoods.has(href.slice(4)) || areaOverviews.has(href.slice(4))),
   );
   const linkedService = hrefs.some(
     (href) => href.startsWith('/es/') && spanishServices.has(href.slice(4)),
