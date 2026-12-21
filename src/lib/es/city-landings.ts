@@ -12,6 +12,7 @@ import type { LocalLanding } from '@/lib/local-landings';
 import { localLandingSlug } from '@/lib/local-paths';
 import { composeMeta } from '@/lib/meta-fit';
 import { postalPlaceLabel } from '@/lib/place-labels';
+import { priorityNeighborhoodMeta } from '@/lib/local/priority-neighborhood-seo';
 import { riverOaksMetaEs, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { titleFits } from '@/lib/seo';
 import { isCityIndexedService, services } from '@/lib/services';
@@ -888,16 +889,19 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
   };
 }
 
-function withRiverOaksMeta(page: LocalLanding): LocalLanding {
-  if (page.areaSlug !== 'river-oaks') return page;
-  const meta = riverOaksMetaEs[page.serviceSlug as keyof typeof riverOaksMetaEs];
-  if (!meta) throw new Error(`Missing Spanish River Oaks meta for ${page.serviceSlug}`);
-  return { ...page, title: meta.title, description: meta.description };
+function withPriorityMeta(page: LocalLanding): LocalLanding {
+  if (page.areaSlug === 'river-oaks') {
+    const meta = riverOaksMetaEs[page.serviceSlug as keyof typeof riverOaksMetaEs];
+    if (!meta) throw new Error(`Missing Spanish River Oaks meta for ${page.serviceSlug}`);
+    return { ...page, title: meta.title, description: meta.description };
+  }
+  const meta = priorityNeighborhoodMeta('es', page.areaSlug, page.serviceSlug);
+  return meta ? { ...page, title: meta.title, description: meta.description } : page;
 }
 
 export const esCityLandings: readonly LocalLanding[] = spanishCityAreaSlugs.flatMap((areaSlug) =>
   trades.map((trade) => buildOne(trade, areaSlug)),
-).map(withRiverOaksMeta);
+).map(withPriorityMeta);
 
 const bySlug = new Map(esCityLandings.map((page) => [page.slug, page]));
 

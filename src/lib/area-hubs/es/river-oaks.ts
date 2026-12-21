@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const riverOaksHubEs: AreaHubExpansion = {
   slug: 'river-oaks',
   h1: ['Cocinas a medida y cuartos formales', 'en River Oaks'],
-  title: 'Cocinas a medida en River Oaks',
+  title: 'River Oaks: baños, pisos y cocinas',
   description:
-    'Remodelación de cocinas en River Oaks, TX, en casas a medida y cuartos formales, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de baños, pisos y cocinas en River Oaks, TX, en casas a medida y cuartos formales, luego daño de agua. Llame al (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en River Oaks, incluidos 77019 y 77027, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando hay una fuga o agua de tormenta.',
   introHeading: 'Cuartos formales y tramos largos',
@@ -15,6 +15,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
     'Las cimentaciones no son de un solo tipo. Las casas viejas pueden estar sobre pilares. El trabajo posterior puede ser losa, incluidas adiciones que dejaron un escalón que la alfombra tapaba. Identificamos la estructura antes de dibujar un drenaje en un lugar nuevo. Un ala de pilares a veces puede tomar una línea movida desde abajo. Un ala de losa no, sin un corte. El piso puede ser duela en los cuartos de recibo, piedra o loseta en una galería, y otra cosa en un pasillo de servicio. Cada encuentro de esos materiales es un detalle, no un después.',
     'El vecindario está dentro de la Ciudad de Houston. Un permiso, cuando el trabajo lo necesita, es de la Ciudad de Houston. Algunas propiedades también tienen una restricción de escritura o una revisión de los propietarios para lo que ve la calle. Leemos la dirección y preguntamos antes de pedir materiales de exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. El camino es Westheimer o San Felipe, hacia River Oaks Boulevard. No hay showroom en River Oaks. Dejar una entrega de piedra en un acceso con jardín se planea, no se supone.',
     'Buffalo Bayou pasa cerca. El terreno bajo junto al bayou ha recibido agua cuando el bayou subió. Las casas más lejos del bayou no todas vieron la misma agua. Una fuga de suministro en un muro y el agua de afuera pueden ser pólizas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. La visita se agenda desde nuestra oficina en el oeste de Houston, y el alcance es esta casa.',
+    'Dentro del Loop, las páginas de remodelación cercanas son otras casas. Vea la [remodelación de baños en Memorial](/es/bathroom-remodeling-memorial-tx), los [pisos de madera en West University](/es/wood-flooring-west-university-tx) y la [remodelación de baños en Bellaire](/es/bathroom-remodeling-bellaire-tx), además de [Memorial](/es/memorial-tx), [West University](/es/west-university-tx) y [Bellaire](/es/bellaire-tx).',
   ],
   servicesHeading: 'Lo que agendamos en River Oaks',
   servicesIntro:
