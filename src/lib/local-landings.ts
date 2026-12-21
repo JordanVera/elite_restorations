@@ -10,6 +10,7 @@ import { buildLocalCopy, costGuideForService } from '@/lib/local/copy';
 import { cityPageExtra } from '@/lib/local/city-extras';
 import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
+import { priorityNeighborhoodMeta } from '@/lib/local/priority-neighborhood-seo';
 import { riverOaksMetaEn, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
 import { composeMeta } from '@/lib/meta-fit';
@@ -652,7 +653,8 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
   if (area.slug === 'river-oaks' && !riverOaks) {
     throw new Error(`Missing River Oaks meta for ${service.slug}`);
   }
-  const override = metaOverrides[slug] ?? riverOaks;
+  const priority = priorityNeighborhoodMeta('en', area.slug, service.slug);
+  const override = metaOverrides[slug] ?? riverOaks ?? priority;
   return override
     ? { ...built, title: override.title, description: override.description }
     : built;
@@ -924,12 +926,44 @@ export function nearbyAreaLinks(page: LocalLanding): DiscoveryLink[] {
       if (a.miles !== b.miles) return a.miles - b.miles;
       return a.area.name.localeCompare(b.area.name);
     });
-  return ranked.slice(0, 6).map((item) => ({
+  const rankedLinks = ranked.slice(0, 6).map((item) => ({
     href: `/${localLandingSlug(page.serviceSlug, item.area.slug)}`,
     label: `${service.name} in ${item.area.name}`,
     areaName: item.area.name,
     serviceSlug: page.serviceSlug,
   }));
+  const cluster = ['memorial', 'river-oaks', 'west-university', 'bellaire'] as const;
+  const remodel = new Set([
+    'kitchen-remodeling',
+    'bathroom-remodeling',
+    'wood-flooring',
+    'tile-flooring',
+    'vinyl-flooring',
+    'laminate-flooring',
+  ]);
+  if (!(cluster as readonly string[]).includes(page.areaSlug) || !remodel.has(page.serviceSlug)) {
+    return rankedLinks;
+  }
+  const extra = cluster
+    .filter((slug) => slug !== page.areaSlug)
+    .map((slug) => {
+      const neighbor = getAreaProfile(slug);
+      if (!neighbor) throw new Error(`Missing neighbor ${slug}`);
+      return {
+        href: `/${localLandingSlug(page.serviceSlug, slug)}`,
+        label: `${service.name} in ${neighbor.name}`,
+        areaName: neighbor.name,
+        serviceSlug: page.serviceSlug,
+      };
+    });
+  const seen = new Set<string>();
+  const merged: DiscoveryLink[] = [];
+  for (const link of [...extra, ...rankedLinks]) {
+    if (seen.has(link.href)) continue;
+    seen.add(link.href);
+    merged.push(link);
+  }
+  return merged;
 }
 
 /** Six real city pages in the same area, in the standing service order. */
@@ -961,7 +995,7 @@ export function relatedServiceLinks(page: LocalLanding): DiscoveryLink[] {
 
 for (const page of localLandings) {
   for (const group of [nearbyAreaLinks(page), relatedServiceLinks(page)]) {
-    if (group.length < 4 || group.length > 8) {
+    if (group.length < 4 || group.length > 9) {
       throw new Error(`${page.path} has ${group.length} discovery links`);
     }
     for (const link of group) {

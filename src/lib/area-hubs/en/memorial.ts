@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const memorialHub: AreaHubExpansion = {
   slug: 'memorial',
   h1: ['Large kitchens and primary baths', 'along Memorial Drive'],
-  title: 'Memorial large-home remodeling',
+  title: 'Memorial Remodeling: Baths, Floors',
   description:
-    'Kitchen remodeling in Memorial, TX for large two-story houses, then primary baths, flooring, and water damage restoration. Call (713) 909-0034.',
+    'Bathroom, floor, and kitchen remodeling in Memorial, TX for large two-story houses, then water damage restoration. Call (713) 909-0034.',
   lede:
     'Kitchen, bathroom, and flooring remodeling in Memorial, including 77079 and 77024, is scheduled from our office in west Houston. Water damage restoration is next when a leak or storm water is the job.',
   introHeading: 'Large lots along Memorial',
@@ -15,6 +15,7 @@ export const memorialHub: AreaHubExpansion = {
     'Slabs from these decades are not always flat enough for the flooring you want, and a lot of the later construction uses post-tension cable. Moving a sink or a shower starts with locating those cables before concrete is cut. If the fixture stays on its drain, the slab can stay as it is. We measure the room before we plan cabinets, counters, or a glass panel. A template cut from a smaller house will not fit this island.',
     'Much of Memorial is in the City of Houston, so a permit, when the work needs one, is a Houston permit. Bunker Hill, Piney Point, and Hunters Creek are separate cities beside it, and each permits its own addresses. We read the address before we schedule work that needs a permit. Some streets add a review for the exterior. A kitchen or a bathroom inside the house is usually outside that review. There is no Memorial showroom. The drive from our office in west Houston is Memorial Drive or Interstate 10, toward Memorial City.',
     'Mature oaks shade many of these roofs and drop limbs into valleys. That belongs in a roof conversation, which is a separate visit from the kitchen. Low ground along Buffalo Bayou has taken water when the bayou rose. Houses set higher on the same street did not all see the same water. Attic water heaters show up in a lot of these two-story plans. A leak there can stain a ceiling that is not directly under the tank, because the water runs along a rafter before it finds a light fixture. Elite Restorations is family-owned and has been serving Houston since 1993.',
+    'Nearby houses are different plans. See [bathroom remodeling in River Oaks](/bathroom-remodeling-river-oaks-tx), [wood flooring in West University](/wood-flooring-west-university-tx), [bathroom remodeling in Bellaire](/bathroom-remodeling-bellaire-tx), and [kitchen remodeling in River Oaks](/kitchen-remodeling-river-oaks-tx), plus the [River Oaks](/river-oaks-tx), [West University](/west-university-tx), and [Bellaire](/bellaire-tx) pages.',
   ],
   servicesHeading: 'Rooms we schedule in Memorial',
   servicesIntro:

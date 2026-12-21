@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const riverOaksHub: AreaHubExpansion = {
   slug: 'river-oaks',
   h1: ['Custom kitchens and formal rooms', 'in River Oaks'],
-  title: 'River Oaks custom remodeling',
+  title: 'River Oaks Remodeling: Baths, Floors',
   description:
-    'Kitchen remodeling in River Oaks, TX for custom houses and formal rooms, then baths, flooring, and water damage restoration. Call (713) 909-0034.',
+    'Bathroom, floor, and kitchen remodeling in River Oaks, TX for custom houses and formal rooms, then water damage restoration. Call (713) 909-0034.',
   lede:
     'Kitchen, bathroom, and flooring remodeling in River Oaks, including 77019 and 77027, is scheduled from our office in west Houston. Water damage restoration is next when a leak or storm water is the job.',
   introHeading: 'Formal rooms and long runs',
@@ -15,6 +15,7 @@ export const riverOaksHub: AreaHubExpansion = {
     'Foundations are not one type. Older houses may stand on piers. Later work may be a slab, including additions that created a step the rug used to hide. We identify the structure before a drain is drawn in a new place. A pier-and-beam wing can sometimes take a moved line from below. A slab wing cannot, without a cut. Flooring may be hardwood in the public rooms, stone or tile in a gallery, and something else in a service hall. Each meeting of those materials is a detail, not an afterthought.',
     'The neighborhood is inside the City of Houston. A permit, when the work needs one, is a City of Houston permit. Some properties also have a deed restriction or a property-owner review for what the street sees. We read the address and ask before exterior materials are ordered. A kitchen or a bathroom inside the house is usually outside that review. The drive is Westheimer or San Felipe, toward River Oaks Boulevard. There is no River Oaks showroom. Staging a stone delivery on a landscaped drive is planned, not assumed.',
     'Buffalo Bayou runs nearby. Low ground along the bayou has taken water when the bayou rose. Houses set farther from the bayou did not all see the same water. A supply leak in a wall and water from outside can be different insurance policies. Elite Restorations is family-owned and has been serving Houston since 1993. The visit is scheduled from our office in west Houston, and the scope is this house.',
+    'Inside the Loop, the nearby remodel pages are different houses. See [bathroom remodeling in Memorial](/bathroom-remodeling-memorial-tx), [wood flooring in West University](/wood-flooring-west-university-tx), and [bathroom remodeling in Bellaire](/bathroom-remodeling-bellaire-tx), plus [Memorial](/memorial-tx), [West University](/west-university-tx), and [Bellaire](/bellaire-tx). Each hub keeps its own kitchen, bath, and floor links.',
   ],
   servicesHeading: 'What we schedule in River Oaks',
   servicesIntro:

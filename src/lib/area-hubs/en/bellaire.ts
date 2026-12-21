@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const bellaireHub: AreaHubExpansion = {
   slug: 'bellaire',
   h1: ['Small-lot kitchen and bath remodeling', 'in Bellaire, TX'],
-  title: 'Bellaire small-lot remodeling',
+  title: 'Bellaire Remodeling: Baths, Floors',
   description:
-    'Kitchen remodeling in Bellaire, TX for ranches and rebuilds on small lots, then baths, flooring, and water damage restoration. Call (713) 909-0034.',
+    'Bathroom, floor, and kitchen remodeling in Bellaire, TX for ranches and rebuilds on small lots, then water damage restoration. Call (713) 909-0034.',
   lede:
     'Kitchen, bathroom, and flooring remodeling in Bellaire, in 77401, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
   introHeading: 'Houses on a Bellaire lot',
@@ -16,6 +16,7 @@ export const bellaireHub: AreaHubExpansion = {
     'Bathrooms follow the same split. A hall bath in an older house is a small room with a tub, a short vanity, and a window that the shower has to live with. A primary bath in a rebuild can be larger and still tight against the lot line, so a curbless shower only works if the floor can slope to a drain the structure allows. Flooring in these houses is often original hardwood in the older rooms, tile in the baths, and a patchwork where a previous owner stopped at a doorway. Vinyl and laminate will show a ridge that carpet hid. Wood has to acclimate in the house before it is fastened.',
     'Bellaire issues its own permits. That desk is not the City of Houston counter next door. We confirm the address before we treat the job as a Houston permit. Interior remodeling is still measured at the house. Streets are narrow, and a dumpster or a stone delivery has to fit the driveway that is actually there, which is often short. The drive from our office in west Houston is the Westpark Tollway or Bellaire Boulevard, toward Bellaire City Hall. There is no Bellaire storefront. The visit is at the property.',
     'Brays Bayou runs along the city. Parts of Bellaire have taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A supply leak under a pier house and water that rose outside are different visits. Elite Restorations is family-owned and has been serving Houston since 1993. The scope still comes from this address, not from the city name.',
+    'West University, River Oaks, and Memorial are nearby and not the same permit desk. See [bathroom remodeling in West University](/bathroom-remodeling-west-university-tx), [wood flooring in River Oaks](/wood-flooring-river-oaks-tx), and [bathroom remodeling in Memorial](/bathroom-remodeling-memorial-tx), plus [West University](/west-university-tx), [River Oaks](/river-oaks-tx), and [Memorial](/memorial-tx).',
   ],
   servicesHeading: 'Work we plan in Bellaire',
   servicesIntro:

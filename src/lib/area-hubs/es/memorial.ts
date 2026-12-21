@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const memorialHubEs: AreaHubExpansion = {
   slug: 'memorial',
   h1: ['Cocinas grandes y baños principales', 'sobre Memorial Drive'],
-  title: 'Cocinas grandes en Memorial',
+  title: 'Memorial: baños, pisos y cocinas',
   description:
-    'Remodelación de cocinas en Memorial, TX, en casas grandes de dos pisos, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de baños, pisos y cocinas en Memorial, TX, en casas grandes de dos pisos, luego daño de agua. Llame al (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en Memorial, incluidos 77079 y 77024, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando hay una fuga o agua de tormenta.',
   introHeading: 'Lotes grandes sobre Memorial',
@@ -15,6 +15,7 @@ export const memorialHubEs: AreaHubExpansion = {
     'Las losas de estas décadas no siempre están lo bastante parejas para el piso que usted quiere, y mucha de la construcción posterior usa cable postensado. Mover un fregadero o una regadera empieza por localizar esos cables antes de cortar concreto. Si el mueble se queda en su drenaje, la losa puede quedarse. Medimos el cuarto antes de planear gabinetes, cubiertas o un vidrio. Una plantilla sacada de una casa más chica no cabe en esta isla.',
     'Gran parte de Memorial está en la Ciudad de Houston, así que un permiso, cuando el trabajo lo necesita, es un permiso de Houston. Bunker Hill, Piney Point y Hunters Creek son ciudades aparte, al lado, y cada una permite sus propias direcciones. Leemos la dirección antes de agendar un trabajo que necesita permiso. Algunas calles añaden una revisión del exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. No hay showroom en Memorial. El camino desde nuestra oficina en el oeste de Houston es Memorial Drive o la Interestatal 10, hacia Memorial City.',
     'Los encinos maduros dan sombra a muchos de estos techos y tiran ramas a los valles. Eso pertenece a una conversación de techo, que es una visita distinta de la cocina. El terreno bajo junto a Buffalo Bayou ha recibido agua cuando el bayou subió. Las casas más altas de la misma calle no todas vieron la misma agua. Los calentadores en el ático aparecen en muchos de estos planos de dos pisos. Una fuga ahí puede manchar un techo que no está justo bajo el tanque, porque el agua corre por un cabio antes de encontrar una luminaria. Elite Restorations es una empresa familiar y atiende Houston desde 1993.',
+    'Las casas cercanas son otros planos. Vea la [remodelación de baños en River Oaks](/es/bathroom-remodeling-river-oaks-tx), los [pisos de madera en West University](/es/wood-flooring-west-university-tx) y la [remodelación de baños en Bellaire](/es/bathroom-remodeling-bellaire-tx), además de [River Oaks](/es/river-oaks-tx), [West University](/es/west-university-tx) y [Bellaire](/es/bellaire-tx).',
   ],
   servicesHeading: 'Cuartos que agendamos en Memorial',
   servicesIntro:

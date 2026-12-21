@@ -53,32 +53,32 @@ export const riverOaksMetaEn: Record<RiverOaksServiceSlug, Meta> = {
   'kitchen-remodeling': {
     title: 'River Oaks Kitchen Remodeling',
     description:
-      'River Oaks kitchen remodeling in Houston: layout, cabinets, counters, and lighting as one project. Call (713) 909-0034.',
+      'River Oaks kitchen remodeling in Houston: layout, cabinets, counters, and lighting as one project. Formal rooms. Since 1993. Call (713) 909-0034.',
   },
   'bathroom-remodeling': {
     title: 'River Oaks Bathroom Remodeling',
     description:
-      'River Oaks bathroom remodeling in Houston: showers, vanities, and tile, waterproofed before the finish. Call (713) 909-0034.',
+      'River Oaks bathroom remodeling in Houston: showers, vanities, and tile, waterproofed before the finish. Since 1993. Call (713) 909-0034.',
   },
   'wood-flooring': {
     title: 'River Oaks Wood Flooring',
     description:
-      'River Oaks wood flooring for a Houston remodel: hardwood installation, refinishing, and sanding. Call (713) 909-0034.',
+      'River Oaks wood flooring for a Houston remodel: hardwood installation, refinishing, and sanding in public rooms. Since 1993. Call (713) 909-0034.',
   },
   'tile-flooring': {
     title: 'River Oaks Tile Flooring',
     description:
-      'River Oaks tile flooring for a Houston kitchen or bath remodel, set on a flat floor. Call (713) 909-0034.',
+      'River Oaks tile flooring for a Houston kitchen or bath remodel, set on a flat floor in a gallery or bath. Since 1993. Call (713) 909-0034.',
   },
   'vinyl-flooring': {
     title: 'River Oaks Vinyl Flooring',
     description:
-      'River Oaks vinyl flooring for a Houston remodel: plank or tile on a flat, dry floor. Call (713) 909-0034.',
+      'River Oaks vinyl flooring for a Houston remodel: plank or tile on a flat, dry floor in a service room. Since 1993. Call (713) 909-0034.',
   },
   'laminate-flooring': {
     title: 'River Oaks Laminate Flooring',
     description:
-      'River Oaks laminate flooring for dry rooms in a Houston remodel, including a matched repair. Call (713) 909-0034.',
+      'River Oaks laminate flooring for dry rooms in a Houston remodel, including a matched repair at a doorway. Since 1993. Call (713) 909-0034.',
   },
   backsplash: {
     title: 'River Oaks Kitchen Backsplash',
@@ -146,32 +146,32 @@ export const riverOaksMetaEs: Record<RiverOaksServiceSlug, Meta> = {
   'kitchen-remodeling': {
     title: 'River Oaks: remodelación de cocinas',
     description:
-      'River Oaks: remodelación de cocinas en Houston, con plano, gabinetes y cubiertas en un solo proyecto. Llame al (713) 909-0034.',
+      'River Oaks: remodelación de cocinas en Houston, con plano, gabinetes y cubiertas en un solo proyecto. Cuartos formales. Llame al (713) 909-0034.',
   },
   'bathroom-remodeling': {
     title: 'River Oaks: remodelación de baños',
     description:
-      'River Oaks: remodelación de baños en Houston, con impermeabilización antes de la loseta. Llame al (713) 909-0034.',
+      'River Oaks: remodelación de baños en Houston, con impermeabilización antes de la loseta y vidrio pedido a la banqueta. Llame al (713) 909-0034.',
   },
   'wood-flooring': {
     title: 'River Oaks: pisos de madera',
     description:
-      'River Oaks: pisos de madera para una remodelación en Houston, con instalación o lijado. Llame al (713) 909-0034.',
+      'River Oaks: pisos de madera para una remodelación en Houston, con instalación o lijado en los cuartos de recibo. Llame al (713) 909-0034.',
   },
   'tile-flooring': {
     title: 'River Oaks: pisos de loseta',
     description:
-      'River Oaks: pisos de loseta para remodelar cocinas y baños en Houston, sobre una base pareja. Llame al (713) 909-0034.',
+      'River Oaks: pisos de loseta para remodelar cocinas y baños en Houston, sobre una base pareja en galería o baño. Llame al (713) 909-0034.',
   },
   'vinyl-flooring': {
     title: 'River Oaks: pisos de vinil',
     description:
-      'River Oaks: pisos de vinil para una remodelación en Houston, en un piso seco y parejo. Llame al (713) 909-0034.',
+      'River Oaks: pisos de vinil para una remodelación en Houston, en un piso seco y parejo de un cuarto de servicio. Llame al (713) 909-0034.',
   },
   'laminate-flooring': {
     title: 'River Oaks: pisos laminados',
     description:
-      'River Oaks: pisos laminados para cuartos secos en una remodelación en Houston. Llame al (713) 909-0034.',
+      'River Oaks: pisos laminados para cuartos secos en una remodelación en Houston, con un arreglo igualado en la puerta. Llame al (713) 909-0034.',
   },
   backsplash: {
     title: 'River Oaks: backsplash de cocina',

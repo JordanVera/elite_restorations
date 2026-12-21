@@ -381,8 +381,8 @@ describe("machine-readable lead JSON", () => {
     assert.match(form, /const pathname = usePathname\(\)/);
     assert.match(form, /isVisitContactPath\(pathname\)/);
     assert.match(form, /serviceStreet/);
-    assert.doesNotMatch(readFileSync("src/app/contact/page.tsx", "utf8"), /contact-path-cards/);
-    assert.doesNotMatch(readFileSync("src/app/es/contact/page.tsx", "utf8"), /contact-path-cards/);
+    assert.match(readFileSync("src/app/contact/page.tsx", "utf8"), /ContactPathCards/);
+    assert.match(readFileSync("src/app/es/contact/page.tsx", "utf8"), /ContactPathCards/);
   });
 });
 

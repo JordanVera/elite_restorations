@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const westUniversityHubEs: AreaHubExpansion = {
   slug: 'west-university',
   h1: ['Cuartos compactos en un lote de West U:', 'cocinas, baños y pisos'],
-  title: 'Lotes cortos en West University',
+  title: 'West University: baños y pisos',
   description:
-    'Remodelación de cocinas en West University, TX, en lotes estrechos, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de baños, pisos y cocinas en West University, TX, en lotes estrechos, luego daño de agua. Llame al (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en West University, en 77005, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
   introHeading: 'Una ciudad de lotes chicos',
@@ -15,6 +15,7 @@ export const westUniversityHubEs: AreaHubExpansion = {
     'Los muros viejos no siempre están a escuadra, y el yeso no se parcha como una hoja de drywall. Empatamos con el muro que está. Un drenaje bajo un cottage de pilares a veces se alcanza desde el hueco. Una casa rehecha sobre losa deja el drenaje en el concreto, salvo que lo cortemos. El piso de las casas viejas a menudo es la madera original, levantada en unos cuartos y blanda en otros. La casa nueva puede tener ya otro material en cada nivel. Medimos antes de pedir gabinetes, cubiertas o loseta.',
     'West University Place da sus propios permisos. Ese mostrador no es el de la Ciudad de Houston, y tampoco es el de Bellaire. Confirmamos la dirección. Las calles son estrechas. Una entrega se planea para el acceso y la banqueta que este lote tiene, que a menudo es corta y con sombra. El camino desde nuestra oficina en el oeste de Houston es el Westpark Tollway hacia el este. No hay local en West University. La visita es en la propiedad.',
     'Brays Bayou es el corredor de drenaje. El terreno bajo más cerca del bayou ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos no todas vieron la misma agua. Una fuga bajo un cottage y el agua que subió de afuera son visitas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Trabajamos desde nuestra oficina en el oeste de Houston y aun así recorremos esta casa.',
+    'Los lotes de al lado no son esta ciudad. Vea la [remodelación de baños en Bellaire](/es/bathroom-remodeling-bellaire-tx), los [pisos de madera en River Oaks](/es/wood-flooring-river-oaks-tx) y la [remodelación de baños en Memorial](/es/bathroom-remodeling-memorial-tx), además de [Bellaire](/es/bellaire-tx), [River Oaks](/es/river-oaks-tx) y [Memorial](/es/memorial-tx).',
   ],
   servicesHeading: 'Servicios en West University Place',
   servicesIntro:

@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const bellaireHubEs: AreaHubExpansion = {
   slug: 'bellaire',
   h1: ['Cocinas y baños en lotes cortos', 'en Bellaire, TX'],
-  title: 'Cocinas en lotes de Bellaire',
+  title: 'Bellaire: baños, pisos y cocinas',
   description:
-    'Remodelación de cocinas en Bellaire, TX, en ranchos y reconstrucciones de lote corto, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de baños, pisos y cocinas en Bellaire, TX, en ranchos y reconstrucciones de lote corto, luego daño de agua. Llame al (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en Bellaire, en 77401, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
   introHeading: 'Casas en un lote de Bellaire',
@@ -16,6 +16,7 @@ export const bellaireHubEs: AreaHubExpansion = {
     'Los baños siguen el mismo corte. Un baño de pasillo en una casa vieja es un cuarto chico, con tina, un lavabo corto y una ventana con la que la regadera tiene que convivir. Un baño principal en una reconstrucción puede ser más grande y aun así quedar apretado contra el límite del lote, así que una regadera sin banqueta solo funciona si el piso puede bajar hacia un drenaje que la estructura permite. El piso de estas casas a menudo es duela original en los cuartos viejos, loseta en los baños, y un remiendo donde el dueño anterior se detuvo en una puerta. El vinil y el laminado enseñan un lomo que la alfombra escondía. La madera tiene que aclimatarse en la casa antes de fijarse.',
     'Bellaire da sus propios permisos. Ese mostrador no es el de la Ciudad de Houston, que está al lado. Confirmamos la dirección antes de tratar el trabajo como permiso de Houston. La remodelación interior igual se mide en la casa. Las calles son angostas, y un contenedor o una entrega de piedra tiene que caber en el acceso que de verdad hay, que a menudo es corto. El camino desde nuestra oficina en el oeste de Houston es el Westpark Tollway o Bellaire Boulevard, hacia el ayuntamiento de Bellaire. No hay un local en Bellaire. La visita es en la propiedad.',
     'Brays Bayou corre junto a la ciudad. Partes de Bellaire han recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del bayou no todas vieron la misma agua. Una fuga de suministro bajo una casa de pilares y el agua que subió de afuera son visitas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. El alcance sale de esta dirección, no del nombre de la ciudad.',
+    'West University, River Oaks y Memorial quedan cerca y no son el mismo mostrador de permisos. Vea la [remodelación de baños en West University](/es/bathroom-remodeling-west-university-tx), los [pisos de madera en River Oaks](/es/wood-flooring-river-oaks-tx) y la [remodelación de baños en Memorial](/es/bathroom-remodeling-memorial-tx), además de [West University](/es/west-university-tx), [River Oaks](/es/river-oaks-tx) y [Memorial](/es/memorial-tx).',
   ],
   servicesHeading: 'Trabajo que planeamos en Bellaire',
   servicesIntro:

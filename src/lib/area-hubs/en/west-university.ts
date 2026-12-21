@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const westUniversityHub: AreaHubExpansion = {
   slug: 'west-university',
   h1: ['Compact rooms on a West U lot:', 'kitchens, baths, and floors'],
-  title: 'West University compact remodel',
+  title: 'West University Remodeling, TX',
   description:
-    'Kitchen remodeling in West University, TX on tight lots, then baths, flooring, and water damage restoration. Call (713) 909-0034.',
+    'Bathroom, floor, and kitchen remodeling in West University, TX on tight lots, then water damage restoration. Since 1993. Call (713) 909-0034.',
   lede:
     'Kitchen, bathroom, and flooring remodeling in West University, in 77005, is scheduled from our office in west Houston. Water damage restoration follows when a leak or storm water is the reason for the call.',
   introHeading: 'A city of small lots',
@@ -15,6 +15,7 @@ export const westUniversityHub: AreaHubExpansion = {
     'Older walls are not always square, and plaster does not patch like a sheet of drywall. We blend into the wall that is there. A drain under a pier-and-beam cottage can sometimes be reached from the crawl space. A rebuilt house on a slab keeps the drain in concrete unless we cut it. Flooring in the older houses is often the original wood, proud in some rooms and soft in others. The new house may already have a different material on each level. We measure before we order cabinets, counters, or tile.',
     'West University Place issues its own permits. That desk is not the City of Houston counter, and it is not Bellaire’s desk either. We confirm the address. Streets are tight. A material drop is planned for the drive and the curb this lot has, which is often short and shaded. The drive from our office in west Houston is the Westpark Tollway east. There is no West University storefront. The visit is at the property.',
     'Brays Bayou is the drainage corridor. Low ground nearer the bayou has taken storm water in past tropical storms. Blocks farther from the bayou did not all see the same water. A leak under a cottage and water that rose outside are different visits. Elite Restorations is family-owned and has been serving Houston since 1993. We work from our office in west Houston and we still walk this house.',
+    'The lots next door are not this city. See [bathroom remodeling in Bellaire](/bathroom-remodeling-bellaire-tx), [wood flooring in River Oaks](/wood-flooring-river-oaks-tx), and [bathroom remodeling in Memorial](/bathroom-remodeling-memorial-tx), plus [Bellaire](/bellaire-tx), [River Oaks](/river-oaks-tx), and [Memorial](/memorial-tx). A West University cottage is still measured on its own visit.',
   ],
   servicesHeading: 'Services in West University Place',
   servicesIntro:
