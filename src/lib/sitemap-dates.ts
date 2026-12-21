@@ -62,6 +62,8 @@ const esPostFiles: Record<string, string> = {
   'katy-tomball-hail-wind-damage-december-2026': 'src/lib/es/posts-c.ts',
   'waller-west-houston-freeze-line-december-2026': 'src/lib/es/posts-c.ts',
   'flooring-replacement-clear-lake-league-city': 'src/lib/es/posts-c.ts',
+  'west-university-bellaire-remodeling-guide': 'src/lib/es/posts-d.ts',
+  'memorial-river-oaks-remodeling-guide': 'src/lib/es/posts-d.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;

@@ -1,16 +1,17 @@
 import { houstonPostsA } from '@/lib/posts/en-a';
 import { houstonPostsB } from '@/lib/posts/en-b';
 import { houstonPostsC } from '@/lib/posts/en-c';
+import { houstonPostsD } from '@/lib/posts/en-d';
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { parseLocalLandingSlug } from '@/lib/local-paths';
-import { neighborhoodSlugs } from '@/lib/locale-paths';
+import { areaOverviewSlugs, neighborhoodSlugs } from '@/lib/locale-paths';
 import { getNeighborhood } from '@/lib/neighborhoods';
 import { titleFits } from '@/lib/seo';
 import { getService } from '@/lib/services';
 import { wordCount } from '@/lib/words';
 import type { Article } from '@/lib/articles';
 
-export const houstonPosts: Article[] = [...houstonPostsA, ...houstonPostsB, ...houstonPostsC];
+export const houstonPosts: Article[] = [...houstonPostsA, ...houstonPostsB, ...houstonPostsC, ...houstonPostsD];
 
 const staticHrefs = new Set([
   '/emergency',
@@ -55,6 +56,7 @@ function linkOk(href: string) {
   const slug = href.replace(/^\//, '');
   if (getService(slug) || getNeighborhood(slug) || postSlugs.has(slug)) return true;
   if ((neighborhoodSlugs as readonly string[]).includes(slug)) return true;
+  if ((areaOverviewSlugs as readonly string[]).includes(slug)) return true;
   if (parseLocalLandingSlug(slug)) return true;
   return false;
 }
@@ -78,7 +80,13 @@ for (const article of houstonPosts) {
   const hrefs = article.sections.flatMap((section) =>
     section.blocks.flatMap((block) => (block.type === 'links' ? block.items.map((item) => item.href) : [])),
   );
-  if (!hrefs.some((href) => getNeighborhood(href.slice(1)))) {
+  if (
+    !hrefs.some(
+      (href) =>
+        getNeighborhood(href.slice(1)) ||
+        (areaOverviewSlugs as readonly string[]).includes(href.slice(1)),
+    )
+  ) {
     errors.push(`${article.slug} does not link a neighborhood page`);
   }
   if (!hrefs.some((href) => getService(href.slice(1)))) {
