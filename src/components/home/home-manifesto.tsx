@@ -47,21 +47,19 @@ export function HomeManifesto() {
                 <p className="sr-only">Elite Restorations</p>
                 <Image
                   src="/images/logo/logo-main.png"
-                  alt=""
+                  alt="Elite Restorations logo"
                   width={743}
                   height={336}
                   sizes="12rem"
-                  aria-hidden
                   className="h-24 w-auto dark:hidden"
                   style={{ width: 'auto', height: '6rem' }}
                 />
                 <Image
                   src="/images/logo/logo-white.png"
-                  alt=""
+                  alt="Elite Restorations logo"
                   width={880}
                   height={398}
                   sizes="12rem"
-                  aria-hidden
                   className="hidden h-24 w-auto dark:block"
                   style={{ width: 'auto', height: '6rem' }}
                 />

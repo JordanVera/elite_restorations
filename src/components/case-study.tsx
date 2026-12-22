@@ -71,6 +71,18 @@ function ProjectShowcaseView({ study, locale }: { study: CaseStudy; locale: 'en'
         </p>
       </PageHero>
 
+      {study.body && study.body.length > 0 ? (
+        <section aria-label={es ? 'Notas del trabajo' : 'Job notes'} className="border-t border-border py-16 md:py-24">
+          <div className="gutter mx-auto max-w-[46rem] space-y-6">
+            {study.body.map((paragraph) => (
+              <p key={paragraph} className="text-lg leading-relaxed text-muted-foreground">
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       {showcase.sections.map((section, index) => (
         <section
           key={section.heading}

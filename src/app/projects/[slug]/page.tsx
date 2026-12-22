@@ -9,9 +9,11 @@ import { ImageReveal, Reveal } from "@/components/motion";
 import { PageHero } from "@/components/page-hero";
 import { bleedPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
+import { ProjectGalleryStory } from "@/components/project-gallery-story";
 import { ProjectVideo } from "@/components/project-video";
 import { StoryCopy } from "@/components/story-copy";
 import { spanishPathFor } from "@/lib/i18n";
+import { getGalleryStory } from "@/lib/project-gallery-stories";
 import { getProject, projectSeoName, projects } from "@/lib/projects";
 import { languageAlternates, localTitle, pageMetadata } from "@/lib/seo";
 import { getService, servicePath } from "@/lib/services";
@@ -46,6 +48,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
   const next = projects[(index + 1) % projects.length];
   const linkedServices = project.services.map((s) => getService(s)).filter((s) => !!s);
   const path = `/projects/${project.slug}`;
+  const galleryStory = getGalleryStory(project.slug);
   const coverIndex = project.gallery.findIndex((image) => image.src === project.cover.src);
 
   return (
@@ -152,20 +155,29 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
           </div>
         </section>
 
+        {galleryStory ? <ProjectGalleryStory story={galleryStory} /> : null}
+
         <section aria-label={`${project.title} gallery`} className="pb-20 md:pb-28">
           <div className="gutter mx-auto max-w-[120rem]">
             <ul className="gap-6 sm:columns-2 xl:columns-3">
               {project.gallery.map((image, i) => (
                 <li key={image.src} className="mb-6 break-inside-avoid">
                   <ImageReveal delay={(i % 3) * 0.08}>
-                    <ProjectPhotoButton index={i} alt={image.alt}>
-                      <Photo
-                        image={image}
-                        intrinsic
-                        quality={60}
-                        sizes="(min-width: 1280px) 31vw, (min-width: 640px) 48vw, 94vw"
-                      />
-                    </ProjectPhotoButton>
+                    <figure>
+                      <ProjectPhotoButton index={i} alt={image.alt}>
+                        <Photo
+                          image={image}
+                          intrinsic
+                          quality={60}
+                          sizes="(min-width: 1280px) 31vw, (min-width: 640px) 48vw, 94vw"
+                        />
+                      </ProjectPhotoButton>
+                      {galleryStory ? (
+                        <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                          {galleryStory.captions[i]}
+                        </figcaption>
+                      ) : null}
+                    </figure>
                   </ImageReveal>
                 </li>
               ))}

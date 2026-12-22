@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 
 import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
+import { ProjectIndexList } from '@/components/project-index-list';
 import { ProjectTransformations } from '@/components/project-transformations';
 import { ProjectsBrowser, type BrowserPhoto } from '@/components/projects-browser';
 import { withSpanishImage } from '@/lib/es/image-text';
@@ -51,6 +52,7 @@ export default function SpanishProjectsPage() {
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Proyectos', path: '/es/projects' }]}
       />
+      <ProjectIndexList locale="es" />
       <ProjectTransformations
         eyebrow={esTransformationSection.eyebrow}
         title={esTransformationSection.title}

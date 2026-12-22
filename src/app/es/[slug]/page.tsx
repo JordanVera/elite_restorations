@@ -220,6 +220,33 @@ export default async function SpanishServicePage({
                 },
               ]
             : []),
+          ...(slug === "kitchen-remodeling"
+            ? [
+                { href: "/es/kitchen-remodel-case-study", label: "Caso de remodelación de cocina" },
+                { href: "/es/projects/tile-as-detail", label: "La loseta como detalle" },
+              ]
+            : []),
+          ...(slug === "tile-fireplaces"
+            ? [{ href: "/es/projects/hearths-in-stone-and-marble", label: "Chimeneas en piedra y mármol" }]
+            : []),
+          ...(slug === "siding"
+            ? [{ href: "/es/projects/exteriors-renewed", label: "Exteriores renovados" }]
+            : []),
+          ...(slug === "carpentry"
+            ? [{ href: "/es/projects/stairs-beams-and-millwork", label: "Escaleras, vigas y moldura" }]
+            : []),
+          ...(slug === "wood-flooring"
+            ? [{ href: "/es/projects/stairs-floors-refresh-the-woodlands", label: "Escaleras y pisos en The Woodlands" }]
+            : []),
+          ...(slug === "commercial-storm-restoration"
+            ? [{ href: "/es/projects/little-woodrows-katy-freeway", label: "Little Woodrow's en la Katy Freeway" }]
+            : []),
+          ...(slug === "water-damage-restoration"
+            ? [{ href: "/es/water-heater-flood", label: "Inundación por calentador de agua" }]
+            : []),
+          ...(slug === "roof-replacement"
+            ? [{ href: "/es/roof-replacement-cost-houston", label: "Costo de reemplazo de techo en Houston" }]
+            : []),
         ]}
         ctaTitle={emergency ? "¿Sigue entrando agua?" : `¿Planea ${hub.name.toLowerCase()}?`}
         ctaBody={

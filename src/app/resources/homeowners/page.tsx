@@ -125,6 +125,26 @@ export default function HomeownersResourcesPage() {
         </div>
       </section>
 
+      <section aria-labelledby="homeowner-notes" className="border-t border-border py-16 md:py-24">
+        <div className="gutter mx-auto max-w-[46rem] space-y-6">
+          <h2 id="homeowner-notes" className="font-display text-3xl">
+            How a Houston remodel actually moves
+          </h2>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            Elite Restorations is family-owned and has been serving Houston since 1993. A homeowner visit starts at the house. We look at the kitchen, the bath, or the floors you want to change, and we listen to how you use the room. The written list of work comes after that visit. It is not written from a photograph alone. Call (713) 909-0034 to request an estimate. Monday through Saturday, 8:00 AM to 6:00 PM. Visits are scheduled from our office in west Houston.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            On a kitchen, the path from the sink to the range, the light at night, and any wall you want opened are part of the visit. Cabinets are ordered after that list is written. Counters are templated after the boxes are set and level. On a bathroom, the pan, the valve, the drain, and the fan come before the tile color. Waterproofing goes on the wet walls before the finish. On floors, the slab or the subfloor, the door swings, and the rooms that should stay in tile are measured before a product is ordered. Houston humidity is a reason to keep wet rooms dry and to acclimate wood before it is fastened.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            Interior remodeling stays inside the existing footprint. A wall can come out only after we know whether it carries the roof. We do not add a room or pour a new slab as part of that work. If water is in the house, drying comes before a finish remodel. If a roof is open, a tarp comes first. Those are restoration steps. They do not replace the remodeling plan for a kitchen, a bath, or a floor that is simply ready for new work.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            During the build you have one person to call. The close is a walkthrough of the finished space, after cleanup. Photographs of finished jobs are on the project pages. Those pages name the city or the neighborhood only when the project notes already record it. This homeowner page does not invent a client, a price, or a day count for a house we have not seen. Ask for an estimate when you are ready to have the room measured.
+          </p>
+        </div>
+      </section>
+
       <CtaBand
         title="Ready for an estimate?"
         body="Tell us which project you have in mind, or describe the room as it is today. We will take it from there."
