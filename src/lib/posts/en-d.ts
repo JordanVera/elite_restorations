@@ -1,4 +1,5 @@
 import type { Article } from '@/lib/articles';
+import { img } from '@/lib/images';
 
 export const houstonPostsD: Article[] = [
   {
@@ -278,6 +279,203 @@ export const houstonPostsD: Article[] = [
               { href: '/houston-bathroom-remodel-guide', label: 'Bathroom remodel guide for Houston houses' },
               { href: '/houston-kitchen-remodel-ideas', label: 'Kitchen remodel ideas for Houston houses' },
               { href: '/houston-flooring-for-humidity', label: 'Floors and Houston humidity' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'kingwood-humble-atascocita-storm-december-2026',
+    title: 'Tarping, board-up, and morning-after checks in Kingwood, Humble, and Atascocita',
+    metaTitle: 'Kingwood Dec 22 Storm Tarp',
+    crumb: 'Dec 22 storm',
+    lines: ['Two storm rounds,', 'then a cold front.'],
+    description:
+      'Kingwood, Humble, and Atascocita after December 22 wind and hail: attic checks, tarping, board-up, photos, and a claim.',
+    lede: 'On Tuesday, December 22, 2026, Southeast Texas and Greater Houston face two rounds of severe thunderstorms ahead of a Christmas cold front. The first round is early to mid afternoon today. The second is from 1:00 AM to 5:00 AM on Wednesday, December 23. The threats are straight-line winds over 60 mph, hail over 1 inch, and an isolated tornado. This note is for Kingwood, Humble, and Atascocita, where pine and oak sit over houses from the 1970s through the 2000s.',
+    image: '/images/projects/roofing/tarp-aerial-full-roof.jpg',
+    imageAlt: 'Aerial view of a blue tarp covering a residential roof after storm damage',
+    bodyPhoto: {
+      image: img(
+        '/images/hail-damage-ridge-shingles.jpg',
+        'Hail-bruised ridge shingles on a residential roof',
+      ),
+      caption: 'Hail can bruise ridge shingles even when the field still looks even from the yard.',
+    },
+    moreBodyPhotos: [
+      {
+        image: img(
+          '/images/projects/roofing/hail-tornado-damage-composite.jpg',
+          'Storm damage on a roof after hail and high wind',
+        ),
+        caption: 'Wind and hail can open a slope, a ridge vent, or a window on the same house.',
+      },
+    ],
+    service: 'roofing-emergency-tarp-repair',
+    emergency: true,
+    ctaTitle: 'Is the roof open, or is a window broken?',
+    ctaBody:
+      'Call (713) 909-0034. Emergencies are answered 24 hours a day, 7 days a week. We tarp an opening and board glass when it is safe. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. Family-owned, serving Houston since 1993.',
+    related: [
+      'emergency-tarp-and-board-up-houston',
+      'houston-hail-storm-roof-claims',
+      'katy-tomball-hail-wind-damage-december-2026',
+      'friendswood-storm-prep-hail-wind',
+    ],
+    faqs: [
+      {
+        q: 'Should I climb the roof between the two storm rounds?',
+        a: 'No. Stay off a wet slope, and stay clear of downed lines. From the yard, look for lifted shingles, a bent ridge vent, and glass on the patio. Inside, check ceilings and the attic if you can stay on the joists. Call (713) 909-0034 if you see daylight, a wet stain, or a limb on the roof.',
+      },
+      {
+        q: 'When does the house need a tarp or plywood tonight?',
+        a: 'When the deck is open, a limb is through the roof, rain is coming in, or a window will not keep weather out. Seal that opening before the overnight band and before colder air behind the front. A closed roof with dents can wait for daylight. A tarp is a temporary dry-in.',
+      },
+      {
+        q: 'What photos help a wind, hail, or limb claim?',
+        a: 'Take timestamped wide shots of each side of the house and close shots of the damage. Save receipts for tarping, plywood, and drying. Keep damaged materials until the adjuster inspects. Elite documents the repair scope. Your insurer decides coverage.',
+      },
+      {
+        q: 'Who decides whether a homeowners claim pays?',
+        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Two storm rounds over the Lake Houston corridor',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Kingwood, Humble, and Atascocita share this weather even though they are not the same city. Kingwood sits near Lake Houston. Humble is its own city on Interstate 69. Atascocita is unincorporated Harris County between Humble and the lake, mostly in 77346. Houses from the 1970s through the 2000s sit under loblolly pine and oak. Those canopies drop limbs in a 60 mph wind, and hail over 1 inch still reaches shingles, ridge vents, soffits, skylights, gutters, and windows.',
+          },
+          {
+            type: 'p',
+            text: 'The first round is early to mid afternoon on Tuesday, December 22. The second is from 1:00 AM to 5:00 AM on Wednesday, December 23. A Christmas cold front follows. An opening that is still wet at dusk can take a second soaking before morning. Stay inside while lightning is on the street. Between the rounds, check the house from the ground and the attic, and call if it is open.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/kingwood-tx', label: 'Kingwood houses' },
+              { href: '/humble-tx', label: 'Humble houses' },
+              { href: '/atascocita-tx', label: 'Atascocita houses' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'What to check from the ground and inside the attic',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Walk the yard only when it is safe. Look at each slope you can see. Lifted tabs, granules at a downspout, a peeled ridge, and a bent or punctured ridge vent are the clues from the ground. Hail this size can bruise asphalt and still leave the roof looking even from the curb. Check gutters, downspouts, flashing, broken glass, and a wood privacy fence that is down or leaning. Leave a limb on the roof or the fence until it is photographed, if that is safe.',
+          },
+          {
+            type: 'p',
+            text: 'Inside, look at ceilings and the wall under a valley. Open the attic hatch if you can stay on the joists. Daylight through the decking, wet insulation, or a limb through the plywood means the roof is open. Wet insulation can sit above a ceiling that still looks dry. Put a bucket under a drip and stay out from under a sagging ceiling.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Stay off the roof, and stay clear of downed lines.',
+              'From the ground, look for lifted shingles, bent flashing, a punctured ridge vent, broken glass, and a downed fence.',
+              'Inside, check ceilings and the attic for daylight, wet insulation, and an active leak.',
+              'Photograph what you find before a tarp or plywood covers it.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'When tarping and board-up matter most',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Emergency tarping matters when the deck is open, a limb is through the roof, or rain is coming in. Board-up matters when glass is broken or a door will not lock. Seal the opening before the overnight band, and before colder, windy air moves in behind the front. A small hole left open overnight becomes a wet ceiling.',
+          },
+          {
+            type: 'p',
+            text: 'A proper temporary dry-in covers the opening and sheds water down the slope, without creating a new leak. The tarp is fastened so wind has a harder time getting under it. A tarp that dumps rain into the hole is not a cover. Nails through good shingles far from the opening, or a sheet that traps water against the deck, can add damage the storm did not cause. We tarp when it is safe. Lightning or a steep wet slope will wait until first light.',
+          },
+          {
+            type: 'p',
+            text: 'Plywood over a broken window keeps rain out. We cut it to the opening and fasten it for a Houston wind. A closed roof with dents and no indoor stain can wait for daylight. Photograph the opening first when that is safe, then cover it. See [emergency roof tarping](/roofing-emergency-tarp-repair) and [emergency board-up](/emergency-board-up).',
+          },
+        ],
+      },
+      {
+        heading: 'Photos, receipts, and the homeowners claim',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Take timestamped wide shots of each side of the house, the fence line, and the yard. Then take close shots of the lifted shingle, dented gutter, broken pane, wet insulation, and the limb. Leave the camera date on, and note the room and the side of the house.',
+          },
+          {
+            type: 'p',
+            text: 'If you plan to file a claim, call your insurer and ask how they want notice given. Do not wait on that call to cover an opening. Save receipts for emergency tarping, plywood, and drying. Keep damaged materials until the adjuster inspects, unless leaving them creates a hazard. The photos show what changed. They do not decide what the policy pays.',
+          },
+          {
+            type: 'p',
+            text: 'Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount. A contractor documents scope, and the insurer decides the claim. See the [insurance photo log](/insurance-log) for a room-by-room list.',
+          },
+        ],
+      },
+      {
+        heading: 'Kingwood, Humble, and Atascocita houses under the trees',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Pine-needle-packed valleys and gutters are the everyday roof problem here, and a hard rain after wind makes it worse. Needles hold water, then overflow into fascia and soffits. Tall oak and loblolly pine limbs are the other local hit. A limb can crease a ridge vent, punch a skylight, or take a run of wood privacy fence without touching the front slope.',
+          },
+          {
+            type: 'p',
+            text: 'Older 3-tab roofs and later architectural shingles both show up on these streets. A brittle 3-tab roof can lose tabs in a straight-line wind, and an architectural roof can still bruise from hail over 1 inch. Kingwood associations often review roof color and fences after the house is dry. Humble mixes older town roofs with lake-side roofs under pines. Atascocita lots along FM 1960 sit in the same canopy. The visit is at the property, from our office in west Houston.',
+          },
+        ],
+      },
+      {
+        heading: 'The morning after the overnight band',
+        blocks: [
+          {
+            type: 'p',
+            text: 'After 5:00 AM on Wednesday, December 23, walk the rooms in daylight if the street is safe. New stains and a musty closet mean water traveled past the opening you already know about. Check the attic again. If the ceiling is wet, drying does not wait on a shingle color. We find the wet edge, take out soaked insulation, and leave the ceiling open until it is dry.',
+          },
+          {
+            type: 'p',
+            text: 'Colder, windy air behind the Christmas front is the next test for a tarp and a boarded window. Leave the plywood up until the glass is being replaced. Call (713) 909-0034. Emergencies are answered 24 hours a day, 7 days a week. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. If water is coming in, or the roof deck is open, say so.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Stay clear of downed lines, and look from the ground and the attic hatch.',
+              'Tarp an open roof and board broken glass before the overnight rain.',
+              'Photograph wind, hail, and limb damage, and save mitigation receipts.',
+              'Call your insurer if you will file, and watch the ceilings after the second round.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/roofing-emergency-tarp-repair', label: 'Emergency roof tarping' },
+              { href: '/emergency-board-up', label: 'Emergency board-up' },
+              { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
+              { href: '/roofing', label: 'Roofing' },
+              { href: '/gutters', label: 'Gutters' },
+              { href: '/fence-installation-repair', label: 'Fence repair' },
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              { href: '/insurance-claims', label: 'Insurance claim help' },
+              { href: '/kingwood-tx', label: 'Kingwood' },
+              { href: '/humble-tx', label: 'Humble' },
+              { href: '/atascocita-tx', label: 'Atascocita' },
+              { href: '/roofing-kingwood-tx', label: 'Roofing in Kingwood' },
+              { href: '/roofing-emergency-tarp-repair-humble-tx', label: 'Emergency tarping in Humble' },
+              { href: '/hail-damage-roof-repair-atascocita-tx', label: 'Hail roof repair in Atascocita' },
+              { href: '/emergency-tarp-and-board-up-houston', label: 'Emergency tarp and board-up' },
+              { href: '/houston-hail-storm-roof-claims', label: 'Hail, storm roofs, and claims' },
+              { href: '/katy-tomball-hail-wind-damage-december-2026', label: 'December 13 hail in Katy and Tomball' },
+              { href: '/houston-storm-damage', label: 'Houston storm damage help' },
+              { href: '/insurance-log', label: 'Room-by-room insurance photo log' },
+              { href: '/emergency', label: 'Request emergency help' },
               { href: '/contact', label: 'Contact' },
             ],
           },

@@ -22,6 +22,7 @@ export const esPostsA: Article[] = [
       'houston-roof-replacement-guide',
       'friendswood-storm-prep-hail-wind',
       'katy-tomball-hail-wind-damage-december-2026',
+      'kingwood-humble-atascocita-storm-december-2026',
     ],
     faqs: [
       {
@@ -172,7 +173,11 @@ export const esPostsA: Article[] = [
     emergency: true,
     ctaTitle: '¿La casa está abierta al clima?',
     ctaBody: `Llame al ${phone}. Ponemos lona y tablas cuando es seguro trabajar. Su aseguradora decide cualquier reclamo.`,
-    related: ['houston-hail-storm-roof-claims', 'first-24-hours-water-damage-houston'],
+    related: [
+      'houston-hail-storm-roof-claims',
+      'first-24-hours-water-damage-houston',
+      'kingwood-humble-atascocita-storm-december-2026',
+    ],
     faqs: [
       {
         q: '¿Cada teja faltante es una lona?',

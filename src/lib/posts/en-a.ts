@@ -23,6 +23,7 @@ export const houstonPostsA: Article[] = [
       'storm-and-hail-roof-repair-houston',
       'friendswood-storm-prep-hail-wind',
       'katy-tomball-hail-wind-damage-december-2026',
+      'kingwood-humble-atascocita-storm-december-2026',
     ],
     faqs: [
       {
@@ -174,7 +175,11 @@ export const houstonPostsA: Article[] = [
     ctaTitle: 'Is the house open to the weather?',
     ctaBody:
       'Call (713) 909-0034. We tarp roofs and board openings when it\'s safe. Your insurer decides any claim.',
-    related: ['houston-hail-storm-roof-claims', 'first-24-hours-water-damage-houston'],
+    related: [
+      'houston-hail-storm-roof-claims',
+      'first-24-hours-water-damage-houston',
+      'kingwood-humble-atascocita-storm-december-2026',
+    ],
     faqs: [
       {
         q: 'Is every missing shingle a tarp?',

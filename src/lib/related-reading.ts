@@ -29,6 +29,14 @@ const alsoOn: Record<string, readonly string[]> = {
     "roofing-emergency-tarp-repair",
     "commercial-storm-restoration",
   ],
+  "kingwood-humble-atascocita-storm-december-2026": [
+    "emergency-board-up",
+    "hail-damage-roof-repair",
+    "roofing",
+    "water-damage-restoration",
+    "gutters",
+    "fence-installation-repair",
+  ],
   "hurricane-season-prep-houston": [
     "roofing",
     "siding",
