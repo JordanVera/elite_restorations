@@ -11,7 +11,7 @@ import type { RestorationVsRemodelCopy, TextLink } from '@/lib/restoration-vs-re
 import { site } from '@/lib/site';
 
 const textLink =
-  'inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink';
+  'tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink';
 
 function Action({
   link,

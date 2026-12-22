@@ -64,7 +64,7 @@ function ProjectShowcaseView({ study, locale }: { study: CaseStudy; locale: 'en'
         <p className="mt-8 text-sm text-muted-foreground">
           <Link
             href={showcase.projectHref}
-            className="text-foreground underline decoration-foreground/30 underline-offset-[0.4em] hover:decoration-accent-ink"
+            className="tap-link text-foreground underline decoration-foreground/30 underline-offset-[0.4em] hover:decoration-accent-ink"
           >
             {showcase.projectLabel}
           </Link>
@@ -109,7 +109,7 @@ function ProjectShowcaseView({ study, locale }: { study: CaseStudy; locale: 'en'
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
                 >
                   {link.label}
                   <IconArrowUpRight className="size-4" aria-hidden />
@@ -257,7 +257,7 @@ function ReviewCaseView({ study, locale }: { study: CaseStudy; locale: 'en' | 'e
           {es ? `Reseña de Google de ${study.reviewer}.` : `Google review by ${study.reviewer}.`}{' '}
           <Link
             href={serviceHref}
-            className="text-foreground underline decoration-foreground/30 underline-offset-[0.4em] hover:decoration-accent-ink"
+            className="tap-link text-foreground underline decoration-foreground/30 underline-offset-[0.4em] hover:decoration-accent-ink"
           >
             {study.serviceLabel}
           </Link>
@@ -320,7 +320,7 @@ function ReviewCaseView({ study, locale }: { study: CaseStudy; locale: 'en' | 'e
           <p className="mt-8">
             <Link
               href={`${es ? '/es/contact' : '/contact'}?service=${encodeURIComponent(study.serviceSlug)}`}
-              className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink"
+              className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink"
             >
               {es ? 'Pedir un estimado' : 'Request an estimate'}
               <IconArrowUpRight className="size-4" aria-hidden />

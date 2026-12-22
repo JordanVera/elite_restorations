@@ -307,23 +307,23 @@ export default async function ServicePage({
           >
             <a
               href={site.phone.href}
-              className="group inline-flex items-center gap-4 border border-accent-ink px-5 py-4 transition-colors hover:bg-accent hover:text-white"
+              className="group inline-flex max-w-full flex-wrap items-center gap-4 border border-accent-ink px-5 py-4 transition-colors hover:bg-accent hover:text-white"
             >
-              <IconPhone className="size-4 text-accent-ink group-hover:text-white" />
-              <span className="text-[0.72rem] font-medium uppercase tracking-[0.2em]">
+              <IconPhone className="size-4 shrink-0 text-accent-ink group-hover:text-white" />
+              <span className="min-w-0 text-[0.75rem] font-medium uppercase tracking-[0.16em] md:text-[0.72rem] md:tracking-[0.2em]">
                 Active leak or storm damage? Call {site.phone.display}
               </span>
             </a>
             <Link
               href={emergencyHref}
-              className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Request help online
               <IconArrowUpRight className="size-4" />
             </Link>
             <Link
               href="/insurance-log"
-              className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Insurance photo log
               <IconArrowUpRight className="size-4" />
@@ -420,7 +420,7 @@ export default async function ServicePage({
                     <li key={link.href}>
                       <Link
                         href={link.href}
-                        className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                        className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                       >
                         {link.label}
                         <IconArrowUpRight className="size-4" />

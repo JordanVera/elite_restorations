@@ -57,7 +57,7 @@ export default function EmergencyPage() {
           </a>
           <a
             href={site.phone.sms}
-            className="mt-4 inline-flex text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+            className="tap-link mt-4 text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
           >
             Text us
           </a>

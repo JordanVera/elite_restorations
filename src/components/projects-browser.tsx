@@ -75,14 +75,14 @@ export function ProjectsBrowser({
                 aria-pressed={selected}
                 onClick={() => selectCategory(category)}
                 className={cn(
-                  'group relative py-2 text-[0.72rem] font-medium uppercase tracking-[0.22em] transition-colors',
+                  'group relative min-h-11 py-2 text-[0.75rem] font-medium uppercase tracking-[0.18em] transition-colors md:min-h-0 md:text-[0.72rem] md:tracking-[0.22em]',
                   selected
                     ? 'text-foreground'
                     : 'text-muted-foreground hover:text-foreground',
                 )}
               >
                 {category}
-                <sup className="ml-1.5 text-[0.6rem] text-accent-ink">
+                <sup className="ml-1.5 text-[0.75rem] text-accent-ink md:text-[0.6rem]">
                   {counts.get(category) ?? 0}
                 </sup>
                 <span
@@ -140,7 +140,7 @@ export function ProjectsBrowser({
             >
               {loadMore}
             </Button>
-            <p className="text-[0.72rem] uppercase tracking-[0.18em] text-muted-foreground">
+            <p className="text-[0.75rem] uppercase tracking-[0.18em] text-muted-foreground md:text-[0.72rem]">
               {es
                 ? `${visible.length - visibleCount} ${
                     visible.length - visibleCount === 1 ? 'foto más' : 'fotos más'

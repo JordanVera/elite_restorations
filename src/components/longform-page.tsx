@@ -86,14 +86,14 @@ export function LongformPage({
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
           <a
             href={site.phone.href}
-            className="inline-flex items-center gap-3 border border-accent-ink px-4 py-3 text-sm hover:bg-accent hover:text-white"
+            className="inline-flex min-h-12 max-w-full items-center gap-3 border border-accent-ink px-4 py-3 text-sm hover:bg-accent hover:text-white"
           >
             <Phone className="size-4" aria-hidden />
             {es ? "Llamar" : "Call"} {site.phone.display}
           </a>
           <a
             href={site.phone.sms}
-            className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+            className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
           >
             {es ? "Envíenos un texto" : "Text us"}
           </a>
@@ -124,7 +124,7 @@ export function LongformPage({
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+                    className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
                   >
                     {link.label}
                     <ArrowUpRight className="size-3.5" aria-hidden />

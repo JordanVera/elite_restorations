@@ -140,7 +140,7 @@ export function EmergencyWaterView({ locale }: { locale: "en" | "es" }) {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
                 >
                   {link.label}
                   <ArrowUpRight className="size-3.5" aria-hidden />

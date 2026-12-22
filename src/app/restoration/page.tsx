@@ -172,50 +172,50 @@ export default function RestorationPage() {
         <Reveal delay={0.2} className="mt-8">
           <a
             href={site.phone.href}
-            className="group inline-flex items-center gap-4 border border-accent-ink px-5 py-4 transition-colors hover:bg-accent hover:text-white"
+            className="group inline-flex max-w-full flex-wrap items-center gap-4 border border-accent-ink px-5 py-4 transition-colors hover:bg-accent hover:text-white"
           >
             <Phone
-              className="size-4 text-accent-ink group-hover:text-white"
+              className="size-4 shrink-0 text-accent-ink group-hover:text-white"
               aria-hidden
             />
-            <span className="text-[0.72rem] font-medium uppercase tracking-[0.2em]">
+            <span className="min-w-0 text-[0.75rem] font-medium uppercase tracking-[0.16em] md:text-[0.72rem] md:tracking-[0.2em]">
               Water still coming in, or storm damage? Call {site.phone.display}
             </span>
           </a>
         </Reveal>
         <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           <li>
-            <SiteLink href="/restoration-company-houston" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/restoration-company-houston" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Houston restoration company
             </SiteLink>
           </li>
           <li>
-            <SiteLink href="/emergency-water-damage" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/emergency-water-damage" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Emergency water damage
             </SiteLink>
           </li>
           <li>
-            <SiteLink href="/restoration-vs-remodel" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/restoration-vs-remodel" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Restoration or a remodel
             </SiteLink>
           </li>
           <li>
-            <SiteLink href="/water-damage-restoration" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/water-damage-restoration" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Water damage restoration
             </SiteLink>
           </li>
           <li>
-            <SiteLink href="/fire-damage-restoration" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/fire-damage-restoration" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Fire and smoke restoration
             </SiteLink>
           </li>
           <li>
-            <SiteLink href="/houston-storm-damage" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/houston-storm-damage" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Houston storm damage
             </SiteLink>
           </li>
           <li>
-            <SiteLink href="/insurance-claims" className="underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/insurance-claims" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Insurance claims help
             </SiteLink>
           </li>
@@ -298,7 +298,7 @@ export default function RestorationPage() {
             </p>
             <SiteLink
               href="/water-damage-restoration"
-              className="mt-6 inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link mt-6 items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Water damage restoration
               <ArrowUpRight className="size-4" aria-hidden />
@@ -333,7 +333,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/roofing-emergency-tarp-repair"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Emergency tarping
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -342,7 +342,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/houston-storm-damage"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Houston storm damage help
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -351,7 +351,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/commercial-storm-restoration"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Commercial and apartment buildings
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -360,7 +360,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/roofing"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Roofing
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -369,7 +369,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/siding"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Siding
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -404,14 +404,14 @@ export default function RestorationPage() {
             </p>
             <SiteLink
               href="/fire-damage-restoration"
-              className="mt-6 inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link mt-6 items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Fire and smoke restoration
               <ArrowUpRight className="size-4" aria-hidden />
             </SiteLink>
             <SiteLink
               href="/what-to-do-after-a-fire-your-first-5-steps"
-              className="mt-4 block underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link mt-4 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               What to do after a fire
             </SiteLink>
@@ -443,7 +443,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/insurance-claims"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Insurance claims help
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -452,7 +452,7 @@ export default function RestorationPage() {
               <li>
                 <SiteLink
                   href="/insurance-log"
-                  className="inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Open the photo log
                   <ArrowUpRight className="size-4" aria-hidden />
@@ -501,7 +501,7 @@ export default function RestorationPage() {
               <li key={item.href}>
                 <SiteLink
                   href={item.href}
-                  className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {item.label}
                   <ArrowUpRight className="size-3.5" aria-hidden />
@@ -552,7 +552,7 @@ export default function RestorationPage() {
               <li key={area.path}>
                 <SiteLink
                   href={area.path}
-                  className="font-display text-3xl transition-colors hover:text-accent-ink"
+                  className="tap-link font-display text-3xl transition-colors hover:text-accent-ink"
                 >
                   {area.name}
                 </SiteLink>
@@ -564,7 +564,7 @@ export default function RestorationPage() {
               <li key={area.path}>
                 <SiteLink
                   href={area.path}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {area.name}
                 </SiteLink>
@@ -576,7 +576,7 @@ export default function RestorationPage() {
               <li key={city.href}>
                 <SiteLink
                   href={city.href}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {city.label}
                 </SiteLink>
@@ -588,7 +588,7 @@ export default function RestorationPage() {
               <li key={city.path}>
                 <SiteLink
                   href={city.path}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   Water damage in {city.areaName}
                 </SiteLink>

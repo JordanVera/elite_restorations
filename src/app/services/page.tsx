@@ -46,21 +46,21 @@ export default function ServicesPage() {
         <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           <SiteLink
             href="/restoration"
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Houston restoration services
             <IconArrowUpRight className="size-4" aria-hidden />
           </SiteLink>
           <SiteLink
             href="/restoration-vs-remodel"
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Restoration or a remodel
             <IconArrowUpRight className="size-4" aria-hidden />
           </SiteLink>
           <SiteLink
             href="/permits"
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Houston permit handling
             <IconArrowUpRight className="size-4" aria-hidden />
@@ -185,7 +185,7 @@ export default function ServicesPage() {
               <li key={area.slug}>
                 <SiteLink
                   href={area.path}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {area.name}
                 </SiteLink>

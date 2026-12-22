@@ -13,7 +13,7 @@ import { nav, navSubmenu, site } from '@/lib/site';
 import { orderedServiceNav } from '@/lib/service-nav';
 import { SiteLogo } from './site-logo';
 
-const linkClass = 'transition-colors hover:text-accent-ink';
+const linkClass = 'tap-link transition-colors hover:text-accent-ink';
 
 const footerName: Record<string, string> = {
   'roofing-emergency-tarp-repair': 'Emergency Tarping',
@@ -71,7 +71,7 @@ export function SiteFooter() {
             </p>
             <a
               href={site.phone.href}
-              className="font-display mt-4 inline-block text-[clamp(1.7rem,8vw,3.75rem)] leading-none tracking-[-0.03em] transition-colors hover:text-accent-ink"
+              className="tap-link font-display mt-4 flex text-[clamp(1.7rem,8vw,3.75rem)] leading-none tracking-[-0.03em] transition-colors hover:text-accent-ink"
             >
               {site.phone.display}
             </a>
@@ -85,14 +85,14 @@ export function SiteFooter() {
             <div className="flex flex-wrap gap-x-8 gap-y-3 text-sm">
               <a
                 href={`mailto:${site.email}`}
-                className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {site.email}
                 <IconArrowUpRight className="size-3.5" />
               </a>
               <SiteLink
                 href={es ? '/es/contact' : '/contact'}
-                className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {es ? 'Pedir un estimado' : 'Request an estimate'}
                 <IconArrowUpRight className="size-3.5" />
@@ -144,7 +144,7 @@ export function SiteFooter() {
                         <li key={child.href}>
                           <SiteLink
                             href={es ? (esNav[child.href]?.href ?? child.href) : child.href}
-                            className="text-muted-foreground transition-colors hover:text-accent-ink"
+                            className="tap-link text-muted-foreground transition-colors hover:text-accent-ink"
                           >
                             {es
                               ? (esChildLabel[child.label] ?? esNav[child.href]?.label ?? child.label)
@@ -261,7 +261,7 @@ export function SiteFooter() {
               </p>
               <a
                 href={site.phone.href}
-                className="mt-2 inline-block text-foreground transition-colors hover:text-accent-ink"
+                className="tap-link mt-2 text-foreground transition-colors hover:text-accent-ink"
               >
                 {site.phone.display}
               </a>
@@ -287,7 +287,7 @@ export function SiteFooter() {
                     href={s.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="transition-colors hover:text-foreground"
+                    className="tap-link transition-colors hover:text-foreground"
                   >
                     {s.label}
                     <span className="sr-only">{newTab}</span>
@@ -299,7 +299,7 @@ export function SiteFooter() {
                   href={googleReviews.reviewHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="transition-colors hover:text-foreground"
+                  className="tap-link transition-colors hover:text-foreground"
                 >
                   {es ? 'Déjenos una reseña en Google' : 'Leave us a Google review'}
                   <span className="sr-only">{newTab}</span>

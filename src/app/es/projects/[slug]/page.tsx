@@ -131,7 +131,7 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
                       <li key={service.href}>
                         <Link
                           href={service.href}
-                          className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
+                          className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
                         >
                           {service.label}
                           <IconArrowUpRight className="size-3.5" />
@@ -149,7 +149,7 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
                       <li key={link.href}>
                         <Link
                           href={link.href}
-                          className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
+                          className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
                         >
                           {link.label}
                           <IconArrowUpRight className="size-3.5" />

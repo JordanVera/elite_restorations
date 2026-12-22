@@ -13,15 +13,18 @@ export type { InteriorClusterId };
 
 type Chunk = string | { href: string; label: string };
 
-const linkClass =
+const inlineLinkClass =
   'underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink';
+
+const linkClass =
+  'tap-link underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink';
 
 function Chunks({ chunks }: { chunks: Chunk[] }) {
   return chunks.map((chunk, index) =>
     typeof chunk === 'string' ? (
       <span key={index}>{chunk}</span>
     ) : (
-      <SiteLink key={`${chunk.href}-${index}`} href={chunk.href} className={linkClass}>
+      <SiteLink key={`${chunk.href}-${index}`} href={chunk.href} className={inlineLinkClass}>
         {chunk.label}
       </SiteLink>
     ),

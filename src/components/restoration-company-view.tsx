@@ -17,7 +17,7 @@ import { servicePath, services } from '@/lib/services';
 import { site } from '@/lib/site';
 
 const linkClass =
-  'inline-flex items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink';
+  'tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink';
 
 const hourDayEs: Record<string, string> = {
   'Monday through Saturday': 'Lunes a sábado',
@@ -53,14 +53,14 @@ export function RestorationCompanyView({ copy }: { copy: RestorationCompanyCopy 
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
           <a
             href={site.phone.href}
-            className="inline-flex items-center gap-3 border border-accent-ink px-4 py-3 text-sm hover:bg-accent hover:text-white"
+            className="inline-flex min-h-12 max-w-full items-center gap-3 border border-accent-ink px-4 py-3 text-sm hover:bg-accent hover:text-white"
           >
             <Phone className="size-4" aria-hidden />
             {copy.callLabel}
           </a>
           <a
             href={site.phone.sms}
-            className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+            className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
           >
             {copy.textLabel}
           </a>
@@ -200,7 +200,7 @@ export function RestorationCompanyView({ copy }: { copy: RestorationCompanyCopy 
           <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
             {cities.map((city) => (
               <li key={city.href}>
-                <Link href={city.href} className="font-display text-3xl transition-colors hover:text-accent-ink">
+                <Link href={city.href} className="tap-link font-display text-3xl transition-colors hover:text-accent-ink">
                   {city.label}
                 </Link>
               </li>
@@ -212,7 +212,7 @@ export function RestorationCompanyView({ copy }: { copy: RestorationCompanyCopy 
               <li key={area.href}>
                 <Link
                   href={area.href}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {area.label}
                 </Link>

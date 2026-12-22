@@ -108,13 +108,13 @@ export function AreaPageView({
             <div className="flex flex-col items-start gap-3">
               <Link
                 href={es ? '/es/contact' : '/contact'}
-                className="underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+                className="tap-link underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
               >
                 {es ? 'Pedir un estimado' : 'Request an estimate'}
               </Link>
               <a
                 href={site.phone.href}
-                className="text-lg tracking-wide underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+                className="tap-link text-lg tracking-wide underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
               >
                 {site.phone.display}
               </a>
@@ -171,7 +171,7 @@ export function AreaPageView({
               </p>
               <a
                 href={site.phone.href}
-                className="mt-4 inline-block underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+                className="tap-link mt-4 underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
               >
                 {site.phone.display}
               </a>
@@ -280,7 +280,7 @@ export function AreaPageView({
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {link.label}
                   <IconArrowUpRight className="size-3.5" aria-hidden />
@@ -351,7 +351,7 @@ export function AreaPageView({
                 <li key={item.slug}>
                   <Link
                     href={item.path}
-                    className="font-display text-3xl transition-colors hover:text-accent-ink"
+                    className="tap-link font-display text-3xl transition-colors hover:text-accent-ink"
                   >
                     {item.name}
                   </Link>
@@ -361,7 +361,7 @@ export function AreaPageView({
             <p className="mt-8 text-sm leading-relaxed text-muted-foreground">
               <Link
                 href={company.href}
-                className="underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                className="tap-link underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {company.label}
               </Link>{' '}

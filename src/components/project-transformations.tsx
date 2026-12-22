@@ -115,7 +115,7 @@ function TransformationCard({
             <p className="max-w-[58ch] text-base leading-relaxed text-muted-foreground">{item.summary}</p>
             <Link
               href={locale === 'es' ? `/es/projects/${item.slug}` : `/projects/${item.slug}`}
-              className="mt-6 inline-flex items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.22em] text-foreground transition-colors hover:text-accent-ink"
+              className="tap-link mt-6 items-center gap-3 text-[0.75rem] font-medium uppercase tracking-[0.22em] text-foreground transition-colors hover:text-accent-ink md:text-[0.72rem]"
             >
               {item.linkLabel}
               <IconArrowRight className="size-4 text-accent-ink" aria-hidden />

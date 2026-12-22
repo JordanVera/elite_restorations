@@ -80,14 +80,14 @@ export function CostGuideView({ guide, locale = 'en' }: { guide: CostGuide; loca
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
           <Link
             href={serviceHref}
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             {guide.serviceLabel}
             <IconArrowUpRight className="size-4" aria-hidden />
           </Link>
           <Link
             href={contactHref}
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             {copy.estimate}
             <IconArrowUpRight className="size-4" aria-hidden />
@@ -153,7 +153,7 @@ export function CostGuideView({ guide, locale = 'en' }: { guide: CostGuide; loca
               </a>
               <Link
                 href={contactHref}
-                className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
               >
                 {copy.estimate}
                 <IconArrowUpRight className="size-4" aria-hidden />
@@ -196,7 +196,7 @@ export function CostGuideView({ guide, locale = 'en' }: { guide: CostGuide; loca
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                    className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                   >
                     {link.label}
                     <IconArrowUpRight className="size-4" aria-hidden />

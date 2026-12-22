@@ -56,13 +56,13 @@ export default async function ContactPage({
             <p className="eyebrow text-accent-ink">Talk to us</p>
             <a
               href={site.phone.href}
-              className="font-display mt-4 block text-[clamp(2rem,10vw,3.75rem)] leading-none transition-colors hover:text-accent-ink"
+              className="tap-link font-display mt-4 flex text-[clamp(2rem,10vw,3.75rem)] leading-none transition-colors hover:text-accent-ink"
             >
               {site.phone.display}
             </a>
             <a
               href={site.phone.sms}
-              className="mt-3 inline-flex text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
+              className="tap-link mt-3 text-sm underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
             >
               Text us
             </a>
@@ -76,7 +76,7 @@ export default async function ContactPage({
                 <dd>
                   <a
                     href={`mailto:${site.email}`}
-                    className="break-all underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink"
+                    className="tap-link break-all underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink"
                   >
                     {site.email}
                   </a>
@@ -112,7 +112,7 @@ export default async function ContactPage({
                   </p>
                   <a
                     href={site.phone.href}
-                    className="mt-3 inline-block text-foreground underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink"
+                    className="tap-link mt-3 text-foreground underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink"
                   >
                     {site.phone.display}
                   </a>

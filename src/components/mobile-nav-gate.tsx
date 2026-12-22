@@ -30,7 +30,7 @@ export function MobileNavGate({ className }: { className?: string }) {
       type="button"
       aria-label={es ? 'Abrir el menú' : 'Open menu'}
       className={cx(
-        'group inline-flex h-11 items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.22em]',
+        'group inline-flex h-11 items-center gap-3 text-[0.75rem] font-medium uppercase tracking-[0.16em] sm:tracking-[0.22em] md:text-[0.72rem]',
         className,
       )}
       onPointerDown={open}

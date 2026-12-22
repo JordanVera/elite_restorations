@@ -196,12 +196,34 @@
     text-transform: uppercase;
   }
 
+  @media (max-width: 767px) {
+    .eyebrow {
+      font-size: 0.75rem;
+    }
+  }
+
   .measure {
     max-width: 38rem;
   }
 
   .gutter {
     padding-inline: clamp(1.25rem, 4vw, 4rem);
+  }
+
+  /* Comfortable tap targets on phones without changing desktop link rhythm. */
+  .tap-link {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .tap-link.flex {
+    display: flex;
+  }
+
+  @media (max-width: 767px) {
+    .tap-link {
+      min-height: 2.75rem;
+    }
   }
 
   .outline-text {

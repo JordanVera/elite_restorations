@@ -65,14 +65,14 @@ export default function SpanishRestorationPage() {
         <ul className="mt-10 flex flex-wrap gap-6">
           {esNeighborhoods.map((area) => (
             <li key={area.path}>
-              <Link href={area.path} className="underline underline-offset-4">
+              <Link href={area.path} className="tap-link underline underline-offset-4">
                 {area.name}
               </Link>
             </li>
           ))}
           {links.map((link) => (
             <li key={link.href}>
-              <Link href={link.href} className="underline underline-offset-4">
+              <Link href={link.href} className="tap-link underline underline-offset-4">
                 {link.label}
               </Link>
             </li>

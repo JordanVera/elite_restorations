@@ -109,7 +109,7 @@ export function ChoiceGroup({
             />
             <span
               className={cn(
-                "inline-flex min-h-11 items-center border border-input px-5 py-2 text-[0.72rem] font-medium uppercase tracking-[0.16em] transition-colors duration-300",
+                "inline-flex min-h-11 items-center border border-input px-5 py-2 text-[0.75rem] font-medium uppercase tracking-[0.16em] transition-colors duration-300 md:text-[0.72rem]",
                 "hover:border-foreground peer-checked:border-accent peer-checked:bg-accent peer-checked:text-white",
                 "peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent-ink",
                 error && "border-accent-ink",
