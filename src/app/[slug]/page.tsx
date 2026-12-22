@@ -410,6 +410,9 @@ export default async function ServicePage({
                       ? [{ href: permitPaths.en, label: 'Houston permit handling' }]
                       : []),
                     ...(service.links ?? []),
+                    ...(service.slug === 'commercial-storm-restoration'
+                      ? [{ href: '/projects/little-woodrows-katy-freeway', label: "Little Woodrow's flooring and tile" }]
+                      : []),
                   ].map((link) => (
                     <li key={link.href}>
                       <Link

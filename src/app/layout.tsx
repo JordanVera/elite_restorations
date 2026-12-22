@@ -122,6 +122,7 @@ export const metadata: Metadata = {
     type: 'website',
     siteName: site.name,
     locale: 'en_US',
+    alternateLocale: ['es_US'],
     url: site.url,
     title: defaultTitle,
     description: site.description,

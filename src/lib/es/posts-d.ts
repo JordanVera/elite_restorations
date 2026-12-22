@@ -470,7 +470,7 @@ export const esPostsD: Article[] = [
               { href: '/es/atascocita-tx', label: 'Atascocita' },
               { href: '/es/roofing-kingwood-tx', label: 'Techos en Kingwood' },
               { href: '/es/roofing-emergency-tarp-repair-humble-tx', label: 'Lona de emergencia en Humble' },
-              { href: '/es/hail-damage-roof-repair-atascocita-tx', label: 'Granizo en techos de Atascocita' },
+              { href: '/es/roofing-atascocita-tx', label: 'Techos en Atascocita' },
               { href: '/es/blog/emergency-tarp-and-board-up-houston', label: 'Lona y tablas de emergencia' },
               { href: '/es/blog/houston-hail-storm-roof-claims', label: 'Granizo, techos y reclamos' },
               { href: '/es/blog/katy-tomball-hail-wind-damage-december-2026', label: 'Granizo del 13 de diciembre en Katy y Tomball' },

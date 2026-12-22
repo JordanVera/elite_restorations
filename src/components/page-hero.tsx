@@ -28,6 +28,11 @@ export function PageHero({
   const current = crumbs?.[crumbs.length - 1]?.name;
   const showEyebrow =
     !current || current.toLowerCase() !== eyebrow.toLowerCase();
+  const spanishTrail = crumbs?.some(
+    (crumb) => crumb.path === "/es" || crumb.path.startsWith("/es/"),
+  );
+  const home =
+    homeCrumb ?? (spanishTrail ? { name: "Inicio", path: "/es" } : undefined);
 
   return (
     <section
@@ -37,7 +42,7 @@ export function PageHero({
       <div className="gutter mx-auto max-w-[120rem]">
         <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 border-b border-border pb-4">
           {crumbs ? (
-            <Breadcrumbs items={crumbs} home={homeCrumb} />
+            <Breadcrumbs items={crumbs} home={home} />
           ) : (
             <p className="eyebrow text-muted-foreground">{eyebrow}</p>
           )}
