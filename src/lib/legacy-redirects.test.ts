@@ -16,9 +16,21 @@ describe('legacy redirects', () => {
     assert.equal(paths.get('/fire-restoration-houston'), '/fire-damage-restoration');
     assert.equal(paths.get('/FIRE%20RESTORATION'), '/fire-damage-restoration');
     assert.equal(paths.get('/fire%20restoration'), '/fire-damage-restoration');
+    assert.equal(paths.get('/Fire%20Restoration'), '/fire-damage-restoration');
     assert.equal(paths.get('/services/FIRE%20RESTORATION'), '/fire-damage-restoration');
+    assert.equal(paths.get('/services/Fire%20Restoration'), '/fire-damage-restoration');
     assert.equal(paths.get('/es/FIRE%20RESTORATION'), '/es/fire-damage-restoration');
+    assert.equal(paths.get('/es/Fire%20Restoration'), '/es/fire-damage-restoration');
     assert.equal(paths.get('/es/services/fire%20restoration'), '/es/fire-damage-restoration');
+    assert.equal(paths.get('/es/services/Fire%20Restoration'), '/es/fire-damage-restoration');
+    assert.equal(
+      paths.get('/hail-damage-roof-repair-atascocita-tx'),
+      '/roofing-atascocita-tx',
+    );
+    assert.equal(
+      paths.get('/es/hail-damage-roof-repair-atascocita-tx'),
+      '/es/roofing-atascocita-tx',
+    );
     assert.equal(paths.get('/water-damage-mediation'), '/water-damage-restoration');
     assert.equal(paths.get('/about-elite-restorations'), '/about');
     assert.equal(paths.get('/remodeling-houston'), '/houston-tx');
@@ -94,6 +106,10 @@ describe('legacy redirects', () => {
       '/rice-village-tx',
       '/bathroom-remodeling-clear-lake-tx',
       '/es/bathroom-remodeling-clear-lake-tx',
+      '/roofing-atascocita-tx',
+      '/es/roofing-atascocita-tx',
+      '/fire-damage-restoration',
+      '/es/fire-damage-restoration',
     ]) {
       assert.equal(paths.has(path), false, path);
       assert.equal(isPublicRedirectSource(path), false, path);
@@ -118,6 +134,10 @@ describe('legacy redirects', () => {
     assert.equal(isPublicRedirectSource('/clear-lake-tx'), true);
     assert.equal(isPublicRedirectSource('/clear-lake'), true);
     assert.equal(isPublicRedirectSource('/bathroom-remodeling-clear-lake-tx'), false);
+    assert.equal(isPublicRedirectSource('/hail-damage-roof-repair-atascocita-tx'), true);
+    assert.equal(isPublicRedirectSource('/es/hail-damage-roof-repair-atascocita-tx'), true);
+    assert.equal(isPublicRedirectSource('/roofing-atascocita-tx'), false);
+    assert.equal(isPublicRedirectSource('/services/Fire%20Restoration'), true);
   });
 
   it('keeps every redirect source inside the platform limit', () => {

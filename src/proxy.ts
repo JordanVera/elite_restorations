@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
+import { stripTrailingSlash } from '@/lib/host-redirects';
+
 /**
  * WordPress leftovers. Next.js 16 runs this file as proxy (the renamed
  * middleware). Redirects in next.config run first, so those paths are
@@ -66,6 +68,7 @@ function canonicalHostRedirect(request: NextRequest) {
   url.protocol = 'https:';
   url.hostname = 'eliterestorations.com';
   url.port = '';
+  url.pathname = stripTrailingSlash(url.pathname);
   return NextResponse.redirect(url, 301);
 }
 
