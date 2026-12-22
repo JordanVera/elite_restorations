@@ -11,6 +11,7 @@ import { Photo } from '@/components/photo';
 import { DiscoverLinks, HomeRestorationSection } from '@/components/seo-sections';
 import { areaPages } from '@/lib/area-pages';
 import { neighborhoods } from '@/lib/neighborhoods';
+import { approvedV2Meta } from '@/lib/approved-v2-meta';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { servicePath, servicesInDisplayOrder } from '@/lib/services';
 import { compareServicesPageOrder } from '@/lib/service-nav';
@@ -20,12 +21,12 @@ import { nearbyRemodelEn } from '@/lib/nearby-remodel-links';
 import { discoverServicesEn, homeRestorationEn } from '@/lib/seo-sections';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Remodeling and Home Services',
-  description:
-    'Kitchen, bathroom, and floor remodeling in Houston, then water damage restoration. Family-owned since 1993. Call (713) 909-0034.',
+  title: approvedV2Meta['/services'].title,
+  description: approvedV2Meta['/services'].description,
   path: '/services',
   image: '/images/services/kitchen-remodeling.jpg',
   languages: languageAlternates('/services', '/es/services'),
+  absoluteTitle: true,
 });
 
 export default function ServicesPage() {

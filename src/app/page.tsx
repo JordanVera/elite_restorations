@@ -13,6 +13,7 @@ import type { IndexService } from '@/components/home/service-index';
 import { homeFaqsEn } from '@/lib/faqs/home';
 import { servicesInDisplayOrder } from '@/lib/services';
 import { compareHomeServiceOrder } from '@/lib/service-nav';
+import { approvedV2Meta } from '@/lib/approved-v2-meta';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { nearbyRemodelEn } from '@/lib/nearby-remodel-links';
 import { discoverEn, homeRestorationEn } from '@/lib/seo-sections';
@@ -25,12 +26,12 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Kitchens, Baths, Floors in West Houston',
-  description:
-    'Kitchen, bath, and floor remodeling in west Houston, then water damage restoration. Family-owned since 1993. Call (713) 909-0034.',
+  title: approvedV2Meta['/'].title,
+  description: approvedV2Meta['/'].description,
   path: '/',
   image: '/images/projects/kitchens/coffered-ceiling-island.jpg',
   languages: languageAlternates('/', '/es'),
+  absoluteTitle: true,
 });
 
 export default function HomePage() {
