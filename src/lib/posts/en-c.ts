@@ -2292,6 +2292,7 @@ export const houstonPostsC: Article[] = [
       'emergency-tarp-and-board-up-houston',
       'friendswood-storm-prep-hail-wind',
       'waller-west-houston-freeze-line-december-2026',
+      'kingwood-humble-atascocita-storm-december-2026',
     ],
     faqs: [
       {

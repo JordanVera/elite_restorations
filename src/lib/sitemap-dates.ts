@@ -64,6 +64,7 @@ const esPostFiles: Record<string, string> = {
   'flooring-replacement-clear-lake-league-city': 'src/lib/es/posts-c.ts',
   'west-university-bellaire-remodeling-guide': 'src/lib/es/posts-d.ts',
   'memorial-river-oaks-remodeling-guide': 'src/lib/es/posts-d.ts',
+  'kingwood-humble-atascocita-storm-december-2026': 'src/lib/es/posts-d.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;
