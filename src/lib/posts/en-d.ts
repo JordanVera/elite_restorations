@@ -469,7 +469,7 @@ export const houstonPostsD: Article[] = [
               { href: '/atascocita-tx', label: 'Atascocita' },
               { href: '/roofing-kingwood-tx', label: 'Roofing in Kingwood' },
               { href: '/roofing-emergency-tarp-repair-humble-tx', label: 'Emergency tarping in Humble' },
-              { href: '/hail-damage-roof-repair-atascocita-tx', label: 'Hail roof repair in Atascocita' },
+              { href: '/roofing-atascocita-tx', label: 'Hail roof repair in Atascocita' },
               { href: '/emergency-tarp-and-board-up-houston', label: 'Emergency tarp and board-up' },
               { href: '/houston-hail-storm-roof-claims', label: 'Hail, storm roofs, and claims' },
               { href: '/katy-tomball-hail-wind-damage-december-2026', label: 'December 13 hail in Katy and Tomball' },
