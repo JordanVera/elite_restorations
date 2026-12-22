@@ -9,6 +9,7 @@ import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
 import { spanishCityPath } from '@/lib/city-landing-locales';
+import { spanishPathFor } from '@/lib/i18n';
 import { editedPhotoSet, usesEditedCityPhotos, type EditedShot } from '@/lib/edited-photos';
 import { withSpanishImage } from '@/lib/es/image-text';
 import { esGroupNames, esServiceNames } from '@/lib/i18n';
@@ -138,12 +139,16 @@ export function LocalLandingView({
       ? edited.gallery.map((item: EditedShot) => ({
           key: item.image.src,
           image: item.image,
-          href: item.href,
+          href: item.href
+            ? es
+              ? (spanishPathFor(item.href) ?? item.href)
+              : item.href
+            : undefined,
         }))
       : landingPhotos(service.slug, hero?.src ?? '', landing.photoShift).map((item) => ({
           key: item.image.src,
           image: item.image,
-          href: `/projects/${item.project.slug}`,
+          href: es ? `/es/projects/${item.project.slug}` : `/projects/${item.project.slug}`,
         }));
   const estimateHref = es
     ? service.emergency
@@ -261,19 +266,19 @@ export function LocalLandingView({
           </SiteLink>
           {landing.areaSlug === 'katy' && landing.serviceSlug === 'patios-decks' && (
             <SiteLink
-              href="/projects/katy-composite-deck"
+              href={es ? '/es/projects/katy-composite-deck' : '/projects/katy-composite-deck'}
               className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
-              Composite deck in Katy
+              {es ? 'Deck de composite en Katy' : 'Composite deck in Katy'}
               <IconArrowUpRight className="size-4" />
             </SiteLink>
           )}
           {landing.areaSlug === 'katy' && landing.serviceSlug === 'bathroom-remodeling' && (
             <SiteLink
-              href="/projects/katy-marble-bathroom"
+              href={es ? '/es/projects/katy-marble-bathroom' : '/projects/katy-marble-bathroom'}
               className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
-              Marble-look bathroom in Katy
+              {es ? 'Baño con aspecto de mármol en Katy' : 'Marble-look bathroom in Katy'}
               <IconArrowUpRight className="size-4" />
             </SiteLink>
           )}

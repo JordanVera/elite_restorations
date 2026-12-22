@@ -93,6 +93,9 @@ const englishExact: ReadonlyArray<readonly [string, string]> = [
   // what browsers and Google request. The proxy also catches other casings.
   ['/FIRE%20RESTORATION', '/fire-damage-restoration'],
   ['/fire%20restoration', '/fire-damage-restoration'],
+  // Mixed case misses the two encoded forms above, then `/services/:slug`
+  // sends `/services/Fire%20Restoration` to `/Fire%20Restoration`.
+  ['/Fire%20Restoration', '/fire-damage-restoration'],
   ['/water-damage-mediation', '/water-damage-restoration'],
   ['/water_damage', '/water-damage-restoration'],
   ['/countertop-installation-houston', '/countertops-houston-tx'],
@@ -165,6 +168,25 @@ const englishExact: ReadonlyArray<readonly [string, string]> = [
   ['/texas-city-tx', '/bathroom-remodeling-texas-city-tx'],
   ['/magnolia', '/bathroom-remodeling-magnolia-tx'],
   ['/magnolia-tx', '/bathroom-remodeling-magnolia-tx'],
+  // Hail repair has no city landing. The Atascocita roofing page is the live target.
+  ['/hail-damage-roof-repair-atascocita-tx', '/roofing-atascocita-tx'],
+];
+
+/**
+ * Any casing of "Fire Restoration" under `/services`. Next matches redirect
+ * sources case-sensitively, so `/services/Fire%20Restoration` missed the
+ * encoded uppercase and lowercase rules and hopped through `/services/:slug`.
+ */
+const fireRestorationServiceSlug =
+  '[Ff][Ii][Rr][Ee]%20[Rr][Ee][Ss][Tt][Oo][Rr][Aa][Tt][Ii][Oo][Nn]';
+const fireRestorationServiceRules: PermanentRedirect[] = [
+  ...both(`/services/:fireRestoration(${fireRestorationServiceSlug})`, '/fire-damage-restoration'),
+  ...both(
+    `/es/services/:fireRestoration(${fireRestorationServiceSlug})`,
+    '/es/fire-damage-restoration',
+  ),
+  ...both(`/:fireRestoration(${fireRestorationServiceSlug})`, '/fire-damage-restoration'),
+  ...both(`/es/:fireRestoration(${fireRestorationServiceSlug})`, '/es/fire-damage-restoration'),
 ];
 
 function spanishDestination(destination: string) {
@@ -411,7 +433,13 @@ function buildLegacyRedirects() {
   const rootMissingTx = [...missingTxRules(''), ...missingTxRules('/es')];
   const archives = archivePairs.flatMap(([source, destination]) => both(source, destination));
 
-  const rules = [...exactRules, ...serviceMissingTx, ...rootMissingTx, ...archives];
+  const rules = [
+    ...fireRestorationServiceRules,
+    ...exactRules,
+    ...serviceMissingTx,
+    ...rootMissingTx,
+    ...archives,
+  ];
   const seenSources = new Set<string>();
   for (const rule of rules) {
     if (rule.source.length > SOURCE_LIMIT) {
@@ -423,7 +451,7 @@ function buildLegacyRedirects() {
 
   return {
     /** Named legacy URLs and `/services` copies. Place before `/services/:slug`. */
-    beforeServicesSlug: [...exactRules, ...serviceMissingTx],
+    beforeServicesSlug: [...fireRestorationServiceRules, ...exactRules, ...serviceMissingTx],
     /** WordPress archives, feeds without a trailing segment, and date permalinks. */
     archives,
     /** `/{area}` and `/{service}-{area}` without `-tx`, in English and Spanish. */

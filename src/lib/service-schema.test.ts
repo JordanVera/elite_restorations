@@ -191,7 +191,9 @@ describe("service page JSON-LD", () => {
       "/fire-restoration",
       "/fire-restoration-houston",
       "/services/FIRE%20RESTORATION",
+      "/services/Fire%20Restoration",
       "/es/FIRE%20RESTORATION",
+      "/es/services/Fire%20Restoration",
     ]) {
       assert.equal(isPublicRedirectSource(path), true, path);
     }

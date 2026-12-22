@@ -94,11 +94,13 @@ export function ReviewCard({
   clamped = false,
   links = [],
   starLabel,
+  quoteLang,
 }: {
   item: Testimonial;
   clamped?: boolean;
   links?: readonly ReviewLink[];
   starLabel?: string;
+  quoteLang?: string;
 }) {
   return (
     <figure className="flex h-full flex-col border border-border bg-background px-6 py-6 md:px-7 md:py-7">
@@ -107,6 +109,7 @@ export function ReviewCard({
         <p className="eyebrow text-muted-foreground">{item.source}</p>
       </div>
       <blockquote
+        lang={quoteLang}
         className={cx(
           "mt-5 font-display text-[1.35rem] leading-[1.25] tracking-[-0.02em] whitespace-pre-line",
           clamped && "line-clamp-6 whitespace-normal",

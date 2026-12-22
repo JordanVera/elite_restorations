@@ -87,6 +87,10 @@ export default function SpanishHomePage() {
             <SiteLink href="/es/houston-storm-damage">ayuda por tormenta</SiteLink>.
             {" "}¿No sabe qué necesita esta noche? Lea{" "}
             <SiteLink href="/es/restoration-vs-remodel">restauración o remodelación</SiteLink>.
+            Las fotos de trabajos están en{" "}
+            <SiteLink href="/es/projects">proyectos</SiteLink>, las notas de clientes en{" "}
+            <SiteLink href="/es/testimonials">reseñas</SiteLink>, y quiénes somos en{" "}
+            <SiteLink href="/es/about">nosotros</SiteLink>.
           </p>
           <div className="kitchen-actions">
             <SiteLink className="kitchen-primary" href="/es/contact">

@@ -7,6 +7,8 @@ import { ImageReveal, Reveal } from "@/components/motion";
 import { PageHero } from "@/components/page-hero";
 import { bleedPhotoSizes, galleryPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
+import { ProjectGalleryStory } from "@/components/project-gallery-story";
+import { getEsGalleryStory } from "@/lib/es/project-gallery-stories";
 import { katyDeckStoryEs } from "@/lib/es/project-stories";
 import { languageAlternates, pageMetadata } from "@/lib/seo";
 
@@ -25,6 +27,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function SpanishKatyDeckStoryPage() {
   const coverIndex = story.gallery.findIndex((image) => image.src === story.cover.src);
+  const galleryStory = getEsGalleryStory(story.slug);
 
   return (
     <>
@@ -106,20 +109,29 @@ export default function SpanishKatyDeckStoryPage() {
           </div>
         </section>
 
+        {galleryStory ? <ProjectGalleryStory story={galleryStory} locale="es" /> : null}
+
         <section aria-label={`Fotos de ${story.title}`} className="pb-20 md:pb-28">
           <div className="gutter mx-auto max-w-[120rem]">
             <ul className="gap-6 sm:columns-2 xl:columns-3">
               {story.gallery.map((image, index) => (
                 <li key={image.src} className="mb-6 break-inside-avoid">
                   <ImageReveal delay={(index % 3) * 0.08}>
-                    <ProjectPhotoButton index={index} alt={image.alt}>
-                      <Photo
-                        image={image}
-                        intrinsic
-                        quality={60}
-                        sizes={galleryPhotoSizes}
-                      />
-                    </ProjectPhotoButton>
+                    <figure>
+                      <ProjectPhotoButton index={index} alt={image.alt}>
+                        <Photo
+                          image={image}
+                          intrinsic
+                          quality={60}
+                          sizes={galleryPhotoSizes}
+                        />
+                      </ProjectPhotoButton>
+                      {galleryStory ? (
+                        <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                          {galleryStory.captions[index]}
+                        </figcaption>
+                      ) : null}
+                    </figure>
                   </ImageReveal>
                 </li>
               ))}
