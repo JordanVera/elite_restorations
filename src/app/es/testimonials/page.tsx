@@ -52,10 +52,10 @@ export default function SpanishTestimonialsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Reseñas"
+        eyebrow="Reseñas de clientes"
         headingId="reviews-page-heading"
-        title={['Cinco estrellas,', 'en sus palabras.']}
-        lede={`${googleReviews.score} estrellas en ${googleReviews.count} reseñas de Google. Los dueños escribieron estas notas de cinco estrellas, de cocinas y baños a la noche en que reventaron los tubos.`}
+        title={['Lo que escribieron', 'los dueños de casa.']}
+        lede={`Elite Restorations tiene ${googleReviews.score} estrellas en ${googleReviews.count} reseñas de Google. Esta página reúne notas de cinco estrellas sobre cocinas, baños, pisos y la noche en que reventaron los tubos. Salimos de nuestra oficina en el oeste de Houston.`}
         homeCrumb={{ name: 'Inicio', path: '/es' }}
         crumbs={[{ name: 'Reseñas', path: '/es/testimonials' }]}
       >
@@ -81,8 +81,23 @@ export default function SpanishTestimonialsPage() {
         </p>
       </PageHero>
 
+      <section aria-labelledby="reviews-intro-heading" className="border-t border-border py-12 md:py-16">
+        <div className="gutter mx-auto max-w-[46rem] space-y-5">
+          <h2 id="reviews-intro-heading" className="font-display text-3xl">
+            Reseñas auténticas, citadas como se publicaron
+          </h2>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            Los dueños escribieron estas reseñas en Google. Conservamos el texto original, en inglés, para no cambiar lo que cada persona dijo. Los títulos, esta introducción y el resumen de la página están en español, para que se lea con claridad qué trabajo describe cada nota.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            Cada tarjeta muestra el nombre de quien escribió, el tipo de trabajo y el enlace al servicio en español cuando la reseña nombra una cocina, un baño o una restauración por agua. La remodelación de cocinas, baños y pisos sigue primero. El daño de agua y el techo aparecen cuando esa fue la llamada.
+          </p>
+        </div>
+      </section>
+
       <section aria-label="Reseñas de cinco estrellas en Google" className="pb-24 md:pb-32">
         <div className="gutter mx-auto max-w-[120rem]">
+          <h2 className="font-display t-lg mb-10">Notas de cinco estrellas</h2>
           <ul className="columns-1 gap-4 md:columns-2 xl:columns-3">
             {testimonials.map((item) => (
               <li key={item.author} className="mb-4 break-inside-avoid">
@@ -90,22 +105,26 @@ export default function SpanishTestimonialsPage() {
                   item={spanishItem(item)}
                   links={linksFor(item)}
                   starLabel={`${item.rating} de 5 estrellas`}
+                  quoteLang="en"
                 />
               </li>
             ))}
           </ul>
-          <p className="mt-10 text-sm text-muted-foreground">
-            Estas son las {testimonials.length} reseñas de cinco estrellas. El listado
-            de Google también tiene algunas calificaciones más bajas, y por eso la
-            puntuación general es {googleReviews.score}.{' '}
-            <Link
-              href="/es/contact"
-              className="underline decoration-foreground/30 underline-offset-[0.4em] hover:decoration-accent-ink"
-            >
-              Empezar un proyecto
-            </Link>
-            .
-          </p>
+          <div className="mt-10 max-w-[46rem] space-y-4 text-sm leading-relaxed text-muted-foreground">
+            <p>
+              Estas son las {testimonials.length} reseñas de cinco estrellas que publicamos aquí. El listado de Google también tiene algunas calificaciones más bajas, y por eso la puntuación general es {googleReviews.score}. El texto citado arriba es el de cada autor. No lo reescribimos.
+            </p>
+            <p>
+              Si quiere hablar de su casa, llame al (713) 909-0034 o{' '}
+              <Link
+                href="/es/contact"
+                className="underline decoration-foreground/30 underline-offset-[0.4em] hover:decoration-accent-ink"
+              >
+                empiece un proyecto
+              </Link>
+              . De lunes a sábado, de 8:00 a. m. a 6:00 p. m.
+            </p>
+          </div>
         </div>
       </section>
 

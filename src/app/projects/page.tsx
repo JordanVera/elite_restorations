@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 
 import { CtaBand } from '@/components/cta-band';
 import { PageHero } from '@/components/page-hero';
+import { ProjectIndexList } from '@/components/project-index-list';
 import { ProjectTransformations } from '@/components/project-transformations';
 import {
   ProjectsBrowser,
@@ -42,6 +43,7 @@ export default function ProjectsPage() {
         lede="Photos from kitchens, bathrooms, and floors, then water damage restoration, then the other trades, across Greater Houston."
         crumbs={[{ name: 'Projects', path: '/projects' }]}
       />
+      <ProjectIndexList />
       <ProjectTransformations
         eyebrow={transformationIntro.eyebrow}
         title={transformationIntro.title}

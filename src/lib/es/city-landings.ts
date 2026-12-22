@@ -818,6 +818,25 @@ function buildSpanishKitchen(trade: Trade, areaSlug: string): LocalLanding {
   };
 }
 
+function spanishOverlapNote(serviceSlug: string, areaSlug: string, name: string) {
+  if (areaSlug === 'bellaire' && serviceSlug === 'carpentry') {
+    return `En ${name} la carpintería se mide en el perfil que la casa ya tiene: zoclo, chambrana, huella de escalera o un built-in cortado al nicho. Un muro se abre después de ver qué carga, en la visita. La madera nueva se queda en la casa para tomar la humedad del Golfo antes de cortarse. El trabajo de esta página es moldura, escalera y mueble empotrado, medidos en el cuarto.`;
+  }
+  if (areaSlug === 'bellaire' && serviceSlug === 'siding') {
+    return `En ${name} el siding es el muro de afuera: tabla, fibrocemento o el revestimiento que la casa ya usa, con tapajuntas en ventanas, puertas y el encuentro con el techo. El viento y la lluvia del Golfo piden un vano bien tapado. El color y el perfil se ven en la fachada. El trabajo de esta página es el revestimiento exterior y el remate de alero.`;
+  }
+  if (areaSlug === 'bellaire' && serviceSlug === 'backsplash') {
+    return `En ${name} el backsplash es el muro entre la cubierta y los gabinetes altos. El patrón se centra en la estufa o en la ventana que se ve al entrar. Casi siempre se puede cambiar la loseta y dejar la cubierta, si el muro de atrás está sano. Los contactos tienen que caer dentro del dibujo. El backsplash se mide en la cocina, con la cubierta que se queda o con la cubierta nueva ya plantillada.`;
+  }
+  if (areaSlug === 'piney-point' && serviceSlug === 'countertops') {
+    return `En ${name} la cubierta se plantilla cuando los gabinetes que se quedan ya están nivelados. Cuarzo, granito, mármol y superficie sólida se cuidan cada uno a su modo, y una isla larga pide decidir la unión con la luz del cuarto. El corte del fregadero se marca en la casa. La cubierta espera a las cajas puestas. El trabajo de esta página es la placa, la unión y el fregadero.`;
+  }
+  if (areaSlug === 'piney-point' && serviceSlug === 'laminate-flooring') {
+    return `En ${name} el laminado es para recámaras, pasillos y salas secas. Las cajas se aclimatan en la casa. El baño se queda en loseta. Un piso que rebota pide revisar la estructura antes de una capa nueva. Las transiciones en las puertas se miden antes de instalar. El trabajo de esta página es el piso laminado, la base pareja y el bajoalfombra correcto.`;
+  }
+  return null;
+}
+
 function buildOne(trade: Trade, areaSlug: string): LocalLanding {
   if (trade.slug === 'kitchen-remodeling') return buildSpanishKitchen(trade, areaSlug);
   const area = esAreaCopy[areaSlug];
@@ -846,6 +865,8 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
     );
   }
   if (trade.claim) paragraphs.push(claimSentence);
+  const overlapNote = spanishOverlapNote(trade.slug, areaSlug, name);
+  if (overlapNote) paragraphs.push(overlapNote);
   paragraphs.push(
     `Una nota sobre ${name}: la visita confirma la cimentación, el acceso y si alguna revisión aplica a esta dirección. ${area.housesNote} describe la zona y describe mal una sola casa. El plan se escribe después de ver la propiedad, incluido el detalle que no sale en una foto del anuncio. ${kind} Llame al (713) 909-0034 cuando quiera agendar ${service.toLowerCase()}.`,
   );
