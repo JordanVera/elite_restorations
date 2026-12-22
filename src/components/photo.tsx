@@ -12,6 +12,10 @@ import { cn } from "@/lib/utils";
 export const bleedPhotoSizes =
   "(min-width: 120rem) 112rem, (min-width: 40rem) calc(100vw - 8vw), calc(100vw - 2.5rem)";
 
+/** Masonry gallery tiles: 3 columns at xl, 2 at sm, full gutter width on phones. */
+export const galleryPhotoSizes =
+  "(min-width: 1280px) 31vw, (min-width: 640px) calc((100vw - 8vw - 1.5rem) / 2), calc(100vw - 2.5rem)";
+
 type PhotoProps = {
   image: Img;
   sizes: string;

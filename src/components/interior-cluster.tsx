@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { SiteLink } from '@/components/site-link';
 
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import {
@@ -24,9 +24,9 @@ function Chunks({ chunks }: { chunks: Chunk[] }) {
     typeof chunk === 'string' ? (
       <span key={index}>{chunk}</span>
     ) : (
-      <Link key={`${chunk.href}-${index}`} href={chunk.href} className={inlineLinkClass}>
+      <SiteLink key={`${chunk.href}-${index}`} href={chunk.href} className={inlineLinkClass}>
         {chunk.label}
-      </Link>
+      </SiteLink>
     ),
   );
 }
@@ -68,9 +68,9 @@ function ClusterBody({ cluster, id }: { cluster: InteriorClusterCopy; id: string
           <ul className="mt-8 flex max-w-5xl flex-wrap gap-x-8 gap-y-3">
             {cluster.links.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className={linkClass}>
+                <SiteLink href={item.href} className={linkClass}>
                   {item.label}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
@@ -106,12 +106,12 @@ function ClusterBody({ cluster, id }: { cluster: InteriorClusterCopy; id: string
             <ul className="mt-8 grid gap-8 md:grid-cols-2">
               {cluster.projects.map((project) => (
                 <li key={project.href} className="border-t border-border pt-5">
-                  <Link
+                  <SiteLink
                     href={project.href}
                     className="font-display text-2xl leading-snug hover:text-accent-ink"
                   >
                     {project.label}
-                  </Link>
+                  </SiteLink>
                   <p className="mt-3 leading-relaxed text-muted-foreground">{project.note}</p>
                 </li>
               ))}
@@ -177,57 +177,57 @@ export function CityRestorationLinks({
       {locale === 'es' ? (
         <>
           El secado en {areaName} es parte de la{' '}
-          <Link href={links[0].href} className={linkClass}>
+          <SiteLink href={links[0].href} className={linkClass}>
             {links[0].label}
-          </Link>
+          </SiteLink>
           , con nuestra{' '}
-          <Link href={links[1].href} className={linkClass}>
+          <SiteLink href={links[1].href} className={linkClass}>
             {links[1].label}
-          </Link>
+          </SiteLink>
           .{' '}
-          <Link href={links[2].href} className={linkClass}>
+          <SiteLink href={links[2].href} className={linkClass}>
             {links[2].label}
-          </Link>
+          </SiteLink>
           , el{' '}
-          <Link href={links[3].href} className={linkClass}>
+          <SiteLink href={links[3].href} className={linkClass}>
             {links[3].label}
-          </Link>{' '}
+          </SiteLink>{' '}
           y la{' '}
-          <Link href={links[4].href} className={linkClass}>
+          <SiteLink href={links[4].href} className={linkClass}>
             {links[4].label}
-          </Link>{' '}
+          </SiteLink>{' '}
           son el mismo trabajo, desde nuestra oficina en el oeste de Houston. También está la{' '}
-          <Link href={links[5].href} className={linkClass}>
+          <SiteLink href={links[5].href} className={linkClass}>
             {links[5].label}
-          </Link>
+          </SiteLink>
           . Somos una empresa familiar y servimos a Houston desde 1993.
         </>
       ) : (
         <>
           Drying in {areaName} is part of our{' '}
-          <Link href={links[0].href} className={linkClass}>
+          <SiteLink href={links[0].href} className={linkClass}>
             {links[0].label}
-          </Link>
+          </SiteLink>
           , scheduled by our{' '}
-          <Link href={links[1].href} className={linkClass}>
+          <SiteLink href={links[1].href} className={linkClass}>
             {links[1].label}
-          </Link>
+          </SiteLink>
           .{' '}
-          <Link href={links[2].href} className={linkClass}>
+          <SiteLink href={links[2].href} className={linkClass}>
             {links[2].label}
-          </Link>
+          </SiteLink>
           ,{' '}
-          <Link href={links[3].href} className={linkClass}>
+          <SiteLink href={links[3].href} className={linkClass}>
             {links[3].label}
-          </Link>
+          </SiteLink>
           , and{' '}
-          <Link href={links[4].href} className={linkClass}>
+          <SiteLink href={links[4].href} className={linkClass}>
             {links[4].label}
-          </Link>{' '}
+          </SiteLink>{' '}
           are the same restoration work, from our office in west Houston. See also{' '}
-          <Link href={links[5].href} className={linkClass}>
+          <SiteLink href={links[5].href} className={linkClass}>
             {links[5].label}
-          </Link>
+          </SiteLink>
           . Elite Restorations is family-owned and has been serving Houston since 1993.
         </>
       )}

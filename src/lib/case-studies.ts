@@ -60,6 +60,8 @@ export type CaseStudy = {
   jobPhotos: readonly Img[];
   examplePhotos: readonly CasePhoto[];
   showcase?: ProjectShowcase;
+  /** Extra visible copy for thin showcase pages. Facts stay inside the project notes. */
+  body?: readonly string[];
 };
 
 type TransformationId = (typeof projectTransformations)[number]['id'];
@@ -271,6 +273,12 @@ export const caseStudies: readonly CaseStudy[] = [
       'Before-and-after photos of a Cypress kitchen finished October 2026: shaker cabinets, quartz, a backsplash, and an undermount sink. Call (713) 909-0034.',
     lines: ['A Cypress kitchen,', 'before and after.'],
     lede: 'Finished in October 2026 in BlackHorse Ranch South, Cypress. The photographs show the kitchen before the new cabinets and counters, and the downstairs floors before and after the wood-look plank.',
+    body: [
+      'This page stays with one house: a kitchen and the downstairs floors in BlackHorse Ranch South, Cypress, TX 77433, finished in October 2026. The notes do not record the year the house was built, a client name, or a price, so those facts are not added here. Elite Restorations is family-owned and has been serving Houston since 1993. Visits are scheduled from our office in west Houston.',
+      'The kitchen photographs show the sink wall and the refrigerator wall before the new work, with the cabinets removed, a worn double stainless sink, and a black refrigerator beside a bare counter. After the remodel, the kitchen has shaker-style cabinets, quartz countertops, a backsplash, and an undermount stainless sink. The downstairs floor photographs show the old flooring torn out to the slab, rooms prepped and contained with air movers, self-leveling compound on the slab, and wood-look luxury vinyl plank in the dining room and the living room. Stair treads on the related project page use the same wood-look finish.',
+      'The sequence recorded for this house is tear-out, prep, slab leveling, then the finish floor and the kitchen. Cabinets and quartz were set as part of the kitchen scope named in the notes. A Houston slab that is out of flat will show through a stiff plank, which is why the self-leveling compound is in the photographs. Air movers on the prep photographs are part of containing the open rooms. The notes do not publish a start day or a day count, so this page does not invent one.',
+      'The same house is written at more length on the Cypress project page, and the downstairs floors have their own before-and-after page. A kitchen or a floor in another Cypress house is measured on its own visit. The visit still looks at the slab, the door swings, and the rooms that stay in use while the work is underway. Call (713) 909-0034 to request an estimate. Monday through Saturday, 8:00 AM to 6:00 PM.',
+    ],
     serviceSlug: 'kitchen-remodeling',
     serviceLabel: 'Kitchen remodeling',
     reviewer: '',
@@ -300,6 +308,12 @@ export const caseStudies: readonly CaseStudy[] = [
       'Before-and-after photos of downstairs wood-look luxury vinyl plank in Cypress, finished October 2026. Call (713) 909-0034.',
     lines: ['Downstairs floors,', 'before and after.'],
     lede: 'Finished in October 2026 in BlackHorse Ranch South, Cypress. The photographs show the downstairs floors torn out to the slab, the rooms prepped with air movers, self-leveling compound on the slab, and wood-look luxury vinyl plank in the dining room and the living room.',
+    body: [
+      'This flooring page is the downstairs of the same Cypress house in BlackHorse Ranch South, finished in October 2026. The notes record the neighborhood, the city, and Cypress, TX 77433. They do not record the home era or a client name. Elite Restorations is family-owned and has been serving Houston since 1993, from our office in west Houston.',
+      'The before photograph shows the old flooring torn out and the slab exposed. The during photographs show a downstairs room prepped and contained, with air movers set out, and self-leveling compound poured on the slab. The after photographs show wood-look luxury vinyl plank in the dining room and the living room. The related project gallery also shows stair treads in the same wood-look finish. The kitchen on that house, with shaker cabinets, quartz, a backsplash, and an undermount sink, is the Cypress kitchen page.',
+      'Luxury vinyl plank on a slab needs a dry, flat base. That is why the photographs include the open slab, the containment, and the leveling compound, not only the finished rooms. Doorways and stairs are part of the floor when the new plank has to meet them cleanly. Houston humidity is a reason to keep the slab dry before the floor is closed in. The notes do not publish a start day or a day count.',
+      'A wood-look floor in another Cypress house is planned from the slab that is there, not from these photographs. Door swings, the stair, and any room that should stay in tile are part of that visit. Call (713) 909-0034 to request an estimate. Monday through Saturday, 8:00 AM to 6:00 PM.',
+    ],
     serviceSlug: 'vinyl-flooring',
     serviceLabel: 'Vinyl flooring',
     reviewer: '',
@@ -328,6 +342,12 @@ export const caseStudies: readonly CaseStudy[] = [
       'Katy bathroom finished February 2025: frameless glass shower, marble-look tile, a pebble floor, and a corner jetted tub. Call (713) 909-0034.',
     lines: ['A Katy bathroom,', 'finished in 2025.'],
     lede: 'A marble-look walk-in shower and a corner jetted tub in Katy, finished in February 2025. These photographs are from that bathroom.',
+    body: [
+      'This bathroom is in Katy, Texas, and the project notes record that it was finished in February 2025. They do not record a subdivision, the year the house was built, or a client name. The photographs on this page are the finished room only. There is no before photograph on the project gallery, so this page does not invent a before condition. Elite Restorations is family-owned and has been serving Houston since 1993, from our office in west Houston.',
+      'The room has a frameless glass walk-in shower and a corner jetted tub. Large-format white and gray marble-look tile covers the shower walls. The enclosure has a rain shower head and a handheld. Two recessed niches have pebble and hex mosaic backs. The shower floor is pebble mosaic with a square drain, and a built-in bench sits in the shower. Glass-block windows light the room. The corner jetted tub sits on a marble-look deck with a tiled apron. The jets are visible inside the tub, and a metal faucet sits on the deck.',
+      'A glass enclosure holds spray inside the shower, which helps in Houston humidity, where the air is already damp. Large-format wall tile leaves fewer grout lines than a wall of small tile. The pebble floor has many joints, so it is rinsed after use. Glass-block windows bring daylight and stay closed. Waterproofing belongs behind the tile; the glass is not the waterproof layer. The notes do not publish a start day or a day count for this bath.',
+      'The longer project page for this bathroom carries the same photographs and the care notes. A bath in another Katy house is planned from the room that is there. Call (713) 909-0034 to request an estimate. Monday through Saturday, 8:00 AM to 6:00 PM.',
+    ],
     serviceSlug: 'bathroom-remodeling',
     serviceLabel: 'Bathroom remodeling',
     reviewer: '',
@@ -355,6 +375,12 @@ export const caseStudies: readonly CaseStudy[] = [
       'Crosby water damage found January 2025. Drying through March, kitchen and bath finished April 2025. Before-and-after photos. Call (713) 909-0034.',
     lines: ['Water damage', 'repaired in Crosby.'],
     lede: 'Water damage was found in January 2025 at a house in Crosby. Drying ran from February through March 2025. The kitchen and the bathroom were finished in April 2025.',
+    body: [
+      'This repair is a house in Crosby, TX 77532. The notes record that water damage was found in January 2025, that drying and repairs ran from February to March 2025, and that the kitchen and bath were finished in April 2025. They do not record the home era or a client name. Elite Restorations is family-owned and has been serving Houston since 1993, from our office in west Houston. We are not public adjusters. The insurer decides coverage and payment.',
+      'The kitchen flooring was torn out down to a stained, water-damaged subfloor. The bathroom and hallway floors were stained and water-damaged. The wood framing overhead was badly water-stained and damaged. Dehumidifiers and air movers dried the bathroom and the kitchen. After drying, the kitchen was finished with gray shaker-style cabinets, light granite countertops, a white subway tile backsplash, a built-in microwave cabinet, and wood-look luxury vinyl plank flooring. The bathroom was finished with a new tub, a white marble-look wall surround, matte black shower fixtures, a new vanity with a granite top, and wood-look flooring.',
+      'Drying comes before the rebuild. Closing a wet subfloor or a stained ceiling cavity would trap water. The photographs show the torn-out kitchen floor, the stained bathroom subfloor, the damaged rafters, the drying equipment, and the finished kitchen, shower, and bath. The notes give months, not a day count, so this page does not invent a number of days inside those months.',
+      'A water call in another house starts with where the water entered that house. Drying equipment stays until the structure is dry enough to close. Call (713) 909-0034 if a room is wet. Monday through Saturday, 8:00 AM to 6:00 PM.',
+    ],
     serviceSlug: 'water-damage-restoration',
     serviceLabel: 'Water damage restoration',
     reviewer: '',
@@ -383,6 +409,12 @@ export const caseStudies: readonly CaseStudy[] = [
       'Katy re-roof finished in 2025 on a two-story stone home. Tear-off down to the decking, then brown architectural shingles. Call (713) 909-0034.',
     lines: ['A Katy re-roof,', 'finished in 2025.'],
     lede: 'A full re-roof on a two-story stone home in Katy, finished in 2025. The old roof came off down to the decking, and brown architectural shingles went on.',
+    body: [
+      'This re-roof is a two-story stone home in Katy, Texas, finished in 2025. The notes record the city, the stone exterior, and the year. They do not record a subdivision or the year the house was built. There is no before photograph of the old roof on the project gallery, so this page does not invent one. Elite Restorations is family-owned and has been serving Houston since 1993, from our office in west Houston.',
+      'The crew tore off the old roof down to the decking and installed new brown architectural shingles. The photographs show a dumpster trailer in front of the stone home, the tear-off with a Ford F-250 and the trailer in the driveway, and the crew installing brown architectural shingles above a white pergola. The last photographs on this showcase are hail examples marked in chalk. Those hail photographs are examples of how hail is marked on a roof. They are not labeled as this Katy house.',
+      'Tear-off is how the deck is seen before the new roof goes on. Soft decking, if found, is discussed before it is covered. Architectural shingles, underlayment, flashing, and vents belong to a full re-roof. The notes do not publish a start day or a day count inside 2025, so this page does not invent one. A roof is walked when it is safe. A street view is not the inspection.',
+      'Other roof photographs are on the Roofs, Read From Above project page. A roof in another Katy house is inspected on its own visit, including the slopes, the flashing, and the deck if a replacement is the work. Call (713) 909-0034 to request an estimate. Monday through Saturday, 8:00 AM to 6:00 PM.',
+    ],
     serviceSlug: 'roofing',
     serviceLabel: 'Roofing',
     reviewer: '',
@@ -432,6 +464,7 @@ function studyText(study: CaseStudy) {
     study.reviewer,
     study.quote,
     ...study.lines,
+    ...(study.body ?? []),
     ...study.steps.flatMap((step) => [step.title, step.body]),
     ...(showcase
       ? [

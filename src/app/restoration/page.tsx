@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import { SiteLink } from '@/components/site-link';
 import { ArrowUpRight, Phone } from 'lucide-react';
 
 import { areaPages } from '@/lib/area-pages';
@@ -185,39 +185,39 @@ export default function RestorationPage() {
         </Reveal>
         <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           <li>
-            <Link href="/restoration-company-houston" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/restoration-company-houston" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Houston restoration company
-            </Link>
+            </SiteLink>
           </li>
           <li>
-            <Link href="/emergency-water-damage" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/emergency-water-damage" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Emergency water damage
-            </Link>
+            </SiteLink>
           </li>
           <li>
-            <Link href="/restoration-vs-remodel" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/restoration-vs-remodel" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Restoration or a remodel
-            </Link>
+            </SiteLink>
           </li>
           <li>
-            <Link href="/water-damage-restoration" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/water-damage-restoration" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Water damage restoration
-            </Link>
+            </SiteLink>
           </li>
           <li>
-            <Link href="/fire-damage-restoration" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/fire-damage-restoration" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Fire and smoke restoration
-            </Link>
+            </SiteLink>
           </li>
           <li>
-            <Link href="/houston-storm-damage" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/houston-storm-damage" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Houston storm damage
-            </Link>
+            </SiteLink>
           </li>
           <li>
-            <Link href="/insurance-claims" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
+            <SiteLink href="/insurance-claims" className="tap-link underline decoration-foreground/30 underline-offset-[0.5em] hover:decoration-accent-ink">
               Insurance claims help
-            </Link>
+            </SiteLink>
           </li>
         </ul>
       </PageHero>
@@ -265,9 +265,9 @@ export default function RestorationPage() {
             </p>
             <p>
               The services and the city pages are listed on our{' '}
-              <Link href="/restoration-company-houston">
+              <SiteLink href="/restoration-company-houston">
                 family-owned restoration company in Houston
-              </Link>{' '}
+              </SiteLink>{' '}
               page.
             </p>
           </div>
@@ -296,13 +296,13 @@ export default function RestorationPage() {
               water, and dry with fans and dehumidifiers. Repairs start when
               the structure is dry.
             </p>
-            <Link
+            <SiteLink
               href="/water-damage-restoration"
               className="tap-link mt-6 items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Water damage restoration
               <ArrowUpRight className="size-4" aria-hidden />
-            </Link>
+            </SiteLink>
           </div>
         </div>
       </section>
@@ -331,49 +331,49 @@ export default function RestorationPage() {
             </p>
             <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
               <li>
-                <Link
+                <SiteLink
                   href="/roofing-emergency-tarp-repair"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Emergency tarping
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href="/houston-storm-damage"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Houston storm damage help
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href="/commercial-storm-restoration"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Commercial and apartment buildings
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href="/roofing"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Roofing
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href="/siding"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Siding
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
             </ul>
           </div>
@@ -402,19 +402,19 @@ export default function RestorationPage() {
               finishes or remodel the room. That choice can wait until the
               house is secure, dry, and written down.
             </p>
-            <Link
+            <SiteLink
               href="/fire-damage-restoration"
               className="tap-link mt-6 items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Fire and smoke restoration
               <ArrowUpRight className="size-4" aria-hidden />
-            </Link>
-            <Link
+            </SiteLink>
+            <SiteLink
               href="/what-to-do-after-a-fire-your-first-5-steps"
               className="tap-link mt-4 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               What to do after a fire
-            </Link>
+            </SiteLink>
           </div>
         </div>
       </section>
@@ -441,22 +441,22 @@ export default function RestorationPage() {
             </p>
             <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
               <li>
-                <Link
+                <SiteLink
                   href="/insurance-claims"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Insurance claims help
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href="/insurance-log"
                   className="tap-link items-center gap-2 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                 >
                   Open the photo log
                   <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
             </ul>
           </div>
@@ -478,7 +478,7 @@ export default function RestorationPage() {
           <ul className="mt-10 border-t border-border">
             {services.map((item) => (
               <li key={item.href} className="border-b border-border">
-                <Link
+                <SiteLink
                   href={item.href}
                   className="group grid gap-3 py-7 md:grid-cols-[minmax(0,22rem)_1fr_auto] md:items-baseline md:gap-10"
                 >
@@ -492,20 +492,20 @@ export default function RestorationPage() {
                     className="size-5 text-accent-ink"
                     aria-hidden
                   />
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
             {reads.map((item) => (
               <li key={item.href}>
-                <Link
+                <SiteLink
                   href={item.href}
                   className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {item.label}
                   <ArrowUpRight className="size-3.5" aria-hidden />
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
@@ -550,48 +550,48 @@ export default function RestorationPage() {
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
             {areaPages.map((area) => (
               <li key={area.path}>
-                <Link
+                <SiteLink
                   href={area.path}
                   className="tap-link font-display text-3xl transition-colors hover:text-accent-ink"
                 >
                   {area.name}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
             {neighborhoods.map((area) => (
               <li key={area.path}>
-                <Link
+                <SiteLink
                   href={area.path}
                   className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {area.name}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
           <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
             {relatedCities.map((city) => (
               <li key={city.href}>
-                <Link
+                <SiteLink
                   href={city.href}
                   className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {city.label}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
             {cities.map((city) => (
               <li key={city.path}>
-                <Link
+                <SiteLink
                   href={city.path}
                   className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   Water damage in {city.areaName}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>

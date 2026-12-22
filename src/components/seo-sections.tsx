@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { SiteLink } from '@/components/site-link';
+import { IconArrowUpRight } from '@/components/icons';
 
 import type { TextLink } from '@/lib/seo-sections';
 
@@ -39,10 +39,10 @@ export function HomeRestorationSection({
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
             {links.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className={linkClass}>
+                <SiteLink href={link.href} className={linkClass}>
                   {link.label}
-                  <ArrowUpRight className="size-4" aria-hidden />
-                </Link>
+                  <IconArrowUpRight className="size-4" aria-hidden />
+                </SiteLink>
               </li>
             ))}
           </ul>
@@ -73,10 +73,10 @@ export function DiscoverLinks({
         <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           {links.map((link) => (
             <li key={link.href}>
-              <Link href={link.href} className={linkClass}>
+              <SiteLink href={link.href} className={linkClass}>
                 {link.label}
-                <ArrowUpRight className="size-3.5" aria-hidden />
-              </Link>
+                <IconArrowUpRight className="size-3.5" aria-hidden />
+              </SiteLink>
             </li>
           ))}
         </ul>

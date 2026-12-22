@@ -23,7 +23,7 @@ import { JsonLd } from '@/components/json-ld';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { PageLeadPhoto } from '@/components/page-lead-photo';
-import { bleedPhotoSizes, Photo } from '@/components/photo';
+import { bleedPhotoSizes, galleryPhotoSizes, Photo } from '@/components/photo';
 import { areaPages, getAreaPage } from '@/lib/area-pages';
 import { articlePath, articles, getArticle } from '@/lib/articles';
 import { permitPaths, permitServiceSlugSet } from '@/lib/permit-handling';
@@ -42,6 +42,7 @@ import { cityHeroPools, hailStormLead, pickFromPool } from '@/lib/topic-photos';
 import { claimHelpFaqs } from '@/lib/claim-help';
 import { spanishPathFor } from '@/lib/i18n';
 import { NeighborhoodPageView } from '@/components/neighborhood-page';
+import { approvedV2PageMeta } from '@/lib/approved-v2-meta';
 import { languageAlternates, pageMetadata, servicePageTitle } from '@/lib/seo';
 import { servicePageJsonLd } from '@/lib/service-schema';
 import {
@@ -118,12 +119,14 @@ export async function generateMetadata({
       ? editedPhotoSet(landing.serviceSlug).hero.image
       : pickFromPool(pool, landing.photoShift, service?.image);
     const esPath = spanishCityPath(landing.path);
+    const approved = approvedV2PageMeta(landing.path);
     return pageMetadata({
-      title: landing.title,
-      description: landing.description,
+      title: approved?.title ?? landing.title,
+      description: approved?.description ?? landing.description,
       path: landing.path,
       image: hero?.src ?? service?.image?.src,
       languages: esPath ? languageAlternates(landing.path, esPath) : undefined,
+      absoluteTitle: Boolean(approved),
     });
   }
   const area = getAreaPage(slug);
@@ -410,6 +413,9 @@ export default async function ServicePage({
                       ? [{ href: permitPaths.en, label: 'Houston permit handling' }]
                       : []),
                     ...(service.links ?? []),
+                    ...(service.slug === 'commercial-storm-restoration'
+                      ? [{ href: '/projects/little-woodrows-katy-freeway', label: "Little Woodrow's flooring and tile" }]
+                      : []),
                   ].map((link) => (
                     <li key={link.href}>
                       <Link
@@ -556,7 +562,7 @@ export default async function ServicePage({
                       <Photo
                         image={item.image}
                         intrinsic
-                        sizes="(min-width: 1280px) 31vw, (min-width: 640px) 48vw, 94vw"
+                        sizes={galleryPhotoSizes}
                         className="transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.02]"
                       />
                     </ImageReveal>

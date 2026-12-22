@@ -4,7 +4,6 @@ import { describe, it } from "node:test";
 import { areaPageJsonLd, areaPostalCodes, postalCodesMentioned } from "./area-schema";
 import { areaPages } from "./area-pages";
 import { esAreaPages } from "./es/area-pages";
-import { googleReviews } from "./google-listing";
 import { areaHubPlaceType } from "./place-labels";
 import { absoluteUrl, businessSchemaNode } from "./seo";
 import { site } from "./site";
@@ -106,8 +105,16 @@ describe("area hub JSON-LD", () => {
 
   it("links every hub to the one sitewide business and lists the page ZIP codes", () => {
     const business = businessSchemaNode();
-    assert.ok((business["@type"] as string[]).includes("HomeAndConstructionBusiness"));
-    assert.ok((business["@type"] as string[]).includes("GeneralContractor"));
+    assert.deepEqual(business["@type"], [
+      "HomeAndConstructionBusiness",
+      "GeneralContractor",
+      "RoofingContractor",
+    ]);
+    const served = JSON.stringify(business.areaServed);
+    assert.equal(served.includes("Fulshear"), false);
+    assert.equal(served.includes("Fort Bend County, TX"), true);
+    assert.equal(served.includes("Spring Branch, Houston, TX"), true);
+    assert.equal(served.includes("Spring Branch West, Houston, TX"), true);
     assert.equal(business["@id"], `${site.url}/#business`);
     assert.equal(business.name, "Elite Restorations");
     assert.equal(business.telephone, "+17139090034");
@@ -129,12 +136,8 @@ describe("area hub JSON-LD", () => {
     assert.equal(hours[0]?.opens, "08:00");
     assert.equal(hours[0]?.closes, "18:00");
     assert.equal(JSON.stringify(hours).includes("Sunday"), false);
-    assert.deepEqual(business.aggregateRating, {
-      "@type": "AggregateRating",
-      ratingValue: googleReviews.score,
-      reviewCount: googleReviews.count,
-    });
-    assert.equal(googleReviews.count, 91);
+    assert.equal("aggregateRating" in business, false);
+    assert.equal("review" in business, false);
 
     for (const page of areaPages) {
       const spanish = esAreaPages.find((item) => item.slug === page.slug);

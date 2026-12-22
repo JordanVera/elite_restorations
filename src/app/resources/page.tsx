@@ -67,6 +67,25 @@ export default function ResourcesPage() {
           </li>
         ))}
       </ul>
+      <section aria-labelledby="resources-notes" className="border-t border-border py-16 md:py-24">
+        <div className="gutter mx-auto max-w-[46rem] space-y-6">
+          <h2 id="resources-notes" className="font-display text-3xl">
+            What these pages are for
+          </h2>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            Elite Restorations is a family-owned remodeling and restoration company serving Houston since 1993. These resource pages are for two readers: a homeowner looking at a kitchen, a bath, a floor, or a repair, and a realtor who needs a clear way to send work. The crews are the same. The starting page is different. Remodeling comes first on the homeowner path. Water, storm, and roof work stay available when the house needs them.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            A remodel in Houston starts with the house, not with a catalog. We look at the rooms that stay occupied, the slab or the pier-and-beam, the door swings, and the humidity that keeps a closed wall from drying the way a dry climate would. Materials, the written list of work, and the price are settled before anything comes out. Interior work stays inside the existing footprint, including a wall that can come out only after we know whether it carries the roof. We do not add rooms or pour a new slab as part of that remodeling.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            The homeowner page walks the four steps we use on a bathroom, a kitchen, or a larger remodel: the visit, the plan, the build, and the walkthrough. It also says how to ask for an estimate. The realtor page uses the same steps and adds a direct way to send a flip or introduce a client. Neither page is a quote. The price comes from seeing the house. Call (713) 909-0034, Monday through Saturday, 8:00 AM to 6:00 PM. Visits are scheduled from our office in west Houston.
+          </p>
+          <p className="text-lg leading-relaxed text-muted-foreground">
+            If water is entering the house or a roof is open, say that first. Drying and a tarp come before a finish remodel. Photographs of finished kitchens, baths, floors, and roofs are on the project pages. Those galleries are the record of the work we can show. A resource page does not replace a visit.
+          </p>
+        </div>
+      </section>
     </PageHero>
   );
 }

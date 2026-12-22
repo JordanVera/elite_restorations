@@ -1,6 +1,7 @@
 import path from 'node:path';
 import type { NextConfig } from 'next';
 
+import { wwwHostRedirects } from './src/lib/host-redirects';
 import { legacyRedirects } from './src/lib/legacy-redirects';
 import { houstonPostSlugs, legacyArticleSlugs } from './src/lib/locale-paths';
 
@@ -21,7 +22,9 @@ const nextConfig: NextConfig = {
     turbopackPluginRuntimeStrategy: 'workerThreads',
     // Tailwind CSS is one render-blocking request. Inlining it removes that
     // round trip for a first visit. Returning visitors still get <link> tags
-    // on client navigations.
+    // on client navigations. Next also copies the stylesheet into the RSC
+    // flight payload; scripts/strip-flight-css.mjs drops that duplicate
+    // after the production build.
     inlineCss: true,
   },
   webpack: (config, { isServer, webpack }) => {
@@ -91,11 +94,14 @@ const nextConfig: NextConfig = {
   skipTrailingSlashRedirect: true,
   async redirects() {
     // Host rule: www.eliterestorations.com → https://eliterestorations.com
-    // with the path kept. proxy.ts answers this with a 301 when the request
-    // reaches the app. These next.config rules stay as a fallback and use
-    // Next's permanent redirect (308). Vercel still upgrades http:// to
-    // https:// on the same host first, so http://www is two hops until the
-    // domain dashboard sends http and www straight to https://eliterestorations.com.
+    // with the path kept. A trailing slash is stripped in the same hop so
+    // https://www.eliterestorations.com/about/ lands on
+    // https://eliterestorations.com/about. The `/` root stays `/`.
+    // proxy.ts answers this with a 301 when the request reaches the app.
+    // These next.config rules stay as a fallback and use Next's permanent
+    // redirect (308). Vercel still upgrades http:// to https:// on the same
+    // host first, so http://www is two hops until the domain dashboard sends
+    // http and www straight to https://eliterestorations.com.
     //
     // Each legacy URL, with and without a trailing slash, points at the final
     // page. The slash form is listed here so it does not stop at the
@@ -111,18 +117,7 @@ const nextConfig: NextConfig = {
     ];
 
     return [
-      {
-        source: '/',
-        has: [{ type: 'host', value: 'www.eliterestorations.com' }],
-        destination: 'https://eliterestorations.com',
-        permanent: true,
-      },
-      {
-        source: '/:path+',
-        has: [{ type: 'host', value: 'www.eliterestorations.com' }],
-        destination: 'https://eliterestorations.com/:path+',
-        permanent: true,
-      },
+      ...wwwHostRedirects,
       ...both('/portfolio', '/projects'),
       // Short URLs with no page of their own. The Cypress flooring showcase is the page.
       ...both('/flooring-remodel', '/cypress-flooring-remodel'),
@@ -176,8 +171,9 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     // 1080 and 1200 stop a phone at ~2.6x (about 1080px) from jumping
     // 1024 → 1440. 1200 also covers a full-bleed 100vw hero.
-    deviceSizes: [480, 768, 1024, 1080, 1200, 1440, 1920, 2560],
+    deviceSizes: [480, 640, 768, 1024, 1080, 1200, 1440, 1920, 2560],
     qualities: [60, 70, 75, 78, 80, 85],
+    minimumCacheTTL: 2678400,
   },
   poweredByHeader: false,
   async headers() {
@@ -203,6 +199,15 @@ const nextConfig: NextConfig = {
       { key: 'X-Frame-Options', value: 'DENY' },
     ];
     return [
+      {
+        source: '/images/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
       { source: '/admin', headers: security },
       { source: '/admin/:path*', headers: security },
       { source: '/portal', headers: security },

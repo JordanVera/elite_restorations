@@ -6,10 +6,12 @@ import { IconArrowRight, IconArrowUpRight } from "@/components/icons";
 import { CtaBand } from "@/components/cta-band";
 import { ImageReveal, Reveal } from "@/components/motion";
 import { PageHero } from "@/components/page-hero";
-import { bleedPhotoSizes, Photo } from "@/components/photo";
+import { bleedPhotoSizes, galleryPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
+import { ProjectGalleryStory } from "@/components/project-gallery-story";
 import { ProjectVideo } from "@/components/project-video";
 import { StoryCopy } from "@/components/story-copy";
+import { getEsGalleryStory } from "@/lib/es/project-gallery-stories";
 import { spanishImageText } from "@/lib/es/image-text";
 import { esProjectPages, getEsProjectPage } from "@/lib/es/project-pages";
 import { getProject } from "@/lib/projects";
@@ -54,6 +56,7 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
   }));
   const cover = images.find((image) => image.src === project.cover.src) ?? images[0];
   const coverIndex = images.findIndex((image) => image.src === cover?.src);
+  const galleryStory = getEsGalleryStory(project.slug);
 
   return (
     <>
@@ -160,20 +163,29 @@ export default async function SpanishProjectPage({ params }: { params: Promise<P
           </div>
         </section>
 
+        {galleryStory ? <ProjectGalleryStory story={galleryStory} locale="es" /> : null}
+
         <section aria-label={`Fotos de ${page.title}`} className="pb-20 md:pb-28">
           <div className="gutter mx-auto max-w-[120rem]">
             <ul className="gap-6 sm:columns-2 xl:columns-3">
               {images.map((image, index) => (
                 <li key={image.src} className="mb-6 break-inside-avoid">
                   <ImageReveal delay={(index % 3) * 0.08}>
-                    <ProjectPhotoButton index={index} alt={image.alt}>
-                      <Photo
-                        image={image}
-                        intrinsic
-                        quality={60}
-                        sizes="(min-width: 1280px) 31vw, (min-width: 640px) 48vw, 94vw"
-                      />
-                    </ProjectPhotoButton>
+                    <figure>
+                      <ProjectPhotoButton index={index} alt={image.alt}>
+                        <Photo
+                          image={image}
+                          intrinsic
+                          quality={60}
+                          sizes={galleryPhotoSizes}
+                        />
+                      </ProjectPhotoButton>
+                      {galleryStory ? (
+                        <figcaption className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                          {galleryStory.captions[index]}
+                        </figcaption>
+                      ) : null}
+                    </figure>
                   </ImageReveal>
                 </li>
               ))}

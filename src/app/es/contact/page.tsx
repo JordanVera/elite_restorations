@@ -98,7 +98,21 @@ export default async function SpanishContactPage({
               >
                 remodelación de baños
               </Link>
-              , llame y agendamos la visita.
+              , llame y agendamos la visita. El aviso de{" "}
+              <Link
+                href="/es/privacy"
+                className="text-foreground underline decoration-foreground/30 underline-offset-4"
+              >
+                privacidad
+              </Link>{" "}
+              y los{" "}
+              <Link
+                href="/es/terms"
+                className="text-foreground underline decoration-foreground/30 underline-offset-4"
+              >
+                términos
+              </Link>{" "}
+              están en español.
             </p>
           </Reveal>
           <Reveal className="lg:col-span-7">

@@ -1,14 +1,14 @@
 'use client';
 
 import * as React from 'react';
-import Link from 'next/link';
+import { SiteLink } from '@/components/site-link';
 import { usePathname } from 'next/navigation';
 import * as Dialog from 'radix-ui/dialog';
 import { ArrowUpRight, ChevronDown, Phone, X } from 'lucide-react';
 
 import { LanguageSwitchLinks } from '@/components/language-switch-links';
 import { SiteLogo } from '@/components/site-logo';
-import { ThemeToggle } from '@/components/theme-toggle';
+import { ThemeToggleGate } from '@/components/theme-toggle-gate';
 import { Button } from '@/components/ui/button';
 import { brandServiceLinks } from '@/lib/brand-nav';
 import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
@@ -93,9 +93,9 @@ export function MobileNav({
             {es ? 'Navegación del sitio' : 'Site navigation'}
           </Dialog.Title>
           <div className="gutter flex h-20 shrink-0 items-center justify-between">
-            <Link href={homeHref} aria-label="Elite Restorations, home">
+            <SiteLink href={homeHref} aria-label="Elite Restorations, home">
               <SiteLogo />
-            </Link>
+            </SiteLink>
             <Dialog.Close asChild>
               <button
                 type="button"
@@ -166,7 +166,7 @@ export function MobileNav({
                       <span className="eyebrow w-8 text-muted-foreground">
                         {String(i + 1).padStart(2, '0')}
                       </span>
-                      <Link
+                      <SiteLink
                         href={href}
                         aria-current={active ? 'page' : undefined}
                         className="group flex min-w-0 flex-1 items-baseline py-5"
@@ -183,7 +183,7 @@ export function MobileNav({
                         >
                           {label}
                         </span>
-                      </Link>
+                      </SiteLink>
                       {item.href === '/services' && (
                         <button
                           type="button"
@@ -226,7 +226,7 @@ export function MobileNav({
                                 : service.name;
                             return (
                               <li key={service.slug} className="break-inside-avoid">
-                                <Link
+                                <SiteLink
                                   href={serviceLink}
                                   aria-current={current ? 'page' : undefined}
                                   className={cn(
@@ -235,7 +235,7 @@ export function MobileNav({
                                   )}
                                 >
                                   {serviceLabel}
-                                </Link>
+                                </SiteLink>
                               </li>
                             );
                           })}
@@ -244,7 +244,7 @@ export function MobileNav({
                             const current = pathname === brandHref;
                             return (
                               <li key={brand.href} className="break-inside-avoid">
-                                <Link
+                                <SiteLink
                                   href={brandHref}
                                   aria-current={current ? 'page' : undefined}
                                   className={cn(
@@ -253,7 +253,7 @@ export function MobileNav({
                                   )}
                                 >
                                   {es ? brand.esLabel : brand.label}
-                                </Link>
+                                </SiteLink>
                               </li>
                             );
                           })}
@@ -280,7 +280,7 @@ export function MobileNav({
                             : child.label;
                           return (
                             <li key={child.href}>
-                              <Link
+                              <SiteLink
                                 href={childHref}
                                 aria-current={childActive ? 'page' : undefined}
                                 className={cn(
@@ -289,7 +289,7 @@ export function MobileNav({
                                 )}
                               >
                                 {childLabel}
-                              </Link>
+                              </SiteLink>
                             </li>
                           );
                         })}
@@ -303,10 +303,10 @@ export function MobileNav({
 
           <div className="gutter flex flex-col gap-6 pb-10">
             <Button asChild variant="accent" size="xl" className="w-full">
-              <Link href={estimateHref}>
+              <SiteLink href={estimateHref}>
                 {es ? 'Pedir un estimado' : 'Request an estimate'}
                 <ArrowUpRight className="arrow" aria-hidden />
-              </Link>
+              </SiteLink>
             </Button>
             <div className="flex items-center justify-between gap-4">
               <a
@@ -316,7 +316,7 @@ export function MobileNav({
                 <Phone className="size-4 text-accent-ink" aria-hidden />
                 {site.phone.display}
               </a>
-              <ThemeToggle />
+              <ThemeToggleGate />
             </div>
           </div>
         </Dialog.Content>

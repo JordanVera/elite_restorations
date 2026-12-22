@@ -8,15 +8,16 @@ import { LeadForm } from '@/components/lead-form';
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { homeownerEn } from '@/lib/faqs/homeowner';
+import { approvedV2Meta } from '@/lib/approved-v2-meta';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 import { site } from '@/lib/site';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Contact Houston Restoration',
-  description:
-    'Call (713) 909-0034 for restoration or remodeling in Houston. Visits are scheduled from our office in west Houston, or you can request an estimate.',
+  title: approvedV2Meta['/contact'].title,
+  description: approvedV2Meta['/contact'].description,
   path: '/contact',
   languages: languageAlternates('/contact', '/es/contact'),
+  absoluteTitle: true,
 });
 
 type SearchParams = Promise<{

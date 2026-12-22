@@ -191,7 +191,9 @@ test("private signing routes stay noindex and out of the public sitemap", () => 
   const sitemap = readFileSync("src/app/sitemap.ts", "utf8");
   assert.match(proxy, /isUnder\(pathname, '\/sign'\)/);
   assert.match(proxy, /isUnder\(pathname, '\/api\/sign'\)/);
-  assert.match(robots, /'\/sign'/);
+  assert.match(robots, /'\/sign\$'/);
+  assert.match(robots, /'\/sign\/'/);
+  assert.doesNotMatch(robots, /disallow: \[[^\]]*'\s*\/sign'\s*,/);
   assert.doesNotMatch(sitemap, /\/sign/);
   assert.match(readFileSync("src/app/sign/layout.tsx", "utf8"), /index: false/);
 });

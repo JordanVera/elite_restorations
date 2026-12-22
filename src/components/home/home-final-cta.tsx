@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone } from "lucide-react";
+import { IconPhone } from "@/components/icons";
 
 import { DeferredLeadForm } from "@/components/deferred-lead-form";
 import { RoofLinework } from "@/components/home/roof-linework";
@@ -55,7 +55,7 @@ export function HomeFinalCta() {
                 href={site.phone.href}
                 className="tap-link group mt-5 items-center gap-4 font-display text-[clamp(2rem,3.4vw,3.25rem)] leading-none transition-colors hover:text-[#f2665d]"
               >
-                <Phone className="size-7 shrink-0 text-[#f2665d]" aria-hidden />
+                <IconPhone className="size-7 shrink-0 text-[#f2665d]" aria-hidden />
                 {site.phone.display}
               </a>
               <dl className="mt-8 space-y-2 text-sm text-[#efe9dd]/65">

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Star } from 'lucide-react';
+import { IconStar } from '@/components/icons';
 
 import { trustBar, trustBarCopy, type TrustLocale } from '@/lib/trust-bar';
 
@@ -52,7 +52,7 @@ export function HomeTrustBar({ locale = 'en' }: { locale?: TrustLocale }) {
                 detail={copy.reviewsDetail}
               >
                 <span className="inline-flex items-center gap-2">
-                  <Star className="size-4 fill-accent text-accent" aria-hidden />
+                  <IconStar className="size-4 fill-accent text-accent" aria-hidden />
                   {copy.reviewsTitle}
                 </span>
               </Fact>

@@ -1,5 +1,5 @@
 import dynamic from 'next/dynamic';
-import { ArrowUpRight } from 'lucide-react';
+import { IconArrowUpRight } from '@/components/icons';
 
 import { Reveal, SplitLines } from '@/components/motion';
 import { googleReviewSummary, homepageReviews } from '@/lib/published-reviews';
@@ -44,7 +44,7 @@ export function HomeTestimonials() {
                 className="tap-link group items-center gap-2 text-[0.75rem] font-medium uppercase tracking-[0.2em] md:text-[0.72rem]"
               >
                 See them on Google
-                <ArrowUpRight
+                <IconArrowUpRight
                   className="size-4 transition-transform duration-500 ease-out-expo group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                   aria-hidden
                 />

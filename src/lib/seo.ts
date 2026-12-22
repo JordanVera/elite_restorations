@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 
-import { googleReviews } from "@/lib/google-listing";
 import { areaSlug } from "@/lib/local-paths";
 import { businessAreaServed } from "@/lib/place-labels";
 import { site } from "@/lib/site";
@@ -18,6 +17,8 @@ type PageMetaInput = {
   imageAlt?: string;
   locale?: "en" | "es";
   languages?: Record<string, string>;
+  /** Use `title` as the finished document title. Skips the brand suffix. */
+  absoluteTitle?: boolean;
 };
 
 /**
@@ -129,10 +130,14 @@ export function fitDescription(text: string) {
 }
 
 export function languageAlternates(enPath: string, esPath: string) {
+  const english = absoluteUrl(enPath);
+  const spanish = absoluteUrl(esPath);
   return {
-    "en-US": absoluteUrl(enPath),
-    "es-US": absoluteUrl(esPath),
-    "x-default": absoluteUrl(enPath),
+    en: english,
+    "en-US": english,
+    es: spanish,
+    "es-US": spanish,
+    "x-default": english,
   };
 }
 
@@ -144,9 +149,10 @@ export function pageMetadata({
   imageAlt,
   locale = "en",
   languages,
+  absoluteTitle = false,
 }: PageMetaInput): Metadata {
-  const fullTitle = documentTitle(title);
-  const desc = fitDescription(description);
+  const fullTitle = absoluteTitle ? title : documentTitle(title);
+  const desc = absoluteTitle ? description : fitDescription(description);
   const canonical = absoluteUrl(path);
   const ogImage = image ?? DEFAULT_IMAGE;
   const ogAlt = imageAlt ?? fullTitle;
@@ -164,6 +170,7 @@ export function pageMetadata({
       type: "website",
       siteName: site.name,
       locale: locale === "es" ? "es_US" : "en_US",
+      alternateLocale: locale === "es" ? ["en_US"] : ["es_US"],
       images: [{ url: ogImage, alt: ogAlt }],
     },
     twitter: {
@@ -175,13 +182,31 @@ export function pageMetadata({
   };
 }
 
+/** GBP service areas for the sitewide business node. Fulshear is not listed. */
+function sitewideAreaServed() {
+  const places = site.serviceArea
+    .filter((name) => name !== "Fulshear")
+    .map((name) => businessAreaServed(name, areaSlug(name)));
+  const names = new Set(places.map((place) => place.name));
+  if (!names.has("Spring Branch, Houston, TX")) {
+    places.push({ "@type": "AdministrativeArea", name: "Spring Branch, Houston, TX" });
+  }
+  if (!names.has("Spring Branch West, Houston, TX")) {
+    places.push({ "@type": "AdministrativeArea", name: "Spring Branch West, Houston, TX" });
+  }
+  if (!names.has("Fort Bend County, TX")) {
+    places.push({ "@type": "AdministrativeArea", name: "Fort Bend County, TX" });
+  }
+  return places;
+}
+
 export function localBusinessSchema(extra?: Record<string, unknown>) {
   return {
     "@context": "https://schema.org",
     "@type": [
       "HomeAndConstructionBusiness",
-      "RoofingContractor",
       "GeneralContractor",
+      "RoofingContractor",
     ],
     "@id": `${site.url}/#business`,
     name: site.name,
@@ -209,7 +234,7 @@ export function localBusinessSchema(extra?: Record<string, unknown>) {
       latitude: site.geo.latitude,
       longitude: site.geo.longitude,
     },
-    areaServed: site.serviceArea.map((name) => businessAreaServed(name, areaSlug(name))),
+    areaServed: sitewideAreaServed(),
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
@@ -226,11 +251,6 @@ export function localBusinessSchema(extra?: Record<string, unknown>) {
       },
     ],
     sameAs: [...site.sameAs],
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: googleReviews.score,
-      reviewCount: googleReviews.count,
-    },
     ...extra,
   };
 }
