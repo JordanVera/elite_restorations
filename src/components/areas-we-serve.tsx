@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { SiteLink } from '@/components/site-link';
 
 import { areaPages } from '@/lib/area-pages';
 import { landingsForService } from '@/lib/local-landings';
@@ -29,36 +29,36 @@ export function AreasWeServe({ serviceSlug }: { serviceSlug: string }) {
         <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           {areaPages.map((area) => (
             <li key={area.slug}>
-              <Link
+              <SiteLink
                 href={area.path}
                 className="font-display text-3xl transition-colors hover:text-accent-ink"
               >
                 {area.name}
-              </Link>
+              </SiteLink>
             </li>
           ))}
         </ul>
         <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           {neighborhoods.map((area) => (
             <li key={area.slug}>
-              <Link
+              <SiteLink
                 href={area.path}
                 className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {area.name}
-              </Link>
+              </SiteLink>
             </li>
           ))}
         </ul>
         <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
           {pages.map((page) => (
             <li key={page.slug}>
-              <Link
+              <SiteLink
                 href={page.path}
                 className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {page.areaName}
-              </Link>
+              </SiteLink>
             </li>
           ))}
         </ul>

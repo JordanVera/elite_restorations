@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { SiteLink } from '@/components/site-link';
+import { IconArrowUpRight } from '@/components/icons';
 
 import { assertCopyAllowed } from '@/lib/copy-guards';
 import { site } from '@/lib/site';
@@ -78,13 +78,13 @@ export function WinterPipeBanner({ locale = 'en' }: { locale?: 'en' | 'es' }) {
           </h2>
           <p className="kitchen-seasonal-body">
             {text.body}{' '}
-            <Link href={text.guideHref}>{text.guide}</Link>
+            <SiteLink href={text.guideHref}>{text.guide}</SiteLink>
           </p>
         </div>
         <div className="kitchen-seasonal-actions">
-          <Link className="kitchen-primary" href={scheduleHref(locale)}>
-            {text.schedule} <ArrowUpRight size={16} aria-hidden />
-          </Link>
+          <SiteLink className="kitchen-primary" href={scheduleHref(locale)}>
+            {text.schedule} <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
           <a className="kitchen-secondary" href={site.phone.href}>
             {text.call} {site.phone.display}
           </a>

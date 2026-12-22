@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { SiteLink } from "@/components/site-link";
 
 import { cx } from "@/lib/cx";
 import { localeSwitch } from "@/lib/i18n";
@@ -28,7 +28,7 @@ export function LanguageSwitchLinks({
         className,
       )}
     >
-      <Link
+      <SiteLink
         href={en}
         hrefLang="en-US"
         lang="en"
@@ -42,11 +42,11 @@ export function LanguageSwitchLinks({
         )}
       >
         {enText}
-      </Link>
+      </SiteLink>
       <span aria-hidden className="text-muted-foreground">
         /
       </span>
-      <Link
+      <SiteLink
         href={es}
         hrefLang="es-US"
         lang="es"
@@ -60,7 +60,7 @@ export function LanguageSwitchLinks({
         )}
       >
         {esText}
-      </Link>
+      </SiteLink>
     </nav>
   );
 }

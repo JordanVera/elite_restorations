@@ -11,6 +11,7 @@
   "scripts": {
     "dev": "next dev --webpack",
     "build": "if [ \"$VERCEL_ENV\" = \"production\" ] || [ -n \"$DATABASE_URL_UNPOOLED\" ] || [ -n \"$DATABASE_URL\" ]; then prisma migrate deploy; fi && next build --webpack",
+    "postbuild": "node scripts/strip-flight-css.mjs",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",

@@ -5,7 +5,7 @@ import { IconArrowRight, IconArrowUpRight } from "@/components/icons";
 import { CtaBand } from "@/components/cta-band";
 import { ImageReveal, Reveal } from "@/components/motion";
 import { PageHero } from "@/components/page-hero";
-import { bleedPhotoSizes, Photo } from "@/components/photo";
+import { bleedPhotoSizes, galleryPhotoSizes, Photo } from "@/components/photo";
 import { ProjectGallery, ProjectPhotoButton } from "@/components/project-gallery";
 import { StoryCopy } from "@/components/story-copy";
 import { katyBathStoryEs } from "@/lib/es/project-stories";
@@ -136,7 +136,7 @@ export default function SpanishKatyBathStoryPage() {
                         image={image}
                         intrinsic
                         quality={60}
-                        sizes="(min-width: 1280px) 31vw, (min-width: 640px) 48vw, 94vw"
+                        sizes={galleryPhotoSizes}
                       />
                     </ProjectPhotoButton>
                   </ImageReveal>

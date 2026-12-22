@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 import { HeaderChrome } from '@/components/header-chrome';
@@ -8,8 +7,9 @@ import { IconArrowUpRight, IconChevronDown, IconPhone } from '@/components/icons
 import { LanguageSwitch } from '@/components/language-switch';
 import { MobileNavGate } from '@/components/mobile-nav-gate';
 import { ScrollProgressLine } from '@/components/scroll-progress';
+import { SiteLink } from '@/components/site-link';
 import { SiteLogo } from '@/components/site-logo';
-import { ThemeToggle } from '@/components/theme-toggle';
+import { ThemeToggleGate } from '@/components/theme-toggle-gate';
 import { buttonVariants } from '@/components/ui/button-variants';
 import { brandServiceLinks } from '@/lib/brand-nav';
 import { esServiceNames, isSpanishPath, serviceHref } from '@/lib/i18n';
@@ -27,13 +27,13 @@ export function SiteHeader() {
   return (
     <HeaderChrome home={pathname === '/'}>
       <div className="gutter mx-auto flex h-20 max-w-[120rem] items-center justify-between gap-3 xl:gap-4 2xl:gap-6">
-        <Link
+        <SiteLink
           href={es ? '/es' : '/'}
           aria-label="Elite Restorations, home"
           className="shrink-0"
         >
           <SiteLogo onDark={pathname === '/'} eager />
-        </Link>
+        </SiteLink>
 
         <nav aria-label="Primary" className="relative hidden lg:block">
           <ul className="flex items-center gap-2 xl:gap-5 2xl:gap-10">
@@ -69,8 +69,8 @@ export function SiteHeader() {
             {es ? 'Envíanos un texto' : 'Text us'}
           </a>
           <LanguageSwitch className="inline-flex" />
-          <ThemeToggle className="hidden sm:inline-flex cursor-pointer" />
-          <Link
+          <ThemeToggleGate className="hidden sm:inline-flex cursor-pointer" />
+          <SiteLink
             href={es ? '/es/contact' : ctaHref}
             data-slot="button"
             data-variant="accent"
@@ -79,7 +79,7 @@ export function SiteHeader() {
           >
             {es ? 'Pedir un estimado' : 'Request estimate'}
             <IconArrowUpRight className="arrow" />
-          </Link>
+          </SiteLink>
           <MobileNavGate className="lg:hidden" />
         </div>
       </div>
@@ -112,7 +112,7 @@ function NavEntry({
   if (!item.children?.length) {
     return (
       <li className={item.wideOnly ? 'max-[1439px]:hidden' : undefined}>
-        <Link
+        <SiteLink
           href={item.href}
           aria-current={active ? 'page' : undefined}
           className="group relative flex items-baseline gap-2 whitespace-nowrap py-2 text-[0.64rem] font-medium uppercase tracking-[0.1em] xl:text-[0.72rem] xl:tracking-[0.16em] 2xl:tracking-[0.22em]"
@@ -120,7 +120,7 @@ function NavEntry({
           <NavIndex index={index} />
           {item.label}
           <NavUnderline active={active} />
-        </Link>
+        </SiteLink>
       </li>
     );
   }
@@ -145,7 +145,7 @@ function NavEntry({
             const childActive = pathIsActive(pathname, child.href);
             return (
               <li key={child.href}>
-                <Link
+                <SiteLink
                   href={child.href}
                   aria-current={childActive ? 'page' : undefined}
                   className={cx(
@@ -154,7 +154,7 @@ function NavEntry({
                   )}
                 >
                   {child.label}
-                </Link>
+                </SiteLink>
               </li>
             );
           })}
@@ -246,13 +246,13 @@ function ServicesNav({ index, pathname }: { index: number; pathname: string }) {
           <div className="gutter mx-auto max-w-[120rem] py-8">
             <div className="flex items-center justify-between gap-6">
               <p className="eyebrow text-muted-foreground">{es ? 'Todos los servicios' : 'All services'}</p>
-              <Link
+              <SiteLink
                 href={es ? '/es/services' : '/services'}
                 className="inline-flex items-center gap-2 text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink"
               >
                 {es ? 'Ver la lista' : 'View the full list'}
                 <IconArrowUpRight className="size-3.5" />
-              </Link>
+              </SiteLink>
             </div>
             <ServiceMenuColumns es={es} pathname={pathname} />
           </div>
@@ -289,7 +289,7 @@ function ServiceMenuColumns({ es, pathname }: { es: boolean; pathname: string })
         const current = pathname === item.href;
         return (
           <li key={item.key}>
-            <Link
+            <SiteLink
               href={item.href}
               aria-current={current ? 'page' : undefined}
               className={cx(
@@ -298,7 +298,7 @@ function ServiceMenuColumns({ es, pathname }: { es: boolean; pathname: string })
               )}
             >
               {item.label}
-            </Link>
+            </SiteLink>
           </li>
         );
       })}

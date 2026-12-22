@@ -8,6 +8,7 @@ import { Analytics } from '@vercel/analytics/next';
 
 import { CallTextBar } from '@/components/call-text-bar';
 import { HtmlDocument } from '@/components/html-document';
+import { IconSprite } from '@/components/icons';
 import { Providers } from '@/components/providers';
 import { SiteChrome } from '@/components/site-chrome';
 import { SiteFooter } from '@/components/site-footer';
@@ -26,6 +27,8 @@ const display = Instrument_Serif({
   style: ['normal', 'italic'],
   variable: '--font-display',
   display: 'swap',
+  adjustFontFallback: true,
+  fallback: ['Georgia', 'Times New Roman', 'serif'],
   // Next's own preload adds ?dpl= to the link, which does not match the
   // inlined url(), so the file is downloaded twice. Preloads are emitted
   // below with the same path the stylesheet uses. Italic stays because the
@@ -36,7 +39,11 @@ const display = Instrument_Serif({
 const body = Geist({
   subsets: ['latin'],
   variable: '--font-body',
-  display: 'swap',
+  // optional: if Geist misses the first paint window the fallback stays,
+  // so body copy (hero description, seasonal actions) does not shift.
+  display: 'optional',
+  adjustFontFallback: true,
+  fallback: ['ui-sans-serif', 'system-ui', 'sans-serif'],
   preload: false,
 });
 
@@ -159,9 +166,9 @@ export default function RootLayout({
       as: 'font',
       type: 'font/woff2',
       crossOrigin: 'anonymous',
-      // City and project pages paint a hero photograph. Keep the font files
-      // from taking the high-priority connection the LCP image needs.
-      fetchPriority: 'low',
+      // Critical text faces. Low priority delayed the files until after
+      // first paint, then font-display:swap shifted the homepage hero.
+      fetchPriority: 'high',
     });
   }
   return (
@@ -178,6 +185,7 @@ export default function RootLayout({
         </noscript>
       </head>
       <body className="min-h-dvh antialiased">
+        <IconSprite />
         <Providers>
           <SkipLink />
           <SiteChrome header={<SiteHeader />} footer={<SiteFooter />} callBar={<CallTextBar />}>
