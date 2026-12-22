@@ -120,7 +120,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
                       <li key={s.slug}>
                         <Link
                           href={servicePath(s.slug)}
-                          className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
+                          className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
                         >
                           {s.name}
                           <IconArrowUpRight className="size-3.5" />
@@ -138,7 +138,7 @@ export default async function ProjectPage({ params }: { params: Promise<Params> 
                       <li key={link.href}>
                         <Link
                           href={link.href}
-                          className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
+                          className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
                         >
                           {link.label}
                           <IconArrowUpRight className="size-3.5" />

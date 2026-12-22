@@ -232,7 +232,7 @@ export function LocalLandingView({
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
           <Link
             href={serviceHref}
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             {es ? `Página de ${serviceName.toLowerCase()}` : `Full ${service.name.toLowerCase()} page`}
             <IconArrowUpRight className="size-4" />
@@ -240,7 +240,7 @@ export function LocalLandingView({
           {placeHref ? (
             <Link
               href={hub?.href ?? placeHref}
-              className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               {hub?.label ?? area.name}
               <IconArrowUpRight className="size-4" />
@@ -248,7 +248,7 @@ export function LocalLandingView({
           ) : null}
           <Link
             href={estimateHref}
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             {es
               ? service.emergency
@@ -262,7 +262,7 @@ export function LocalLandingView({
           {landing.areaSlug === 'katy' && landing.serviceSlug === 'patios-decks' && (
             <Link
               href="/projects/katy-composite-deck"
-              className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Composite deck in Katy
               <IconArrowUpRight className="size-4" />
@@ -271,7 +271,7 @@ export function LocalLandingView({
           {landing.areaSlug === 'katy' && landing.serviceSlug === 'bathroom-remodeling' && (
             <Link
               href="/projects/katy-marble-bathroom"
-              className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+              className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Marble-look bathroom in Katy
               <IconArrowUpRight className="size-4" />
@@ -282,10 +282,10 @@ export function LocalLandingView({
           <Reveal delay={0.2} className="mt-8">
             <a
               href={site.phone.href}
-              className="group inline-flex items-center gap-4 border border-accent-ink px-5 py-4 transition-colors hover:bg-accent hover:text-white"
+              className="group inline-flex max-w-full flex-wrap items-center gap-4 border border-accent-ink px-5 py-4 transition-colors hover:bg-accent hover:text-white"
             >
-              <IconPhone className="size-4 text-accent-ink group-hover:text-white" />
-              <span className="text-[0.72rem] font-medium uppercase tracking-[0.2em]">
+              <IconPhone className="size-4 shrink-0 text-accent-ink group-hover:text-white" />
+              <span className="min-w-0 text-[0.75rem] font-medium uppercase tracking-[0.16em] md:text-[0.72rem] md:tracking-[0.2em]">
                 {es
                   ? `¿Sigue entrando agua? Llame al ${site.phone.display}`
                   : `Active leak or storm damage? Call ${site.phone.display}`}
@@ -398,7 +398,7 @@ export function LocalLandingView({
                   <li key={link.href}>
                     <Link
                       href={link.href}
-                      className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                      className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                     >
                       {link.label}
                       <IconArrowUpRight className="size-4" />
@@ -413,7 +413,7 @@ export function LocalLandingView({
                   <li>
                     <Link
                       href={landing.costGuide.href}
-                      className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+                      className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                     >
                       {landing.costGuide.label}
                       <IconArrowUpRight className="size-4" />
@@ -592,7 +592,7 @@ export function LocalLandingView({
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                    className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
                   </Link>
@@ -661,7 +661,7 @@ export function LocalLandingView({
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                    className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
                   </Link>
@@ -686,7 +686,7 @@ export function LocalLandingView({
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                    className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
                   </Link>
@@ -767,7 +767,7 @@ function LinkRow({
             <li key={item.href}>
               <Link
                 href={item.href}
-                className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {item.label}
               </Link>

@@ -41,7 +41,7 @@ export function HomeTestimonials() {
                 href={googleReviewSummary.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 text-[0.72rem] font-medium uppercase tracking-[0.2em]"
+                className="tap-link group items-center gap-2 text-[0.75rem] font-medium uppercase tracking-[0.2em] md:text-[0.72rem]"
               >
                 See them on Google
                 <ArrowUpRight

@@ -16,7 +16,7 @@ function Fact({
 }) {
   return (
     <div className="flex h-full min-w-0 flex-col gap-2">
-      <p className="whitespace-pre-line text-[0.68rem] font-medium uppercase leading-[1.35] tracking-[0.18em] text-muted-foreground sm:min-h-[2.7em]">
+      <p className="whitespace-pre-line text-[0.75rem] font-medium uppercase leading-[1.35] tracking-[0.18em] text-muted-foreground sm:min-h-[2.7em] md:text-[0.68rem]">
         {kicker}
       </p>
       <p className="font-display text-[1.65rem] leading-none tracking-[-0.03em] text-balance">

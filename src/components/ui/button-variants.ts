@@ -3,7 +3,7 @@ import { cva } from "class-variance-authority";
 export const buttonVariants = cva(
   [
     "group/button relative isolate inline-flex shrink-0 items-center justify-center gap-3 overflow-hidden whitespace-nowrap select-none",
-    "text-[0.72rem] font-medium uppercase tracking-[0.2em]",
+    "text-[0.75rem] font-medium uppercase tracking-[0.2em] md:text-[0.72rem]",
     "transition-[color,border-color,transform] duration-500 ease-out-expo outline-none",
     "before:absolute before:inset-0 before:-z-10 before:translate-y-[101%] before:transition-transform before:duration-500 before:ease-out-expo before:content-['']",
     "hover:before:translate-y-0 focus-visible:before:translate-y-0 active:scale-[0.985]",

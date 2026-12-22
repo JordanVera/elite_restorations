@@ -933,7 +933,7 @@ export function LeadForm({
         <div data-field="photos">
           <button
             type="button"
-            className="text-sm underline underline-offset-[0.4em] hover:text-accent-ink"
+            className="tap-link text-sm underline underline-offset-[0.4em] hover:text-accent-ink"
             aria-expanded={photosOpen}
             aria-controls={fid('photos-panel')}
             onClick={() => setPhotosOpen((open) => !open)}
@@ -1034,7 +1034,7 @@ export function LeadForm({
           </Button>
           <a
             href={site.phone.href}
-            className="inline-flex items-center gap-2 text-sm underline underline-offset-[0.4em] hover:text-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline underline-offset-[0.4em] hover:text-accent-ink"
           >
             <Phone className="size-4" aria-hidden />
             {ui.preferCall} {site.phone.display}

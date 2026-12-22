@@ -52,21 +52,21 @@ export default function SpanishServicesPage() {
         <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
           <Link
             href="/es/restoration"
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Restauración en Houston
             <ArrowUpRight className="size-4" aria-hidden />
           </Link>
           <Link
             href="/es/restoration-vs-remodel"
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Restauración o remodelación
             <ArrowUpRight className="size-4" aria-hidden />
           </Link>
           <Link
             href="/es/permits"
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Permisos en Houston
             <ArrowUpRight className="size-4" aria-hidden />
@@ -193,7 +193,7 @@ export default function SpanishServicesPage() {
               <li key={area.slug}>
                 <Link
                   href={`/es/${area.slug}`}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {area.name}
                 </Link>

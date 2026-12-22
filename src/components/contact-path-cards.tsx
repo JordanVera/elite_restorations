@@ -35,7 +35,7 @@ export function ContactPathCards({ locale = "en" }: { locale?: "en" | "es" }) {
           <p className="eyebrow text-accent-ink">01</p>
           <h2 className="font-display mt-4 text-[clamp(2rem,3vw,3rem)] leading-none">{text.visitTitle}</h2>
           <p className="mt-4 max-w-[40ch] leading-relaxed text-muted-foreground">{text.visitBody}</p>
-          <span className="mt-8 text-[0.72rem] font-medium uppercase tracking-[0.18em] group-hover:text-accent-ink">
+          <span className="mt-8 text-[0.75rem] font-medium uppercase tracking-[0.18em] group-hover:text-accent-ink md:text-[0.72rem]">
             {text.visitAction}
           </span>
         </a>
@@ -46,7 +46,7 @@ export function ContactPathCards({ locale = "en" }: { locale?: "en" | "es" }) {
           <p className="eyebrow text-accent-ink">02</p>
           <h2 className="font-display mt-4 text-[clamp(2rem,3vw,3rem)] leading-none">{text.detailsTitle}</h2>
           <p className="mt-4 max-w-[40ch] leading-relaxed text-muted-foreground">{text.detailsBody}</p>
-          <span className="mt-8 text-[0.72rem] font-medium uppercase tracking-[0.18em] group-hover:text-accent-ink">
+          <span className="mt-8 text-[0.75rem] font-medium uppercase tracking-[0.18em] group-hover:text-accent-ink md:text-[0.72rem]">
             {text.detailsAction}
           </span>
         </Link>

@@ -51,17 +51,19 @@ export default async function SpanishContactPage({
         <div className="gutter mx-auto grid max-w-[120rem] gap-16 lg:grid-cols-12">
           <Reveal className="lg:col-span-5">
             <p className="eyebrow text-accent-ink">Teléfono</p>
-            <a href={site.phone.href} className="font-display mt-4 block text-5xl hover:text-accent-ink">
+            <a href={site.phone.href} className="tap-link font-display mt-4 flex text-5xl hover:text-accent-ink">
               {site.phone.display}
             </a>
-            <a href={site.phone.sms} className="mt-4 inline-flex text-sm underline underline-offset-4">
+            <a href={site.phone.sms} className="tap-link mt-4 text-sm underline underline-offset-4">
               Envíenos un texto
             </a>
             <dl className="mt-10 space-y-6 text-sm">
               <div className="flex gap-3">
                 <Mail className="size-4 text-accent-ink" aria-hidden />
                 <dd>
-                  <a href={`mailto:${site.email}`}>{site.email}</a>
+                  <a href={`mailto:${site.email}`} className="tap-link break-all">
+                    {site.email}
+                  </a>
                 </dd>
               </div>
               <div className="flex gap-3">

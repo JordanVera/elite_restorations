@@ -4,7 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 import type { TextLink } from '@/lib/seo-sections';
 
 const linkClass =
-  'inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink';
+  'tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink';
 
 export function HomeRestorationSection({
   id,

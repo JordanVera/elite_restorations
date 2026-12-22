@@ -53,7 +53,7 @@ export function HomeFinalCta() {
               <p className="eyebrow text-[#efe9dd]/70">Prefer to talk?</p>
               <a
                 href={site.phone.href}
-                className="group mt-5 inline-flex items-center gap-4 font-display text-[clamp(2rem,3.4vw,3.25rem)] leading-none transition-colors hover:text-[#f2665d]"
+                className="tap-link group mt-5 items-center gap-4 font-display text-[clamp(2rem,3.4vw,3.25rem)] leading-none transition-colors hover:text-[#f2665d]"
               >
                 <Phone className="size-7 shrink-0 text-[#f2665d]" aria-hidden />
                 {site.phone.display}

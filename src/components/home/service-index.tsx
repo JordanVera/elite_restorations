@@ -103,7 +103,7 @@ export function ServiceIndex({
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
+                  className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
                 >
                   {link.label}
                 </Link>
@@ -217,7 +217,7 @@ export function ServiceIndex({
         <div className="mt-16">
           <Link
             href={locale === "es" ? "/es" : "/services"}
-            className="eyebrow inline-flex items-center gap-3 border-b border-foreground/40 pb-2 transition-colors hover:border-accent-ink hover:text-accent-ink"
+            className="eyebrow tap-link items-center gap-3 border-b border-foreground/40 pb-2 transition-colors hover:border-accent-ink hover:text-accent-ink"
           >
             {locale === "es" ? "Vea cómo funciona cada servicio" : "See how each service works"}
             <ArrowRight className="size-4" aria-hidden />

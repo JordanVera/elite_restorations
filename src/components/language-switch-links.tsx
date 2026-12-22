@@ -24,7 +24,7 @@ export function LanguageSwitchLinks({
         "inline-flex items-center gap-0.5 font-medium",
         labels === "full"
           ? "text-base normal-case tracking-normal"
-          : "text-[0.72rem] uppercase tracking-[0.14em]",
+          : "text-[0.75rem] uppercase tracking-[0.14em] md:text-[0.72rem]",
         className,
       )}
     >
@@ -35,7 +35,7 @@ export function LanguageSwitchLinks({
         aria-label={enText === "EN" ? "EN, English" : "English"}
         aria-current={current === "en" ? "page" : undefined}
         className={cx(
-          "inline-flex min-h-11 items-center px-1.5",
+          "inline-flex min-h-11 min-w-11 items-center justify-start px-1.5 md:min-w-0",
           current === "en"
             ? "text-accent-ink underline decoration-accent-ink underline-offset-4"
             : "hover:text-accent-ink",
@@ -53,7 +53,7 @@ export function LanguageSwitchLinks({
         aria-label={esText === "ES" ? "ES, Español" : "Español"}
         aria-current={current === "es" ? "page" : undefined}
         className={cx(
-          "inline-flex min-h-11 items-center px-1.5",
+          "inline-flex min-h-11 min-w-11 items-center justify-start px-1.5 md:min-w-0",
           current === "es"
             ? "text-accent-ink underline decoration-accent-ink underline-offset-4"
             : "hover:text-accent-ink",

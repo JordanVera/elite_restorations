@@ -26,7 +26,7 @@ export function SiteHeader() {
 
   return (
     <HeaderChrome home={pathname === '/'}>
-      <div className="gutter mx-auto flex h-20 max-w-[120rem] items-center justify-between gap-3 xl:gap-4 2xl:gap-6">
+      <div className="gutter mx-auto flex h-20 max-w-[120rem] items-center justify-between gap-2 xl:gap-4 2xl:gap-6">
         <Link
           href={es ? '/es' : '/'}
           aria-label="Elite Restorations, home"
@@ -51,10 +51,10 @@ export function SiteHeader() {
           </ul>
         </nav>
 
-        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 2xl:gap-4">
+        <div className="flex shrink-0 items-center gap-0.5 sm:gap-2 2xl:gap-4">
           <a
             href={site.phone.href}
-            className="inline-flex h-11 min-w-11 shrink-0 items-center justify-center gap-2 whitespace-nowrap text-[0.8rem] tracking-wide transition-colors hover:text-accent-ink lg:hidden 2xl:inline-flex 2xl:min-w-0 2xl:justify-start"
+            className="inline-flex size-11 shrink-0 items-center justify-center gap-2 whitespace-nowrap text-[0.8rem] tracking-wide transition-colors hover:text-accent-ink lg:hidden 2xl:inline-flex 2xl:h-11 2xl:w-auto 2xl:min-w-0 2xl:justify-start"
           >
             <IconPhone className="size-4 2xl:hidden" />
             <span className="hidden 2xl:inline">{site.phone.display}</span>

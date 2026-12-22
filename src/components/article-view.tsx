@@ -140,7 +140,7 @@ export function ArticleView({
                           <li key={item.href}>
                             <Link
                               href={item.href}
-                              className="inline-flex items-center gap-2 text-foreground underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                              className="tap-link items-center gap-2 text-foreground underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                             >
                               {item.label}
                               <IconArrowUpRight className="size-4" aria-hidden />
@@ -169,7 +169,7 @@ export function ArticleView({
                     <li key={item.href}>
                       <Link
                         href={item.href}
-                        className="inline-flex items-center gap-2 text-foreground underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                        className="tap-link items-center gap-2 text-foreground underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                       >
                         {item.label}
                         <IconArrowUpRight className="size-4" aria-hidden />

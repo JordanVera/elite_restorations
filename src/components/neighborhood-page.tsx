@@ -207,7 +207,7 @@ export function NeighborhoodPageView({
               <li key={item.slug}>
                 <Link
                   href={item.path}
-                  className="font-display text-3xl transition-colors hover:text-accent-ink"
+                  className="tap-link font-display text-3xl transition-colors hover:text-accent-ink"
                 >
                   {item.name}
                 </Link>
@@ -220,7 +220,7 @@ export function NeighborhoodPageView({
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                    className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
                   </Link>

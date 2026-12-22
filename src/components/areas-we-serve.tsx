@@ -31,7 +31,7 @@ export function AreasWeServe({ serviceSlug }: { serviceSlug: string }) {
             <li key={area.slug}>
               <Link
                 href={area.path}
-                className="font-display text-3xl transition-colors hover:text-accent-ink"
+                className="tap-link font-display text-3xl transition-colors hover:text-accent-ink"
               >
                 {area.name}
               </Link>
@@ -43,7 +43,7 @@ export function AreasWeServe({ serviceSlug }: { serviceSlug: string }) {
             <li key={area.slug}>
               <Link
                 href={area.path}
-                className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {area.name}
               </Link>
@@ -55,7 +55,7 @@ export function AreasWeServe({ serviceSlug }: { serviceSlug: string }) {
             <li key={page.slug}>
               <Link
                 href={page.path}
-                className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+                className="tap-link text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {page.areaName}
               </Link>

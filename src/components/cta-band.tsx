@@ -57,14 +57,14 @@ export function CtaBand({
           </Link>
           <a
             href={site.phone.href}
-            className="inline-flex items-center gap-3 text-lg tracking-wide transition-colors hover:text-accent-ink"
+            className="tap-link items-center gap-3 text-lg tracking-wide transition-colors hover:text-accent-ink"
           >
             <IconPhone className="size-4" />
             {site.phone.display}
           </a>
           <a
             href={site.phone.sms}
-            className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
           >
             {textLabel}
           </a>

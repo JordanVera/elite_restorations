@@ -72,7 +72,7 @@ export function MobileNav({
           type="button"
           aria-label={es ? 'Abrir el menú' : 'Open menu'}
           className={cn(
-            'group inline-flex h-11 items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.22em]',
+            'group inline-flex h-11 items-center gap-3 text-[0.75rem] font-medium uppercase tracking-[0.16em] sm:tracking-[0.22em] md:text-[0.72rem]',
             className,
           )}
         >
@@ -99,7 +99,7 @@ export function MobileNav({
             <Dialog.Close asChild>
               <button
                 type="button"
-                className="inline-flex h-11 items-center gap-3 text-[0.72rem] font-medium uppercase tracking-[0.22em]"
+                className="inline-flex h-11 items-center gap-3 text-[0.75rem] font-medium uppercase tracking-[0.16em] sm:tracking-[0.22em] md:text-[0.72rem]"
               >
                 {es ? 'Cerrar' : 'Close'}
                 <X className="size-5" aria-hidden />
@@ -230,7 +230,7 @@ export function MobileNav({
                                   href={serviceLink}
                                   aria-current={current ? 'page' : undefined}
                                   className={cn(
-                                    'block py-1.5 text-sm transition-colors hover:text-accent-ink',
+                                    'tap-link py-1.5 text-sm transition-colors hover:text-accent-ink',
                                     current && 'text-accent-ink',
                                   )}
                                 >
@@ -248,7 +248,7 @@ export function MobileNav({
                                   href={brandHref}
                                   aria-current={current ? 'page' : undefined}
                                   className={cn(
-                                    'block py-1.5 text-sm transition-colors hover:text-accent-ink',
+                                    'tap-link py-1.5 text-sm transition-colors hover:text-accent-ink',
                                     current && 'text-accent-ink',
                                   )}
                                 >
@@ -284,7 +284,7 @@ export function MobileNav({
                                 href={childHref}
                                 aria-current={childActive ? 'page' : undefined}
                                 className={cn(
-                                  'inline-flex py-1.5 text-[0.72rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink',
+                                  'tap-link min-h-11 py-1.5 text-[0.75rem] font-medium uppercase tracking-[0.18em] transition-colors hover:text-accent-ink md:text-[0.72rem]',
                                   childActive && 'text-accent-ink',
                                 )}
                               >
@@ -311,7 +311,7 @@ export function MobileNav({
             <div className="flex items-center justify-between gap-4">
               <a
                 href={site.phone.href}
-                className="inline-flex items-center gap-2.5 text-sm"
+                className="tap-link min-h-11 items-center gap-2.5 text-sm"
               >
                 <Phone className="size-4 text-accent-ink" aria-hidden />
                 {site.phone.display}

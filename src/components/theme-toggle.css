@@ -81,3 +81,16 @@
   outline: 2px solid var(--accent-ink);
   outline-offset: 3px;
 }
+
+/* Keep the 55×24 switch artwork, and give phones a 44px-tall hit area. */
+@media (max-width: 1023px) {
+  .theme-switch::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, 2.75rem);
+    height: 2.75rem;
+    transform: translate(-50%, -50%);
+  }
+}

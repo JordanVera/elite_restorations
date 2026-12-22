@@ -16,7 +16,7 @@ export function Breadcrumbs({
   return (
     <>
       <nav aria-label="Breadcrumb">
-        <ol className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.7rem] uppercase tracking-[0.2em] text-muted-foreground">
+        <ol className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.75rem] uppercase tracking-[0.2em] text-muted-foreground md:text-[0.7rem]">
           {trail.map((item, i) => {
             const last = i === trail.length - 1;
             return (
@@ -26,7 +26,7 @@ export function Breadcrumbs({
                     {item.name}
                   </span>
                 ) : (
-                  <Link href={item.path} className="transition-colors hover:text-foreground">
+                  <Link href={item.path} className="tap-link transition-colors hover:text-foreground">
                     {item.name}
                   </Link>
                 )}
