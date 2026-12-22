@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { SiteLink } from '@/components/site-link';
+import { IconArrowUpRight } from '@/components/icons';
 
 import { CaseStudyIntro } from '@/components/case-study-intro';
 import { CtaBand } from '@/components/cta-band';
@@ -44,27 +44,27 @@ export default function ServicesPage() {
         crumbs={[{ name: 'Services', path: '/services' }]}
       >
         <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
-          <Link
+          <SiteLink
             href="/restoration"
             className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Houston restoration services
-            <ArrowUpRight className="size-4" aria-hidden />
-          </Link>
-          <Link
+            <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
+          <SiteLink
             href="/restoration-vs-remodel"
             className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Restoration or a remodel
-            <ArrowUpRight className="size-4" aria-hidden />
-          </Link>
-          <Link
+            <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
+          <SiteLink
             href="/permits"
             className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             Houston permit handling
-            <ArrowUpRight className="size-4" aria-hidden />
-          </Link>
+            <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
         </div>
       </PageHero>
 
@@ -85,12 +85,13 @@ export default function ServicesPage() {
           </div>
 
           <ul className="border-t border-border">
-            {ordered.map((service) => {
+            {ordered.map((service, index) => {
                   const number = displayNumber.get(service.slug) ?? 0;
                   const cardImage = service.image ?? servicesIndexCardPhoto[service.slug];
+                  const leadCard = index === 0;
                   return (
                     <li key={service.slug} className="border-b border-border">
-                      <Link
+                      <SiteLink
                         href={servicePath(service.slug)}
                         className="group grid items-center gap-6 py-8 sm:grid-cols-[3rem_1fr_minmax(0,14rem)] md:py-10"
                       >
@@ -103,7 +104,7 @@ export default function ServicesPage() {
                             <span className="font-display text-3xl leading-tight transition-colors duration-500 group-hover:text-accent-ink md:text-4xl">
                               {service.name}
                             </span>
-                            <ArrowUpRight
+                            <IconArrowUpRight
                               aria-hidden
                               className="mt-2 size-5 shrink-0 -translate-x-2 text-accent-ink opacity-0 transition-all duration-500 ease-out-expo group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100"
                             />
@@ -118,10 +119,11 @@ export default function ServicesPage() {
                           </span>
                         </span>
                         {cardImage ? (
-                          <ImageReveal className="relative hidden aspect-[4/3] sm:block">
+                          <ImageReveal immediate={leadCard} className="relative hidden aspect-[4/3] sm:block">
                             <Photo
                               image={cardImage}
                               sizes="14rem"
+                              priority={leadCard}
                               className="transition-transform duration-[1200ms] ease-out-expo group-hover:scale-105"
                             />
                           </ImageReveal>
@@ -132,7 +134,7 @@ export default function ServicesPage() {
                             </p>
                           </div>
                         )}
-                      </Link>
+                      </SiteLink>
                     </li>
                   );
                 })}
@@ -168,25 +170,25 @@ export default function ServicesPage() {
           <ul className="mt-10 flex flex-wrap gap-x-10 gap-y-4">
             {areaPages.map((area) => (
               <li key={area.slug}>
-                <Link
+                <SiteLink
                   href={area.path}
                   className="group inline-flex items-center gap-2 font-display text-4xl transition-colors hover:text-accent-ink"
                 >
                   {area.name}
-                  <ArrowUpRight className="size-5 text-accent-ink" aria-hidden />
-                </Link>
+                  <IconArrowUpRight className="size-5 text-accent-ink" aria-hidden />
+                </SiteLink>
               </li>
             ))}
           </ul>
           <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
             {neighborhoods.map((area) => (
               <li key={area.slug}>
-                <Link
+                <SiteLink
                   href={area.path}
                   className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {area.name}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>

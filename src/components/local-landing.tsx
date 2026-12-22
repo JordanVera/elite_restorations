@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { SiteLink } from '@/components/site-link';
 import { notFound } from 'next/navigation';
 import { IconArrowUpRight, IconCheck, IconPhone } from '@/components/icons';
 
@@ -230,23 +230,23 @@ export function LocalLandingView({
         }
       >
         <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
-          <Link
+          <SiteLink
             href={serviceHref}
             className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
             {es ? `Página de ${serviceName.toLowerCase()}` : `Full ${service.name.toLowerCase()} page`}
             <IconArrowUpRight className="size-4" />
-          </Link>
+          </SiteLink>
           {placeHref ? (
-            <Link
+            <SiteLink
               href={hub?.href ?? placeHref}
               className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               {hub?.label ?? area.name}
               <IconArrowUpRight className="size-4" />
-            </Link>
+            </SiteLink>
           ) : null}
-          <Link
+          <SiteLink
             href={estimateHref}
             className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
           >
@@ -258,24 +258,24 @@ export function LocalLandingView({
                 ? 'Request help'
                 : 'Request an estimate'}
             <IconArrowUpRight className="size-4" />
-          </Link>
+          </SiteLink>
           {landing.areaSlug === 'katy' && landing.serviceSlug === 'patios-decks' && (
-            <Link
+            <SiteLink
               href="/projects/katy-composite-deck"
               className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Composite deck in Katy
               <IconArrowUpRight className="size-4" />
-            </Link>
+            </SiteLink>
           )}
           {landing.areaSlug === 'katy' && landing.serviceSlug === 'bathroom-remodeling' && (
-            <Link
+            <SiteLink
               href="/projects/katy-marble-bathroom"
               className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
             >
               Marble-look bathroom in Katy
               <IconArrowUpRight className="size-4" />
-            </Link>
+            </SiteLink>
           )}
         </div>
         {service.emergency && (
@@ -346,23 +346,23 @@ export function LocalLandingView({
             </div>
             <p className="measure mt-7 text-lg leading-relaxed text-muted-foreground">
               {companyLine.before}
-              <Link
+              <SiteLink
                 href={companyLine.href}
                 className="underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {companyLine.label}
-              </Link>
+              </SiteLink>
               {companyLine.after}
             </p>
             {hub ? (
               <p className="measure mt-7 text-lg leading-relaxed text-muted-foreground">
                 {hubNote.before}
-                <Link
+                <SiteLink
                   href={hub.href}
                   className="underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                 >
                   {hub.label}
-                </Link>
+                </SiteLink>
                 {hubNote.after}
               </p>
             ) : null}
@@ -396,13 +396,13 @@ export function LocalLandingView({
               <ul className="mt-8 space-y-3">
                 {service.links.map((link) => (
                   <li key={link.href}>
-                    <Link
+                    <SiteLink
                       href={link.href}
                       className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                     >
                       {link.label}
                       <IconArrowUpRight className="size-4" />
-                    </Link>
+                    </SiteLink>
                   </li>
                 ))}
               </ul>
@@ -411,13 +411,13 @@ export function LocalLandingView({
               !(service.links ?? []).some((link) => link.href === landing.costGuide?.href) && (
                 <ul className="mt-8 space-y-3">
                   <li>
-                    <Link
+                    <SiteLink
                       href={landing.costGuide.href}
                       className="inline-flex items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
                     >
                       {landing.costGuide.label}
                       <IconArrowUpRight className="size-4" />
-                    </Link>
+                    </SiteLink>
                   </li>
                 </ul>
               )}
@@ -537,9 +537,9 @@ export function LocalLandingView({
                 return (
                   <li key={item.key}>
                     {item.href ? (
-                      <Link href={item.href} className="group block">
+                      <SiteLink href={item.href} className="group block">
                         {frame}
-                      </Link>
+                      </SiteLink>
                     ) : (
                       <div className="group block">{frame}</div>
                     )}
@@ -575,7 +575,7 @@ export function LocalLandingView({
             <ul className="mt-12 grid gap-8 sm:grid-cols-2">
               {story.images.map((image) => (
                 <li key={image.src}>
-                  <Link href={story.projectHref} className="group block">
+                  <SiteLink href={story.projectHref} className="group block">
                     <ImageReveal className="relative aspect-[4/3]">
                       <Photo
                         image={es ? withSpanishImage(image) : image}
@@ -583,19 +583,19 @@ export function LocalLandingView({
                         className="transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.02]"
                       />
                     </ImageReveal>
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
             </ul>
             <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
               {story.links.map((item) => (
                 <li key={item.href}>
-                  <Link
+                  <SiteLink
                     href={item.href}
                     className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
             </ul>
@@ -659,12 +659,12 @@ export function LocalLandingView({
             <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
               {related.map((item) => (
                 <li key={item.href}>
-                  <Link
+                  <SiteLink
                     href={item.href}
                     className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
             </ul>
@@ -684,12 +684,12 @@ export function LocalLandingView({
             <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
               {nearby.map((item) => (
                 <li key={item.href}>
-                  <Link
+                  <SiteLink
                     href={item.href}
                     className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
                   >
                     {item.label}
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
             </ul>
@@ -765,12 +765,12 @@ function LinkRow({
         <ul className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
           {links.map((item) => (
             <li key={item.href}>
-              <Link
+              <SiteLink
                 href={item.href}
                 className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {item.label}
-              </Link>
+              </SiteLink>
             </li>
           ))}
         </ul>

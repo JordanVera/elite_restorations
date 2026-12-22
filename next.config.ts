@@ -21,7 +21,9 @@ const nextConfig: NextConfig = {
     turbopackPluginRuntimeStrategy: 'workerThreads',
     // Tailwind CSS is one render-blocking request. Inlining it removes that
     // round trip for a first visit. Returning visitors still get <link> tags
-    // on client navigations.
+    // on client navigations. Next also copies the stylesheet into the RSC
+    // flight payload; scripts/strip-flight-css.mjs drops that duplicate
+    // after the production build.
     inlineCss: true,
   },
   webpack: (config, { isServer, webpack }) => {
@@ -176,8 +178,9 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     // 1080 and 1200 stop a phone at ~2.6x (about 1080px) from jumping
     // 1024 → 1440. 1200 also covers a full-bleed 100vw hero.
-    deviceSizes: [480, 768, 1024, 1080, 1200, 1440, 1920, 2560],
+    deviceSizes: [480, 640, 768, 1024, 1080, 1200, 1440, 1920, 2560],
     qualities: [60, 70, 75, 78, 80, 85],
+    minimumCacheTTL: 2678400,
   },
   poweredByHeader: false,
   async headers() {
@@ -203,6 +206,15 @@ const nextConfig: NextConfig = {
       { key: 'X-Frame-Options', value: 'DENY' },
     ];
     return [
+      {
+        source: '/images/:path*',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
       { source: '/admin', headers: security },
       { source: '/admin/:path*', headers: security },
       { source: '/portal', headers: security },

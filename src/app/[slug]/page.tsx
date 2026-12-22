@@ -23,7 +23,7 @@ import { JsonLd } from '@/components/json-ld';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { PageLeadPhoto } from '@/components/page-lead-photo';
-import { bleedPhotoSizes, Photo } from '@/components/photo';
+import { bleedPhotoSizes, galleryPhotoSizes, Photo } from '@/components/photo';
 import { areaPages, getAreaPage } from '@/lib/area-pages';
 import { articlePath, articles, getArticle } from '@/lib/articles';
 import { permitPaths, permitServiceSlugSet } from '@/lib/permit-handling';
@@ -559,7 +559,7 @@ export default async function ServicePage({
                       <Photo
                         image={item.image}
                         intrinsic
-                        sizes="(min-width: 1280px) 31vw, (min-width: 640px) 48vw, 94vw"
+                        sizes={galleryPhotoSizes}
                         className="transition-transform duration-[1400ms] ease-out-expo group-hover:scale-[1.02]"
                       />
                     </ImageReveal>

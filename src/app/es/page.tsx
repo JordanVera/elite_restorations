@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import dynamic from "next/dynamic";
-import Link from "next/link";
+import { SiteLink } from "@/components/site-link";
 
 import { CaseStudyIntro } from "@/components/case-study-intro";
 import { FaqSection } from "@/components/faq-section";
@@ -70,28 +70,28 @@ export default function SpanishHomePage() {
           <p className="kitchen-description">
             Remodelamos cocinas y baños en el área de Houston. Si está entrando
             agua, empiece por la{" "}
-            <Link href="/es/water-damage-restoration">restauración por daño de agua</Link>.
+            <SiteLink href="/es/water-damage-restoration">restauración por daño de agua</SiteLink>.
             {" "}
             También están la{" "}
-            <Link href="/es/kitchen-remodeling">remodelación de cocinas</Link>, la{" "}
-            <Link href="/es/bathroom-remodeling">remodelación de baños</Link> y los pisos de{" "}
-            <Link href="/es/wood-flooring">madera</Link>,{" "}
-            <Link href="/es/tile-flooring">loseta</Link>,{" "}
-            <Link href="/es/vinyl-flooring">vinil</Link> y{" "}
-            <Link href="/es/laminate-flooring">laminado</Link>.
+            <SiteLink href="/es/kitchen-remodeling">remodelación de cocinas</SiteLink>, la{" "}
+            <SiteLink href="/es/bathroom-remodeling">remodelación de baños</SiteLink> y los pisos de{" "}
+            <SiteLink href="/es/wood-flooring">madera</SiteLink>,{" "}
+            <SiteLink href="/es/tile-flooring">loseta</SiteLink>,{" "}
+            <SiteLink href="/es/vinyl-flooring">vinil</SiteLink> y{" "}
+            <SiteLink href="/es/laminate-flooring">laminado</SiteLink>.
             La tormenta, el fuego y el reclamo están en{" "}
-            <Link href="/es/restoration">restauración en Houston</Link>.
+            <SiteLink href="/es/restoration">restauración en Houston</SiteLink>.
             El mapa de servicios y zonas está en la{" "}
-            <Link href="/es/restoration-company-houston">empresa de restauración en Houston</Link>.
+            <SiteLink href="/es/restoration-company-houston">empresa de restauración en Houston</SiteLink>.
             Después de un huracán, granizo o helada, vea{" "}
-            <Link href="/es/houston-storm-damage">ayuda por tormenta</Link>.
+            <SiteLink href="/es/houston-storm-damage">ayuda por tormenta</SiteLink>.
             {" "}¿No sabe qué necesita esta noche? Lea{" "}
-            <Link href="/es/restoration-vs-remodel">restauración o remodelación</Link>.
+            <SiteLink href="/es/restoration-vs-remodel">restauración o remodelación</SiteLink>.
           </p>
           <div className="kitchen-actions">
-            <Link className="kitchen-primary" href="/es/contact">
+            <SiteLink className="kitchen-primary" href="/es/contact">
               Pedir un estimado
-            </Link>
+            </SiteLink>
             <a className="kitchen-secondary" href={site.phone.href}>
               Llamar {site.phone.display}
             </a>

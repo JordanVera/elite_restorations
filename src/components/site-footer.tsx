@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import { SiteLink } from '@/components/site-link';
 import { usePathname } from 'next/navigation';
 import { IconArrowUpRight } from '@/components/icons';
 
@@ -90,13 +90,13 @@ export function SiteFooter() {
                 {site.email}
                 <IconArrowUpRight className="size-3.5" />
               </a>
-              <Link
+              <SiteLink
                 href={es ? '/es/contact' : '/contact'}
                 className="inline-flex items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
                 {es ? 'Pedir un estimado' : 'Request an estimate'}
                 <IconArrowUpRight className="size-3.5" />
-              </Link>
+              </SiteLink>
             </div>
           </div>
         </div>
@@ -107,21 +107,21 @@ export function SiteFooter() {
             <ul className="mt-4 columns-2 gap-x-8 text-sm sm:columns-3 lg:columns-4">
               {orderedServiceNav().map((service) => (
                 <li key={service.slug} className="mb-2.5 break-inside-avoid">
-                  <Link
+                  <SiteLink
                     href={es ? serviceHref(service.slug, 'es') : `/${service.slug}`}
                     className={linkClass}
                   >
                     {es && service.slug in esServiceNames
                       ? esServiceNames[service.slug as keyof typeof esServiceNames]
                       : (footerName[service.slug] ?? service.name)}
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
               {brandServiceLinks.map((item) => (
                 <li key={item.href} className="mb-2.5 break-inside-avoid">
-                  <Link href={es ? item.esHref : item.href} className={linkClass}>
+                  <SiteLink href={es ? item.esHref : item.href} className={linkClass}>
                     {es ? item.esLabel : item.label}
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
             </ul>
@@ -131,25 +131,25 @@ export function SiteFooter() {
             <ul className="mt-4 space-y-2.5 text-sm">
               {nav.map((item) => (
                 <li key={item.href}>
-                  <Link href={es ? (esNav[item.href]?.href ?? item.href) : item.href} className={linkClass}>
+                  <SiteLink href={es ? (esNav[item.href]?.href ?? item.href) : item.href} className={linkClass}>
                     {es
                       ? (esNav[item.href]?.label ?? item.label)
                       : item.href === '/emergency-water-damage'
                         ? 'Emergency water damage'
                         : item.label}
-                  </Link>
+                  </SiteLink>
                   {navSubmenu(item).length > 0 ? (
                     <ul className="mt-2 space-y-2 border-l border-border pl-3">
                       {navSubmenu(item).map((child) => (
                         <li key={child.href}>
-                          <Link
+                          <SiteLink
                             href={es ? (esNav[child.href]?.href ?? child.href) : child.href}
                             className="text-muted-foreground transition-colors hover:text-accent-ink"
                           >
                             {es
                               ? (esChildLabel[child.label] ?? esNav[child.href]?.label ?? child.label)
                               : child.label}
-                          </Link>
+                          </SiteLink>
                         </li>
                       ))}
                     </ul>
@@ -157,93 +157,93 @@ export function SiteFooter() {
                 </li>
               ))}
               <li>
-                <Link href={es ? '/es/restoration' : '/restoration'} className={linkClass}>
+                <SiteLink href={es ? '/es/restoration' : '/restoration'} className={linkClass}>
                   {es ? 'Restauración en Houston' : 'Houston restoration services'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href={es ? '/es/restoration-company-houston' : '/restoration-company-houston'}
                   className={linkClass}
                 >
                   {es ? 'Empresa de restauración en Houston' : 'Restoration company in Houston'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href={es ? '/es/restoration-vs-remodel' : '/restoration-vs-remodel'}
                   className={linkClass}
                 >
                   {es ? 'Restauración o remodelación' : 'Restoration or a remodel'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/es/permits' : '/permits'} className={linkClass}>
+                <SiteLink href={es ? '/es/permits' : '/permits'} className={linkClass}>
                   {es ? 'Permisos en Houston' : 'Houston permit handling'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/es/houston-storm-damage' : '/houston-storm-damage'} className={linkClass}>
+                <SiteLink href={es ? '/es/houston-storm-damage' : '/houston-storm-damage'} className={linkClass}>
                   {es ? 'Daño por tormenta' : 'Storm damage'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href={es ? '/es/commercial-storm-restoration' : '/commercial-storm-restoration'}
                   className={linkClass}
                 >
                   {es ? 'Comercios y apartamentos' : 'Commercial and apartments'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link
+                <SiteLink
                   href={es ? '/es/insurance-claims/companies' : '/insurance-claims/companies'}
                   className={linkClass}
                 >
                   {es ? 'Guías de aseguradoras' : 'Insurer guides'}
-                </Link>
+                </SiteLink>
               </li>
               {waterCauseLinks.map((cause) => (
                 <li key={cause.slug}>
-                  <Link href={es ? `/es/${cause.slug}` : `/${cause.slug}`} className={linkClass}>
+                  <SiteLink href={es ? `/es/${cause.slug}` : `/${cause.slug}`} className={linkClass}>
                     {es ? waterCauseLabelEs[cause.slug] : cause.hubHeading}
-                  </Link>
+                  </SiteLink>
                 </li>
               ))}
               <li>
-                <Link href={es ? '/es/testimonials' : '/testimonials'} className={linkClass}>
+                <SiteLink href={es ? '/es/testimonials' : '/testimonials'} className={linkClass}>
                   {es ? 'Reseñas' : 'Reviews'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/es/blog' : '/blog'} className={linkClass}>
+                <SiteLink href={es ? '/es/blog' : '/blog'} className={linkClass}>
                   Blog
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href="/es/blog" className={linkClass}>
+                <SiteLink href="/es/blog" className={linkClass}>
                   Blog en español
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/es/privacy' : '/privacy'} className={linkClass}>
+                <SiteLink href={es ? '/es/privacy' : '/privacy'} className={linkClass}>
                   {es ? 'Privacidad' : 'Privacy'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/es/terms' : '/terms'} className={linkClass}>
+                <SiteLink href={es ? '/es/terms' : '/terms'} className={linkClass}>
                   {es ? 'Términos' : 'Terms'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+                <SiteLink href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
                   {es ? 'Garantía' : 'Warranty'}
-                </Link>
+                </SiteLink>
               </li>
               <li>
-                <Link href={es ? '/portal?lang=es' : '/portal'} className={linkClass}>
+                <SiteLink href={es ? '/portal?lang=es' : '/portal'} className={linkClass}>
                   {es ? 'Portal de selección de materiales' : 'Material selections portal'}
-                </Link>
+                </SiteLink>
               </li>
             </ul>
           </nav>
@@ -316,15 +316,15 @@ export function SiteFooter() {
             {/* div, not p: LanguageSwitch renders a nav, which cannot nest in a p. */}
             <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 lg:justify-end">
               <LanguageSwitch />
-              <Link href="/privacy" className={linkClass}>
+              <SiteLink href="/privacy" className={linkClass}>
                 {es ? 'Privacidad' : 'Privacy'}
-              </Link>
-              <Link href="/terms" className={linkClass}>
+              </SiteLink>
+              <SiteLink href="/terms" className={linkClass}>
                 {es ? 'Términos' : 'Terms'}
-              </Link>
-              <Link href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
+              </SiteLink>
+              <SiteLink href={es ? '/es/warranty' : '/warranty'} className={linkClass}>
                 {es ? 'Garantía' : 'Warranty'}
-              </Link>
+              </SiteLink>
             </div>
           </div>
         </div>

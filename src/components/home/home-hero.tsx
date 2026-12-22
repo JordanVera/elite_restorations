@@ -1,5 +1,5 @@
-import Link from 'next/link';
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { SiteLink } from '@/components/site-link';
+import { IconArrowDown, IconArrowUpRight } from '@/components/icons';
 import { KitchenSlideshow } from './kitchen-slideshow';
 import { WinterPipeBanner } from './winter-pipe-banner';
 import { ctaHref, site } from '@/lib/site';
@@ -26,30 +26,30 @@ export function HomeHero() {
         <p className="kitchen-description">
           We remodel kitchens and bathrooms across Greater Houston. When water
           is in the house, start with{' '}
-          <Link href="/water-damage-restoration">water damage restoration</Link>.
+          <SiteLink href="/water-damage-restoration">water damage restoration</SiteLink>.
           {' '}
-          <Link href="/kitchen-remodeling">Kitchen remodeling</Link>,{' '}
-          <Link href="/bathroom-remodeling">bathroom remodeling</Link>, and{' '}
-          <Link href="/wood-flooring">wood</Link>,{' '}
-          <Link href="/tile-flooring">tile</Link>,{' '}
-          <Link href="/vinyl-flooring">vinyl</Link>, and{' '}
-          <Link href="/laminate-flooring">laminate flooring</Link> are here too.
+          <SiteLink href="/kitchen-remodeling">Kitchen remodeling</SiteLink>,{' '}
+          <SiteLink href="/bathroom-remodeling">bathroom remodeling</SiteLink>, and{' '}
+          <SiteLink href="/wood-flooring">wood</SiteLink>,{' '}
+          <SiteLink href="/tile-flooring">tile</SiteLink>,{' '}
+          <SiteLink href="/vinyl-flooring">vinyl</SiteLink>, and{' '}
+          <SiteLink href="/laminate-flooring">laminate flooring</SiteLink> are here too.
           Storm, fire, and insurance-claims work are on our{' '}
-          <Link href="/restoration">Houston restoration services</Link> page.
+          <SiteLink href="/restoration">Houston restoration services</SiteLink> page.
           Elite Restorations is a family-owned{' '}
-          <Link href="/restoration-company-houston">restoration company in Houston</Link>, Texas.
+          <SiteLink href="/restoration-company-houston">restoration company in Houston</SiteLink>, Texas.
           After a hurricane, hailstorm, or freeze, see{' '}
-          <Link href="/houston-storm-damage">Houston storm damage help</Link>.
+          <SiteLink href="/houston-storm-damage">Houston storm damage help</SiteLink>.
           {' '}Not sure which one you need tonight? Read{' '}
-          <Link href="/restoration-vs-remodel">restoration or a remodel</Link>.
+          <SiteLink href="/restoration-vs-remodel">restoration or a remodel</SiteLink>.
         </p>
         <div className="kitchen-actions">
-          <Link className="kitchen-primary" href={ctaHref}>
-            Start your project <ArrowUpRight size={18} aria-hidden />
-          </Link>
-          <Link className="kitchen-secondary" href="/projects">
-            Explore our work <ArrowUpRight size={16} aria-hidden />
-          </Link>
+          <SiteLink className="kitchen-primary" href={ctaHref}>
+            Start your project <IconArrowUpRight className="size-[18px]" aria-hidden />
+          </SiteLink>
+          <SiteLink className="kitchen-secondary" href="/projects">
+            Explore our work <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
         </div>
       </div>
       <div className="kitchen-footer gutter">
@@ -64,7 +64,7 @@ export function HomeHero() {
           <small>Water damage when it is in the house</small>
         </p>
         <a href="#manifesto" aria-label="Scroll to our approach">
-          <ArrowDown size={18} />
+          <IconArrowDown className="size-[18px]" />
         </a>
       </div>
     </section>

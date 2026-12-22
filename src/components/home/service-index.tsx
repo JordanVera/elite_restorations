@@ -1,8 +1,8 @@
 'use client';
 
 import * as React from 'react';
-import Link from 'next/link';
-import { ArrowRight, ArrowUpRight, ChevronDown } from 'lucide-react';
+import { SiteLink } from '@/components/site-link';
+import { IconArrowRight, IconArrowUpRight, IconChevronDown } from '@/components/icons';
 
 import { Photo } from '@/components/photo';
 import { Reveal, SplitLines } from '@/components/motion';
@@ -101,12 +101,12 @@ export function ServiceIndex({
           <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
             {coreLinks.map((link) => (
               <li key={link.href}>
-                <Link
+                <SiteLink
                   href={link.href}
                   className="text-sm underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:text-accent-ink hover:decoration-accent-ink"
                 >
                   {link.label}
-                </Link>
+                </SiteLink>
               </li>
             ))}
           </ul>
@@ -160,7 +160,7 @@ export function ServiceIndex({
                   <span className="eyebrow transition-transform duration-700 ease-out-expo group-hover:translate-x-3 group-focus-visible:translate-x-3">
                     {expanded ? lessLabel : (moreLabel ?? `Show ${hiddenCount} more`)}
                   </span>
-                  <ChevronDown
+                  <IconChevronDown
                     className={cn(
                       'size-5 text-muted-foreground transition-transform duration-500 ease-out-expo group-hover:text-foreground',
                       expanded && 'rotate-180',
@@ -202,26 +202,26 @@ export function ServiceIndex({
                 <p className="max-w-[34ch] text-muted-foreground">
                   {active.summary}
                 </p>
-                <Link
+                <SiteLink
                   href={hrefFor(active.slug)}
                   className="eyebrow inline-flex shrink-0 items-center gap-2 border-b border-foreground/40 pb-1.5 transition-colors hover:border-accent-ink hover:text-accent-ink"
                 >
                   {exploreLabel}
-                  <ArrowRight className="size-3.5" aria-hidden />
-                </Link>
+                  <IconArrowRight className="size-3.5" aria-hidden />
+                </SiteLink>
               </div>
             </div>
           </div>
         </div>
 
         <div className="mt-16">
-          <Link
+          <SiteLink
             href={locale === "es" ? "/es" : "/services"}
             className="eyebrow inline-flex items-center gap-3 border-b border-foreground/40 pb-2 transition-colors hover:border-accent-ink hover:text-accent-ink"
           >
             {locale === "es" ? "Vea cómo funciona cada servicio" : "See how each service works"}
-            <ArrowRight className="size-4" aria-hidden />
-          </Link>
+            <IconArrowRight className="size-4" aria-hidden />
+          </SiteLink>
         </div>
       </div>
     </section>
@@ -242,7 +242,7 @@ function ServiceRow({
   hrefFor: (slug: string) => string;
 }) {
   return (
-    <Link
+    <SiteLink
       href={hrefFor(service.slug)}
       data-active={active}
       onMouseEnter={() => onActivate(service.slug)}
@@ -276,11 +276,11 @@ function ServiceRow({
         <span className="eyebrow hidden text-muted-foreground md:inline lg:text-[#655f53] lg:group-data-[active=true]:text-muted-foreground">
           {service.group}
         </span>
-        <ArrowUpRight
+        <IconArrowUpRight
           className="size-5 -translate-x-2 opacity-0 transition-all duration-500 group-hover:translate-x-0 group-hover:opacity-100 group-focus-visible:translate-x-0 group-focus-visible:opacity-100 max-lg:translate-x-0 max-lg:opacity-60"
           aria-hidden
         />
       </span>
-    </Link>
+    </SiteLink>
   );
 }
