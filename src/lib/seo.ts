@@ -18,6 +18,8 @@ type PageMetaInput = {
   imageAlt?: string;
   locale?: "en" | "es";
   languages?: Record<string, string>;
+  /** Use `title` as the finished document title. Skips the brand suffix. */
+  absoluteTitle?: boolean;
 };
 
 /**
@@ -144,9 +146,10 @@ export function pageMetadata({
   imageAlt,
   locale = "en",
   languages,
+  absoluteTitle = false,
 }: PageMetaInput): Metadata {
-  const fullTitle = documentTitle(title);
-  const desc = fitDescription(description);
+  const fullTitle = absoluteTitle ? title : documentTitle(title);
+  const desc = absoluteTitle ? description : fitDescription(description);
   const canonical = absoluteUrl(path);
   const ogImage = image ?? DEFAULT_IMAGE;
   const ogAlt = imageAlt ?? fullTitle;

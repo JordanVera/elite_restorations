@@ -9,15 +9,16 @@ import { WorkHighlights } from '@/components/about/work-highlights';
 import { CtaBand } from '@/components/cta-band';
 import { FaqSection } from '@/components/faq-section';
 import { homeownerEn } from '@/lib/faqs/homeowner';
+import { approvedV2Meta } from '@/lib/approved-v2-meta';
 import { languageAlternates, pageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'About Our Houston Restoration Team',
-  description:
-    'Family-owned restoration company in Houston, Texas, since 1993. Water, storm, and remodeling. Call (713) 909-0034.',
+  title: approvedV2Meta['/about'].title,
+  description: approvedV2Meta['/about'].description,
   path: '/about',
   languages: languageAlternates('/about', '/es/about'),
   image: '/images/about/george_family.jpeg',
+  absoluteTitle: true,
 });
 
 export default function AboutPage() {

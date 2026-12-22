@@ -42,6 +42,7 @@ import { cityHeroPools, hailStormLead, pickFromPool } from '@/lib/topic-photos';
 import { claimHelpFaqs } from '@/lib/claim-help';
 import { spanishPathFor } from '@/lib/i18n';
 import { NeighborhoodPageView } from '@/components/neighborhood-page';
+import { approvedV2PageMeta } from '@/lib/approved-v2-meta';
 import { languageAlternates, pageMetadata, servicePageTitle } from '@/lib/seo';
 import { servicePageJsonLd } from '@/lib/service-schema';
 import {
@@ -118,12 +119,14 @@ export async function generateMetadata({
       ? editedPhotoSet(landing.serviceSlug).hero.image
       : pickFromPool(pool, landing.photoShift, service?.image);
     const esPath = spanishCityPath(landing.path);
+    const approved = approvedV2PageMeta(landing.path);
     return pageMetadata({
-      title: landing.title,
-      description: landing.description,
+      title: approved?.title ?? landing.title,
+      description: approved?.description ?? landing.description,
       path: landing.path,
       image: hero?.src ?? service?.image?.src,
       languages: esPath ? languageAlternates(landing.path, esPath) : undefined,
+      absoluteTitle: Boolean(approved),
     });
   }
   const area = getAreaPage(slug);
