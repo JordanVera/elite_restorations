@@ -5,9 +5,9 @@
  */
 export const approvedV2Meta = {
   "/": {
-    title: "Houston Kitchen, Bath & Floor Remodeling, 4.8★ on Google",
+    title: "Houston Kitchen, Bath & Floor Remodeling, then Restoration",
     description:
-      "Planning a kitchen, bath, or floor remodel in Houston? Family team since 1993, rated 4.8★ from 91 Google reviews, plus water damage repair. (713) 909-0034.",
+      "Planning a kitchen, bath, or floor remodel in Houston? Family team since 1993, then restoration and water damage repair. Call (713) 909-0034.",
   },
   "/about": {
     title: "About Elite Restorations: Houston Remodelers Since 1993",

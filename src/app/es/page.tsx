@@ -26,7 +26,7 @@ const ServiceIndex = dynamic(() =>
 );
 
 export const metadata: Metadata = pageMetadata({
-  title: "Cocinas, baños y pisos, oeste Houston",
+  title: "Cocinas, baños y pisos, y restauración",
   description:
     "Remodelación de cocinas, baños y pisos en el oeste de Houston, luego restauración por daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.",
   path: "/es",
@@ -63,13 +63,15 @@ export default function SpanishHomePage() {
           <h1 id="hero-heading">
             Cocinas, baños y pisos
             <br />
-            en el oeste de Houston.
+            en el oeste de Houston,
+            <br />
+            luego restauración.
             <br />
             <em>Para vivir en ella.</em>
           </h1>
           <p className="kitchen-description">
-            Remodelamos cocinas y baños en el área de Houston. Si está entrando
-            agua, empiece por la{" "}
+            Remodelamos cocinas, baños y pisos en el área de Houston, luego
+            la restauración si está entrando agua. Empiece por la{" "}
             <SiteLink href="/es/water-damage-restoration">restauración por daño de agua</SiteLink>.
             {" "}
             También están la{" "}
@@ -80,8 +82,8 @@ export default function SpanishHomePage() {
             <SiteLink href="/es/vinyl-flooring">vinil</SiteLink> y{" "}
             <SiteLink href="/es/laminate-flooring">laminado</SiteLink>.
             La tormenta, el fuego y el reclamo están en{" "}
-            <SiteLink href="/es/restoration">restauración en Houston</SiteLink>.
-            El mapa de servicios y zonas está en la{" "}
+            <SiteLink href="/es/restoration">servicios de restauración en Houston</SiteLink>.
+            Elite Restorations es una{" "}
             <SiteLink href="/es/restoration-company-houston">empresa de restauración en Houston</SiteLink>.
             Después de un huracán, granizo o helada, vea{" "}
             <SiteLink href="/es/houston-storm-damage">ayuda por tormenta</SiteLink>.
@@ -128,6 +130,8 @@ export default function SpanishHomePage() {
           { href: "/es/laminate-flooring", label: "Pisos laminados" },
           { href: "/es/restoration-vs-remodel", label: "Restauración o remodelación" },
           { href: "/es/water-damage-restoration", label: "Daño de agua" },
+          { href: "/es/restoration", label: "Servicios de restauración en Houston" },
+          { href: "/es/restoration-company-houston", label: "Empresa de restauración en Houston" },
           { href: "/es/emergency-water-damage", label: "Emergencia de agua" },
           { href: "/es/roofing", label: "Techos" },
           { href: "/es/insurance-claims", label: "Reclamos de seguro" },
