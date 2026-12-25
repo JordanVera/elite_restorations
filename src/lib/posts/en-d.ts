@@ -537,7 +537,7 @@ export const houstonPostsD: Article[] = [
       },
       {
         q: 'Who decides whether a freeze leak is covered?',
-        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount.',
+        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We focus on restoration and rebuild work. Your insurer decides coverage, the deductible, and the amount.',
       },
     ],
     sections: [
@@ -648,7 +648,7 @@ export const houstonPostsD: Article[] = [
           },
           {
             type: 'p',
-            text: 'Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We are not public adjusters. Your insurer decides coverage, the deductible, and the amount. See the [insurance photo log](/insurance-log) for a room-by-room list.',
+            text: 'Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We focus on restoration and rebuild work. Your insurer decides coverage, the deductible, and the amount. See the [insurance photo log](/insurance-log) for a room-by-room list.',
           },
         ],
       },

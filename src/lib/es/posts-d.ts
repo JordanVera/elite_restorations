@@ -537,7 +537,7 @@ export const esPostsD: Article[] = [
       },
       {
         q: '¿Quién decide si una fuga por helada está cubierta?',
-        a: 'Su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura, el deducible y el monto.',
+        a: 'Su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Nos enfocamos en la restauración y la reconstrucción. Su aseguradora decide la cobertura, el deducible y el monto.',
       },
     ],
     sections: [
@@ -648,7 +648,7 @@ export const esPostsD: Article[] = [
           },
           {
             type: 'p',
-            text: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura, el deducible y el monto. Vea el [registro de fotos del seguro](/es/insurance-log) para una lista cuarto por cuarto.',
+            text: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Nos enfocamos en la restauración y la reconstrucción. Su aseguradora decide la cobertura, el deducible y el monto. Vea el [registro de fotos del seguro](/es/insurance-log) para una lista cuarto por cuarto.',
           },
         ],
       },
