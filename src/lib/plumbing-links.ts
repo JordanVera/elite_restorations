@@ -13,6 +13,7 @@ const plumbingGuideSlugs = new Set([
   "heights-pier-and-beam-freeze-burst-pipes",
   "attic-water-heater-leak-memorial-spring-branch",
   "woodlands-spring-first-freeze-prep",
+  "missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026",
   "drywall-repair-after-a-leak-houston",
   "what-to-do-after-water-damage-houston",
   "burst-frozen-pipe-water-damage-houston",

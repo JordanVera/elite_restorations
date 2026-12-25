@@ -892,6 +892,7 @@ export const houstonPostsC: Article[] = [
       'first-24-hours-water-damage-houston',
       'heights-pier-and-beam-freeze-burst-pipes',
       'waller-west-houston-freeze-line-december-2026',
+      'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
     ],
     faqs: [
       {
@@ -2136,6 +2137,7 @@ export const houstonPostsC: Article[] = [
       'first-24-hours-water-damage-houston',
       'houston-leaks-pipes-heater-dishwasher-toilet',
       'waller-west-houston-freeze-line-december-2026',
+      'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
     ],
     faqs: [
       {
@@ -2466,6 +2468,7 @@ export const houstonPostsC: Article[] = [
       'woodlands-spring-first-freeze-prep',
       'heights-pier-and-beam-freeze-burst-pipes',
       'katy-tomball-hail-wind-damage-december-2026',
+      'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
     ],
     faqs: [
       {

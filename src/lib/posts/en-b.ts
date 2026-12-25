@@ -473,6 +473,7 @@ export const houstonPostsB: Article[] = [
       'what-to-do-after-water-damage-houston',
       'attic-water-heater-leak-memorial-spring-branch',
       'heights-pier-and-beam-freeze-burst-pipes',
+      'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
     ],
     faqs: [
       {

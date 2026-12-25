@@ -56,6 +56,7 @@ export const houstonPostSlugs = [
   'west-university-bellaire-remodeling-guide',
   'memorial-river-oaks-remodeling-guide',
   'kingwood-humble-atascocita-storm-december-2026',
+  'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
 ] as const;
 
 export type NeighborhoodSlug = (typeof neighborhoodSlugs)[number];

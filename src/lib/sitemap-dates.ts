@@ -65,6 +65,7 @@ const esPostFiles: Record<string, string> = {
   'west-university-bellaire-remodeling-guide': 'src/lib/es/posts-d.ts',
   'memorial-river-oaks-remodeling-guide': 'src/lib/es/posts-d.ts',
   'kingwood-humble-atascocita-storm-december-2026': 'src/lib/es/posts-d.ts',
+  'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026': 'src/lib/es/posts-d.ts',
 };
 
 let fileDates: Map<string, Date> | undefined;
