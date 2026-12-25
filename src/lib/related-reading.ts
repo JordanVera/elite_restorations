@@ -37,6 +37,10 @@ const alsoOn: Record<string, readonly string[]> = {
     "gutters",
     "fence-installation-repair",
   ],
+  "missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026": [
+    "insurance-claims",
+    "painting-drywall-repair",
+  ],
   "hurricane-season-prep-houston": [
     "roofing",
     "siding",

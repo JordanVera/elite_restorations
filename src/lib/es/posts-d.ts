@@ -484,4 +484,218 @@ export const esPostsD: Article[] = [
       },
     ],
   },
+  {
+    slug: 'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
+    title: 'Revisión de tubos al deshielo en Missouri City, Sienna y Richmond tras la helada de Navidad',
+    metaTitle: 'Deshielo de Navidad, Fort Bend',
+    crumb: 'Deshielo de Navidad',
+    lines: ['La helada se quedó quieta.', 'El deshielo es la revisión.'],
+    description:
+      'Missouri City, Sienna y Richmond tras la helada de Navidad: revisión al deshielo, prueba del medidor, llaves, fotos y secado.',
+    lede: 'El viernes 25 de diciembre de 2026, el área de Houston sale de una advertencia de helada que corrió desde las 10:00 PM de la Nochebuena hasta las 9:00 AM de Navidad. Las mínimas bajaron a la parte alta de los 20 grados, cerca de 28, y a la parte baja de los 20 tierra adentro. El mismo día se calienta a la parte baja de los 60 por la tarde y a la parte baja de los 70 el sábado 26. Esta nota es el recorrido del deshielo en Missouri City, Sienna y Richmond.',
+    image: '/images/projects/restoration/freeze-burst-pipe-ceiling.jpg',
+    imageAlt: 'Techo manchado de agua después de un tubo congelado que se reventó en una casa del área de Houston',
+    bodyPhoto: {
+      image: img(
+        '/images/projects/restoration/air-movers-drying.jpg',
+        'Ventiladores de aire secando un cuarto después de un daño de agua',
+      ),
+      caption: 'Cuando el agua ya está cerrada, la extracción y el secado de la estructura evitan que la humedad de Houston tuerza pisos, gabinetes y drywall.',
+    },
+    moreBodyPhotos: [
+      {
+        image: img(
+          '/images/projects/crosby/01-before-kitchen-water-damage.jpg',
+          'Gabinetes y piso de cocina mojados después de una fuga en la línea de suministro',
+        ),
+        caption: 'Una línea de cocina o de lavandería en un muro exterior puede mojar el zócalo y el piso antes de que se oiga un goteo.',
+      },
+    ],
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: '¿Se abrió un tubo cuando la casa se calentó?',
+    ctaBody: `Llame al ${phone}. Las emergencias se atienden las 24 horas, los 7 días. Cierre la llave general si puede hacerlo sin riesgo. La oficina abre de lunes a sábado, de 8:00 AM a 6:00 PM. Empresa familiar en Houston desde 1993.`,
+    related: [
+      'first-24-hours-water-damage-houston',
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+      'waller-west-houston-freeze-line-december-2026',
+      'woodlands-spring-first-freeze-prep',
+      'heights-pier-and-beam-freeze-burst-pipes',
+    ],
+    faqs: [
+      {
+        q: '¿Por qué un tubo partido puede quedarse quieto hasta la tarde de Navidad?',
+        a: 'El hielo puede tapar la grieta mientras la línea está congelada, así que la casa sigue seca en la mañana. Cuando el tubo se deshiela en la parte baja de los 60 esa tarde, y en los 70 el sábado, el agua sigue la grieta hacia un muro, un ático o un garaje.',
+      },
+      {
+        q: '¿Cómo hago la prueba del medidor con todo cerrado?',
+        a: 'Cierre cada llave y cada aparato, incluidos el hielo y el riego si puede. Mire el indicador o la aguja del medidor unos minutos. Si todavía se mueve, el agua sale de la casa en un punto que usted quizá no ve.',
+      },
+      {
+        q: '¿Qué hago primero si aparece una fuga?',
+        a: 'Cierre la llave general del agua. Apague el interruptor del calentador o el suministro de gas si hace falta. Fotografíe los materiales mojados y el agua estancada antes de mover o tirar cualquier cosa, y después empiece la extracción y el secado.',
+      },
+      {
+        q: '¿Quién decide si una fuga por helada está cubierta?',
+        a: 'Su aseguradora. Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Nos enfocamos en la restauración y la reconstrucción. Su aseguradora decide la cobertura, el deducible y el monto.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'Una helada de Navidad y un deshielo rápido en Fort Bend',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Missouri City queda sobre todo en Fort Bend, sobre Highway 6, con Quail Valley en losas más viejas y casas posteriores de dos pisos. Sienna corre por Sienna Parkway, con áticos que llevan el suministro encima de los cuartos. Richmond es la cabecera del condado, más al oeste, con centro histórico y subdivisiones hacia el Grand Parkway. Esos lotes tierra adentro tenían más chance de ver la parte baja de los 20 grados.',
+          },
+          {
+            type: 'p',
+            text: 'La mañana de Navidad puede sentirse quieta si una línea congelada no se ha abierto. La revisión útil llega cuando el aire sube a los 60 esa tarde y a los 70 el sábado. Estas casas están hechas para el calor, así que el ático, el garaje y los muros exteriores suelen tener poco aislamiento.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/missouri-city-tx', label: 'Casas en Missouri City' },
+              { href: '/es/sienna-tx', label: 'Casas en Sienna' },
+              { href: '/es/richmond-tx', label: 'Casas en Richmond' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Por qué las grietas escondidas suelen esperar el deshielo',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Un tubo congelado puede agrietarse sin echar agua al cuarto, porque el hielo cierra la grieta. En la mañana de Navidad el techo, el garaje y el gabinete pueden verse normales. Ese tramo quieto es común después de una helada en Houston.',
+          },
+          {
+            type: 'p',
+            text: 'Al deshelarse, el hielo se derrite y la presión vuelve a la grieta. El agua corre por un montante, el aislamiento del ático o un muro exterior. La primera señal suele ser una mancha, un goteo, un zócalo mojado o un medidor que no se queda quieto. Una filtración lenta del viernes puede seguir el sábado.',
+          },
+          {
+            type: 'p',
+            text: 'Esta página dice qué mirar cuando el hielo de Navidad empieza a soltarse, incluida una fuga que se quedó escondida mientras el tubo estaba congelado.',
+          },
+        ],
+      },
+      {
+        heading: 'Dónde revisar primero en estos tres lugares',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Empiece afuera y después pase a los cuartos de muros sin calefacción. Recorra las llaves de manguera y busque un goteo, una conexión partida o una raya oscura. Una manguera dejada en la llave guarda agua contra metal que ya se congeló. El preventor de reflujo cerca del medidor puede gotear solo al deshielo. En Sienna y Richmond nuevo, mire también una línea de alberca o una llave de cocina exterior.',
+          },
+          {
+            type: 'p',
+            text: 'Adentro, abra el garaje y mire el muro que da a ese espacio sin calefacción. En Missouri City y Sienna el calentador suele estar en un clóset del garaje, así que revise la bandeja, el piso y el drywall. En Quail Valley, abra gabinetes de cocina y lavandería en un muro exterior y toque las líneas y el piso.',
+          },
+          {
+            type: 'p',
+            text: 'Las casas de dos pisos en Sienna, Missouri City posterior y Richmond nuevo suelen llevar el suministro por el ático. Abra la escotilla si puede quedarse sobre las vigas. Aislamiento mojado o una mancha abajo significan que una línea se abrió. En estas losas casi nunca hay espacio bajo el piso, así que vuelva a revisar el sábado.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Mire las llaves de manguera y el preventor de reflujo cuando el hielo se derrita.',
+              'Revise los muros del garaje y el clóset del calentador por goteos o una bandeja mojada.',
+              'Abra los gabinetes de cocina y lavandería en muros exteriores.',
+              'Si puede quedarse sobre las vigas del ático, busque aislamiento mojado.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Una prueba rápida del medidor con todas las llaves cerradas',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Una fuga escondida en un muro o un ático puede correr con cada llave cerrada. Cierre cada aparato, incluidos fregaderos, tinas, duchas, inodoros, lavadora, lavavajillas, hielo y riego. Abra el medidor en la calle y busque el indicador de fuga, a menudo un triángulo o un disco chico, además de la aguja.',
+          },
+          {
+            type: 'p',
+            text: 'Mire ese indicador unos minutos. Si sigue girando con la casa quieta, el agua sale por algún lado. Anote la lectura, espere quince minutos y vuelva a leer. Repita la prueba por la tarde y el sábado, porque una grieta tapada con hielo puede abrirse al deshielo. Si el medidor se mueve y no encuentra el punto mojado, cierre la llave general y llame.',
+          },
+          {
+            type: 'p',
+            text: 'No se pare en agua cerca de un contacto para llegar al medidor. La prueba no reemplaza el recorrido de los cuartos. Dice si ese recorrido se saltó una fuga dentro de la casa.',
+          },
+        ],
+      },
+      {
+        heading: 'Si aparece una fuga cuando la casa se calienta',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Cierre la llave general en cuanto sepa que el agua se mueve. En la mayoría de estos lotes está en la caja del medidor. Después abra una llave para quitar presión. Si el calentador pudo quedarse sin agua, o si el tanque fuga, apague el interruptor o el gas.',
+          },
+          {
+            type: 'p',
+            text: 'Fotografíe los materiales mojados y el agua estancada antes de mover o tirar cualquier cosa. Tome fotos amplias de cada cuarto y fotos de cerca de la mancha, el zócalo, el garaje y el medidor. Guarde recibos y un registro de humedad de qué cuartos se mojaron y si la mancha creció.',
+          },
+          {
+            type: 'p',
+            text: 'Empiece pronto la extracción del agua y el secado de la estructura. La humedad de Houston devuelve el agua a la madera y al drywall si solo pone un ventilador en la puerta, y pisos, gabinetes y drywall pueden torcerse o hincharse. Sacamos el agua, encontramos el borde mojado y secamos la estructura. Vea la [restauración por daño de agua](/es/water-damage-restoration). Plomería realizada bajo la Licencia de Maestro Plomero de Texas #39809 (Christopher M. Powell, Responsible Master Plumber).',
+          },
+        ],
+      },
+      {
+        heading: 'Fotos, recibos, registros de humedad y el reclamo',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Si piensa abrir un reclamo, llame a su aseguradora y pregunte cómo quieren el aviso. No espere esa llamada para cerrar el agua o secar. Guarde fotos, recibos y notas de humedad, y conserve los materiales dañados hasta la inspección, salvo que dejarlos cree un peligro.',
+          },
+          {
+            type: 'p',
+            text: 'Elite trabaja con su aseguradora como su contratista, documenta el daño y le entrega a su aseguradora un presupuesto de reparación. Nos enfocamos en la restauración y la reconstrucción. Su aseguradora decide la cobertura, el deducible y el monto. Vea el [registro de fotos del seguro](/es/insurance-log) para una lista cuarto por cuarto.',
+          },
+        ],
+      },
+      {
+        heading: 'El sábado, cuando Fort Bend vuelve a los 70',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Recorra los mismos puntos el sábado 26 de diciembre. Vuelva a mirar el clóset del garaje, los gabinetes de muro exterior, las llaves de manguera y el ático, y repita la prueba del medidor. Las losas nuevas de Sienna y Richmond pueden ser postensadas, así que no corte el concreto para buscar una fuga.',
+          },
+          {
+            type: 'p',
+            text: 'Los lotes de Richmond cerca del Brazos igual necesitan la revisión interior aunque el patio esté seco, porque el agua de afuera y un suministro partido son hechos distintos. Llame al (713) 909-0034 si el agua sigue moviéndose, si un techo está mojado o si el medidor no se queda quieto.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Vuelva a revisar llaves, muros del garaje, gabinetes de muro exterior y el ático después del deshielo.',
+              'Haga la prueba del medidor con todas las llaves cerradas, y repítala el sábado.',
+              'Si aparece una fuga, cierre la llave general, proteja el calentador y fotografíe primero.',
+              'Empiece pronto la extracción y el secado, y guarde fotos, recibos y notas de humedad.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/es/water-damage-restoration', label: 'Restauración por daño de agua' },
+              { href: '/es/insurance-claims', label: 'Ayuda con reclamos de seguro' },
+              { href: '/es/painting-drywall-repair', label: 'Reparación de drywall después de una fuga' },
+              { href: '/es/missouri-city-tx', label: 'Missouri City' },
+              { href: '/es/sienna-tx', label: 'Sienna' },
+              { href: '/es/richmond-tx', label: 'Richmond' },
+              { href: '/es/water-damage-restoration-missouri-city-tx', label: 'Daño de agua en Missouri City' },
+              { href: '/es/water-damage-restoration-sienna-tx', label: 'Daño de agua en Sienna' },
+              { href: '/es/water-damage-restoration-richmond-tx', label: 'Daño de agua en Richmond' },
+              { href: '/es/blog/first-24-hours-water-damage-houston', label: 'Las primeras 24 horas después de un daño de agua' },
+              { href: '/es/blog/houston-leaks-pipes-heater-dishwasher-toilet', label: 'Tuberías, calentadores, lavavajillas e inodoros' },
+              { href: '/es/blog/waller-west-houston-freeze-line-december-2026', label: 'Línea de helada del 15 de diciembre en Waller' },
+              { href: '/es/blog/woodlands-spring-first-freeze-prep', label: 'Preparar The Woodlands y Spring para una helada' },
+              { href: '/es/blog/heights-pier-and-beam-freeze-burst-pipes', label: 'Tubos bajo una casa de The Heights' },
+              { href: '/es/insurance-log', label: 'Registro de fotos del seguro' },
+              { href: '/es/emergency', label: 'Pedir ayuda de emergencia' },
+              { href: '/es/contact', label: 'Contacto' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

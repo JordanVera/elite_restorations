@@ -483,4 +483,221 @@ export const houstonPostsD: Article[] = [
       },
     ],
   },
+  {
+    slug: 'missouri-city-sienna-richmond-christmas-freeze-thaw-december-2026',
+    title: 'Thaw-day pipe checks in Missouri City, Sienna, and Richmond after the Christmas freeze',
+    metaTitle: 'Missouri City Christmas Thaw',
+    crumb: 'Christmas thaw',
+    lines: ['The freeze went quiet.', 'The thaw is the check.'],
+    description:
+      'Missouri City, Sienna, and Richmond after the Christmas freeze: thaw-day pipe checks, a meter test, shutoffs, photos, and drying.',
+    lede: 'On Friday, December 25, 2026, Greater Houston is coming out of a Freeze Warning that ran from 10:00 PM on Christmas Eve through 9:00 AM Christmas morning. Lows dropped into the upper 20s, about 28 degrees, and into the low 20s inland. The same day warms into the low 60s that afternoon and the low 70s on Saturday, December 26. This note is the thaw-day walk in Missouri City, Sienna, and Richmond.',
+    image: '/images/projects/restoration/freeze-burst-pipe-ceiling.jpg',
+    imageAlt: 'Water-stained ceiling after a burst frozen pipe in a Houston-area house',
+    bodyPhoto: {
+      image: img(
+        '/images/projects/restoration/air-movers-drying.jpg',
+        'Air movers drying a room after water damage',
+      ),
+      caption: 'Once the water is stopped, extraction and structural drying keep Houston humidity from warping floors, cabinets, and drywall.',
+    },
+    moreBodyPhotos: [
+      {
+        image: img(
+          '/images/projects/crosby/01-before-kitchen-water-damage.jpg',
+          'Kitchen cabinets and flooring wet after a supply-line leak',
+        ),
+        caption: 'A kitchen or laundry supply on an exterior wall can wet the toe kick and the floor before anyone hears a drip.',
+      },
+    ],
+    service: 'water-damage-restoration',
+    emergency: true,
+    ctaTitle: 'Did a pipe open as the house warmed up?',
+    ctaBody:
+      'Call (713) 909-0034. Emergencies are answered 24 hours a day, 7 days a week. Shut the main if you can reach it safely. The office is open Monday through Saturday, 8:00 AM to 6:00 PM. Family-owned, serving Houston since 1993.',
+    related: [
+      'first-24-hours-water-damage-houston',
+      'houston-leaks-pipes-heater-dishwasher-toilet',
+      'waller-west-houston-freeze-line-december-2026',
+      'woodlands-spring-first-freeze-prep',
+      'heights-pier-and-beam-freeze-burst-pipes',
+    ],
+    faqs: [
+      {
+        q: 'Why can a split pipe stay quiet until Christmas afternoon?',
+        a: 'Ice can plug a crack while the line is frozen, so the house stays dry through the morning. When the pipe thaws in the low 60s that afternoon, and again in the low 70s on Saturday, water follows the split into a wall, an attic, or a garage.',
+      },
+      {
+        q: 'How do I run a water-meter spin test?',
+        a: 'Turn every fixture off, including ice makers and irrigation if those valves are easy to reach. Watch the leak indicator or the sweep hand at the street meter for a few minutes. If it still moves, water is leaving the house somewhere you may not see yet.',
+      },
+      {
+        q: 'What should I do first if a leak appears?',
+        a: 'Shut off the main water valve. Turn off the water heater breaker or the gas supply if needed. Photograph wet materials and standing water before you move or discard anything, then start extraction and drying.',
+      },
+      {
+        q: 'Who decides whether a freeze leak is covered?',
+        a: 'Your insurer does. Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We focus on restoration and rebuild work. Your insurer decides coverage, the deductible, and the amount.',
+      },
+    ],
+    sections: [
+      {
+        heading: 'A Christmas freeze, then a fast Fort Bend thaw',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Missouri City sits mostly in Fort Bend County along Highway 6, with Quail Valley on older slabs and later two-story plans. Sienna runs along Sienna Parkway, with attics that carry supply lines over the rooms below. Richmond is the county seat farther west, with a historic center and newer subdivisions toward the Grand Parkway. Inland lots around Richmond were more likely to see the low 20s.',
+          },
+          {
+            type: 'p',
+            text: 'Christmas morning can still feel quiet if a frozen line has not opened yet. The useful check is later, when the air climbs into the low 60s that afternoon and into the low 70s on Saturday. Houses here are built for heat, so attic runs, garage walls, and exterior-wall supplies often have little insulation.',
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/missouri-city-tx', label: 'Missouri City houses' },
+              { href: '/sienna-tx', label: 'Sienna houses' },
+              { href: '/richmond-tx', label: 'Richmond houses' },
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'Why hidden splits often wait for the thaw',
+        blocks: [
+          {
+            type: 'p',
+            text: 'A pipe that freezes can crack without spraying water into the room, because the ice holds the split closed. Through Christmas morning the ceiling, the garage slab, and the kitchen cabinet can all look ordinary. That quiet stretch is common after a Houston freeze.',
+          },
+          {
+            type: 'p',
+            text: 'As the line thaws, the ice plug melts and household pressure returns to the crack. Water then runs along a stud, across attic insulation, or down an exterior wall. The first sign is often a stain, a drip at a light, a wet baseboard, or a meter that will not sit still. A slow seep that started Friday can keep feeding a cavity on Saturday.',
+          },
+          {
+            type: 'p',
+            text: 'The question on this page is what to look at after the Christmas ice starts to let go, including a leak that stayed hidden while the pipe was frozen.',
+          },
+        ],
+      },
+      {
+        heading: 'Where to check first in these three places',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Start outside, then move to rooms on unheated walls. Walk the hose bibbs and look for a drip, a split fitting, or a dark streak. A hose left on the faucet holds water against metal that already froze. Find the irrigation backflow preventer near the meter, because cracked brass may drip only after the ice melts. In Sienna and newer Richmond sections, also check a pool fill line or an outdoor kitchen faucet.',
+          },
+          {
+            type: 'p',
+            text: 'Inside, open the garage and look at the shared wall with that unheated space. Many Missouri City and Sienna plans put the water heater in a garage closet, so check the pan, the floor, and the drywall around the door. On Quail Valley ranches, open kitchen and laundry cabinets on an exterior wall and feel the supply lines and the floor under the sink.',
+          },
+          {
+            type: 'p',
+            text: 'Two-story houses in Sienna, later Missouri City sections, and newer Richmond subdivisions often run supplies through the attic. Open the hatch if you can stay on the joists. Wet insulation or a stain on the ceiling below means a line opened above the room. These slabs usually have no crawlspace, so check again Saturday morning if a slow attic leak has not marked the drywall yet.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Look at hose bibbs and the backflow preventer after the ice melts.',
+              'Check garage walls and the water-heater closet for drips or a wet pan.',
+              'Open kitchen and laundry cabinets on exterior walls.',
+              'If you can stay on the attic joists, look for wet insulation.',
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'A quick water-meter spin test with every fixture off',
+        blocks: [
+          {
+            type: 'p',
+            text: 'A hidden leak inside a wall or an attic can run while every faucet looks closed. Turn off every fixture, including sinks, tubs, showers, toilets after they finish filling, the washer, the dishwasher, ice makers, and irrigation. Then open the meter box near the street and find the leak indicator, often a triangle or a tiny dial, plus the sweep hand.',
+          },
+          {
+            type: 'p',
+            text: 'Watch that indicator for a few minutes. If it keeps spinning while the house is still, water is leaving somewhere. Write down the reading, wait fifteen minutes, and read it again. Recheck in the afternoon and on Saturday, because a split plugged with ice in the morning can open after the thaw. If the meter moves and you cannot find the wet spot, shut the main and call.',
+          },
+          {
+            type: 'p',
+            text: 'Do not stand in water near an outlet to reach the meter or the main. A meter test does not replace walking the rooms. It tells you whether the walk missed a leak that is still inside the building.',
+          },
+        ],
+      },
+      {
+        heading: 'If a leak appears as the house warms up',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Shut off the main water valve as soon as you know water is moving. On most of these lots the main is in the meter box at the street. After it is off, open a faucet so the pipes are not holding pressure. If the water heater may have run dry, or if the tank itself is leaking, turn off the electric breaker or the gas supply.',
+          },
+          {
+            type: 'p',
+            text: 'Photograph wet materials and standing water before you move or discard anything. Take wide shots of each wet room and close shots of the stain, the toe kick, the garage slab, and the meter. Keep receipts, and keep a moisture log of which rooms were wet and whether the spot grew after the thaw.',
+          },
+          {
+            type: 'p',
+            text: 'Start water extraction and structural drying promptly. Houston humidity puts moisture back into wood and drywall if you only set a household fan in the doorway, and floors, cabinets, and drywall can warp or swell. We extract standing water, find the wet edge, and dry the structure. See [water damage restoration](/water-damage-restoration). Plumbing performed under Texas Master Plumber License #39809 (Christopher M. Powell, Responsible Master Plumber).',
+          },
+        ],
+      },
+      {
+        heading: 'Photos, receipts, moisture logs, and the claim',
+        blocks: [
+          {
+            type: 'p',
+            text: 'If you plan to file a claim, call your insurer and ask how they want notice given. Do not wait on that call to shut the water off or to start drying. Keep the photos, receipts, and moisture notes together, and keep damaged materials until the adjuster inspects unless leaving them creates a hazard.',
+          },
+          {
+            type: 'p',
+            text: 'Elite works with your insurance company as your contractor, documents the damage, and gives your insurer a repair estimate. We focus on restoration and rebuild work. Your insurer decides coverage, the deductible, and the amount. See the [insurance photo log](/insurance-log) for a room-by-room list.',
+          },
+        ],
+      },
+      {
+        heading: 'Saturday, when Fort Bend is back in the 70s',
+        blocks: [
+          {
+            type: 'p',
+            text: 'Walk the same spots again on Saturday, December 26. Recheck the garage closet, the exterior-wall cabinets, the hose bibbs, and the attic, and run the meter test once more. Newer Sienna and Richmond slabs may be post-tension, so do not cut concrete to chase a leak.',
+          },
+          {
+            type: 'p',
+            text: 'Richmond lots nearer the Brazos still need the indoor thaw check even when the yard is dry, because water from outside and a split supply are different events. Call (713) 909-0034 if water is still moving, a ceiling is wet, or the meter will not sit still. Emergencies are answered 24 hours a day, 7 days a week.',
+          },
+          {
+            type: 'list',
+            items: [
+              'Recheck bibbs, garage walls, exterior-wall cabinets, and the attic after the thaw.',
+              'Run the meter test with every fixture off, then repeat it on Saturday.',
+              'If a leak appears, shut the main, protect the heater, and photograph first.',
+              'Start extraction and drying promptly, and keep photos, receipts, and moisture notes.',
+            ],
+          },
+          {
+            type: 'links',
+            items: [
+              { href: '/water-damage-restoration', label: 'Water damage restoration' },
+              { href: '/insurance-claims', label: 'Insurance claim help' },
+              { href: '/painting-drywall-repair', label: 'Drywall repair after a leak' },
+              { href: '/missouri-city-tx', label: 'Missouri City' },
+              { href: '/sienna-tx', label: 'Sienna' },
+              { href: '/richmond-tx', label: 'Richmond' },
+              { href: '/water-damage-restoration-missouri-city-tx', label: 'Water damage in Missouri City' },
+              { href: '/water-damage-restoration-sienna-tx', label: 'Water damage in Sienna' },
+              { href: '/water-damage-restoration-richmond-tx', label: 'Water damage in Richmond' },
+              { href: '/burst-frozen-pipe-water-damage-houston', label: 'Burst pipe water damage' },
+              { href: '/frozen-and-burst-pipes-in-houston', label: 'Frozen and burst pipes in Houston' },
+              { href: '/first-24-hours-water-damage-houston', label: 'The first 24 hours after water damage' },
+              { href: '/houston-leaks-pipes-heater-dishwasher-toilet', label: 'Pipes, heaters, dishwashers, and toilets' },
+              { href: '/waller-west-houston-freeze-line-december-2026', label: 'December 15 freeze line in Waller County' },
+              { href: '/woodlands-spring-first-freeze-prep', label: 'Freeze prep for The Woodlands and Spring' },
+              { href: '/heights-pier-and-beam-freeze-burst-pipes', label: 'Pipes under a Heights bungalow' },
+              { href: '/insurance-log', label: 'Room-by-room insurance photo log' },
+              { href: '/emergency', label: 'Request emergency help' },
+              { href: '/contact', label: 'Contact' },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 ];

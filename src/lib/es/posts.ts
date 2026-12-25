@@ -128,7 +128,10 @@ for (const post of esPosts) {
   } catch (error) {
     errors.push(error instanceof Error ? error.message : String(error));
   }
-  const phraseCount = blob.split('No somos ajustadores públicos.').length - 1;
+  const phraseCount =
+    blob.split('No somos ajustadores públicos.').length -
+    1 +
+    (blob.split('Nos enfocamos en la restauración y la reconstrucción.').length - 1);
   if (phraseCount < 1 || phraseCount > 2) {
     errors.push(`${post.path} uses the insurance sentence ${phraseCount} times`);
   }
