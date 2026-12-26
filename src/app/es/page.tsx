@@ -28,7 +28,7 @@ const ServiceIndex = dynamic(() =>
 export const metadata: Metadata = pageMetadata({
   title: "Cocinas, baños y pisos, y restauración",
   description:
-    "Remodelación de cocinas, baños y pisos en el oeste de Houston, luego restauración por daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.",
+    "Remodelación de cocinas, baños y pisos en el oeste de Houston y restauración por daño de agua. Empresa familiar desde 1993. Llame al (713) 909-0034.",
   path: "/es",
   locale: "es",
   languages: languageAlternates("/", "/es"),
@@ -63,15 +63,15 @@ export default function SpanishHomePage() {
           <h1 id="hero-heading">
             Cocinas, baños y pisos
             <br />
-            en el oeste de Houston,
+            en el oeste de Houston
             <br />
-            luego restauración.
+            y restauración.
             <br />
             <em>Para vivir en ella.</em>
           </h1>
           <p className="kitchen-description">
-            Remodelamos cocinas, baños y pisos en el área de Houston, luego
-            la restauración si está entrando agua. Empiece por la{" "}
+            Remodelamos cocinas, baños y pisos en el área de Houston, y
+            hacemos restauración si está entrando agua. Empiece por la{" "}
             <SiteLink href="/es/water-damage-restoration">restauración por daño de agua</SiteLink>.
             {" "}
             También están la{" "}
