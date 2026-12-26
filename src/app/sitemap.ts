@@ -75,7 +75,12 @@ const datedPaths = new Map<string, Date>([
 ]);
 
 const staticFiles: Record<string, readonly string[]> = {
-  '/': ['src/app/page.tsx', 'src/components/home/home-hero.tsx'],
+  '/': [
+    'src/app/page.tsx',
+    'src/components/home/home-hero.tsx',
+    'src/lib/approved-v2-meta.ts',
+    'src/lib/seo-sections.ts',
+  ],
   '/restoration': ['src/app/restoration/page.tsx'],
   '/services': ['src/app/services/page.tsx'],
   '/es/services': ['src/app/es/services/page.tsx', 'src/lib/es/hubs.ts', 'src/lib/services.ts'],
@@ -107,7 +112,7 @@ const staticFiles: Record<string, readonly string[]> = {
     'src/components/restoration-vs-remodel-view.tsx',
   ],
   '/insurance-claims/companies': ['src/app/insurance-claims/companies/page.tsx', 'src/lib/insurers.ts'],
-  '/es': ['src/app/es/page.tsx'],
+  '/es': ['src/app/es/page.tsx', 'src/lib/seo-sections.ts'],
   '/es/restoration': ['src/app/es/restoration/page.tsx'],
   '/es/emergency': ['src/app/es/emergency/page.tsx'],
   '/es/emergency-water-damage': [

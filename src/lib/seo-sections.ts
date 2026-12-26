@@ -7,7 +7,7 @@ export const homeRestorationEn = {
   title: 'Home restoration in Houston',
   paragraphs: [
     'Home restoration is the work that follows water, a storm, or a roof that let rain in. The aim is a dry house you can use again. A remodel can wait until the structure is dry.',
-    'Elite Restorations is a family-owned restoration company in Houston, Texas. We have been serving Houston since 1993. Restoration companies in Houston do not all do the same job. We dry water damage, cover an open roof, board up a broken opening, and repair what the water ruined. Our office is in west Houston. Call (713) 909-0034.',
+    'Elite Restorations is a family-owned Houston restoration company in Texas. We have been serving Houston since 1993. Restoration companies in Houston do not all do the same job. We dry water damage, cover an open roof, board up a broken opening, and repair what the water ruined. Our office is in west Houston. Call (713) 909-0034.',
     'A house in Crosby had water damage found in January 2025. The kitchen floor came out down to a stained subfloor, and dehumidifiers and air movers dried the kitchen and bathroom. Drying and repairs ran from February to March 2025, and the kitchen and bath were rebuilt by April 2025.',
   ],
   links: [
@@ -53,7 +53,7 @@ export const homeRestorationEs = {
   title: 'Restauración de casas en Houston',
   paragraphs: [
     'La restauración de una casa es el trabajo que sigue al agua, a una tormenta o a un techo que dejó pasar la lluvia. La meta es una casa seca que se pueda usar otra vez. Remodelar puede esperar a que la estructura esté seca.',
-    'Elite Restorations es una empresa familiar en Houston desde 1993. Secamos el daño de agua, cubrimos un techo abierto, ponemos tablas en una ventana o una puerta rota, y reparamos lo que el agua dañó. Trabajamos desde nuestra oficina en el oeste de Houston. Llame al (713) 909-0034.',
+    'Elite Restorations es una empresa familiar de restauración en Houston desde 1993. Secamos el daño de agua, cubrimos un techo abierto, ponemos tablas en una ventana o una puerta rota, y reparamos lo que el agua dañó. Trabajamos desde nuestra oficina en el oeste de Houston. Llame al (713) 909-0034.',
     'En una casa de Crosby se encontró daño de agua en enero de 2025. El piso de la cocina salió hasta un contrapiso manchado, y deshumidificadores y ventiladores de secado secaron la cocina y el baño. El secado y la reparación fueron de febrero a marzo de 2025, y la cocina y el baño quedaron listos en abril de 2025.',
   ],
   links: [
@@ -65,7 +65,8 @@ export const homeRestorationEs = {
     { href: '/es/vinyl-flooring', label: 'Pisos de vinil' },
     { href: '/es/laminate-flooring', label: 'Pisos laminados' },
     { href: '/es/kitchen-remodeling', label: 'Remodelación de cocinas' },
-    { href: '/es/restoration-company-houston', label: 'Restauración de casas en Houston' },
+    { href: '/es/restoration', label: 'Servicios de restauración en Houston' },
+    { href: '/es/restoration-company-houston', label: 'Empresa de restauración en Houston' },
     { href: '/es/houston-storm-damage', label: 'Daño por tormenta en Houston' },
     { href: '/es/burst-frozen-pipe-water-damage-houston', label: 'Tubos congelados y reventados' },
     { href: '/es/water-heater-leak-damage-houston', label: 'Fugas de calentador' },

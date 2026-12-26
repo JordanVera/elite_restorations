@@ -19,13 +19,15 @@ export function HomeHero() {
         <h1 id="hero-heading">
           West Houston kitchen, bath
           <br />
-          {'& floor remodeling.'}
+          {'& floor remodeling,'}
+          <br />
+          then restoration.
           <br />
           <em>Beautifully lived in.</em>
         </h1>
         <p className="kitchen-description">
-          We remodel kitchens and bathrooms across Greater Houston. When water
-          is in the house, start with{' '}
+          We remodel kitchens, bathrooms, and floors across Greater Houston,
+          then handle restoration when water is in the house. Start with{' '}
           <SiteLink href="/water-damage-restoration">water damage restoration</SiteLink>.
           {' '}
           <SiteLink href="/kitchen-remodeling">Kitchen remodeling</SiteLink>,{' '}
@@ -37,7 +39,7 @@ export function HomeHero() {
           Storm, fire, and insurance-claims work are on our{' '}
           <SiteLink href="/restoration">Houston restoration services</SiteLink> page.
           Elite Restorations is a family-owned{' '}
-          <SiteLink href="/restoration-company-houston">restoration company in Houston</SiteLink>, Texas.
+          <SiteLink href="/restoration-company-houston">Houston restoration company</SiteLink> in Texas.
           After a hurricane, hailstorm, or freeze, see{' '}
           <SiteLink href="/houston-storm-damage">Houston storm damage help</SiteLink>.
           {' '}Not sure which one you need tonight? Read{' '}
@@ -61,7 +63,7 @@ export function HomeHero() {
         <p className="kitchen-materials">
           KITCHENS, BATHS, AND FLOORS
           <br />
-          <small>Water damage when it is in the house</small>
+          <small>Then restoration and water damage</small>
         </p>
         <a href="#manifesto" aria-label="Scroll to our approach">
           <IconArrowDown className="size-[18px]" />
