@@ -19,15 +19,15 @@ export function HomeHero() {
         <h1 id="hero-heading">
           West Houston kitchen, bath
           <br />
-          {'& floor remodeling,'}
+          {'& floor remodeling'}
           <br />
-          then restoration.
+          {'& restoration.'}
           <br />
           <em>Beautifully lived in.</em>
         </h1>
         <p className="kitchen-description">
-          We remodel kitchens, bathrooms, and floors across Greater Houston,
-          then handle restoration when water is in the house. Start with{' '}
+          We remodel kitchens, bathrooms, and floors across Greater Houston
+          and handle restoration when water is in the house. Start with{' '}
           <SiteLink href="/water-damage-restoration">water damage restoration</SiteLink>.
           {' '}
           <SiteLink href="/kitchen-remodeling">Kitchen remodeling</SiteLink>,{' '}
@@ -63,7 +63,7 @@ export function HomeHero() {
         <p className="kitchen-materials">
           KITCHENS, BATHS, AND FLOORS
           <br />
-          <small>Then restoration and water damage</small>
+          <small>Restoration & water damage repair</small>
         </p>
         <a href="#manifesto" aria-label="Scroll to our approach">
           <IconArrowDown className="size-[18px]" />
