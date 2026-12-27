@@ -287,7 +287,11 @@ export default async function ServicePage({
         title={
           service.slug === 'laminate-flooring'
             ? ['Houston Laminate Flooring']
-            : ['Houston', service.name]
+            : service.slug === 'painting-drywall-repair'
+              ? ['Houston Drywall Repair & Painting']
+              : service.slug === 'roofing'
+                ? ['Houston Roofing & Storm Damage Repair']
+                : ['Houston', service.name]
         }
         lede={service.tagline}
         crumbs={[
@@ -360,8 +364,23 @@ export default async function ServicePage({
           <div className="lg:col-span-7">
             <Reveal>
               <p className="eyebrow text-accent-ink">The work</p>
-              <h2 id="scope-heading" className="sr-only">
-                About {service.name}
+              <h2
+                id="scope-heading"
+                className={
+                  service.slug === 'water-damage-restoration' ||
+                  service.slug === 'roofing' ||
+                  service.slug === 'painting-drywall-repair'
+                    ? 'font-display t-lg mt-4 max-w-[18ch]'
+                    : 'sr-only'
+                }
+              >
+                {service.slug === 'water-damage-restoration'
+                  ? 'Emergency water extraction and structural dry-out'
+                  : service.slug === 'roofing'
+                    ? 'Houston roof replacement and storm damage repair'
+                    : service.slug === 'painting-drywall-repair'
+                      ? 'Houston drywall repair and interior painting'
+                      : `About ${service.name}`}
               </h2>
             </Reveal>
             <div className="mt-6 space-y-7">

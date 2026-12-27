@@ -36,6 +36,14 @@ export const exteriorFaqs: Record<string, Faq[]> = {
       q: "What if the HOA has to approve the shingles?",
       a: "Then we wait. Cinco Ranch, The Woodlands, Sienna, and a lot of Houston-area sections review color and profile. That review is not the city permit. A full replacement in the City of Houston is typically permitted on its own track. We do not order a color an association has already rejected.",
     },
+    {
+      q: "Do you handle roof replacement and storm damage repair in Houston?",
+      a: "Yes. We inspect the roof, say whether a repair will hold, and replace the roof when a patch will not. After wind or hail, we photograph the damage, tarp an opening when it is safe, and then plan the permanent roof. Your insurer decides coverage.",
+    },
+    {
+      q: "What should I do after storm damage to a Houston roof?",
+      a: `Stay off the roof. Photograph what you can see from the ground, and call ${phone} if water is coming in. A tarp is temporary protection. The repair or replacement is the step after the house is covered and the roof has been inspected.`,
+    },
   ],
   "roof-replacement": [
     {
@@ -205,6 +213,14 @@ export const exteriorFaqs: Record<string, Faq[]> = {
     {
       q: "Can paint close both a remodel and a dry-out?",
       a: "Yes, when the wall is ready. A kitchen remodel and a water repair can both end in paint. The dry-out has to finish first. We do not use paint to skip a wet wall. Color is the last visible step, not the drying method.",
+    },
+    {
+      q: "Do drywall repair services include painting or finishing?",
+      a: "Yes. A Houston drywall repair on this page includes the patch or new board, texture matching, primer, and interior paint so the finish disappears into the room. Paint alone is not the repair when the wall is damaged.",
+    },
+    {
+      q: "Can you match drywall texture in a Houston house?",
+      a: "Yes. Many Houston interiors are orange peel, knockdown, or another texture. We blend the patch into that surface so the paint has one plane to cover. A smooth island in a textured wall will show.",
     },
   ],
   "hail-damage-roof-repair": [

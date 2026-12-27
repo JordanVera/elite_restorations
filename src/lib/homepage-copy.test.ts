@@ -84,7 +84,7 @@ describe("homepage copy", () => {
   });
 
   it("leaves the restoration company page water-damage first", () => {
-    assert.equal(approvedV2Meta["/restoration-company-houston"].title, "Houston Restoration Company: Water, Storm & Fire Damage");
+    assert.equal(approvedV2Meta["/restoration-company-houston"].title, "Houston Water Damage Restoration: Leaks, Storms, Floods");
     assert.match(
       approvedV2Meta["/restoration-company-houston"].description,
       /^Water coming in or storm damage at home\?/,

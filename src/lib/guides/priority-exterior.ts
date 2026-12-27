@@ -96,7 +96,7 @@ export const roofing: ServiceGuide = {
     },
     {
       eyebrow: 'Houston',
-      heading: 'Hail, heat, hurricanes, and the address.',
+      heading: 'Houston roof replacement, storm damage, and the address.',
       paragraphs: [
         'Hurricane season on the Gulf runs from June 1 through November 30. That is when the tarps and the wind-damaged flashing cluster, but Houston hail is often a spring event, in the severe storms that cross the area before summer sets in. A roof can be hurt in either season, and it can also just wear out under heat. South and west slopes age faster. Valleys that collect water from two slopes are where a worn roof usually shows trouble first.',
         'The permit and the wind exposure follow the address. A house in the City of Houston, a house in Bellaire or West University Place, a house in the Memorial villages, and a house in unincorporated Harris or Fort Bend County are not the same permit office. Clear Lake and Galveston see more coastal wind. Katy and Cypress see plenty of hail. We specify the roof for the house we are on. Nothing we install is hurricane-proof.',
@@ -326,7 +326,7 @@ export const waterDamage: ServiceGuide = {
     },
     {
       eyebrow: 'The work',
-      heading: 'Extract, dry, then rebuild the same rooms.',
+      heading: 'Emergency extraction, structural dry-out, then rebuild the same rooms.',
       paragraphs: [
         'The sequence is the same whether the source was a hose, a roof, or a storm that pushed water in at ground level. Make the scene safe. Stop more water if that is possible. Map what is wet with meters and a heat camera, because the stain is a poor map. Pull out standing water. Remove materials that cannot be dried cleanly: wet insulation, swollen drywall below the wet line, carpet pad that is soaked, and cabinets that have fallen apart. Then dry what can stay, with fans and dehumidifiers, until the readings support repairs.',
         'Opening a window is a poor drying plan in Houston. For much of the year the outside air is humid enough to add moisture. The dehumidifier is part of the setup. It is how the room actually dries. Readings decide when it is dry. Repairs to drywall, flooring, and finishes start after that, with the same team, so the people who dried the room are the people who rebuild it. Fire-damaged finishes, when that is the loss, follow the same idea: see what is sound, remove what is not, then rebuild.',

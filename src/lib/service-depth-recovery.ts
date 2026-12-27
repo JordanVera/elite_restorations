@@ -16,7 +16,7 @@ export const recoveryDepth: Record<string, ServiceDepth> = {
     moreLocal: [
       'A one-story slab in Spring Branch or Katy gives water a flat path under the flooring. Cabinet particle board swells at the toe kick. Laminate lifts at the joints. Hardwood cups. In a two-story house the same leak stains the ceiling below, and the stain is not always under the fixture that failed. Many older Heights houses are pier-and-beam, so water can drop into a crawl space and still wick into the floor above. We map it. We do not chase only the stain you can see.',
     ],
-    factorsHeading: 'Humidity, the slab, and how long the water sat.',
+    factorsHeading: 'Emergency extraction, Houston humidity, and how long the water sat.',
     factorsIntro:
       'The neighborhood changes the house. It does not change the order: stop the water, see how far it went, dry what can be dried, and remove what cannot.',
     factors: [
@@ -327,7 +327,7 @@ export const recoveryDepth: Record<string, ServiceDepth> = {
     moreLocal: [
       'Older houses in the Heights, Bellaire, and West University often have texture, or plaster that meets newer drywall in the same room. The blend is the repair. Newer houses in Katy and The Woodlands are often a smoother finish, and a bad patch still shows because the light from a big window is unforgiving. Humidity also means a new coat wants a dry substrate and a realistic dry time. A shower of rain outside does not dry the inside of a wall.',
     ],
-    factorsHeading: 'Texture, humidity, and a wall that was wet.',
+    factorsHeading: 'Houston drywall texture, humidity, and a wall that was wet.',
     factorsIntro:
       'The color is the easy choice. The surface under it, and whether that surface is dry, is the work.',
     factors: [

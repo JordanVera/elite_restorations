@@ -386,7 +386,7 @@ export const paintingDrywall: ServiceGuide = {
     },
     {
       eyebrow: 'Materials',
-      heading: 'Board, texture, primer, and shine.',
+      heading: 'Houston drywall texture matching, primer, and interior paint.',
       paragraphs: [
         'Drywall, tape, and joint compound are the body of the repair. The texture is what makes it disappear: orange peel, knock-down, or a smooth wall where the house is actually smooth. A lot of Heights, Bellaire, and West University interiors are textured, and some are plaster. Plaster is patched as plaster, not buried under a thick coat that cracks off. Primer is chosen for the stain and for new compound, which shows through if you paint it raw.',
         'Shine is a practical Houston choice. Flat hides more and marks more. A shinier paint in a bath or a kitchen cleans and shows every ridge. Color is matched to the wall you have when the job is a blend, and carried to a corner or a whole room when a spot would show. A one-pint touch-up rarely disappears on a wall that has faded for a decade in a south window.',

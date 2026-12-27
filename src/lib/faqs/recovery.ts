@@ -36,6 +36,14 @@ export const recoveryFaqs: Record<string, Faq[]> = {
       q: "What should a renter do if the landlord is slow?",
       a: "Stop the water if you can do it safely, photograph the rooms, and tell the manager in writing. If water is still moving, call us and tell us you rent. We still need someone who can approve work in the unit. We do not enter because a neighbor waved us in.",
     },
+    {
+      q: "What does emergency water extraction include?",
+      a: "We stop more water if that is safe, pull standing water out, and map how far it traveled. Extraction is the first step. Structural dry-out with air movers and dehumidifiers comes next, then the rebuild once the readings say the house is dry.",
+    },
+    {
+      q: "Do you rebuild after the dry-out, or only dry the house?",
+      a: "Both, if you hire the rebuild. Drywall, flooring, cabinets, and paint go back after the structure is dry, inside the existing rooms. Drying alone is a separate scope if that is all you want.",
+    },
   ],
   "insurance-claims": [
     {

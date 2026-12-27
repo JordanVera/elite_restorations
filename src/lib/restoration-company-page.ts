@@ -8,10 +8,10 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
   description:
     'Houston water damage restoration company for leaks, storms, and floods. Dry first, then rebuild. Family-owned since 1993. Call (713) 909-0034.',
   eyebrow: 'Houston',
-  title: ['Houston', 'Restoration Company'],
-  h1: 'Houston Restoration Company',
+  title: ['Houston Water Damage', 'Restoration Company'],
+  h1: 'Houston Water Damage Restoration Company',
   lede:
-    'Elite Restorations is a family-owned restoration company in Houston. We have been serving Houston since 1993. Water, storm, and fire damage come first. Remodeling is the work you plan once the house is dry, or when nothing is broken and a room still needs to change.',
+    'Elite Restorations is a family-owned water damage restoration company in Houston. We have been serving Houston since 1993. Water, storm, and fire damage come first. Emergency extraction, structural dry-out, and the rebuild stay with one team. Remodeling is the work you plan once the house is dry, or when nothing is broken and a room still needs to change.',
   crumb: 'Restoration company',
   callLabel: 'Call (713) 909-0034',
   textLabel: 'Text us',
@@ -21,10 +21,10 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
     {
       id: 'company',
       eyebrow: 'The company',
-      heading: 'One office for the loss and the remodel.',
+      heading: 'Houston water damage restoration starts with the water.',
       paragraphs: [
-        'Searching for a restoration company in Houston usually starts with water, a storm stain, or an open roof. Restoration companies in Houston do not all take the same work. A Houston restoration company that also remodels can stay from the dry-out through the rooms that come back.',
-        'Water damage, fire and smoke, storms, and insurance claims are the restoration work. Roof repair can be part of a storm. Remodeling starts once the house is dry.',
+        'Searching for water damage restoration in Houston usually starts with a leak, a storm stain, or an open roof. Restoration companies in Houston do not all take the same work. A Houston water damage restoration company that also remodels can stay from the dry-out through the rooms that come back.',
+        'Water damage comes first. Fire and smoke, storms, and insurance claims follow. Roof repair can be part of a storm. Remodeling starts once the house is dry.',
         'We schedule both from our office in west Houston. The visit is at the property. There is not a second storefront in each neighborhood. Monday through Saturday the office is open from 8:00 AM to 6:00 PM. If water is still coming in, or a roof is open, call (713) 909-0034. You can text the same number when a call is hard.',
         'The street address is 511 Crestwater Ct, Houston, TX 77082. The company name is Elite Restorations. The website is https://eliterestorations.com. Family-owned, serving Houston since 1993. Sunday the office is closed. The visit is still at the house, the apartment, or the building.',
       ],
@@ -32,20 +32,25 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
     {
       id: 'order',
       eyebrow: 'Order of work',
-      heading: 'Dry and closed up before new finishes.',
+      heading: 'Emergency water extraction, then structural dry-out.',
       paragraphs: [
         'Restoration puts a damaged house back in use. Water, wind, hail, smoke, and the water used to fight a fire are the usual reasons. The aim is a dry space you can live in. A remodel is a separate choice, such as a new bath or a new kitchen. Nothing has to be broken for that choice to make sense.',
-        'When a loss and a wish list show up in the same week, the order still holds. Get the water out. Dry the structure. Keep the next rain out. Then talk about what is worth changing. A wet slab will show through vinyl. A wall closed over damp insulation stays a problem. We measure moisture, remove standing water, and dry with air movers and dehumidifiers. Repairs and any new finishes start when the structure is dry.',
+        'When a loss and a wish list show up in the same week, the order still holds. Emergency water extraction comes first. Then we dry the structure. Keep the next rain out. Then talk about what is worth changing. A wet slab will show through vinyl. A wall closed over damp insulation stays a problem. We measure moisture, remove standing water, and dry with air movers and dehumidifiers. Structural dry-out and the rebuild start when the readings say the house is dry.',
         'Fire uses the same order. Stay out until the fire department says the building is safe to enter. Soot should not sit on metal, stone, or finished wood. The water from putting the fire out has to be dried. Boarding up a broken opening can happen before anyone picks cabinets.',
       ],
       links: [
         { href: '/water-damage-restoration', label: 'Water damage restoration' },
+        { href: '/emergency-water-damage', label: 'Emergency water damage' },
+        { href: '/water-damage-restoration-houston-tx', label: 'Water damage restoration in Houston' },
         { href: '/fire-damage-restoration', label: 'Fire and smoke restoration' },
         { href: '/houston-storm-damage', label: 'Houston storm damage' },
         { href: '/insurance-claims', label: 'Insurance claims help' },
         { href: '/restoration', label: 'Houston restoration services' },
+        { href: '/what-to-do-after-water-damage-houston', label: 'What to do after water damage' },
         { href: '/what-to-do-after-a-fire-your-first-5-steps', label: 'What to do after a fire' },
         { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
+        { href: '/projects/crosby-water-damage', label: 'Crosby water damage repair' },
+        { href: '/permits', label: 'Houston permit handling' },
       ],
     },
     {
@@ -62,6 +67,22 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
         { href: '/insurance-log', label: 'Insurance photo log' },
         { href: '/insurance-claims/companies', label: 'Insurer guides' },
         { href: '/water-damage-insurance-claims-in-texas', label: 'Water-damage claim checklist' },
+      ],
+    },
+    {
+      id: 'rebuild',
+      eyebrow: 'After the dry-out',
+      heading: 'Structural dry-out, then the rebuild.',
+      paragraphs: [
+        'Once the structure is dry, we rebuild the rooms the water reached: drywall, flooring, cabinets, and paint, inside the existing footprint of the house. Walls opened for drying close only after the cavity is dry. A planned kitchen or bath can wait until that rebuild is done, or it can be discussed as a separate remodel.',
+        'The same office stays with the job from extraction through the finished rooms. See the water-damage service page for the drying sequence, and the painting page for texture matching after a wall is closed.',
+      ],
+      links: [
+        { href: '/water-damage-restoration', label: 'Water damage restoration' },
+        { href: '/painting-drywall-repair', label: 'Painting and drywall repair' },
+        { href: '/roofing', label: 'Roofing' },
+        { href: '/projects/storm-and-water-response', label: 'Storm and water response photos' },
+        { href: '/projects', label: 'All projects' },
       ],
     },
   ],
@@ -192,12 +213,23 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
       q: 'Should new finishes go in while the house is still wet?',
       a: 'No. After water damage, flooring, drywall, and cabinets go in after the structure is dry. We can talk about a new layout during the dry-out. We do not close finishes over damp material.',
     },
+    {
+      q: 'How fast should emergency water extraction start in Houston?',
+      a: 'The same day, if you can. Houston humidity keeps wet drywall, insulation, and a slab from drying on their own. If water is still coming in, call (713) 909-0034. Extraction and drying come before any rebuild.',
+    },
+    {
+      q: 'Do you rebuild after structural dry-out?',
+      a: 'Yes. After the readings say the structure is dry, the same team can rebuild drywall, floors, cabinets, and paint inside the existing rooms. A remodel is a separate choice, after the house is dry.',
+    },
   ],
   relatedHeading: 'Also on this site',
   related: [
     { href: '/restoration-vs-remodel', label: 'Restoration or a remodel' },
     { href: '/houston-storm-damage', label: 'Houston storm damage' },
+    { href: '/emergency-water-damage', label: 'Emergency water damage' },
     { href: '/emergency', label: 'Emergency help' },
+    { href: '/permits', label: 'Houston permits' },
+    { href: '/projects', label: 'Projects' },
     { href: '/contact', label: 'Contact' },
     { href: '/services', label: 'All services' },
   ],
@@ -211,7 +243,7 @@ export const restorationCompanyEn: RestorationCompanyCopy = {
 
 assertHubCopy(restorationCompanyEn, {
   min: 1200,
-  max: 1800,
+  max: 2200,
   officePhrase: 'our office in west Houston',
   adjusterPhrase: 'We are not public adjusters.',
   negotiates: /negotiates the claim scope/,

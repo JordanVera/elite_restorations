@@ -18,7 +18,7 @@ export const exteriorDepth: Record<string, ServiceDepth> = {
     moreLocal: [
       'Spring hail and the hurricane season that runs from June through November are the two weather facts on this roof. Wind-driven rain finds a lifted shingle, a tired pipe boot, and a valley that was only caulked. Attic heat is the other Houston fact. Ventilation is part of a roof that lasts, not an accessory we add if the budget is comfortable.',
     ],
-    factorsHeading: 'Hail, wind, heat, and the house under the roof.',
+    factorsHeading: 'Houston storm damage, heat, and the house under the roof.',
     factorsIntro:
       'The same shingle does not live the same life on a one-story ranch in Alief and on a two-story brick house in Memorial. Pitch, shade, and the last storm all show up on the inspection.',
     factors: [
