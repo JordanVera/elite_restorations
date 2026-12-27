@@ -5,14 +5,14 @@
  */
 export const approvedV2Meta = {
   "/": {
-    title: "Houston Kitchen, Bath & Floor Remodeling & Restoration",
+    title: "Houston Kitchen, Bathroom & Floor Remodeling & Restoration",
     description:
-      "Planning a kitchen, bath, or floor remodel in Houston? Family team since 1993, rated 4.8★ from 91 Google reviews, plus restoration and water damage. Call (713) 909-0034.",
+      "Kitchen, bath & floor remodeling in Houston since 1993. 4.8★ from 91 Google reviews. Restoration & water damage too. Request an Estimate: (713) 909-0034.",
   },
   "/about": {
-    title: "About Elite Restorations: Houston Remodelers Since 1993",
+    title: "Elite Restorations Houston: Family Remodelers Since 1993",
     description:
-      "We began as remodelers and grew into restoration. Meet the Houston family team that shows up, says it plainly, and finishes properly. Call (713) 909-0034.",
+      "Meet Elite Restorations, Houston family remodelers since 1993. Kitchens, baths, floors, then restoration. Rated 4.8★. Request an Estimate: (713) 909-0034.",
   },
   "/expo-stone-countertops-houston": {
     title: "Expo Stones Houston: Quartz, Granite & Marble Counters",

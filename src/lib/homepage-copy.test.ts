@@ -49,15 +49,21 @@ describe("homepage copy", () => {
     assert.match(hero, /Restoration & water damage repair/);
     assert.equal(hero.includes("Then restoration and water damage"), false);
 
-    assert.equal(meta.title, "Houston Kitchen, Bath & Floor Remodeling & Restoration");
+    assert.equal(meta.title, "Houston Kitchen, Bathroom & Floor Remodeling & Restoration");
     assert.ok(meta.title.length <= 60);
     assert.equal(
       meta.description,
-      "Planning a kitchen, bath, or floor remodel in Houston? Family team since 1993, rated 4.8★ from 91 Google reviews, plus restoration and water damage. Call (713) 909-0034.",
+      "Kitchen, bath & floor remodeling in Houston since 1993. 4.8★ from 91 Google reviews. Restoration & water damage too. Request an Estimate: (713) 909-0034.",
     );
-    assert.ok(meta.description.length <= 170);
-    assert.ok(meta.description.indexOf("remodel") < meta.description.indexOf("restoration"));
+    assert.ok(meta.description.length <= 155);
+    assert.ok(
+      meta.description.toLowerCase().indexOf("remodel") <
+        meta.description.toLowerCase().indexOf("restoration"),
+    );
     assert.match(meta.description, /4\.8★ from 91 Google reviews/);
+    assert.match(meta.title, /Remodeling/);
+    assert.match(meta.title, /Restoration/);
+    assert.ok(meta.title.indexOf("Remodeling") < meta.title.indexOf("Restoration"));
   });
 
   it("keeps remodeling first and restoration second in Spanish", () => {

@@ -63,9 +63,9 @@ export type PermitPageCopy = {
 const en: PermitPageCopy = {
   locale: "en",
   path: permitPaths.en,
-  metaTitle: "Houston Permit Handling",
+  metaTitle: "Do You Need a Houston Remodel Permit?",
   description:
-    "How City of Houston permits work for kitchens, baths, floors, and restoration. Family-owned since 1993. Call (713) 909-0034.",
+    "Which City of Houston permits a kitchen, bath, floor, or restoration job needs, who files them, and review times. Since 1993. Call (713) 909-0034.",
   eyebrow: "Permits",
   title: ["Permits for a Houston", "remodel or repair."],
   lede:

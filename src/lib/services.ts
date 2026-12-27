@@ -175,9 +175,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'A quieter room, finished with the tile and fixtures you want.',
     summary:
       'Showers, vanities, tile and lighting, planned as one bathroom, with waterproofing done before the tile.',
-    metaTitle: 'Bathroom Remodeling in West Houston',
+    metaTitle: 'Houston Bathroom Remodeling: Showers',
     metaDescription:
-      'Bathroom remodeling in west Houston, including showers, vanities, and tile. Family-owned since 1993. Call (713) 909-0034.',
+      'Houston bathroom remodeling for showers, tubs, vanities, and tile, with waterproofing before the finish. Since 1993. Request an Estimate: (713) 909-0034.',
     intro: [
       'A bathroom remodel is a small room with a lot of decisions: the shower, the vanity, the tile and the light. We plan those with you and build them as one project.',
       'Waterproofing goes in before the finish tile, so the marble or porcelain you chose has a solid wall behind it. What you live with is the shower, the vanity and a room that finally works.',
@@ -291,9 +291,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'The smallest surface in the kitchen that gets the most attention.',
     summary:
       'We lay out, grout and seal ceramic, porcelain, glass, marble and stone tile.',
-    metaTitle: 'Houston Backsplash Remodeling',
+    metaTitle: 'Houston Kitchen Backsplash Installation',
     metaDescription:
-      'Houston kitchen backsplash remodeling: ceramic, porcelain, glass, marble, and stone, laid out before it is set. Call (713) 909-0034.',
+      'Houston kitchen backsplash installation in ceramic, porcelain, glass, marble, and stone, laid out before tile is set. Request an Estimate: (713) 909-0034.',
     intro: [
       'A backsplash is the wall that finishes the kitchen. Chevron, herringbone, geometric and hand-finished tile all depend on a careful layout.',
       'We lay the pattern out on the wall before we set it, so cuts land where they should and the design centers on the range, the hood or the window. Grout and sealer are chosen so a working kitchen can be wiped down.',
@@ -1862,9 +1862,9 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     tagline: 'The color and the smooth walls that finish a remodel.',
     summary:
       'Drywall patching and replacement, priming and interior painting, with the cleanup done.',
-    metaTitle: 'Houston Painting & Drywall Repair',
+    metaTitle: 'Houston Drywall Repair & Painting',
     metaDescription:
-      'Painting and drywall repair in Houston: patches, texture, primer, and interior paint. Call (713) 909-0034.',
+      'Houston drywall repair and interior painting: patches, texture blend, primer, and a clean finish. Since 1993. Request an Estimate: (713) 909-0034.',
     intro: [
       'Paint is how a Houston remodel actually finishes: new drywall in a kitchen, a patched wall in a living room, a powder room taken to a deeper color. The repair has to disappear, and the paint has to sit on a solid surface.',
       'We patch or replace drywall, prime, and paint, then clean up. Texture is blended so the new work meets the walls already in the house.',
