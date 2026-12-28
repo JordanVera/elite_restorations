@@ -12,6 +12,7 @@ import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
 import { priorityNeighborhoodMeta } from '@/lib/local/priority-neighborhood-seo';
 import { applySlippingAreaSeo } from '@/lib/local/slipping-area-seo';
+import { applySlippingAreaSeoBatch3 } from '@/lib/local/slipping-area-seo-batch3';
 import { applySlippingAreaSeoNext } from '@/lib/local/slipping-area-seo-next';
 import { riverOaksMetaEn, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
@@ -666,7 +667,7 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
   const withMeta = override
     ? { ...built, title: override.title, description: override.description }
     : built;
-  return applySlippingAreaSeoNext(applySlippingAreaSeo(withMeta));
+  return applySlippingAreaSeoBatch3(applySlippingAreaSeoNext(applySlippingAreaSeo(withMeta)));
 }
 
 /**
