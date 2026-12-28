@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const woodlandsHubEs: AreaHubExpansion = {
   slug: 'the-woodlands',
   h1: ['Cocinas abiertas en casas de villa', 'en The Woodlands, TX'],
-  title: 'Casas de villa en Woodlands',
+  title: 'Remodelación en The Woodlands',
   description:
-    'Remodelación de cocinas en The Woodlands, TX, en casas de villa, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en The Woodlands, TX. Casas de villa y cocinas abiertas. Solicite un presupuesto: (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en The Woodlands, incluidos 77380, 77381 y 77382, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando hay una fuga o agua de tormenta.',
   introHeading: 'Villas, pinos y cocinas abiertas',
@@ -14,7 +14,7 @@ export const woodlandsHubEs: AreaHubExpansion = {
     'The Woodlands está en su mayor parte en el condado de Montgomery, con una porción sur en Harris, al norte de nuestra oficina en el oeste de Houston. No es una ciudad. Una dirección suele ser un permiso del condado, y la villa es una pregunta de asociación, no un ayuntamiento. La remodelación de cocinas en The Woodlands, TX suele ser una cocina abierta en una casa que se construyó así, bajo pinos, con una sala familiar en la misma losa. Grogan’s Mill no es la misma década que una villa posterior. Los gabinetes, la altura del techo y los detalles de la losa cambian. Medimos la casa y no el nombre de la villa.',
     'La elección de gabinetes por dentro suele ser suya. Las reglas apuntan al exterior: color, techos, cercas, y a menudo un cambio que la calle puede ver. Preguntamos antes de pedir materiales de exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. Las casas nuevas a menudo son losas postensadas, así que un drenaje que se mueve espera a que se revisen los cables. Las casas anteriores pueden ser otro colado. El piso corre de la cocina a la sala familiar en la mayoría de estos planos, lo que quiere decir que el material se elige para los dos cuartos y para la luz del vidrio de atrás.',
     'Los pinos sobre el techo tiran ramas y guardan sombra. Eso pertenece a una conversación de techo después de una tormenta, y el techo es un oficio aparte de la cocina aunque los dos estén en la lista. El camino desde nuestra oficina en el oeste de Houston es el Beltway a la Interestatal 45, o el Grand Parkway. No hay showroom en The Woodlands. La visita es en la casa. Las entradas son accesos ordinarios de suburbio. La sombra y las ramas bajas a veces cambian cómo se acerca un camión de entrega, y lo vemos en lugar de suponer un acceso despejado.',
-    'Arroyos como Panther Branch y Spring Creek tocan partes de la comunidad. Preguntamos si el agua entró en esta dirección. Una fuga de suministro y el agua del arroyo son trabajos distintos. Una primera helada es una conversación aparte de una remodelación: las llaves de manguera a la intemperie y las tuberías de un ático o de un garaje son los lugares habituales donde una casa de villa muestra una ruptura, y vemos la que usted tiene en lugar de una historia de todo el condado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston.',
+    'Arroyos como Panther Branch y Spring Creek tocan partes de la comunidad. Preguntamos si el agua entró en esta dirección. Una fuga de suministro y el agua del arroyo son trabajos distintos. Una primera helada es una conversación aparte de una remodelación: las llaves de manguera a la intemperie y las tuberías de un ático o de un garaje son los lugares habituales donde una casa de villa muestra una ruptura, y vemos la que usted tiene en lugar de una historia de todo el condado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los presupuestos se agendan desde nuestra oficina en el oeste de Houston.',
   ],
   servicesHeading: 'Trabajo en The Woodlands',
   servicesIntro:
@@ -23,7 +23,7 @@ export const woodlandsHubEs: AreaHubExpansion = {
     {
       heading: 'Cocinas',
       paragraphs: [
-        'La [remodelación de cocinas en The Woodlands, TX](/es/kitchen-remodeling-the-woodlands-tx) conserva el plano abierto en la mayoría de las casas y cambia las cajas, las cubiertas y la luz. La isla ya es la mesa. Agrandarla es una pregunta de paso y de electricidad, no de muro. Dibujamos el camino al refrigerador y a la puerta del patio antes de que la isla crezca. Los bulkheads y los estantes de plantas de décadas anteriores salen solo cuando se entiende la estructura de arriba. La piedra se plantilla después de que los gabinetes están puestos. El backsplash se centra en la estufa que se ve desde el sofá.',
+        'La [remodelación de cocinas en The Woodlands, TX](/es/kitchen-remodeling-the-woodlands-tx) conserva el plano abierto en la mayoría de las casas y cambia las cajas, las cubiertas y la luz. La isla ya es la mesa. Agrandarla es una pregunta de paso y de electricidad, no de muro. Dibujamos el camino al refrigerador y a la puerta del patio antes de que la isla crezca. Los cajillos del plafón y los estantes de plantas de décadas anteriores salen solo cuando se entiende la estructura de arriba. La piedra se plantilla después de que los gabinetes están puestos. El backsplash se centra en la estufa que se ve desde el sofá.',
         'Un fregadero que se mueve a la isla en una losa nueva es una pregunta de cables. Un fregadero que se queda no lo es. Los aparatos se miden, incluido un refrigerador más profundo que el espacio original. La especificación del piso es parte de este alcance porque la sala familiar está en la misma vista.',
       ],
     },
@@ -45,7 +45,7 @@ export const woodlandsHubEs: AreaHubExpansion = {
       heading: 'Restauración por daño de agua',
       paragraphs: [
         'La [restauración por daño de agua en The Woodlands, TX](/es/water-damage-restoration-the-woodlands-tx) suele ser un baño de arriba, un calentador o una línea de suministro, y el techo de abajo cuenta solo parte del camino. Abrimos lo que los medidores piden y secamos las cavidades. El agua del arroyo es otro evento, y solo donde este lote la recibió. Los pinos y la sombra no cambian la necesidad de secar la estructura. Sí cambian cuánto tiempo los materiales se quedan húmedos si el aire no se mueve, y por eso los deshumidificadores son parte del montaje.',
-        'Fotografiamos las condiciones y podemos darle a su aseguradora un estimado de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Los gabinetes y los pisos nuevos no se instalan sobre una losa mojada para cumplir una fecha de remodelación.',
+        'Fotografiamos las condiciones y podemos darle a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Los gabinetes y los pisos nuevos no se instalan sobre una losa mojada para cumplir una fecha de remodelación.',
       ],
     },
   ],
@@ -53,7 +53,7 @@ export const woodlandsHubEs: AreaHubExpansion = {
   timeline: [
     {
       heading: 'La villa afuera, los cuartos adentro',
-      body: 'Preguntamos qué revisa la asociación y medimos la cocina, el baño principal y los pisos que comparten la planta baja. Condado o límite de ciudad se lee en la dirección. El estimado es el alcance interior más cualquier partida exterior que usted de verdad añadió.',
+      body: 'Preguntamos qué revisa la asociación y medimos la cocina, el baño principal y los pisos que comparten la planta baja. Condado o límite de ciudad se lee en la dirección. El presupuesto es el alcance interior más cualquier partida exterior que usted de verdad añadió.',
     },
     {
       heading: 'Permiso, reglas y gabinetes',
@@ -73,9 +73,9 @@ export const woodlandsHubEs: AreaHubExpansion = {
     'Estas tarjetas son tipos de casa de The Woodlands y no son trabajos con nombre. Las fotografías muestran un descanso de escalera, huellas, el piso de un cuarto, piso y descanso, una regadera de vidrio, una regadera de vidrio con mármol, un lavabo oscuro y un piso con aspecto de madera. Grogan’s Mill y una villa posterior se miden aparte.',
   projects: [
     projectCard(
-      'Una cocina abierta bajo un bulkhead',
+      'Una cocina abierta bajo un cajillo',
       'Remodelación de cocinas',
-      'La isla ya está en el plano, el estante o el bulkhead se entiende antes de que salga, la piedra después de los gabinetes, el piso elegido también para la sala familiar.',
+      'La isla ya está en el plano, el estante o el cajillo se entiende antes de que salga, la piedra después de los gabinetes, el piso elegido también para la sala familiar.',
     ),
     projectCard(
       'Regadera principal sobre el drenaje viejo',
@@ -115,10 +115,10 @@ export const woodlandsHubEs: AreaHubExpansion = {
       a: 'La restauración por daño de agua: por dónde entró el agua, el secado, y la reparación que usted contrata. Panther Branch y Spring Creek importan solo si el agua entró en esta dirección. Su aseguradora decide cualquier reclamo.',
     },
     {
-      q: '¿Cómo pido un estimado?',
+      q: '¿Cómo solicito un presupuesto?',
       a: 'Llame al (713) 909-0034. La cuota de la consulta se condona. No hay showroom en The Woodlands. Empresa familiar en Houston desde 1993. El tiempo de los gabinetes suele ser el inicio del calendario.',
     },
   ],
-  ctaTitle: 'Pida un estimado en The Woodlands',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en The Woodlands',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

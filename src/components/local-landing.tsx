@@ -159,32 +159,36 @@ export function LocalLandingView({
       : `/contact?service=${encodeURIComponent(service.slug)}`;
   const layout = landing.layout;
   const facts = rotate(landing.facts, layout);
-  const scopeHeading = (es
-    ? [
-        `Qué cambia en ${area.name}.`,
-        `${serviceName} para una casa en ${area.name}.`,
-        `La casa en ${area.name}, y después el trabajo.`,
-        `${area.name}: la dirección, no el nombre.`,
-      ]
-    : [
-        `What changes in ${area.name}.`,
-        `${service.name} for a house in ${area.name}.`,
-        `Houses in ${area.name}, then the job.`,
-        `${area.name}: the address, not the city name.`,
-      ])[layout];
-  const notesHeading = (es
-    ? [
-        `Qué vemos en ${area.name}.`,
-        `Revisado en la casa de ${area.name}.`,
-        `Antes de pedir algo en ${area.name}.`,
-        `Lo que el lote cambia en ${area.name}.`,
-      ]
-    : [
-        `What we look at in ${area.name}.`,
-        `Checked at the house in ${area.name}.`,
-        `Before anything is ordered in ${area.name}.`,
-        `What the lot changes in ${area.name}.`,
-      ])[layout];
+  const scopeHeading =
+    landing.scopeHeading ??
+    (es
+      ? [
+          `Qué cambia en ${area.name}.`,
+          `${serviceName} para una casa en ${area.name}.`,
+          `La casa en ${area.name}, y después el trabajo.`,
+          `${area.name}: la dirección, no el nombre.`,
+        ]
+      : [
+          `What changes in ${area.name}.`,
+          `${service.name} for a house in ${area.name}.`,
+          `Houses in ${area.name}, then the job.`,
+          `${area.name}: the address, not the city name.`,
+        ])[layout];
+  const notesHeading =
+    landing.notesHeading ??
+    (es
+      ? [
+          `Qué vemos en ${area.name}.`,
+          `Revisado en la casa de ${area.name}.`,
+          `Antes de pedir algo en ${area.name}.`,
+          `Lo que el lote cambia en ${area.name}.`,
+        ]
+      : [
+          `What we look at in ${area.name}.`,
+          `Checked at the house in ${area.name}.`,
+          `Before anything is ordered in ${area.name}.`,
+          `What the lot changes in ${area.name}.`,
+        ])[layout];
   const factHeading = (es
     ? [
         `Dónde queda ${area.name}.`,
@@ -214,9 +218,11 @@ export function LocalLandingView({
             ? riverOaksHeading(landing.title, es ? 'es' : 'en')
             : !es && landing.areaSlug === 'memorial' && landing.serviceSlug === 'kitchen-remodeling'
               ? ['Memorial kitchen renovation', 'and cabinet replacement']
-              : es
-                ? [serviceName, `en ${placeLabel}`]
-                : [service.name, `in ${placeLabel}`]
+              : landing.heroTitle
+                ? landing.heroTitle
+                : es
+                  ? [serviceName, `en ${placeLabel}`]
+                  : [service.name, `in ${placeLabel}`]
         }
         lede={landing.lede}
         crumbs={
@@ -260,7 +266,7 @@ export function LocalLandingView({
             {es
               ? service.emergency
                 ? 'Pedir ayuda'
-                : 'Pedir un estimado'
+                : 'Solicite un presupuesto'
               : service.emergency
                 ? 'Request help'
                 : 'Request an estimate'}
@@ -341,7 +347,7 @@ export function LocalLandingView({
                         : 'measure text-lg leading-relaxed text-muted-foreground'
                     }
                   >
-                    {paragraph}
+                    <LinkedCopy text={paragraph} />
                   </p>
                 </Reveal>
               ))}
@@ -448,7 +454,7 @@ export function LocalLandingView({
             <div className="mt-6 space-y-7">
               {restParagraphs.map((paragraph) => (
                 <p key={paragraph} className="measure text-lg leading-relaxed text-muted-foreground">
-                  {paragraph}
+                  <LinkedCopy text={paragraph} />
                 </p>
               ))}
             </div>
@@ -637,7 +643,7 @@ export function LocalLandingView({
               </h2>
             </Reveal>
             <div className="lg:col-span-8">
-              <Faq items={faqs} inLanguage={es ? 'es' : 'en'} />
+              <Faq items={faqs} inLanguage={es ? 'es-US' : 'en-US'} />
             </div>
           </div>
         </section>
@@ -727,7 +733,7 @@ export function LocalLandingView({
         emergency={service.emergency}
         href={es ? estimateHref : undefined}
         buttonLabel={
-          es ? (service.emergency ? 'Pedir ayuda' : 'Pedir un estimado') : undefined
+          es ? (service.emergency ? 'Pedir ayuda' : 'Solicite un presupuesto') : undefined
         }
         textLabel={es ? 'Envíanos un texto' : undefined}
       />
@@ -740,12 +746,15 @@ export function LocalLandingView({
             ? landing.title
             : !es && landing.areaSlug === 'memorial' && landing.serviceSlug === 'kitchen-remodeling'
               ? 'Memorial kitchen renovation and cabinet replacement'
-              : es
-                ? `${serviceName} en ${placeLabel}`
-                : `${service.name} in ${placeLabel}`,
-          serviceType: service.name,
+              : landing.heroTitle
+                ? landing.heroTitle.join(' ')
+                : es
+                  ? `${serviceName} en ${placeLabel}`
+                  : `${service.name} in ${placeLabel}`,
+          serviceType: es ? serviceName : service.name,
           description: landing.description,
           url: absoluteUrl(path),
+          inLanguage: es ? 'es-US' : 'en-US',
           ...(hero ? { image: absoluteUrl(hero.src) } : {}),
           areaServed: servedPlace(area.name, area.slug),
           provider: { '@id': `${site.url}/#business` },

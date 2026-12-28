@@ -304,7 +304,7 @@ export function MobileNav({
           <div className="gutter flex flex-col gap-6 pb-10">
             <Button asChild variant="accent" size="xl" className="w-full">
               <SiteLink href={estimateHref}>
-                {es ? 'Pedir un estimado' : 'Request an estimate'}
+                {es ? 'Solicite un presupuesto' : 'Request an estimate'}
                 <ArrowUpRight className="arrow" aria-hidden />
               </SiteLink>
             </Button>

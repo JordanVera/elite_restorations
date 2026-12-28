@@ -119,6 +119,6 @@ export const sugarLandHubEs: AreaHubExpansion = {
       a: 'El tiempo de los gabinetes, y después la instalación y la plantilla. Un drenaje que se mueve añade trabajo de losa. Llame al (713) 909-0034 para pedir un estimado. La cuota de la consulta se condona. Empresa familiar en Houston desde 1993.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Sugar Land',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Sugar Land',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

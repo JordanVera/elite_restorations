@@ -94,7 +94,7 @@ export function SiteFooter() {
                 href={es ? '/es/contact' : '/contact'}
                 className="tap-link items-center gap-1.5 underline decoration-foreground/30 underline-offset-[0.45em] transition-colors hover:decoration-accent-ink"
               >
-                {es ? 'Pedir un estimado' : 'Request an estimate'}
+                {es ? 'Solicite un presupuesto' : 'Request an estimate'}
                 <IconArrowUpRight className="size-3.5" />
               </SiteLink>
             </div>

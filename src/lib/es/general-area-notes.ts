@@ -224,11 +224,11 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
     lede: 'La remodelación de cocinas, baños y pisos en Conroe, incluidos 77301 y 77304, se agenda desde nuestra oficina en el oeste de Houston. La restauración por agua sigue cuando usted llama por una fuga o por agua de tormenta.',
     paragraphs: [
       'La remodelación en Conroe empieza por cocinas, baños y pisos. La restauración por daño de agua va en segundo lugar, por una fuga o por agua que entró de afuera.',
-      'Conroe es la sede del condado de Montgomery, al norte de The Woodlands sobre la Interestatal 45. 77301 y 77304 son los códigos de esta página. La ciudad de Conroe da el permiso dentro de la ciudad. Un lote en el condado de Montgomery no incorporado usa el mostrador del condado. Leemos la dirección.',
-      'El camino desde nuestra oficina en el oeste de Houston es la Interestatal 45 al norte. No hay un showroom en Conroe.',
-      'Una cocina se planea antes de pedir nada: gabinetes, cubiertas y el piso. Un baño recibe la impermeabilización antes de la loseta que se ve. Madera, loseta, vinil y laminado se instalan para el cuarto, después de medir la casa.',
-      'Lake Conroe queda al oeste del pueblo. El terreno bajo cerca de los arroyos ha recibido agua de tormenta en ciclones pasados. Muchos lotes solo se encharcan con una lluvia fuerte. Vemos esta casa. Su aseguradora decide qué póliza aplica si usted presenta un reclamo.',
-      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993.',
+      'Conroe es la sede del condado de Montgomery, al norte de The Woodlands sobre la Interestatal 45. 77301 y 77304 son los códigos de esta página. El centro todavía tiene casas más chicas, con pilotes y losas tempranas. Hacia Lake Conroe, la FM 1488 y la State Highway 242 hay planos de dos pisos sobre losa, muchos postensados, con cocinas abiertas. Una cocina que mueve un muro es otra conversación en cada una. La ciudad de Conroe da el permiso dentro de la ciudad. Un lote en el condado de Montgomery no incorporado usa el mostrador del condado. Leemos la dirección.',
+      'El camino desde nuestra oficina en el oeste de Houston es la Interestatal 45 al norte. Es un camino largo, y la visita es una ventana. No hay un showroom en Conroe. The Woodlands queda al sur y tiene su propia página.',
+      'Una cocina se planea antes de pedir nada: gabinetes, cubiertas y el piso. En el pueblo la cocina todavía puede estar cerrada. En la sección nueva el cuarto ya está abierto y un drenaje nuevo espera a los cables. Un baño recibe la impermeabilización antes de la loseta que se ve. Madera, loseta, vinil y laminado se instalan para el cuarto, después de medir la casa. En una casa vieja el hueco bajo el piso hay que verlo si hubo una fuga. Sobre la losa nueva, el vinil espera a que el concreto esté seco.',
+      'Lake Conroe queda al oeste del pueblo. El agua de tormenta aquí es de arroyos y de drenaje sobre arcilla. El terreno bajo cerca de los arroyos ha recibido agua de tormenta en ciclones pasados. Muchos lotes solo se encharcan con una lluvia fuerte. El granizo de primavera y las ramas de pino marcan los techos. Vemos esta casa. Su aseguradora decide qué póliza aplica si usted presenta un reclamo.',
+      'Llame al (713) 909-0034 y solicite un presupuesto. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los enlaces abren primero cocinas, baños y pisos en Conroe, y después el daño de agua, los techos y los otros oficios.',
     ],
     faqs: [
       {
@@ -237,7 +237,7 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
       },
       {
         q: '¿Cocinas, baños y pisos van antes que la restauración?',
-        a: 'En esta página, sí. Remodelación de cocinas, remodelación de baños y las páginas de piso son los primeros enlaces. La restauración por daño de agua es el grupo siguiente, y después los techos y los otros oficios. La visita igual sigue lo que usted pidió.',
+        a: 'En esta página, sí. Remodelación de cocinas, remodelación de baños y las páginas de piso son los primeros enlaces, cada uno de Conroe. La restauración por daño de agua es el grupo siguiente, y después los techos y los otros oficios. La visita igual sigue lo que usted pidió.',
       },
       {
         q: '¿Quién da el permiso de un trabajo en Conroe?',
@@ -564,11 +564,11 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
     lede: 'La remodelación de cocinas, baños y pisos en Rice Village, en 77005, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
     paragraphs: [
       'La remodelación en Rice Village empieza por la cocina, el baño y los pisos. La restauración y el daño de agua vienen después, cuando la casa tiene que secarse antes de reconstruir un cuarto.',
-      'Rice Village son las calles comerciales cerca de Rice Boulevard y Kirby, en el condado de Harris, al este de nuestra oficina en el oeste de Houston. 77005 es el código de esta página. Las casas alrededor de esas tiendas están en Houston. West University Place es la ciudad de al lado y da sus propios permisos. Confirmamos la dirección antes de tratar el trabajo como un permiso de Houston.',
-      'Las casas viejas aquí suelen ser cottages y bungalows sobre pilotes, con moldura original y cuartos que no se construyeron como un solo espacio abierto. La obra nueva de al lado puede ser un townhome sobre losa. Las cocinas a menudo siguen chicas, y los muros viejos no siempre están a escuadra. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora.',
+      'Rice Village son las calles comerciales cerca de Rice Boulevard y Kirby, en el condado de Harris, al este de nuestra oficina en el oeste de Houston. 77005 es el código de esta página. Las casas alrededor de esas tiendas están en Houston. West University Place es la ciudad de al lado y da sus propios permisos. River Oaks y The Heights son otros vecindarios dentro del Loop, con otras casas. Confirmamos la dirección antes de tratar el trabajo como un permiso de Houston.',
+      'Las casas viejas aquí suelen ser cottages y bungalows sobre pilotes, con moldura original y cuartos que no se construyeron como un solo espacio abierto. La obra nueva de al lado puede ser un townhome sobre losa. Las cocinas a menudo siguen chicas, y los muros viejos no siempre están a escuadra. Un gabinete nuevo que ignora el contramarco se ve llegado de otra casa. Medimos antes de pedir gabinetes, cubiertas o loseta. Una cocina se planea como un cuarto. Un baño se impermeabiliza antes del acabado. Madera, loseta, vinil y laminado esperan a que veamos el piso que está ahora. El pino del cottage depende del hueco. El vinil aparece en la cocina y en el townhome, cuando la base está seca.',
       'El camino es el Westpark Tollway o la US 59 desde nuestra oficina en el oeste de Houston. Las calles del Village están ocupadas por gente que va de compras. No hay un local en Rice Village. La visita es en la propiedad. El acopio se planea para el lote del cottage, no para un cierre de calle. Muchas cuadras tienen un carácter viejo sin estar en un distrito histórico formal. Comprobamos la cuadra antes de pedir materiales de exterior.',
       'Brays Bayou no queda lejos, al sur. El terreno bajo más cerca del bayou ha recibido agua de tormenta en ciclones pasados. Las cuadras más lejos del bayou no todas vieron la misma agua. Una fuga bajo un cottage sobre pilotes y el agua que subió de afuera son visitas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
-      'Llame al (713) 909-0034 para pedir un estimado. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en Rice Village, y después el daño de agua, los techos y los otros oficios.',
+      'Llame al (713) 909-0034 y solicite un presupuesto. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los presupuestos se agendan desde nuestra oficina en el oeste de Houston. Los enlaces abren primero cocinas, baños y pisos en Rice Village, y después el daño de agua, los techos y los otros oficios.',
     ],
     faqs: [
       {
@@ -577,7 +577,7 @@ export const generalAreaNotesEs: readonly GeneralAreaNoteEs[] = [
       },
       {
         q: '¿Remodelan cocinas, baños y pisos en Rice Village?',
-        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de Rice Village, enlazada primero. La página del servicio en Houston está al lado. La restauración por daño de agua y los techos van después.',
+        a: 'Sí. Remodelación de cocinas, remodelación de baños, y madera, loseta, vinil y laminado tienen cada uno una página de Rice Village, enlazada primero. West University Place, al lado, es otra ciudad. La restauración por daño de agua y los techos van después.',
       },
       {
         q: '¿Quién da el permiso en Rice Village?',

@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const memorialHubEs: AreaHubExpansion = {
   slug: 'memorial',
   h1: ['Cocinas grandes y baños principales', 'sobre Memorial Drive'],
-  title: 'Memorial: baños, pisos y cocinas',
+  title: 'Remodelación de cocinas en Memorial',
   description:
-    'Remodelación de baños, pisos y cocinas en Memorial, TX, en casas grandes de dos pisos, luego daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en Memorial, TX. Casas grandes de dos pisos sobre Memorial Drive. Solicite un presupuesto: (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en Memorial, incluidos 77079 y 77024, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando hay una fuga o agua de tormenta.',
   introHeading: 'Lotes grandes sobre Memorial',
@@ -32,7 +32,7 @@ export const memorialHubEs: AreaHubExpansion = {
       heading: 'Baños',
       paragraphs: [
         'La [remodelación de baños en Memorial, TX](/es/bathroom-remodeling-memorial-tx) suele ser una suite principal que ya era grande y se actualizó por partes. La regadera, la tina y el lavabo pueden ser tres décadas. Vemos la base, la válvula y el drenaje antes de poner loseta. La impermeabilización va detrás del acabado. Una regadera en otro lugar, sobre losa postensada, espera a que se revisen los cables. Una remodelación en el mismo lugar no corta la losa.',
-        'El vidrio sigue la banqueta que construimos, no un ancho de exhibición. El extractor tiene que salir afuera, porque estos cuartos guardan humedad aunque la casa tenga aire. Un baño de pasillo en la misma casa es más chico y a menudo sigue original. Cotizamos el cuarto que usted señala. Una suite y un medio baño no son un solo monto.',
+        'El vidrio sigue la banqueta que construimos, no un ancho de exhibición. El extractor tiene que salir afuera, porque estos cuartos guardan humedad aunque la casa tenga aire. Un baño de pasillo en la misma casa es más chico y a menudo sigue original. Presupuestamos el cuarto que usted señala. Una suite y un medio baño no son un solo monto.',
       ],
     },
     {
@@ -46,7 +46,7 @@ export const memorialHubEs: AreaHubExpansion = {
       heading: 'Restauración por daño de agua',
       paragraphs: [
         'La [restauración por daño de agua en Memorial, TX](/es/water-damage-restoration-memorial-tx) empieza por dónde entró el agua a esta casa. Un calentador en el ático, una línea en un muro y el agua del bayou que subió a un ala baja son tres mapas distintos. En dos pisos la mancha del techo es una pista, no un diagrama de la conexión de arriba. Abrimos lo que hay que abrir, secamos hasta que las lecturas dicen que la estructura está seca, y separamos las fotos de la demolición de cualquier remodelación posterior.',
-        'Si usted presenta un reclamo, documentamos el daño y le damos a su aseguradora un estimado de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Secar no es remodelar la cocina. Los gabinetes y los pisos, si usted los contrata después de que la casa está seca, son un segundo alcance.',
+        'Si usted presenta un reclamo, documentamos el daño y le damos a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Secar no es remodelar la cocina. Los gabinetes y los pisos, si usted los contrata después de que la casa está seca, son un segundo alcance.',
       ],
     },
   ],
@@ -54,7 +54,7 @@ export const memorialHubEs: AreaHubExpansion = {
   timeline: [
     {
       heading: 'Recorrer una planta baja grande',
-      body: 'La visita cubre la cocina, el comedor que toca, el baño principal y cualquier piso que tenga que correr entre ellos. Anotamos la losa, la electricidad de la isla y si un calentador de ático es parte de la razón de la llamada. El estimado son los cuartos que usted nombró.',
+      body: 'La visita cubre la cocina, el comedor que toca, el baño principal y cualquier piso que tenga que correr entre ellos. Anotamos la losa, la electricidad de la isla y si un calentador de ático es parte de la razón de la llamada. El presupuesto son los cuartos que usted nombró.',
     },
     {
       heading: 'Pedido y después plantilla',
@@ -113,13 +113,13 @@ export const memorialHubEs: AreaHubExpansion = {
     },
     {
       q: '¿Y el agua de Buffalo Bayou?',
-      a: 'El terreno bajo junto al bayou ha recibido agua cuando el bayou subió. Los pads más altos de la misma calle no todos vieron la misma agua. Vemos esta casa. Una fuga de suministro y el agua que sube pueden ser pólizas distintas. Su aseguradora decide la cobertura.',
+      a: 'El terreno bajo junto al bayou ha recibido agua cuando el bayou subió. Los lotes más altos de la misma calle no todos vieron la misma agua. Vemos esta casa. Una fuga de suministro y el agua que sube pueden ser pólizas distintas. Su aseguradora decide la cobertura.',
     },
     {
       q: '¿Cómo planeo el calendario?',
-      a: 'El tiempo de los gabinetes suele marcar el inicio. La piedra sigue a los gabinetes. Un baño que se queda en su drenaje es una secuencia más corta que una regadera que se mueve. El estimado lista ese orden para esta casa. Llame al (713) 909-0034 para pedir un estimado. La cuota de la consulta se condona.',
+      a: 'El tiempo de los gabinetes suele marcar el inicio. La piedra sigue a los gabinetes. Un baño que se queda en su drenaje es una secuencia más corta que una regadera que se mueve. El presupuesto lista ese orden para esta casa. Llame al (713) 909-0034 y solicite un presupuesto. La cuota de la consulta se condona.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Memorial',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Memorial',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

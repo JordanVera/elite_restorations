@@ -39,7 +39,7 @@ export const memorialHub: AreaHubExpansion = {
       heading: 'Floors',
       paragraphs: [
         '[Flooring in Memorial, TX](/wood-flooring-memorial-tx) is often hardwood on the first floor, with tile in the wet rooms and carpet upstairs that has been there since the house was built. [Tile](/tile-flooring-memorial-tx) needs a flat slab. [Vinyl](/vinyl-flooring-memorial-tx) and [laminate](/laminate-flooring-memorial-tx) will telegraph a ridge the carpet hid. We straight-edge the floor on the visit and say what has to be leveled before the material you want will lie down.',
-        'Stairs between the two floors are their own measurement: treads, nosings, and the handrail, not an extension of the bedroom carpet. Oak shade and large glass mean the finish you pick will be seen in strong light. We look at a sample in the room, not only under a store lamp.',
+        'Stairs between the two floors are their own measurement: treads, nosings, and the handrail, not an extension of the bedroom carpet. Oak shade and large glass mean the finish you pick will be seen in strong light. We look at a sample in the room, not only under a store lamp. Houses inside Bunker Hill Village are a separate city, with [wood flooring in Bunker Hill](/wood-flooring-bunker-hill-tx) on that village page.',
       ],
     },
     {

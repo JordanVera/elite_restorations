@@ -56,7 +56,7 @@ export function AreaPageView({
         also: nearbyHeading,
         companyBody: 'lista cada servicio y las páginas de ciudad fuera de este distrito.',
         ctaTitle: `¿Planea un trabajo en ${page.name}?`,
-        ctaBody: `Llame al ${site.phone.display} para pedir un estimado. Trabajamos desde nuestra oficina en el oeste de Houston.`,
+        ctaBody: `Llame al ${site.phone.display} y solicite un presupuesto. Trabajamos desde nuestra oficina en el oeste de Houston.`,
         servicesPath: '/es/services',
         areasPath: '/es/services#areas',
         home: { name: 'Inicio', path: '/es' } as const,
@@ -102,7 +102,7 @@ export function AreaPageView({
       />
 
       {page.hub?.proof ? (
-        <section aria-label={es ? 'Pedir un estimado' : 'Request an estimate'} className="border-t border-border">
+        <section aria-label={es ? 'Solicite un presupuesto' : 'Request an estimate'} className="border-t border-border">
           <div className="gutter mx-auto flex max-w-[120rem] flex-col gap-6 py-10 md:flex-row md:items-end md:justify-between">
             <p className="measure text-lg leading-relaxed">{page.hub.proof}</p>
             <div className="flex flex-col items-start gap-3">
@@ -110,7 +110,7 @@ export function AreaPageView({
                 href={es ? '/es/contact' : '/contact'}
                 className="tap-link underline decoration-foreground/30 underline-offset-[0.45em] hover:decoration-accent-ink"
               >
-                {es ? 'Pedir un estimado' : 'Request an estimate'}
+                {es ? 'Solicite un presupuesto' : 'Request an estimate'}
               </Link>
               <a
                 href={site.phone.href}
@@ -150,7 +150,7 @@ export function AreaPageView({
                       : 'measure text-lg leading-relaxed text-muted-foreground'
                   }
                 >
-                  {paragraph}
+                  <LinkedCopy text={paragraph} />
                 </p>
               ))}
               {page.hub ? null : (
@@ -334,7 +334,7 @@ export function AreaPageView({
               </h2>
             </Reveal>
             <div className="lg:col-span-8">
-              <Faq items={[...page.faqs]} inLanguage={es ? 'es' : 'en'} />
+              <Faq items={[...page.faqs]} inLanguage={es ? 'es-US' : 'en-US'} />
             </div>
           </div>
         </section>
@@ -375,9 +375,9 @@ export function AreaPageView({
         title={page.hub?.ctaTitle ?? copy.ctaTitle}
         body={page.hub?.ctaBody ?? copy.ctaBody}
         href={es ? '/es/contact' : undefined}
-        buttonLabel={es ? 'Pedir un estimado' : undefined}
+        buttonLabel={es ? 'Solicite un presupuesto' : undefined}
         textLabel={es ? 'Envíanos un texto' : undefined}
-        sectionLabel={es ? 'Pedir un estimado' : 'Request an estimate'}
+        sectionLabel={es ? 'Solicite un presupuesto' : 'Request an estimate'}
       />
 
       <JsonLd data={areaPageJsonLd(page, locale)} />

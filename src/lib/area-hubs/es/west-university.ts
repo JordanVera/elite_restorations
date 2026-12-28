@@ -120,6 +120,6 @@ export const westUniversityHubEs: AreaHubExpansion = {
       a: 'Llame al (713) 909-0034 y pida un estimado. La cuota de la consulta se condona. No hay showroom en la ciudad. Empresa familiar en Houston desde 1993. El calendario sigue este lote, incluido cómo llegan los materiales a un acceso corto.',
     },
   ],
-  ctaTitle: 'Pida un estimado en West University',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en West University',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

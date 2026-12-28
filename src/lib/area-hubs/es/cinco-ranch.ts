@@ -119,6 +119,6 @@ export const cincoRanchHubEs: AreaHubExpansion = {
       a: 'El tiempo de los gabinetes suele ser la espera, y después la instalación, la plantilla y las cubiertas. Un drenaje que se mueve añade el trabajo de losa y el permiso del condado cuando hace falta. Llame al (713) 909-0034 para pedir un estimado. La cuota de la consulta se condona. Las semanas son de esta casa, no de la sección de al lado.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Cinco Ranch',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Cinco Ranch',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };
