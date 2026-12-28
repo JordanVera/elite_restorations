@@ -37,7 +37,7 @@ export const approvedV2Meta = {
   "/kitchen-remodeling-copperfield-tx": {
     title: "Copperfield Kitchen Remodel: Cabinets & Countertops",
     description:
-      "Updating a late-1970s Copperfield kitchen? We level the cabinet run, replace cabinets and counters, and keep or open the family room. (713) 909-0034.",
+      "Copperfield kitchen remodel, cabinet replacement, and countertop replacement in late-1970s brick houses. Call (713) 909-0034.",
   },
   "/floor-and-decor-flooring-installation-houston": {
     title: "Floor & Decor Flooring Installation Houston: Tile & LVP",

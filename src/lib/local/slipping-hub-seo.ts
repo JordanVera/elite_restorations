@@ -314,6 +314,124 @@ export const slippingAreaHubSeo: Record<string, AreaOverride> = {
     ],
     postalCodes: ['77301', '77304'],
   },
+  'league-city-tx': {
+    title: 'League City Kitchen & Bath Remodel',
+    description:
+      'League City kitchen, bath, and floor remodeling in 77573, then home restoration. Call (713) 909-0034 today.',
+    lede:
+      'Kitchen, bathroom, and flooring remodeling in League City, in 77573, is scheduled from our office in west Houston. Home restoration follows when a leak or storm water is the reason for the call.',
+    heroTitle: ['Kitchen, bath, and floor remodeling', 'in League City, TX'],
+    aboutHeading: 'League City kitchens, baths, and interior renovations.',
+    servicesHeading: 'League City kitchens, baths, floors, and restoration.',
+    servicesIntro:
+      'Kitchens, baths, and floors lead. Home restoration is the work that starts with drying, not with a finish selection.',
+    paragraphs: [
+      'League City remodeling starts with the kitchen, the bathroom, the floors, and the interior renovations in those rooms. Restoration comes second, after a leak or storm water. Searchers asking for home restoration or home restoration near League City still need the remodel pages first when the house is dry. Searchers asking for bathroom mirror installation in League City, TX, are usually in a bath remodel: the vanity, the light, and the mirror are planned with that wet room. See [kitchen remodeling in League City](/kitchen-remodeling-league-city-tx), [bathroom remodeling in League City](/bathroom-remodeling-league-city-tx), [wood flooring in League City](/wood-flooring-league-city-tx), [vinyl flooring in League City](/vinyl-flooring-league-city-tx), [kitchen remodeling](/kitchen-remodeling), and [bathroom remodeling](/bathroom-remodeling).',
+      'League City is its own city along Interstate 45, mostly in Galveston County, with a portion in Harris County. 77573 is the ZIP code on this page. The older town sits near Main Street and FM 518. Later sections, including houses nearer Clear Lake, are larger two-story slabs, many of them post-tension. League City issues its own permits. Interior remodeling stays inside the existing footprint. We do not add a room or pour a new slab as part of that remodel.',
+      'Kitchens in the newer houses were built open to the family room. An older house near FM 518 can still be a separate cook room on a conventional slab. Baths are waterproofed before tile. Floors are wood, tile, vinyl, or laminate, after we see whether the slab is flat enough. The drive from our office in west Houston is Interstate 45 south. There is no League City office. The crew comes to the property.',
+      'Clear Creek and the bay are the water geography. Low ground near the creek has taken storm water in past tropical storms. Wind off Galveston Bay is a roof and exterior question, and it sits behind the remodel on this page. A remodel and a water-damage dry-out are different visits. We document the damage and work with your insurance company as your contractor. We are not public adjusters. Your insurer decides coverage.',
+      'See [water damage restoration in League City](/water-damage-restoration-league-city-tx), [water damage restoration](/water-damage-restoration), and [Friendswood](/friendswood-tx) when the address is the next city south. Call (713) 909-0034 to request an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston.',
+    ],
+    faqs: [
+      {
+        q: 'Do you remodel League City kitchens, baths, and floors?',
+        a: 'Yes. Those rooms lead the work: cabinets and counters, showers and vanities, and wood, tile, vinyl, and laminate. Home restoration is the next call when the house is wet. 77573 is the ZIP code named on this page.',
+      },
+      {
+        q: 'Can you install a bathroom mirror in League City, TX?',
+        a: 'Yes, as part of the bathroom remodel. The mirror, the vanity, and the light are measured to the room after the wet wall is planned. A mirror hung on a wall that is still open is a finish item, not a separate construction trade.',
+      },
+      {
+        q: 'Who permits work in League City?',
+        a: 'League City issues its own permits. Most of the city is in Galveston County, and a portion is in Harris County. We confirm the address before we pull a permit.',
+      },
+      {
+        q: 'What should a home restoration call in League City include?',
+        a: 'Where the water entered this house. Low ground near Clear Creek has taken storm water in past tropical storms. A supply leak is a different visit. We are not public adjusters. Your insurer decides coverage. Call (713) 909-0034 to request an estimate.',
+      },
+    ],
+    postalCodes: ['77573'],
+  },
+  'upper-kirby-tx': {
+    title: 'Upper Kirby Kitchen & Bath Remodel',
+    description:
+      'Upper Kirby kitchen, bath, floor, and finish carpentry remodeling in 77098, then restoration. Call (713) 909-0034.',
+    lede:
+      'Kitchen, bathroom, flooring, and finish carpentry remodeling in Upper Kirby, in 77098, is scheduled from our office in west Houston. Restoration follows when a leak or storm water is the reason for the call.',
+    heroTitle: ['Kitchen, bath, floors, and trim', 'in Upper Kirby, TX'],
+    aboutHeading: 'Upper Kirby houses, townhomes, and interior updates.',
+    servicesHeading: 'Upper Kirby kitchens, baths, floors, and carpentry.',
+    servicesIntro:
+      'Kitchens, baths, floors, and finish carpentry lead. Restoration is the call when the house is wet and has to dry before anything is finished.',
+    paragraphs: [
+      'Upper Kirby remodeling starts with the kitchen, the bathroom, the floors, the finish carpentry, and the interior updates in those rooms. Restoration comes second. Searchers asking for a handyman in Upper Kirby are often asking about trim, a sticking interior door, or a small repair that belongs with a remodel. Searchers asking for roofers in Upper Kirby still have roofing linked below, after the remodel work. See [kitchen remodeling in Upper Kirby](/kitchen-remodeling-upper-kirby-tx), [bathroom remodeling in Upper Kirby](/bathroom-remodeling-upper-kirby-tx), [wood flooring in Upper Kirby](/wood-flooring-upper-kirby-tx), [carpentry in Upper Kirby](/carpentry-upper-kirby-tx), [kitchen remodeling](/kitchen-remodeling), and [carpentry](/carpentry).',
+      'Upper Kirby runs along Kirby Drive inside the Loop, in Harris County, east of our office in west Houston. Greenway sits on the north side of this same area, and 77098 is the ZIP code for this page. The houses and townhomes here are in Houston. West University Place is the city farther south and issues its own permits. Older houses may stand on piers. Townhomes and rebuilds are usually slab, and many of them are tall and narrow. Interior remodeling stays inside the existing footprint.',
+      'Rooms in the older houses are modest, and the walls are not always square. We measure before we order cabinets, counters, or tile. A kitchen is planned as one room. A bathroom is waterproofed before the finish. Finish carpentry matches the casing and the stair that the house already has. The drive is Westheimer from our office in west Houston. Streets are tight, and trees shade the curb. There is no Upper Kirby storefront.',
+      'Some streets have deed restrictions. Townhome associations, where they exist, usually watch the street side. A kitchen or a bathroom inside the house is usually outside that review. A permit, when the work needs one, is a City of Houston permit. Spring hail and hard rain are the weather on these blocks. A leak under a pier house and water that came in from outside are different visits. We are not public adjusters. Your insurer decides coverage.',
+      'See [River Oaks](/river-oaks-tx), [Rice Village](/rice-village-tx), and [roofing in Upper Kirby](/roofing-upper-kirby-tx) when the roof is the job. Call (713) 909-0034 to request an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston.',
+    ],
+    faqs: [
+      {
+        q: 'Do you remodel Upper Kirby kitchens, baths, floors, and trim?',
+        a: 'Yes. Kitchen, bathroom, flooring, and finish carpentry lead. Interior updates in older houses and tall townhomes are measured at the address. Restoration follows when a leak is the reason for the call. 77098 is the ZIP code named on this page.',
+      },
+      {
+        q: 'Do you handle handyman-style carpentry in Upper Kirby?',
+        a: 'Finish carpentry is the work: trim, interior doors, stairs, and built-ins cut to the house. A small repair can sit with a remodel. We do not treat Upper Kirby as a general handyman list. The visit names the rooms.',
+      },
+      {
+        q: 'Who permits work in Upper Kirby?',
+        a: 'The City of Houston, when the work needs a permit. West University Place farther south issues its own permits. Some streets have deed restrictions. A townhome association, where one exists, usually watches the street side.',
+      },
+      {
+        q: 'How do you handle water damage in Upper Kirby?',
+        a: 'We start with where the water entered this house. A leak under a pier house and water from outside can be different policies. We are not public adjusters. Your insurer decides coverage. Call (713) 909-0034 to request an estimate.',
+      },
+    ],
+    postalCodes: ['77098'],
+  },
+  'west-university-tx': {
+    title: 'West University Kitchen Remodel',
+    description:
+      'West University Place kitchen remodel and wood floor repairs in 77005, then restoration. Call (713) 909-0034 today.',
+    lede:
+      'Kitchen, bathroom, wood flooring, and interior remodeling in West University Place, in 77005, is scheduled from our office in west Houston. Restoration follows when a leak or storm water is the reason for the call.',
+    heroTitle: ['Kitchen, bath, and wood floor remodeling', 'in West University Place, TX'],
+    aboutHeading: 'West University kitchens, baths, and wood floor repairs.',
+    servicesHeading: 'West University kitchens, baths, and wood floors.',
+    servicesIntro:
+      'Kitchens, baths, and wood floors lead. Restoration is the path when the house has to dry first.',
+    paragraphs: [
+      'West University remodeling starts with the kitchen, the bathroom, the wood floors, the floor repairs, and the interior renovations in those compact rooms. Restoration comes second. Searchers asking for a West University kitchen remodel are asking about a cottage kitchen under one window, or a later house built to the setbacks. Searchers asking for wood floor repairs in West University need thickness, soft boards, and the step at a later addition checked before anyone talks about sanding. See [kitchen remodeling in West University](/kitchen-remodeling-west-university-tx), [bathroom remodeling in West University](/bathroom-remodeling-west-university-tx), [wood flooring in West University](/wood-flooring-west-university-tx), [kitchen remodeling](/kitchen-remodeling), and [wood flooring](/wood-flooring).',
+      'West University Place is its own city in Harris County, inside the Loop, near Rice Village and Bellaire, east of our office in west Houston. 77005 is the ZIP code for this page. Original houses may be pier-and-beam. Rebuilds are commonly slab. Older walls are not always square, and plaster does not patch like drywall. West University Place issues its own permits. That desk is not the City of Houston counter. Interior remodeling stays inside the existing footprint. We do not add a room as part of that kitchen or floor.',
+      'A cottage kitchen starts with out-of-square corners and a sink that may still sit under a single window. Opening the room to the dining space is a beam and a floor question. Cabinets are scribed to plaster that is not flat. Wood floors in the older houses are a conversation about which boards are thick enough to sand, which are soft over a pier, and how the floor meets a later addition. Door swings on a small lot are already tight, so a thicker floor is checked against every door we are keeping.',
+      'The drive is the Westpark Tollway east from our office in west Houston. Streets are tight. There is no West University storefront. Brays Bayou is the drainage corridor. Low ground nearer the bayou has taken storm water in past tropical storms. A leak under a cottage and water that rose outside are different visits. We are not public adjusters. Your insurer decides coverage.',
+      'Nearby houses are different plans: [Bellaire](/bellaire-tx), [River Oaks](/river-oaks-tx), and [Rice Village](/rice-village-tx). Call (713) 909-0034 to request an estimate. Elite Restorations is family-owned and has been serving Houston since 1993. Estimates are scheduled from our office in west Houston.',
+    ],
+    faqs: [
+      {
+        q: 'Do you remodel West University kitchens, baths, and wood floors?',
+        a: 'Yes. Compact cottage kitchens, later rebuilt rooms, primary baths, and wood floor repairs are the remodel work. Restoration follows when a leak is the job. 77005 is the ZIP code named on this page.',
+      },
+      {
+        q: 'Can you repair wood floors in West University Place?',
+        a: 'Yes, after we see the boards and the joists or the slab. Soft spots over a pier, a floor sanded thin, and a step at a later addition are different repairs. Sanding is the plan only when the boards are sound.',
+      },
+      {
+        q: 'Can you remodel a West University kitchen?',
+        a: 'Yes. A cottage kitchen under one window and a taller rebuilt kitchen on the next lot are different drawings. Cabinets are scribed to the walls that are there. Opening a dining wall is structure, not paint.',
+      },
+      {
+        q: 'Who permits work in West University Place?',
+        a: 'West University Place issues its own permits when the work needs one. That desk is separate from Houston and from Bellaire. We confirm the address.',
+      },
+      {
+        q: 'How do you handle water damage in West University?',
+        a: 'We start with where the water entered this house. A leak under a cottage and water from Brays Bayou can be different policies. We are not public adjusters. Your insurer decides coverage. Call (713) 909-0034 to request an estimate.',
+      },
+    ],
+    postalCodes: ['77005'],
+  },
 };
 
 const blocked =
