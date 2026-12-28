@@ -1,6 +1,7 @@
 import 'server-only';
 
 import { esAreaCopy, type EsKind } from '@/lib/es/city-area-copy';
+import { spanishCounty, spanishRoads } from '@/lib/es/place-facts';
 import { cityPageExtra } from '@/lib/local/city-extras';
 import { kitchenSpanish } from '@/lib/local/kitchen';
 import { isSpanishCityArea, spanishCityAreaSlugs } from '@/lib/city-landing-locales';
@@ -679,7 +680,7 @@ const trades: readonly Trade[] = [
       },
       {
         q: '¿La pintura va con la cocina?',
-        a: 'Sí, cuando el drywall ya está listo. Llame al (713) 909-0034.',
+        a: 'Sí, cuando el drywall ya está listo. Llame al (713) 909-0034 y solicite un presupuesto.',
       },
     ],
   },
@@ -845,12 +846,16 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
   const name = profile.name;
   const kind = area.kind[trade.kind];
   const service = esServiceNames[trade.slug];
-  const say = (text: string) => fill(text, name, kind, service);
+  const localKind =
+    trade.slug === 'painting-drywall-repair'
+      ? `En ${name} vemos si el drywall es un parche o un cuarto completo, y un muro de una fuga se cierra solo cuando está seco.`
+      : kind;
+  const say = (text: string) => fill(text, name, localKind, service);
   const miles = areaMiles(profile);
-  const drive = `${name} queda a unas ${miles} millas ${area.direction}, en línea recta hasta ${profile.landmark}. El camino habitual es ${profile.roads}. ${area.route}`;
+  const drive = `${name} queda a unas ${miles} millas ${area.direction}, en línea recta hasta ${profile.landmark}. El camino habitual es ${spanishRoads(profile.roads)}. ${area.route}`;
   const paragraphs = [
     `El trabajo de ${service.toLowerCase()} en ${name} sale de la casa que visitamos, no del nombre del lugar. ${area.housing}`,
-    `${area.climate} ${kind}`,
+    `${area.climate} ${localKind}`,
     area.permits,
     say(trade.craft),
     say(trade.sequence),
@@ -868,7 +873,7 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
   const overlapNote = spanishOverlapNote(trade.slug, areaSlug, name);
   if (overlapNote) paragraphs.push(overlapNote);
   paragraphs.push(
-    `Una nota sobre ${name}: la visita confirma la cimentación, el acceso y si alguna revisión aplica a esta dirección. ${area.housesNote} describe la zona y describe mal una sola casa. El plan se escribe después de ver la propiedad, incluido el detalle que no sale en una foto del anuncio. ${kind} Llame al (713) 909-0034 cuando quiera agendar ${service.toLowerCase()}.`,
+    `Una nota sobre ${name}: la visita confirma la cimentación, el acceso y si alguna revisión aplica a esta dirección. ${area.housesNote.replace(/\.$/, '')} describe la zona y describe mal una sola casa. El plan se escribe después de ver la propiedad, incluido el detalle que no sale en una foto del anuncio. ${localKind} Llame al (713) 909-0034 cuando quiera agendar ${service.toLowerCase()}. Solicite un presupuesto en esa llamada.`,
   );
   const n = hashString(`${trade.slug}:${areaSlug}`);
   const faqs = trade.faqs.map((faq) => ({ q: say(faq.q), a: say(faq.a) }));
@@ -899,12 +904,12 @@ function buildOne(trade: Trade, areaSlug: string): LocalLanding {
     cityServiceLinks: extra.cityServiceLinks,
     projectStory: extra.story,
     facts: [
-      { label: 'Condado', value: `${name} queda ${profile.county}.` },
+      { label: 'Condado', value: `${name} queda ${spanishCounty(profile.county)}.` },
       { label: 'Casas', value: area.housesNote },
       { label: 'Clima', value: area.climateNote },
       {
         label: 'Desde Houston',
-        value: `Unas ${miles} millas ${area.direction}, hasta ${profile.landmark}. El camino habitual es ${profile.roads}.`,
+        value: `Unas ${miles} millas ${area.direction}, hasta ${profile.landmark}. El camino habitual es ${spanishRoads(profile.roads)}.`,
       },
     ],
   };
@@ -915,6 +920,18 @@ function withPriorityMeta(page: LocalLanding): LocalLanding {
     const meta = riverOaksMetaEs[page.serviceSlug as keyof typeof riverOaksMetaEs];
     if (!meta) throw new Error(`Missing Spanish River Oaks meta for ${page.serviceSlug}`);
     return { ...page, title: meta.title, description: meta.description };
+  }
+  if (page.areaSlug === 'rosenberg' && page.serviceSlug === 'painting-drywall-repair') {
+    return {
+      ...page,
+      title: 'Pintura y drywall en Rosenberg, TX',
+      description:
+        'Pintura y drywall en Rosenberg, TX. Parches, muros de una fuga y pintura del cuarto. Pueblo viejo y losas nuevas. Solicite un presupuesto: (713) 909-0034.',
+      paragraphs: [
+        ...page.paragraphs,
+        'La [remodelación en Rosenberg](/es/rosenberg-tx) cubre la casa completa. Esta página es la pintura y el drywall: un parche, un cuarto o el cierre de un muro que ya está seco. También vea la [remodelación de cocinas en Rosenberg](/es/kitchen-remodeling-rosenberg-tx) y la [remodelación de baños en Rosenberg](/es/bathroom-remodeling-rosenberg-tx).',
+      ],
+    };
   }
   const meta = priorityNeighborhoodMeta('es', page.areaSlug, page.serviceSlug);
   return meta ? { ...page, title: meta.title, description: meta.description } : page;

@@ -77,7 +77,7 @@ export function SiteHeader() {
             data-size="default"
             className={cx(buttonVariants({ variant: 'accent' }), 'hidden lg:inline-flex')}
           >
-            {es ? 'Pedir un estimado' : 'Request estimate'}
+            {es ? 'Solicite un presupuesto' : 'Request estimate'}
             <IconArrowUpRight className="arrow" />
           </SiteLink>
           <MobileNavGate className="lg:hidden" />

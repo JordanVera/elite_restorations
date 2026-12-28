@@ -119,6 +119,6 @@ export const energyCorridorHubEs: AreaHubExpansion = {
       a: 'Llame al (713) 909-0034. La cuota de la consulta se condona. No hay showroom en el corredor. Empresa familiar en Houston desde 1993. Diga si la propiedad es una casa o un townhome cuando llame.',
     },
   ],
-  ctaTitle: 'Pida un estimado en el Energy Corridor',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en el Energy Corridor',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

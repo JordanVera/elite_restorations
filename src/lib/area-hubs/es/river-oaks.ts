@@ -4,15 +4,15 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const riverOaksHubEs: AreaHubExpansion = {
   slug: 'river-oaks',
   h1: ['Cocinas a medida y cuartos formales', 'en River Oaks'],
-  title: 'River Oaks: baños, pisos y cocinas',
+  title: 'Remodelación en River Oaks, TX',
   description:
-    'Remodelación de baños, pisos y cocinas en River Oaks, TX, en casas a medida y cuartos formales, luego daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en River Oaks, TX. Casas a medida y cuartos formales. Solicite un presupuesto: (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en River Oaks, incluidos 77019 y 77027, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando hay una fuga o agua de tormenta.',
   introHeading: 'Cuartos formales y tramos largos',
   intro: [
     'River Oaks es un vecindario de Houston dentro del Loop, al este de nuestra oficina en el oeste de Houston. Las casas son residencias a medida y casas de predio más viejas, con más perfil de madera y más cuartos formales que un plano de suburbio. La remodelación de cocinas en River Oaks, TX suele ser un tramo largo de gabinetes, una despensa o una puerta de servicio, y un comedor que la cocina todavía tiene que respetar. No tratamos la planta baja como una sola caja abierta salvo que usted lo quiera y la estructura lo permita. La madera de las aperturas se mide, porque un chambrán nuevo que ignora el perfil viejo es lo que se nota.',
-    'Las cimentaciones no son de un solo tipo. Las casas viejas pueden estar sobre pilares. El trabajo posterior puede ser losa, incluidas adiciones que dejaron un escalón que la alfombra tapaba. Identificamos la estructura antes de dibujar un drenaje en un lugar nuevo. Un ala de pilares a veces puede tomar una línea movida desde abajo. Un ala de losa no, sin un corte. El piso puede ser duela en los cuartos de recibo, piedra o loseta en una galería, y otra cosa en un pasillo de servicio. Cada encuentro de esos materiales es un detalle, no un después.',
+    'Las cimentaciones no son de un solo tipo. Las casas viejas pueden estar sobre pilares. El trabajo posterior puede ser losa, incluidas alas posteriores que dejaron un escalón que la alfombra tapaba. Identificamos la estructura antes de dibujar un drenaje en un lugar nuevo. Un ala de pilares a veces puede tomar una línea movida desde abajo. Un ala de losa no, sin un corte. El piso puede ser duela en los cuartos de recibo, piedra o loseta en una galería, y otra cosa en un pasillo de servicio. Cada encuentro de esos materiales es un detalle, no un después.',
     'El vecindario está dentro de la Ciudad de Houston. Un permiso, cuando el trabajo lo necesita, es de la Ciudad de Houston. Algunas propiedades también tienen una restricción de escritura o una revisión de los propietarios para lo que ve la calle. Leemos la dirección y preguntamos antes de pedir materiales de exterior. Una cocina o un baño por dentro suele quedar fuera de esa revisión. El camino es Westheimer o San Felipe, hacia River Oaks Boulevard. No hay showroom en River Oaks. Dejar una entrega de piedra en un acceso con jardín se planea, no se supone.',
     'Buffalo Bayou pasa cerca. El terreno bajo junto al bayou ha recibido agua cuando el bayou subió. Las casas más lejos del bayou no todas vieron la misma agua. Una fuga de suministro en un muro y el agua de afuera pueden ser pólizas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. La visita se agenda desde nuestra oficina en el oeste de Houston, y el alcance es esta casa.',
     'Dentro del Loop, las páginas de remodelación cercanas son otras casas. Vea la [remodelación de baños en Memorial](/es/bathroom-remodeling-memorial-tx), los [pisos de madera en West University](/es/wood-flooring-west-university-tx) y la [remodelación de baños en Bellaire](/es/bathroom-remodeling-bellaire-tx), además de [Memorial](/es/memorial-tx), [West University](/es/west-university-tx) y [Bellaire](/es/bellaire-tx).',
@@ -39,14 +39,14 @@ export const riverOaksHubEs: AreaHubExpansion = {
       heading: 'Pisos',
       paragraphs: [
         'Los [pisos en River Oaks, TX](/es/wood-flooring-river-oaks-tx) en los cuartos de recibo suelen ser duela que ya se lijó más de una vez. Vemos el espesor y las copas o los hundimientos antes de recomendar otro lijado. La [loseta](/es/tile-flooring-river-oaks-tx) y la piedra de galerías y baños necesitan una base pareja. El [vinil](/es/vinyl-flooring-river-oaks-tx) y el [laminado](/es/laminate-flooring-river-oaks-tx) son la respuesta correcta en algunos cuartos de servicio y la incorrecta bajo una apertura formal. Decimos cuál cuarto es cuál.',
-        'Escaleras, descansos y la nariz de un escalón hacia un solario se miden aparte del piso plano. Un espesor nuevo que atrapa una puerta francesa se corrige en el estimado, no el día de la instalación. El brillo se mira con esta luz, bajo estos árboles, no solo en un almacén.',
+        'Escaleras, descansos y la nariz de un escalón hacia un solario se miden aparte del piso plano. Un espesor nuevo que atrapa una puerta francesa se corrige en el presupuesto, no el día de la instalación. El brillo se mira con esta luz, bajo estos árboles, no solo en un almacén.',
       ],
     },
     {
       heading: 'Restauración por daño de agua',
       paragraphs: [
         'La [restauración por daño de agua en River Oaks, TX](/es/water-damage-restoration-river-oaks-tx) en una casa grande puede viajar. Una falla de suministro en un ala de baños puede manchar un techo de abajo y un clóset que nadie revisó. Mapeamos cuartos, incluidos los que se ven bien desde el pasillo, y secamos hasta que los medidores coinciden. El agua del bayou en un ala baja se documenta como un evento distinto de una fuga interior. El yeso y el lambrín se abren solo hasta donde la humedad lo pide, y no se parchan hasta que el armado está seco.',
-        'Las fotos y el estimado de reparación pueden ir a su aseguradora. No somos ajustadores públicos. Su aseguradora decide la cobertura. La restauración no es una remodelación de los cuartos de recibo. Cualquier acabado que usted contrate después del secado se escribe como ese trabajo.',
+        'Las fotos y el presupuesto de reparación pueden ir a su aseguradora. No somos ajustadores públicos. Su aseguradora decide la cobertura. La restauración no es una remodelación de los cuartos de recibo. Cualquier acabado que usted contrate después del secado se escribe como ese trabajo.',
       ],
     },
   ],
@@ -54,7 +54,7 @@ export const riverOaksHubEs: AreaHubExpansion = {
   timeline: [
     {
       heading: 'Un recorrido de los cuartos que se tocan',
-      body: 'Vemos la cocina, el comedor, los baños que usted nombró y los pisos entre ellos. Se anotan la estructura, los drenajes y el perfil de madera que quiere conservar. El estimado son esos cuartos. Una suposición de toda la casa desde la banqueta no es un estimado.',
+      body: 'Vemos la cocina, el comedor, los baños que usted nombró y los pisos entre ellos. Se anotan la estructura, los drenajes y el perfil de madera que quiere conservar. El presupuesto son esos cuartos. Una suposición de toda la casa desde la banqueta no es un presupuesto.',
     },
     {
       heading: 'Permiso de Houston y plazos largos',
@@ -116,10 +116,10 @@ export const riverOaksHubEs: AreaHubExpansion = {
       a: 'El secado va primero. Buffalo Bayou es la pregunta de drenaje del terreno bajo, y una fuga interior de suministro es otro mapa. Su aseguradora decide la cobertura. Reparamos lo que usted contrata después de que la estructura está seca.',
     },
     {
-      q: '¿Cómo pido un estimado?',
+      q: '¿Cómo solicito un presupuesto?',
       a: 'Llame al (713) 909-0034. La cuota de la consulta se condona. No hay showroom en River Oaks. Empresa familiar en Houston desde 1993. El tiempo de los gabinetes a medida es parte del calendario que escribimos.',
     },
   ],
-  ctaTitle: 'Pida un estimado en River Oaks',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en River Oaks',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

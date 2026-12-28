@@ -294,7 +294,9 @@ export function assertHubSet(locale: 'en' | 'es', hubs: readonly AreaHubExpansio
       if (!hub.proof?.includes('4.8 estrellas de 91 reseñas de Google')) {
         errors.push(`${label} missing the Spanish review line`);
       }
-      if (!/pida un estimado/i.test(hub.ctaBody)) errors.push(`${label} CTA does not request an estimate`);
+      if (!/solicite un presupuesto/i.test(hub.ctaBody)) {
+        errors.push(`${label} CTA does not request an estimate`);
+      }
     }
     if (!hub.ctaBody.includes('(713) 909-0034')) errors.push(`${label} CTA is missing the phone`);
     const adjuster = locale === 'es' ? 'No somos ajustadores públicos.' : 'We are not public adjusters.';
