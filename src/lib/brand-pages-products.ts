@@ -255,12 +255,12 @@ const stoneEn = {
   path: "/expo-stone-countertops-houston",
   enPath: "/expo-stone-countertops-houston",
   esPath: "/es/expo-stone-countertops-houston",
-  metaTitle: "Houston Countertop Installation",
+  metaTitle: "Expo Stones Houston Countertops",
   description:
-    "Houston countertop installation for kitchen and bath remodels. Expo Stone quartz, granite, quartzite, and marble. Call (713) 909-0034.",
+    "Expo Stones Houston: pick quartz, granite, or marble at the yard. We template, set the top and sink, and check for leaks. Call (713) 909-0034.",
   eyebrow: "Expo Stone",
-  title: ["Expo Stone countertops", "in Houston."],
-  lede: `Want new countertops in Houston? Elite Restorations installs quartz, granite, quartzite, and marble countertops from Expo Stone for kitchens and bathrooms, cut to fit the cabinets you already have. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
+  title: ["Expo Stones Houston", "quartz, granite, and marble."],
+  lede: `Looking at Expo Stones in Houston? Elite Restorations installs quartz, granite, quartzite, and marble countertops from Expo Stone for kitchens and bathrooms, cut to fit the cabinets you already have. We've been a family-owned Houston company since 1993. Call ${phone} to schedule an estimate.`,
   crumbs: [
     { name: "Services", path: "/services" },
     { name: "Countertops", path: "/countertops" },
@@ -274,7 +274,7 @@ const stoneEn = {
   sections: [
     {
       eyebrow: "The stone",
-      heading: "Granite, quartz, quartzite, and marble.",
+      heading: "Expo Stones Houston: granite, quartz, quartzite, and marble.",
       paragraphs: [
         "Expo Stone is a Houston supplier with a yard on the west Sam Houston Parkway, at 1055 W Sam Houston Pkwy N. The slabs on their lists include granite, quartz, quartzite, and marble. Granite names that have been on that list include Uba Tuba, Alaska White, Dallas White, and Kashmir Cream. Quartz names include Grey Sparkle, Calcutta Gold, Concrete, and White Fusion. Quartzite names include Taj Mahal, Macaubas, White Macaubas, and London Smoke. Marble names include Calacatta, Statuario, Arabescato, and White Carrara. The yard changes. We confirm what is actually there before anything is templated.",
         "Quartz is a manufactured surface, more even from slab to slab, and lemon or vinegar does not etch it the way those liquids etch marble. Keep hot pans off quartz. Granite is natural stone, sealed, and each slab moves in color. Quartzite is also natural stone. A similar name still leaves it a different product from quartz, and the slab you picked is the one to judge for sealer and variation. Marble will mark with acid. We say that in the kitchen, before it is ordered, because a photo of Statuario hides the etching you will live with. Expo Stone, Floor & Decor, and Sherwin-Williams are trademarks of their owners, and we are an independent contractor.",

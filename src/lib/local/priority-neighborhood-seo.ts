@@ -41,9 +41,9 @@ export const priorityNeighborhoodMetaEn: Record<
 > = {
   memorial: {
     'kitchen-remodeling': {
-      title: 'Memorial Kitchen Remodeling',
+      title: 'Memorial Kitchen Remodel & Renovation',
       description:
-        'Memorial kitchen remodeling in TX: cabinets, counters, and a layout drawn with the dining room. Family-owned since 1993. Call (713) 909-0034.',
+        'Memorial kitchen renovation and cabinet replacement in TX: cabinets, counters, and a layout drawn with the dining room. Call (713) 909-0034.',
     },
     'bathroom-remodeling': {
       title: 'Memorial Bathroom Remodeling',

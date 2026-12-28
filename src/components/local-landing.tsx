@@ -212,9 +212,11 @@ export function LocalLandingView({
         title={
           hub
             ? riverOaksHeading(landing.title, es ? 'es' : 'en')
-            : es
-              ? [serviceName, `en ${placeLabel}`]
-              : [service.name, `in ${placeLabel}`]
+            : !es && landing.areaSlug === 'memorial' && landing.serviceSlug === 'kitchen-remodeling'
+              ? ['Memorial kitchen renovation', 'and cabinet replacement']
+              : es
+                ? [serviceName, `en ${placeLabel}`]
+                : [service.name, `in ${placeLabel}`]
         }
         lede={landing.lede}
         crumbs={
@@ -736,9 +738,11 @@ export function LocalLandingView({
           '@type': 'Service',
           name: hub
             ? landing.title
-            : es
-              ? `${serviceName} en ${placeLabel}`
-              : `${service.name} in ${placeLabel}`,
+            : !es && landing.areaSlug === 'memorial' && landing.serviceSlug === 'kitchen-remodeling'
+              ? 'Memorial kitchen renovation and cabinet replacement'
+              : es
+                ? `${serviceName} en ${placeLabel}`
+                : `${service.name} in ${placeLabel}`,
           serviceType: service.name,
           description: landing.description,
           url: absoluteUrl(path),

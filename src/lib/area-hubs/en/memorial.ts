@@ -24,7 +24,7 @@ export const memorialHub: AreaHubExpansion = {
     {
       heading: 'Kitchens',
       paragraphs: [
-        'A [kitchen remodeling in Memorial, TX](/kitchen-remodeling-memorial-tx) job is usually a large room that still shares a wall or a wide opening with a formal dining room. We draw the island with that room, including the light from the back windows and the path to the fridge. Cabinet length is the price driver more than the neighborhood name, and we measure the runs before we talk about a door style. Seams in the stone are planned out of the worst light, and the slab is templated after the cabinets are set and level.',
+        'A [kitchen remodeling in Memorial, TX](/kitchen-remodeling-memorial-tx) job is usually a large room that still shares a wall or a wide opening with a formal dining room. Memorial kitchen renovation often starts with cabinet replacement, then counters. We draw the island with that room, including the light from the back windows and the path to the fridge. Cabinet length is the price driver more than the neighborhood name, and we measure the runs before we talk about a door style. Seams in the stone are planned out of the worst light, and the slab is templated after the cabinets are set and level.',
         'Power for the island, the vent, and a panel-ready refrigerator are in the drawing before demolition. An older cooktop that sits against a wall is a different job from an island range with a new hood. The floor that leaves the kitchen and enters the family room has to be one height, or an intentional transition. We do not discover that at the end.',
       ],
     },

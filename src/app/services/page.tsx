@@ -65,6 +65,20 @@ export default function ServicesPage() {
             Houston permit handling
             <IconArrowUpRight className="size-4" aria-hidden />
           </SiteLink>
+          <SiteLink
+            href="/kitchen-remodeling-memorial-tx"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Kitchen remodeling in Memorial
+            <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
+          <SiteLink
+            href="/expo-stone-countertops-houston"
+            className="tap-link items-center gap-2 text-sm underline decoration-foreground/30 underline-offset-[0.5em] transition-colors hover:decoration-accent-ink"
+          >
+            Expo Stones countertops in Houston
+            <IconArrowUpRight className="size-4" aria-hidden />
+          </SiteLink>
         </div>
       </PageHero>
 
