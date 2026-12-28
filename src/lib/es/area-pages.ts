@@ -33,11 +33,46 @@ function servicesFor(areaSlug: string): AreaPage['services'] {
 }
 
 function remodelingTitleEs(name: string) {
-  const candidates = [`${name}: cocinas, baños y pisos`, `${name}: remodelación`, name];
+  const candidates = [
+    `Remodelación de cocinas en ${name}`,
+    `Remodelación en ${name}, TX`,
+    `${name}: cocinas, baños y pisos`,
+    `${name}: remodelación`,
+    name,
+  ];
   const title = candidates.find((candidate) => titleFits(candidate));
   if (!title) throw new Error(`No Spanish remodeling title fits: ${name}`);
   return title;
 }
+
+const spanishHubMeta: Record<string, { title: string; description: string }> = {
+  conroe: {
+    title: 'Remodelación de cocinas en Conroe',
+    description:
+      'Remodelación de cocinas, baños y pisos en Conroe, TX, 77301 y 77304. Centro viejo y casas nuevas hacia el lago. Solicite un presupuesto: (713) 909-0034.',
+  },
+  'rice-village': {
+    title: 'Remodelación en Rice Village',
+    description:
+      'Remodelación de cocinas, baños y pisos en Rice Village, Houston, 77005. Cottages sobre pilotes junto a Kirby. Solicite un presupuesto: (713) 909-0034.',
+  },
+};
+
+const nearbyAlsoEs: Record<string, readonly { href: string; label: string }[]> = {
+  conroe: [
+    { href: '/es/the-woodlands-tx', label: 'The Woodlands' },
+    { href: '/es/kitchen-remodeling-conroe-tx', label: 'Cocinas en Conroe' },
+    { href: '/es/bathroom-remodeling-conroe-tx', label: 'Baños en Conroe' },
+    { href: '/es/painting-drywall-repair-conroe-tx', label: 'Pintura y drywall en Conroe' },
+  ],
+  'rice-village': [
+    { href: '/es/west-university-tx', label: 'West University' },
+    { href: '/es/river-oaks-tx', label: 'River Oaks' },
+    { href: '/es/the-heights-tx', label: 'The Heights' },
+    { href: '/es/kitchen-remodeling-rice-village-tx', label: 'Cocinas en Rice Village' },
+    { href: '/es/bathroom-remodeling-rice-village-tx', label: 'Baños en Rice Village' },
+  ],
+};
 
 const esServiceRank = new Map<string, number>(
   generalAreaServiceOrder.map((slug, index) => [slug, index]),
@@ -109,13 +144,18 @@ function generalEsPages(): readonly AreaPage[] {
       slug: `${note.areaSlug}-tx`,
       path: `/es/${note.areaSlug}-tx`,
       name: note.name,
-      title: hub?.title ?? remodelingTitleEs(note.name),
-      description: hub?.description ?? hubDescriptionEs(note.name, note.areaSlug, note.description),
+      title: hub?.title ?? spanishHubMeta[note.areaSlug]?.title ?? remodelingTitleEs(note.name),
+      description:
+        hub?.description ??
+        spanishHubMeta[note.areaSlug]?.description ??
+        hubDescriptionEs(note.name, note.areaSlug, note.description),
       lede: hub?.lede ?? note.lede,
       paragraphs: hub?.intro ?? note.paragraphs,
       faqs: hub?.faqs ?? note.faqs,
       services: servicesForOrdered(note.areaSlug),
-      also: county ? [...coreAlsoEs, ...fortBendCityLinksEs] : coreAlsoEs,
+      also: county
+        ? [...coreAlsoEs, ...fortBendCityLinksEs]
+        : [...coreAlsoEs, ...(nearbyAlsoEs[note.areaSlug] ?? [])],
       heroEyebrow: 'Zona de servicio',
       heroTitle: hub?.h1 ?? [`Remodelación en ${note.name}`, 'Cocinas, baños y pisos'],
       aboutEyebrow: 'Remodelación',

@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const springBranchHubEs: AreaHubExpansion = {
   slug: 'spring-branch',
   h1: ['Ranchos y townhomes de relleno', 'remodelados en Spring Branch'],
-  title: 'Ranchos en Spring Branch',
+  title: 'Remodelación en Spring Branch',
   description:
-    'Remodelación de cocinas en Spring Branch, TX, en ranchos y townhomes, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en Spring Branch, TX. Ranchos y townhomes sobre Long Point. Solicite un presupuesto: (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en Spring Branch, incluidos 77043, 77055, 77080 y 77092, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua sigue cuando la llamada es una fuga o agua de tormenta.',
   introHeading: 'Ranchos, townhomes y Long Point',
@@ -45,7 +45,7 @@ export const springBranchHubEs: AreaHubExpansion = {
       heading: 'Restauración por daño de agua',
       paragraphs: [
         'La [restauración por daño de agua en Spring Branch, TX](/es/water-damage-restoration-spring-branch-tx) en un rancho de un piso a menudo muestra la fuga en el cuarto donde falló la línea, y aun así puede cruzar un pasillo antes de que alguien note la recámara del fondo. Mapeamos lo mojado con medidores, quitamos lo que tiene que salir, y secamos la losa y los muros hasta que están secos. Una fuga de townhome también puede mojar el muro compartido. Decimos lo que podemos ver y no abrimos la unidad del vecino.',
-        'El agua de tormenta que se encharcó desde un patio plano se documenta aparte de una ruptura de suministro. Si hay seguro, enviamos fotos y un estimado de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Los acabados vuelven después de que las lecturas dicen que la estructura está seca.',
+        'El agua de tormenta que se encharcó desde un patio plano se documenta aparte de una ruptura de suministro. Si hay seguro, enviamos fotos y un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Los acabados vuelven después de que las lecturas dicen que la estructura está seca.',
       ],
     },
   ],
@@ -108,17 +108,17 @@ export const springBranchHubEs: AreaHubExpansion = {
     },
     {
       q: '¿Una cocina de townhome es igual que la de un rancho?',
-      a: 'No. El rancho suele ser un cuarto cerrado sobre losa, con puerta de patio. El townhome comparte un muro y una bajante, y una isla puede no caber. Cotizamos la que usted tiene.',
+      a: 'No. El rancho suele ser un cuarto cerrado sobre losa, con puerta de patio. El townhome comparte un muro y una bajante, y una isla puede no caber. Presupuestamos la que usted tiene.',
     },
     {
       q: '¿Qué debe incluir una llamada de agua?',
       a: 'Dónde entró el agua a esta casa. Las calles planas se encharcan con lluvia fuerte. Una fuga de suministro bajo la losa y el agua del patio pueden ser pólizas distintas. Su aseguradora decide la cobertura. Secamos y reparamos lo que usted contrata.',
     },
     {
-      q: '¿Cómo pido un estimado?',
-      a: 'Llame al (713) 909-0034. No hay showroom en Spring Branch. La cuota de la consulta se condona. Empresa familiar en Houston desde 1993. El calendario del estimado sigue esta casa, incluido el tiempo de gabinetes cuando la cocina es el trabajo.',
+      q: '¿Cómo solicito un presupuesto?',
+      a: 'Llame al (713) 909-0034. No hay showroom en Spring Branch. La cuota de la consulta se condona. Empresa familiar en Houston desde 1993. El calendario del presupuesto sigue esta casa, incluido el tiempo de gabinetes cuando la cocina es el trabajo.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Spring Branch',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Spring Branch',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

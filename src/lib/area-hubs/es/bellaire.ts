@@ -125,6 +125,6 @@ export const bellaireHubEs: AreaHubExpansion = {
       a: 'No. La visita es en la propiedad. Llame al (713) 909-0034 para pedir un estimado. Empresa familiar en Houston desde 1993. La cuota de la consulta se condona en esa visita.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Bellaire',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Bellaire',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

@@ -119,6 +119,6 @@ export const pearlandHubEs: AreaHubExpansion = {
       a: 'Llame al (713) 909-0034. La cuota de la consulta se condona. No hay showroom en Pearland. Empresa familiar en Houston desde 1993. Tome en cuenta el camino desde el oeste de Houston cuando fijemos la ventana de la visita.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Pearland',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Pearland',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };

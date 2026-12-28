@@ -4,9 +4,9 @@ import type { AreaHubExpansion } from '@/lib/area-hubs/types';
 export const katyHubEs: AreaHubExpansion = {
   slug: 'katy',
   h1: ['Cocinas y baños sobre losa', 'en Katy, TX'],
-  title: 'Casas sobre losa en Katy',
+  title: 'Remodelación de cocinas en Katy',
   description:
-    'Remodelación de cocinas en Katy, TX, en casas de losa del Katy viejo al Grand Parkway, luego baños, pisos y daño de agua. Llame al (713) 909-0034.',
+    'Remodelación de cocinas, baños y pisos en Katy, TX. Casas de losa del Katy viejo al Grand Parkway. Solicite un presupuesto: (713) 909-0034.',
   lede:
     'La remodelación de cocinas, baños y pisos en Katy, incluidos 77494, 77493 y 77450, se agenda desde nuestra oficina en el oeste de Houston. La restauración por daño de agua es la llamada siguiente cuando hay una fuga o agua de tormenta.',
   introHeading: 'Tres condados, más de un Katy',
@@ -14,7 +14,7 @@ export const katyHubEs: AreaHubExpansion = {
     'Katy queda al oeste de nuestra oficina en el oeste de Houston, sobre la Interestatal 10 y el Grand Parkway, entre los condados de Harris, Fort Bend y Waller. El nombre cubre el Katy viejo cerca del ferrocarril, subdivisiones de los ochenta y noventa, y secciones nuevas hacia el Grand Parkway. La remodelación de cocinas en Katy, TX no es un solo plano. Una casa más vieja en la ciudad puede tener todavía una cocina más separada. Una sección nueva suele ser una casa de dos pisos sobre losa, con la cocina ya abierta y una isla que es el centro de la planta baja. Cinco Ranch tiene su propia página. Esta página es la dirección más amplia de Katy.',
     'Las losas nuevas a menudo son postensadas. Mover un fregadero o una regadera es encontrar los cables antes de que alguien corte. Las losas viejas pueden no tener esos cables y aun así no estar planas. Decimos en qué casa estamos. Las entradas por lo general sirven para una entrega de piedra, lo cual es más fácil que un lote dentro del Loop, y la entrada no pone las esquinas a escuadra. El piso se elige después de la regla. Alfombra en las recámaras y otra superficie en la cocina es el patrón que muchas de estas casas todavía tienen.',
     'Katy es su propia ciudad, así que un permiso, cuando el trabajo lo necesita y la dirección está dentro de la ciudad, sale de Katy. Una dirección en el condado de Harris, Fort Bend o Waller, fuera de la ciudad, usa ese condado. Leemos la dirección. No tratamos el nombre del correo como el mostrador. El camino desde nuestra oficina en el oeste de Houston es la Interestatal 10 o el Westpark Tollway. No hay local en Katy. La visita es en la casa. Algunas secciones tienen asociación para techos, pintura y cercas. La remodelación interior suele quedar fuera de esa revisión.',
-    'Las calles junto a un arroyo y los lotes bajos pueden guardar agua de tormenta. Muchas calles solo se encharcan con lluvia fuerte. Vemos esta dirección. Una fuga de suministro y el agua que vino de afuera son visitas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los estimados empiezan desde nuestra oficina en el oeste de Houston.',
+    'Las calles junto a un arroyo y los lotes bajos pueden guardar agua de tormenta. Muchas calles solo se encharcan con lluvia fuerte. Vemos esta dirección. Una fuga de suministro y el agua que vino de afuera son visitas distintas. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Los presupuestos empiezan desde nuestra oficina en el oeste de Houston.',
   ],
   servicesHeading: 'Servicios en Katy, remodelación primero',
   servicesIntro:
@@ -37,7 +37,7 @@ export const katyHubEs: AreaHubExpansion = {
     {
       heading: 'Pisos',
       paragraphs: [
-        'Los [pisos en Katy, TX](/es/laminate-flooring-katy-tx) suelen ser la planta baja como un campo y las recámaras como una segunda decisión. El [vinil](/es/vinyl-flooring-katy-tx) es el piso de losa más común. La [loseta](/es/tile-flooring-katy-tx) necesita nivelación donde el colado baja, cosa que las casas de producción hacen. La [madera](/es/wood-flooring-katy-tx) tiene que aclimatarse, y la losa tiene que estar seca. El [laminado](/es/laminate-flooring-katy-tx) ayuda en el recorte de las puertas y no esconde un lomo. Escribimos la preparación en el estimado.',
+        'Los [pisos en Katy, TX](/es/laminate-flooring-katy-tx) suelen ser la planta baja como un campo y las recámaras como una segunda decisión. El [vinil](/es/vinyl-flooring-katy-tx) es el piso de losa más común. La [loseta](/es/tile-flooring-katy-tx) necesita nivelación donde el colado baja, cosa que las casas de producción hacen. La [madera](/es/wood-flooring-katy-tx) tiene que aclimatarse, y la losa tiene que estar seca. El [laminado](/es/laminate-flooring-katy-tx) ayuda en el recorte de las puertas y no esconde un lomo. Escribimos la preparación en el presupuesto.',
         'La escalera de los planos de dos pisos es una línea aparte. Los escalones del garaje y las puertas del porche de atrás se revisan contra el espesor nuevo. Un piso que se detiene en zigzag en la línea vieja de la alfombra es lo que por lo general nos piden terminar.',
       ],
     },
@@ -45,7 +45,7 @@ export const katyHubEs: AreaHubExpansion = {
       heading: 'Restauración por daño de agua',
       paragraphs: [
         'La [restauración por daño de agua en Katy, TX](/es/water-damage-restoration-katy-tx) suele ser una línea de suministro, un calentador o un aparato, y en dos pisos se ve en el techo bajo la falla. Mapeamos ese camino. El agua de un arroyo o el agua que se quedó en el patio es otra nota, escrita para este lote, no para la subdivisión. El secado incluye el borde de la losa y los muros que subieron el agua. Los deshumidificadores se quedan hasta que las lecturas dicen que los materiales están secos.',
-        'Podemos documentar la pérdida y darle a su aseguradora un estimado de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Una remodelación de cocina que usted ya quería no se dobla dentro del secado para hacer una sola historia. Pueden ir una después de la otra. No son el mismo alcance.',
+        'Podemos documentar la pérdida y darle a su aseguradora un presupuesto de reparación. No somos ajustadores públicos. Su aseguradora decide la cobertura. Una remodelación de cocina que usted ya quería no se dobla dentro del secado para hacer una sola historia. Pueden ir una después de la otra. No son el mismo alcance.',
       ],
     },
   ],
@@ -53,7 +53,7 @@ export const katyHubEs: AreaHubExpansion = {
   timeline: [
     {
       heading: 'Condado y losa, y después el cuarto',
-      body: 'Leemos si la dirección es la ciudad de Katy o un lote del condado, y si la losa es del tipo postensado más nuevo. Después medimos la cocina, los baños que usted nombró y los pisos que tienen que conectar. El estimado sigue eso, no el código postal solo.',
+      body: 'Leemos si la dirección es la ciudad de Katy o un lote del condado, y si la losa es del tipo postensado más nuevo. Después medimos la cocina, los baños que usted nombró y los pisos que tienen que conectar. El presupuesto sigue eso, no el código postal solo.',
     },
     {
       heading: 'Plazo antes del desmonte',
@@ -116,9 +116,9 @@ export const katyHubEs: AreaHubExpansion = {
     },
     {
       q: '¿Hay una oficina en Katy?',
-      a: 'No. Llame al (713) 909-0034 para pedir un estimado. La cuota de la consulta se condona. El camino es la Interestatal 10 o el Westpark Tollway. Empresa familiar en Houston desde 1993.',
+      a: 'No. Llame al (713) 909-0034 y solicite un presupuesto. La cuota de la consulta se condona. El camino es la Interestatal 10 o el Westpark Tollway. Empresa familiar en Houston desde 1993.',
     },
   ],
-  ctaTitle: 'Pida un estimado en Katy',
-  ctaBody: 'Pida un estimado o llame al (713) 909-0034.',
+  ctaTitle: 'Solicite un presupuesto en Katy',
+  ctaBody: 'Solicite un presupuesto o llame al (713) 909-0034.',
 };
