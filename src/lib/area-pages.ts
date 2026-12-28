@@ -11,6 +11,7 @@ import { postalPlaceLabel } from '@/lib/place-labels';
 import { titleFits } from '@/lib/seo';
 import { getServiceArea } from '@/lib/service-areas';
 import { getService, isCityIndexedService, servicePath, services } from '@/lib/services';
+import { applySlippingAreaHubSeo } from '@/lib/local/slipping-hub-seo';
 
 /** Neighborhoods beside the office in west Houston. Slugs match `site.serviceArea`. */
 export const nearOfficeSlugs = ['westchase', 'alief'] as const;
@@ -30,6 +31,10 @@ export type AreaPage = {
   heroEyebrow?: string;
   /** Visible H1 lines. Near-office pages keep the default. */
   heroTitle?: readonly string[];
+  /** Visible H2 above the essay. Used when a slipping hub rewrite names the rooms. */
+  aboutHeading?: string;
+  /** Visible H2 above the service cards. */
+  servicesHeading?: string;
   /** Small label above the essay. Near-office pages use a West Houston label. */
   aboutEyebrow?: string;
   /** Schema place name. Near-office pages keep "{name}, Houston, TX". */
@@ -326,7 +331,7 @@ function buildGeneralAreaPage(areaSlug: GeneralAreaSlug): AreaPage {
 export const areaPages: readonly AreaPage[] = [
   ...nearOfficeSlugs.map(buildAreaPage),
   ...generalAreaSlugs.map(buildGeneralAreaPage),
-];
+].map(applySlippingAreaHubSeo);
 
 const bySlug = new Map(areaPages.map((page) => [page.slug, page]));
 

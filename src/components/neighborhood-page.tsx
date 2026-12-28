@@ -3,6 +3,7 @@ import { IconArrowUpRight } from '@/components/icons';
 
 import { CtaBand } from '@/components/cta-band';
 import { Faq } from '@/components/faq';
+import { LinkedCopy } from '@/components/linked-copy';
 import { JsonLd } from '@/components/json-ld';
 import { Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
@@ -41,9 +42,11 @@ export function NeighborhoodPageView({
   const houstonNeighborhood = isHoustonNeighborhoodSlug(page.slug);
   const place =
     cities.has(page.slug) || communities.has(page.slug) ? page.name : `${page.name}, Houston`;
-  const serviceName = es
-    ? `Restauración y remodelación en ${page.name}`
-    : `Restoration and remodeling in ${page.name}`;
+  const serviceName = page.heroTitle
+    ? page.heroTitle.join(' ')
+    : es
+      ? `Restauración y remodelación en ${page.name}`
+      : `Restoration and remodeling in ${page.name}`;
 
   return (
     <>
@@ -66,9 +69,11 @@ export function NeighborhoodPageView({
                   : 'Houston neighborhood'
         }
         title={
-          es
-            ? ['Remodelación y restauración', `en ${place}`]
-            : ['Remodeling & Restoration', `in ${place}`]
+          page.heroTitle
+            ? page.heroTitle
+            : es
+              ? ['Remodelación y restauración', `en ${place}`]
+              : ['Remodeling & Restoration', `in ${place}`]
         }
         lede={page.lede}
         crumbs={[
@@ -86,8 +91,15 @@ export function NeighborhoodPageView({
           <div className="lg:col-span-7">
             <Reveal>
               <p className="eyebrow text-accent-ink">{es ? 'La casa' : 'The houses'}</p>
-              <h2 id="neighborhood-about-heading" className="sr-only">
-                {es ? `Trabajar en ${page.name}` : `Working in ${page.name}`}
+              <h2
+                id="neighborhood-about-heading"
+                className={
+                  page.aboutHeading
+                    ? 'font-display t-lg mt-4 max-w-[22ch]'
+                    : 'sr-only'
+                }
+              >
+                {page.aboutHeading ?? (es ? `Trabajar en ${page.name}` : `Working in ${page.name}`)}
               </h2>
             </Reveal>
             <div className="mt-6 space-y-7">
@@ -100,7 +112,7 @@ export function NeighborhoodPageView({
                       : 'measure text-lg leading-relaxed text-muted-foreground'
                   }
                 >
-                  {paragraph}
+                  <LinkedCopy text={paragraph} />
                 </p>
               ))}
             </div>
@@ -150,7 +162,7 @@ export function NeighborhoodPageView({
           <Reveal>
             <p className="eyebrow text-accent-ink">{es ? 'Servicios' : 'Services'}</p>
             <h2 id="neighborhood-services-heading" className="font-display t-lg mt-4 max-w-[18ch]">
-              {es ? `Trabajos en ${page.name}.` : `Work we schedule in ${page.name}.`}
+              {page.servicesHeading ?? (es ? `Trabajos en ${page.name}.` : `Work we schedule in ${page.name}.`)}
             </h2>
             <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
               {es
@@ -187,7 +199,7 @@ export function NeighborhoodPageView({
             <Reveal className="lg:col-span-4">
               <p className="eyebrow text-accent-ink">{es ? 'Preguntas' : 'Questions'}</p>
               <h2 id="neighborhood-faq-heading" className="font-display t-lg mt-4">
-                {es ? `Sobre ${page.name}.` : `About ${page.name}.`}
+                {page.faqHeading ?? (es ? `Sobre ${page.name}.` : `About ${page.name}.`)}
               </h2>
             </Reveal>
             <div className="lg:col-span-8">
@@ -266,7 +278,11 @@ export function NeighborhoodPageView({
               '@type': 'Service',
               '@id': `${absoluteUrl(page.path)}#service`,
               name: serviceName,
-              serviceType: es ? 'Restauración y remodelación' : 'Home restoration and remodeling',
+              serviceType: es
+                ? 'Restauración y remodelación'
+                : page.heroTitle
+                  ? 'Kitchen, bathroom, and floor remodeling'
+                  : 'Home restoration and remodeling',
               description: page.description,
               url: absoluteUrl(page.path),
               areaServed: servedPlace(page.name, page.slug),

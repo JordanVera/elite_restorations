@@ -130,9 +130,9 @@ export function AreaPageView({
               <p className="eyebrow text-accent-ink">
                 {page.aboutEyebrow ?? (es ? 'Oeste de Houston' : 'West Houston')}
               </p>
-              {page.hub ? (
-                <h2 id="area-about-heading" className="font-display t-lg mt-4 max-w-[18ch]">
-                  {page.hub.introHeading}
+              {page.aboutHeading || page.hub ? (
+                <h2 id="area-about-heading" className="font-display t-lg mt-4 max-w-[22ch]">
+                  {page.aboutHeading ?? page.hub?.introHeading}
                 </h2>
               ) : (
                 <h2 id="area-about-heading" className="sr-only">
@@ -218,7 +218,7 @@ export function AreaPageView({
         <section aria-labelledby="area-scope-heading" className="border-t border-border py-20 md:py-28">
           <div className="gutter mx-auto max-w-[120rem]">
             <h2 id="area-scope-heading" className="font-display t-lg max-w-[18ch]">
-              {page.hub.servicesHeading}
+              {page.servicesHeading ?? page.hub.servicesHeading}
             </h2>
             {page.hub.fullRemodel ? (
               <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">{page.hub.fullRemodel}</p>
@@ -249,7 +249,7 @@ export function AreaPageView({
           <Reveal>
             <p className="eyebrow text-accent-ink">{copy.servicesEyebrow}</p>
             <h2 id="area-services-heading" className="font-display t-lg mt-4 max-w-[18ch]">
-              {copy.servicesTitle}
+              {page.hub ? copy.servicesTitle : (page.servicesHeading ?? copy.servicesTitle)}
             </h2>
             <p className="measure mt-6 text-lg leading-relaxed text-muted-foreground">
               {page.servicesIntro ?? copy.servicesBody}
