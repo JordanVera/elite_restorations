@@ -37,7 +37,9 @@ export const metadata: Metadata = pageMetadata({
 export default function HomePage() {
   const coreLinks = [
     { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+    { href: '/kitchen-remodeling-memorial-tx', label: 'Kitchen remodeling in Memorial' },
     { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+    { href: '/expo-stone-countertops-houston', label: 'Expo Stones countertops in Houston' },
     { href: '/backsplash', label: 'Backsplash remodeling' },
     { href: '/wood-flooring', label: 'Wood flooring' },
     { href: '/tile-flooring', label: 'Tile flooring' },

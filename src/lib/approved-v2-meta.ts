@@ -15,9 +15,9 @@ export const approvedV2Meta = {
       "Meet Elite Restorations, Houston family remodelers since 1993. Kitchens, baths, floors, then restoration. Rated 4.8★. Request an Estimate: (713) 909-0034.",
   },
   "/expo-stone-countertops-houston": {
-    title: "Expo Stones Houston: Quartz, Granite & Marble Counters",
+    title: "Expo Stones Houston Countertops: Quartz, Granite, Marble",
     description:
-      "Pick your stone at the Expo Stone yard, then we template around your cabinets, set the top and sink, and check for leaks. Call (713) 909-0034 today.",
+      "Expo Stones Houston: pick quartz, granite, or marble at the yard. We template, set the top and sink, and check for leaks. Call (713) 909-0034.",
   },
   "/contact": {
     title: "Contact Elite Restorations Houston for Remodel Estimates",

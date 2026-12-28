@@ -138,6 +138,8 @@ export const discoverEn = {
     { href: '/houston-flood-damage-repair', label: 'Flood damage repair' },
     { href: '/backsplash', label: 'Backsplash remodeling in Houston' },
     { href: '/floor-and-decor-flooring-installation-houston', label: 'Floor & Decor flooring installation' },
+    { href: '/kitchen-remodeling-memorial-tx', label: 'Kitchen remodeling in Memorial' },
+    { href: '/expo-stone-countertops-houston', label: 'Expo Stones countertops in Houston' },
     { href: '/blog', label: 'All guides' },
   ] satisfies TextLink[],
 };
@@ -162,6 +164,7 @@ export const discoverServicesEn = {
     { href: '/roofing-magnolia-tx', label: 'Roofing in Magnolia' },
     { href: '/backsplash', label: 'Backsplash remodeling in Houston' },
     { href: '/floor-and-decor-flooring-installation-houston', label: 'Floor & Decor flooring installation' },
+    { href: '/expo-stone-countertops-houston', label: 'Expo Stones countertops in Houston' },
     { href: '/kitchen-remodeling-the-heights-tx', label: 'Kitchens in The Heights' },
     { href: '/bathroom-remodeling-memorial-tx', label: 'Bathroom remodeling in Memorial' },
     { href: '/wood-flooring-memorial-tx', label: 'Wood flooring in Memorial' },
