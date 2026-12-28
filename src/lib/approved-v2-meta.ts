@@ -25,7 +25,7 @@ export const approvedV2Meta = {
       "Schedule a kitchen, bath, or floor remodel visit or send project photos. Water and storm emergencies are answered 24/7 at (713) 909-0034. Hablamos español.",
   },
   "/restoration-company-houston": {
-    title: "Houston Restoration Company: Water, Storm & Fire Damage",
+    title: "Houston Water Damage Restoration: Leaks, Storms, Floods",
     description:
       "Water coming in or storm damage at home? We extract, dry, and repair before new finishes go in, and stay through the rebuild. Call or text (713) 909-0034.",
   },

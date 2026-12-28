@@ -1024,15 +1024,15 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     slug: 'roofing',
     name: 'Roofing',
     group: 'Roof & exterior',
-    tagline: 'Repair or replacement, chosen for the house under the roof.',
+    tagline: 'Houston roof replacement and storm damage repair, chosen for the house under the roof.',
     summary:
       'Inspections, repairs, tear-offs and new roofs, plus a tarp when a storm opens the roof.',
-    metaTitle: 'Roofing in West Houston',
+    metaTitle: 'Houston Roofing: Repair & Storm Damage',
     metaDescription:
-      'Roofing in west Houston: inspections, repairs, tear-off and replacement, and emergency tarping after storms. Call (713) 909-0034.',
+      'Houston roofing for storm damage repair and roof replacement: inspections, tarping, tear-off, and a new roof. Request an Estimate: (713) 909-0034.',
     intro: [
       'A Houston roof is one system: the shingles, the layer beneath, the metal joints and the vents. We inspect it and say whether a repair will hold or the roof needs to come off.',
-      'After a storm, the first job is often a tarp so the next round of weather stays outside. We photograph what we find for your records and any insurance claim. Your insurer decides coverage. The permanent roof is the step after the house is covered. Our [restoration company in Houston](/restoration-company-houston) schedules that storm work from our office in west Houston.',
+      'After a storm, the first job is often a tarp so the next round of weather stays outside. We photograph what we find for your records and any insurance claim. Your insurer decides coverage. The permanent roof is the step after the house is covered. Our [restoration company in Houston](/restoration-company-houston) schedules that storm work from our office in west Houston. Roof replacement, emergency tarping, and the [Houston roofing](/roofing-houston-tx) visit are linked from this page.',
     ],
     includes: [
       'Roof assessment and photographs',
@@ -1096,6 +1096,12 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       },
       { href: '/houston-storm-damage', label: 'Houston storm damage help' },
       { href: '/hail-damage-roof-repair', label: 'Hail and storm roof repair' },
+      { href: '/roofing-houston-tx', label: 'Roofing in Houston' },
+      { href: '/roof-replacement', label: 'Roof replacement' },
+      { href: '/roofing-emergency-tarp-repair', label: 'Emergency roof tarping' },
+      { href: '/projects/stone-home-re-roof-katy', label: 'Stone home re-roof in Katy' },
+      { href: '/projects/roofs-read-from-above', label: 'Roofing project photos' },
+      { href: '/water-damage-restoration', label: 'Water damage restoration' },
       { href: '/commercial-storm-restoration', label: 'Commercial and apartment storm restoration' },
       { href: '/emergency-board-up', label: 'Emergency board-up' },
       {
@@ -1112,7 +1118,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'Roofing in Houston, a finished multi-gable architectural shingle roof on a brick home',
     ),
     local: {
-      heading: 'The roof the house shows, and the one it needs.',
+      heading: 'Houston roof replacement and storm damage repair.',
       body: [
         'Brick houses in Memorial and Bellaire and newer roofs in Katy, Pearland and The Woodlands get the same order: look, document, then repair or replace. Vents, valleys and metal joints go in with the roofing, not as an afterthought.',
         'Hurricane season and the squalls that come with it are a Houston fact. When a limb or lifted shingles open the roof, we tarp it when it is safe to be up there, then talk through the permanent roof with the pictures already in hand.',
@@ -1563,19 +1569,19 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
   },
   {
     slug: 'water-damage-restoration',
-    metaTitle: 'Water Damage Restoration, West Houston',
+    metaTitle: 'Houston Water Damage Restoration',
     name: 'Water Damage Restoration',
     group: 'Recovery',
-    tagline: 'Dry it properly, then rebuild it right.',
+    tagline: 'Emergency water extraction, structural dry-out, then the rebuild.',
     summary:
       'Assessment, extraction, drying, cleaning and structural repair after a leak, flood or storm.',
     metaDescription:
-      'Water damage restoration in west Houston for leaks, floods, storms, and insurance claims help. Family-owned since 1993. Call (713) 909-0034.',
+      'Houston water damage restoration: emergency extraction, structural dry-out, and rebuild after leaks or storms. Request an Estimate: (713) 909-0034.',
     emergency: true,
     intro: [
       'Water damage in Houston gets worse by the hour. Humidity slows drying, and standing water in a slab home swells anything it touches.',
       'We find where the water went, remove it, dry the structure, clean and disinfect, and then rebuild. Recovery and the repairs stay with one team. We also handle fire and storm-related repairs as a [restoration company in Houston](/restoration-company-houston).',
-      'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston, with insurance claims help when you want it. Call (713) 909-0034.',
+      'Elite Restorations is family-owned and has been serving Houston since 1993. Leaks, floods, and storms are scheduled from our office in west Houston, with insurance claims help when you want it. Call (713) 909-0034. If water is still coming in, start with [emergency water damage](/emergency-water-damage). The Houston visit is also described on [water damage restoration in Houston](/water-damage-restoration-houston-tx).',
     ],
     includes: [
       'Moisture assessment with meters and thermal imaging',
@@ -1641,6 +1647,11 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     links: [
       { href: '/restoration-company-houston', label: 'Houston restoration company' },
       { href: '/restoration', label: 'Houston restoration services' },
+      { href: '/emergency-water-damage', label: 'Emergency water damage' },
+      { href: '/water-damage-restoration-houston-tx', label: 'Water damage restoration in Houston' },
+      { href: '/projects/crosby-water-damage', label: 'Crosby water damage repair' },
+      { href: '/projects/storm-and-water-response', label: 'Storm and water response photos' },
+      { href: '/painting-drywall-repair', label: 'Painting and drywall repair' },
       { href: '/insurance-claims', label: 'Insurance claims help' },
       {
         href: '/frozen-and-burst-pipes-in-houston',
@@ -1707,7 +1718,7 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
       'Water damage restoration in a Houston home, with air movers drying a room after the lower wall was opened',
     ),
     local: {
-      heading: 'Dry the structure before you rebuild it.',
+      heading: 'Emergency water extraction, structural dry-out, and rebuild.',
       body: [
         'Houston water damage is usually a supply line, an appliance, a roof opening after a storm, or water that came in at ground level. The houses sit in humid air, so a room that looks dry can still hold moisture in the slab, the insulation or the bottom of the drywall.',
         'We measure before we remove more than we have to, extract what is standing, and dry with air movers and dehumidifiers. Repairs to drywall, floors and cabinets start when the readings say it is dry.',
@@ -1859,15 +1870,15 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
     slug: 'painting-drywall-repair',
     name: 'Painting & Drywall Repair',
     group: 'Recovery',
-    tagline: 'The color and the smooth walls that finish a remodel.',
+    tagline: 'Houston drywall repair, texture matching, and interior painting.',
     summary:
       'Drywall patching and replacement, priming and interior painting, with the cleanup done.',
     metaTitle: 'Houston Drywall Repair & Painting',
     metaDescription:
       'Houston drywall repair and interior painting: patches, texture blend, primer, and a clean finish. Since 1993. Request an Estimate: (713) 909-0034.',
     intro: [
-      'Paint is how a Houston remodel actually finishes: new drywall in a kitchen, a patched wall in a living room, a powder room taken to a deeper color. The repair has to disappear, and the paint has to sit on a solid surface.',
-      'We patch or replace drywall, prime, and paint, then clean up. Texture is blended so the new work meets the walls already in the house.',
+      'Houston drywall repair and painting is how a remodel actually finishes: new drywall in a kitchen, a patched wall in a living room, a powder room taken to a deeper color. The repair has to disappear, and the paint has to sit on a solid surface.',
+      'We patch or replace drywall, match texture, prime, and paint, then clean up. Texture is blended so the new work meets the walls already in the house. The Houston visit is also on [painting and drywall in Houston](/painting-drywall-repair-houston-tx). Color and product notes are on the [Sherwin-Williams painting](/sherwin-williams-painting-houston) page.',
     ],
     includes: [
       'Drywall patching and replacement',
@@ -1894,19 +1905,35 @@ const serviceInputs: Omit<Service, 'guide'>[] = [
         a: 'Yes. Once the drywall and tile are finished, interior paint is part of closing the project, matched to the rooms around the work.',
       },
     ],
-    related: ['water-damage-restoration', 'carpentry', 'kitchen-remodeling', 'entire-home-repipe'],
+    related: [
+      'water-damage-restoration',
+      'carpentry',
+      'kitchen-remodeling',
+      'bathroom-remodeling',
+      'entire-home-repipe',
+    ],
     links: [
       {
         href: '/sherwin-williams-painting-houston',
         label: 'Sherwin-Williams painting in Houston',
       },
+      {
+        href: '/painting-drywall-repair-houston-tx',
+        label: 'Painting and drywall repair in Houston',
+      },
+      { href: '/water-damage-restoration', label: 'Water damage restoration' },
+      { href: '/kitchen-remodeling', label: 'Kitchen remodeling' },
+      { href: '/bathroom-remodeling', label: 'Bathroom remodeling' },
+      { href: '/permits', label: 'Houston permit handling' },
+      { href: '/projects/katy-marble-bathroom', label: 'Katy marble bathroom' },
+      { href: '/projects', label: 'All projects' },
     ],
     image: img(
       '/images/projects/bathrooms/powder-room-charcoal-walls.jpg',
       'Bathroom remodeling in Houston, a powder room with charcoal walls, a dark wood vanity, and a marble floor',
     ),
     local: {
-      heading: 'The finish you notice when the work is done.',
+      heading: 'Houston drywall repair, texture matching, and interior painting.',
       body: [
         'New drywall and paint are what make a kitchen, a bath or a living room feel done. In Heights, Bellaire and West University houses that often means blending into texture and trim that were already there.',
         'We patch, prime and paint so the new work disappears into the room. Color is matched to the walls around it. If a wall was opened because of a leak, we make sure it is dry before we close it. That check is just part of the job.',

@@ -4,6 +4,7 @@ import { ArrowUpRight, Phone } from 'lucide-react';
 import { CtaBand } from '@/components/cta-band';
 import { DiscoverLinks } from '@/components/seo-sections';
 import { Faq } from '@/components/faq';
+import { JsonLd } from '@/components/json-ld';
 import { ImageReveal, Reveal } from '@/components/motion';
 import { PageHero } from '@/components/page-hero';
 import { bleedPhotoSizes, Photo } from '@/components/photo';
@@ -13,6 +14,7 @@ import { nearbyRemodelEn, nearbyRemodelEs } from '@/lib/nearby-remodel-links';
 import { cityPageLinks, serviceAreaPageLinks } from '@/lib/restoration-company-links';
 import type { RestorationCompanyCopy } from '@/lib/restoration-company-types';
 import { compareServiceOrder, serviceGroups } from '@/lib/service-nav';
+import { servicePageJsonLd } from '@/lib/service-schema';
 import { servicePath, services } from '@/lib/services';
 import { site } from '@/lib/site';
 
@@ -265,6 +267,17 @@ export function RestorationCompanyView({ copy }: { copy: RestorationCompanyCopy 
         href={copy.ctaHref}
         buttonLabel={copy.ctaButton}
         textLabel={copy.textLabel}
+      />
+
+      <JsonLd
+        data={servicePageJsonLd({
+          name: copy.catalogName,
+          serviceType: es ? 'Restauración por daño de agua' : 'Water Damage Restoration',
+          description: copy.description,
+          path: copy.path,
+          image: '/images/projects/restoration/air-movers-drying.jpg',
+          locale: copy.locale,
+        })}
       />
     </>
   );
