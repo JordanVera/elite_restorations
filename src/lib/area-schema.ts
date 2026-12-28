@@ -297,6 +297,7 @@ export function areaPageJsonLd(page: AreaPage, locale: 'en' | 'es' = 'en') {
     serviceType: serviceTypesFor(page),
     description: page.description,
     url: pageUrl,
+    inLanguage: locale === 'es' ? 'es-US' : 'en-US',
     areaServed: areaServedFor(page),
     provider: { '@id': businessId },
   };

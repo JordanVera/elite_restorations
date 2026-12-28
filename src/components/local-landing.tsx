@@ -258,7 +258,7 @@ export function LocalLandingView({
             {es
               ? service.emergency
                 ? 'Pedir ayuda'
-                : 'Pedir un estimado'
+                : 'Solicite un presupuesto'
               : service.emergency
                 ? 'Request help'
                 : 'Request an estimate'}
@@ -339,7 +339,7 @@ export function LocalLandingView({
                         : 'measure text-lg leading-relaxed text-muted-foreground'
                     }
                   >
-                    {paragraph}
+                    <LinkedCopy text={paragraph} />
                   </p>
                 </Reveal>
               ))}
@@ -446,7 +446,7 @@ export function LocalLandingView({
             <div className="mt-6 space-y-7">
               {restParagraphs.map((paragraph) => (
                 <p key={paragraph} className="measure text-lg leading-relaxed text-muted-foreground">
-                  {paragraph}
+                  <LinkedCopy text={paragraph} />
                 </p>
               ))}
             </div>
@@ -635,7 +635,7 @@ export function LocalLandingView({
               </h2>
             </Reveal>
             <div className="lg:col-span-8">
-              <Faq items={faqs} inLanguage={es ? 'es' : 'en'} />
+              <Faq items={faqs} inLanguage={es ? 'es-US' : 'en-US'} />
             </div>
           </div>
         </section>
@@ -725,7 +725,7 @@ export function LocalLandingView({
         emergency={service.emergency}
         href={es ? estimateHref : undefined}
         buttonLabel={
-          es ? (service.emergency ? 'Pedir ayuda' : 'Pedir un estimado') : undefined
+          es ? (service.emergency ? 'Pedir ayuda' : 'Solicite un presupuesto') : undefined
         }
         textLabel={es ? 'Envíanos un texto' : undefined}
       />
@@ -739,9 +739,10 @@ export function LocalLandingView({
             : es
               ? `${serviceName} en ${placeLabel}`
               : `${service.name} in ${placeLabel}`,
-          serviceType: service.name,
+          serviceType: es ? serviceName : service.name,
           description: landing.description,
           url: absoluteUrl(path),
+          inLanguage: es ? 'es-US' : 'en-US',
           ...(hero ? { image: absoluteUrl(hero.src) } : {}),
           areaServed: servedPlace(area.name, area.slug),
           provider: { '@id': `${site.url}/#business` },

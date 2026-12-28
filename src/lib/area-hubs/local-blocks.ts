@@ -280,7 +280,7 @@ const es: Record<ExpandedHubSlug, Block> = {
     ],
     ctaTitle: 'Pida el estimado del cuarto de Bellaire',
     ctaBody:
-      'Pida un estimado de la cocina, el baño, los pisos o un muro mojado en Bellaire, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de la cocina, el baño, los pisos o un muro mojado en Bellaire, o llame al (713) 909-0034.',
   },
   memorial: {
     proof:
@@ -295,11 +295,11 @@ const es: Record<ExpandedHubSlug, Block> = {
     issuesHeading: esIssues,
     issues: [
       'La mayoría de estas casas son de dos pisos sobre losa, y las posteriores a menudo son postensadas. Una regadera que se queda en su drenaje no corta el concreto. Una que se mueve tiene que esperar a los cables. Los calentadores de ático son comunes, y la mancha del techo puede quedar corrida respecto al tanque porque el agua corrió por un cabio.',
-      'Los encinos dan sombra a los techos y tiran ramas a los valles. El terreno bajo junto a Buffalo Bayou ha recibido agua cuando el bayou subió. Los pads más altos de la misma calle no todos la vieron. La remodelación ordinaria es una cocina larga y un baño principal grande, no un cambio de un solo cuarto.',
+      'Los encinos dan sombra a los techos y tiran ramas a los valles. El terreno bajo junto a Buffalo Bayou ha recibido agua cuando el bayou subió. Los lotes más altos de la misma calle no todos la vieron. La remodelación ordinaria es una cocina larga y un baño principal grande, no un cambio de un solo cuarto.',
     ],
     ctaTitle: 'Estime juntos los cuartos de Memorial',
     ctaBody:
-      'Pida un estimado de la cocina, el baño principal o los pisos de Memorial, o llame al (713) 909-0034 si un techo ya está mojado.',
+      'Solicite un presupuesto de la cocina, el baño principal o los pisos de Memorial, o llame al (713) 909-0034 si un techo ya está mojado.',
   },
   'cinco-ranch': {
     proof:
@@ -318,13 +318,13 @@ const es: Record<ExpandedHubSlug, Block> = {
     ],
     ctaTitle: 'Estime la planta baja de Cinco Ranch',
     ctaBody:
-      'Pida un estimado de la cocina abierta, el baño principal o los pisos, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de la cocina abierta, el baño principal o los pisos, o llame al (713) 909-0034.',
   },
   'the-heights': {
     proof:
       'Un bungalow de The Heights y la casa nueva de al lado son edificios distintos. Empresa familiar en Houston desde 1993. 4.8 estrellas de 91 reseñas de Google.',
     fullRemodel:
-      'Elite Restorations es una empresa para la remodelación de cocina en The Heights, la remodelación de baño en The Heights y los pisos en The Heights, incluida la madera sobre un hueco. La restauración por daño de agua en The Heights y la reconstrucción cuando los joists están secos son la misma empresa. La remodelación va primero. La restauración es el inicio cuando el yeso ya está mojado.',
+      'Elite Restorations es una empresa para la remodelación de cocina en The Heights, la remodelación de baño en The Heights y los pisos en The Heights, incluida la madera sobre un hueco. La restauración por daño de agua en The Heights y la reconstrucción cuando las vigas están secas son la misma empresa. La remodelación va primero. La restauración es el inicio cuando el yeso ya está mojado.',
     streetsHeading: esStreets,
     streets: [
       'Los códigos son 77008 y 77009. La 19th Street, Yale, Heights Boulevard, Studewood, White Oak y Shepherd son los nombres que la gente usa. 77008 es el lado de Houston Heights. 77009 llega a Woodland Heights y a las cuadras hacia el bayou.',
@@ -337,7 +337,7 @@ const es: Record<ExpandedHubSlug, Block> = {
     ],
     ctaTitle: 'Estime la casa de The Heights, no la cuadra',
     ctaBody:
-      'Pida un estimado de la cocina del bungalow, el baño o los pisos, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de la cocina del bungalow, el baño o los pisos, o llame al (713) 909-0034.',
   },
   'spring-branch': {
     proof:
@@ -358,7 +358,7 @@ const es: Record<ExpandedHubSlug, Block> = {
       'Las fotografías de un deck compuesto, cubiertas de cocina, una parrilla, vigas de sala, un lavabo y un piso de madera están en la [página de Memorial](/es/memorial-tx). Esas imágenes son de Memorial. No son trabajos de Spring Branch.',
     ctaTitle: 'Estime el edificio de Spring Branch que tiene',
     ctaBody:
-      'Pida un estimado del rancho o del townhome, o llame al (713) 909-0034 si la losa ya está mojada.',
+      'Solicite un presupuesto del rancho o del townhome, o llame al (713) 909-0034 si la losa ya está mojada.',
   },
   'sugar-land': {
     proof:
@@ -381,7 +381,7 @@ const es: Record<ExpandedHubSlug, Block> = {
       'Las fotografías publicadas más cercanas están en la [página de Cinco Ranch](/es/cinco-ranch-tx), cuartos de vinil y una escalera en proceso, y en la [página de Katy](/es/katy-tx), cocinas, una tina con mármol y un piso con aspecto de madera. Esos no son proyectos de Sugar Land.',
     ctaTitle: 'Estime la sección de Sugar Land donde vive',
     ctaBody:
-      'Pida un estimado de una casa en Sugar Creek, First Colony o Telfair, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de una casa en Sugar Creek, First Colony o Telfair, o llame al (713) 909-0034.',
   },
   'west-university': {
     proof:
@@ -402,7 +402,7 @@ const es: Record<ExpandedHubSlug, Block> = {
       'Las fotografías de demolición, secado, estructura, gabinetes, una lavandería y un pasillo están en la [página de Bellaire](/es/bellaire-tx). Una oficina en casa está en la [página de River Oaks](/es/river-oaks-tx). Ninguno de los dos conjuntos es un trabajo de West University.',
     ctaTitle: 'Estime el cottage de West U o la casa alta',
     ctaBody:
-      'Pida un estimado de la cocina, el baño o los pisos de este lote, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de la cocina, el baño o los pisos de este lote, o llame al (713) 909-0034.',
   },
   'river-oaks': {
     proof:
@@ -421,7 +421,7 @@ const es: Record<ExpandedHubSlug, Block> = {
     ],
     ctaTitle: 'Estime los cuartos de River Oaks que se tocan',
     ctaBody:
-      'Pida un estimado de la cocina, el ala de baños o los pisos, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de la cocina, el ala de baños o los pisos, o llame al (713) 909-0034.',
   },
   'energy-corridor': {
     proof:
@@ -442,7 +442,7 @@ const es: Record<ExpandedHubSlug, Block> = {
       'Las fotografías terminadas más cercanas están en la [página de Memorial](/es/memorial-tx): un deck compuesto, una pérgola de noche, cubiertas, una parrilla, vigas, un lavabo y un piso de madera. Siguen siendo fotografías de Memorial.',
     ctaTitle: 'Estime la casa del corredor o el townhome',
     ctaBody:
-      'Pida un estimado y diga qué edificio es, o llame al (713) 909-0034.',
+      'Solicite un presupuesto y diga qué edificio es, o llame al (713) 909-0034.',
   },
   katy: {
     proof:
@@ -461,7 +461,7 @@ const es: Record<ExpandedHubSlug, Block> = {
     ],
     ctaTitle: 'Estime la casa de Katy y después el condado',
     ctaBody:
-      'Pida un estimado con la dirección para saber si es la ciudad o el condado, o llame al (713) 909-0034.',
+      'Solicite un presupuesto con la dirección para saber si es la ciudad o el condado, o llame al (713) 909-0034.',
   },
   'the-woodlands': {
     proof:
@@ -480,7 +480,7 @@ const es: Record<ExpandedHubSlug, Block> = {
     ],
     ctaTitle: 'Estime la villa de The Woodlands en la que está',
     ctaBody:
-      'Pida un estimado y nombre la villa, o llame al (713) 909-0034.',
+      'Solicite un presupuesto y nombre la villa, o llame al (713) 909-0034.',
   },
   pearland: {
     proof:
@@ -503,7 +503,7 @@ const es: Record<ExpandedHubSlug, Block> = {
       'Las fotografías publicadas de cuartos de vinil y escaleras están en la [página de Cinco Ranch](/es/cinco-ranch-tx). Cocinas, una tina con mármol y un piso con aspecto de madera están en la [página de Katy](/es/katy-tx). Son las páginas más cercanas con imágenes. No son trabajo de Pearland.',
     ctaTitle: 'Estime la época de Pearland de su calle',
     ctaBody:
-      'Pida un estimado de una casa en Broadway, Silverlake o Shadow Creek, o llame al (713) 909-0034.',
+      'Solicite un presupuesto de una casa en Broadway, Silverlake o Shadow Creek, o llame al (713) 909-0034.',
   },
 };
 

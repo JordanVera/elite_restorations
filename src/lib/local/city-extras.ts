@@ -2,6 +2,7 @@ import { assertCopyAllowed } from '@/lib/copy-guards';
 import { esServiceNames, serviceHref } from '@/lib/i18n';
 import { isSpanishCityArea } from '@/lib/city-landing-locales';
 import type { Img } from '@/lib/images';
+import { spanishRoads } from '@/lib/es/place-facts';
 import { areaMiles, getAreaProfile, type AreaProfile, type Foundation } from '@/lib/local/areas';
 import { permitSentence } from '@/lib/local/speak';
 import { localLandingSlug, parseLocalLandingSlug } from '@/lib/local-paths';
@@ -956,7 +957,7 @@ function scheduleAnswer(area: AreaProfile, service: string, locale: 'en' | 'es')
     const urgent = emergency
       ? `Si sigue entrando agua, llame al ${phone} antes de hacer otra cosa. `
       : '';
-    return `${urgent}Las visitas en ${area.name} se fijan en nuestra oficina en el oeste de Houston. La línea recta hasta ${area.landmark} es de unas ${miles} millas ${dir}. El camino habitual es ${area.roads}. Llame al ${phone}, de lunes a sábado, de 8 AM a 6 PM. Elite Restorations es una empresa familiar y atiende Houston desde 1993.`;
+    return `${urgent}Las visitas en ${area.name} se fijan en nuestra oficina en el oeste de Houston. La línea recta hasta ${area.landmark} es de unas ${miles} millas ${dir}. El camino habitual es ${spanishRoads(area.roads)}. Llame al ${phone}, de lunes a sábado, de 8 AM a 6 PM. Elite Restorations es una empresa familiar y atiende Houston desde 1993. Solicite un presupuesto.`;
   }
   const urgent = emergency
     ? `If water is still coming in, call ${phone} before you do anything else. `
