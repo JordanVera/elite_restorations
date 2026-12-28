@@ -29,11 +29,6 @@ export const approvedV2Meta = {
     description:
       "Water coming in or storm damage at home? We extract, dry, and repair before new finishes go in, and stay through the rebuild. Call or text (713) 909-0034.",
   },
-  "/laminate-flooring-the-woodlands-tx": {
-    title: "Flooring in The Woodlands, TX: Laminate Install & Repair",
-    description:
-      "Laminate for The Woodlands bedrooms, halls, and living rooms: click-lock or glue-down, underlayment, and flat, dry subfloor prep. Call (713) 909-0034.",
-  },
   "/bathroom-remodeling-copperfield-tx": {
     title: "Copperfield Bathroom Remodel: Showers, Tubs & Vanities",
     description:
