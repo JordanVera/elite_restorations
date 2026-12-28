@@ -6,6 +6,7 @@ import { titleFits } from '@/lib/seo';
 import { localLandingSlug, parseLocalLandingSlug } from '@/lib/local-paths';
 import { getService, isCityIndexedService, services as serviceCatalog } from '@/lib/services';
 import { wordCount } from '@/lib/words';
+import { applySlippingNeighborhoodSeo } from '@/lib/local/slipping-hub-seo';
 
 const phone = '(713) 909-0034';
 
@@ -102,7 +103,7 @@ function ownCityServiceLinks(area: string, name: string) {
     }));
 }
 
-export const neighborhoods: readonly NeighborhoodPage[] = [
+const neighborhoodPages: readonly NeighborhoodPage[] = [
   page(
     'meyerland-tx',
     'Meyerland',
@@ -1081,11 +1082,6 @@ export const neighborhoods: readonly NeighborhoodPage[] = [
   ),
 ];
 
-const bySlug = new Map(neighborhoods.map((item) => [item.slug, item]));
-
-export function getNeighborhood(slug: string) {
-  return bySlug.get(slug);
-}
 
 function linkOk(href: string) {
   const slug = href.replace(/^\//, '');
@@ -1101,15 +1097,17 @@ const seenDescription = new Set<string>();
 const seenLede = new Set<string>();
 const seenOpening = new Set<string>();
 
-if (neighborhoods.length !== neighborhoodSlugs.length) {
+if (neighborhoodPages.length !== neighborhoodSlugs.length) {
   neighborhoodErrors.push('Neighborhood slug list does not match the pages');
 }
 
 for (const slug of neighborhoodSlugs) {
-  if (!bySlug.has(slug)) neighborhoodErrors.push(`Missing neighborhood page ${slug}`);
+  if (!neighborhoodPages.some((item) => item.slug === slug)) {
+    neighborhoodErrors.push(`Missing neighborhood page ${slug}`);
+  }
 }
 
-for (const item of neighborhoods) {
+for (const item of neighborhoodPages) {
   if (!titleFits(item.title)) neighborhoodErrors.push(`Title does not fit: ${item.title}`);
   if (item.description.length > 155) {
     neighborhoodErrors.push(`Description is ${item.description.length} characters: ${item.slug}`);
@@ -1161,4 +1159,14 @@ for (const item of neighborhoods) {
 
 if (neighborhoodErrors.length > 0) {
   throw new Error(neighborhoodErrors.join('\n'));
+}
+
+export const neighborhoods: readonly NeighborhoodPage[] = neighborhoodPages.map(
+  applySlippingNeighborhoodSeo,
+);
+
+const bySlug = new Map(neighborhoods.map((item) => [item.slug, item]));
+
+export function getNeighborhood(slug: string) {
+  return bySlug.get(slug);
 }

@@ -17,4 +17,9 @@ export type NeighborhoodPage = {
   also: readonly NeighborhoodLink[];
   ctaTitle: string;
   ctaBody: string;
+  /** Visible H1 lines. Absent pages keep the default remodeling heading. */
+  heroTitle?: readonly string[];
+  aboutHeading?: string;
+  servicesHeading?: string;
+  faqHeading?: string;
 };
