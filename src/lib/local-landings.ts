@@ -11,6 +11,7 @@ import { cityPageExtra } from '@/lib/local/city-extras';
 import { kitchenFacts } from '@/lib/local/kitchen';
 import { localLandingSlug } from '@/lib/local-paths';
 import { priorityNeighborhoodMeta } from '@/lib/local/priority-neighborhood-seo';
+import { applySlippingAreaSeo } from '@/lib/local/slipping-area-seo';
 import { riverOaksMetaEn, riverOaksServiceSlugs } from '@/lib/local/river-oaks-seo';
 import { isHoustonNeighborhoodSlug, postalPlaceLabel } from '@/lib/place-labels';
 import { composeMeta } from '@/lib/meta-fit';
@@ -498,6 +499,12 @@ export type LocalLanding = {
   /** 0–3. Picks the section order and headings so the pages are not one template. */
   layout: 0 | 1 | 2 | 3;
   facts: readonly { label: string; value: string }[];
+  /** Optional H1 lines. Used on pages rewritten after a ranking drop. */
+  heroTitle?: readonly string[];
+  /** Optional H2 for the main scope section. */
+  scopeHeading?: string;
+  /** Optional H2 for the notes section. */
+  notesHeading?: string;
   /** Spanish pages pass their own bullets. English pages use the service list. */
   bullets?: readonly string[];
   /** Search-based local questions. Visible, and included in the FAQPage schema. */
@@ -655,9 +662,10 @@ function buildLanding(service: Service, area: ServiceArea): LocalLanding {
   }
   const priority = priorityNeighborhoodMeta('en', area.slug, service.slug);
   const override = metaOverrides[slug] ?? riverOaks ?? priority;
-  return override
+  const withMeta = override
     ? { ...built, title: override.title, description: override.description }
     : built;
+  return applySlippingAreaSeo(withMeta);
 }
 
 /**

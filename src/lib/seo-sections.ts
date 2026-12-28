@@ -150,6 +150,13 @@ export const discoverServicesEn = {
   links: [
     { href: '/laminate-flooring-houston-tx', label: 'Laminate flooring in Houston' },
     { href: '/laminate-flooring-katy-tx', label: 'Laminate flooring in Katy' },
+    { href: '/laminate-flooring-the-woodlands-tx', label: 'Laminate flooring in The Woodlands' },
+    { href: '/bathroom-remodeling-jersey-village-tx', label: 'Bathroom remodeling in Jersey Village' },
+    { href: '/kitchen-remodeling-houston-tx', label: 'Kitchen remodeling in Houston' },
+    { href: '/kitchen-remodeling-spring-branch-tx', label: 'Kitchen remodeling in Spring Branch' },
+    { href: '/patios-decks-spring-branch-tx', label: 'Patios and decks in Spring Branch' },
+    { href: '/bathroom-remodeling-katy-tx', label: 'Bathroom remodeling in Katy' },
+    { href: '/wood-flooring-bunker-hill-tx', label: 'Wood flooring in Bunker Hill' },
     { href: '/vinyl-flooring-pearland-tx', label: 'Vinyl flooring in Pearland' },
     { href: '/water-damage-restoration-houston-tx', label: 'Water damage in Houston' },
     { href: '/roofing-magnolia-tx', label: 'Roofing in Magnolia' },

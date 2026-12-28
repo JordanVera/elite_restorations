@@ -38,7 +38,7 @@ export const springBranchHub: AreaHubExpansion = {
       heading: 'Floors',
       paragraphs: [
         '[Flooring in Spring Branch, TX](/vinyl-flooring-spring-branch-tx) on these slabs is often a replacement of carpet or of an older vinyl. [Wood](/wood-flooring-spring-branch-tx) can go down when the slab is dry and flat enough, and we test that rather than assume it. [Tile](/tile-flooring-spring-branch-tx) wants the same flatness and a stiff, sound surface. [Laminate](/laminate-flooring-spring-branch-tx) is thin, which helps at doors, and it still shows a ridge. We level what has to be leveled and we tell you when the slab movement is a joint we should not pretend is gone.',
-        'Patio doors and the step down to the garage are the transitions people forget. A new floor that is thicker than the carpet will hit the door. We measure the swing before the material is ordered. Bedrooms and the hall can be one material. The bath is usually tile, and it is a wet job of its own.',
+        'Patio doors and the step down to the garage are the transitions people forget. A new floor that is thicker than the carpet will hit the door. We measure the swing before the material is ordered. Bedrooms and the hall can be one material. The bath is usually tile, and it is a wet job of its own. The yard outside that door is [patios and decks in Spring Branch](/patios-decks-spring-branch-tx): a cover, a deck rebuild, or a patio that has to send water away from the house, not a room addition.',
       ],
     },
     {
